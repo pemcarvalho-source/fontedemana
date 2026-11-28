@@ -158,6 +158,14 @@ if (!SO_PUB) {
       if ((a.fotos || []).length) out.push('  Fotos do Paulo (podem entrar no lugar da arte do Scryfall na capa e no fundo das cenas): ' + a.fotos.join(', '));
       if ((a.clipes || []).length) out.push('  Trechos de vídeo do Paulo, para cenas do tipo clipe no roteiro (formato em tools/pauta/LEIA.md; o trecho entra no fundo com o título por cima e a voz é a da narração): ' + a.clipes.join(' | '));
       if (a.sugestao) out.push('  Sugestão de peça: ' + a.sugestao);
+      const pc = a.parceria && ((plano.parcerias || {})[a.parceria]);
+      if (pc) {
+        /* parceria (desde 28/11/2026): regras, fatos conferidos e link, para a peça ser publicidade identificada e útil */
+        out.push(`PARCERIA (${pc.nome}, ${pc.instagram}): ${pc.relacao} Licença do Paulo: ${pc.licenca}`);
+        (pc.regras || []).forEach(l => out.push('  Regra: ' + l));
+        (pc.fatos || []).forEach(l => out.push('  Fato conferido: ' + l));
+        out.push('  Link de indicação (comentário fixado e legenda desta peça): ' + pc.link);
+      }
       if (a.cuidado) out.push('  Cuidado: ' + a.cuidado);
     }
     if (p.def.formato) out.push('Formato: ' + p.def.formato + ' (detalhes e exemplos em tools/conteudo/FORMATOS.md)');

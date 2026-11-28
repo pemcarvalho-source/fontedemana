@@ -108,7 +108,7 @@ const comTopico = passos => TOPICO ? passos.slice(0, -1).concat(['Toque em Adici
 /* ---------- avisos ---------- */
 const anterior = json('pauta/' + DATA + '/pauta.json');
 // mantém tudo o que não é montado aqui (gravação e TikTok da noite, e qualquer aviso avulso); o resto é refeito
-const MONTADOS = ['threads-manha', 'stories-manha', 'feed', 'stories-meio-dia', 'threads-tarde', 'stories-tarde', 'reels', 'reels-teste', 'threads-noite', 'comentarios'];
+const MONTADOS = ['threads-manha', 'stories-manha', 'feed', 'stories-meio-dia', 'threads-tarde', 'stories-tarde', 'reels', 'reels-teste', 'threads-noite', 'comentarios', 'stories-parceria'];
 const daNoite = (anterior && anterior.avisos || []).filter(a => !MONTADOS.includes(a.id));
 const gerados = [];
 const add = a => { if (a.hora) gerados.push(a); };
@@ -238,6 +238,19 @@ if (REELS_ORIG && tiktok && roteiro && tkVideo && legOrig) {
     textos: [{ rotulo: 'Legenda', texto: legenda(kit.textos.legendaVideo) }],
     passos: ['No Instagram, toque em + e escolha Reel.', 'Escolha o vídeo e adicione uma música em alta pela biblioteca do app, com volume baixo.', 'Cole a Legenda e publique.'] });
 }
+
+// Stories semanal de parceria (plano.parcerias, desde 28/11/2026): no dia e na hora da parceria, a ideia da vez (em rodízio) e o link de indicação
+Object.values(plano.parcerias || {}).forEach(pc => {
+  const st = pc.stories;
+  if (!st || !st.dia || !(st.ideias || []).length || (st.desde && DATA < st.desde) || (st.ate && DATA > st.ate)) return;
+  if (['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'][new Date(DATA + 'T12:00:00Z').getUTCDay()] !== st.dia) return;
+  const sem = Math.max(0, Math.round((Date.parse(DATA) - Date.parse(st.desde || DATA)) / (7 * 864e5)));
+  const ideia = st.ideias[sem % st.ideias.length];
+  add({ id: 'stories-parceria', hora: st.hora, rede: 'Instagram Stories', titulo: corta('Publi ' + pc.nome + ': ' + ideia.titulo, 70),
+    oQue: corta(ideia.oQue + ' É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.', 400),
+    textos: [{ rotulo: 'Link de indicação', texto: pc.link }],
+    passos: (ideia.passos || []).concat(st.comum || []) });
+});
 
 // 21:30 responder comentários (v5.2, plano.conversa): o Instagram recomenda responder em até 2 dias
 if (vale(plano.conversa)) {
