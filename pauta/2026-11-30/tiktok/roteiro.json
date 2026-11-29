@@ -1,13 +1,13 @@
 {
  "data": "2026-11-30",
  "pilar": "historia",
- "tema": "História de uma carta #3: Cyclonic Rift nasceu de uma ideia de concurso",
+ "tema": "História de uma carta #3: Cyclonic Rift, do concurso ao combo de todo turno",
  "item": "Cyclonic Rift",
  "arte": "pauta/2026-11-30/tiktok/arte.jpg",
  "carta": "pauta/2026-11-30/tiktok/carta.jpg",
- "credito": "Arte: Cyclonic Rift, Chris Rahn",
- "fx": "Reais pela cotação de 27 nov (Banco Central, PTAX)",
- "legenda": "Cyclonic Rift, a carta de Magic que limpa a mesa no Commander: você joga? Em qual comandante?\n\nA mecânica dela, o overload, nasceu como Dispersion, uma ideia do Ken Nagle no concurso de designers da Wizards (Making Magic, Mark Rosewater).\nVirou a cara dos Izzet em Return to Ravnica, de 2012.\nHoje está em mais de 1 milhão de decks no EDHREC e na lista de Game Changers.\nUS$ 28,52 (R$ 158,09) a impressão original, no Scryfall.\n\nReais pela cotação de 27 nov (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#cyclonicrift #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "credito": "Arte: Cyclonic Rift, Isis",
+ "fx": null,
+ "legenda": "Cyclonic Rift, a carta de Magic que limpa a mesa no Commander: você joga? Em qual comandante?\n\nA mecânica dela, o overload, nasceu como Dispersion, uma ideia do Ken Nagle no concurso de designers da Wizards (Making Magic, Mark Rosewater).\nEm Return to Ravnica, de 2012, virou a mecânica dos Izzet: pague 7 manas e o alvo vira cada.\nHoje está em mais de 1 milhão de decks no EDHREC.\nCombo: Brago, King Eternal e Archaeomancer devolvem o Rift para a mão todo turno (Commander Spellbook, 5.541 decks).\nNa LigaMagic, a de Ravnica Remastered vai de R$ 175,74 a R$ 199,95.\n\nMais em fontedemana.com.br\n\n#cyclonicrift #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
  "comentario": "Você joga o Cyclonic Rift? Em qual comandante? História de uma carta, toda semana na Fonte de Mana. fontedemana.com.br",
  "cenas": [
   {
@@ -15,10 +15,10 @@
    "cor": "U",
    "chip": "História #3",
    "kicker": "Cyclonic Rift",
-   "titulo": "A carta que limpa a mesa nasceu num concurso",
-   "sub": "E com outro nome: Dispersion",
-   "narracao": "O Cyclonic Rift, que limpa a mesa, nasceu de uma ideia de concurso.",
-   "segundos": 5.4
+   "titulo": "Nasceu num concurso. Com mais 2 cartas, trava a mesa",
+   "sub": "Da ideia de concurso ao combo de todo turno",
+   "narracao": "O Cyclonic Rift nasceu num concurso. E com mais duas cartas, trava a mesa todo turno.",
+   "segundos": 6.5
   },
   {
    "tipo": "texto",
@@ -26,39 +26,47 @@
    "kicker": "Concurso de designers da Wizards",
    "titulo": "Ken Nagle mandou a Dispersion",
    "sub": "A mesma mágica vale para um alvo ou para todos",
-   "narracao": "No concurso de designers da Wizards, a ideia se chamava Dispersion.",
-   "segundos": 4.7
-  },
-  {
-   "tipo": "texto",
-   "cor": "R",
-   "kicker": "Return to Ravnica, 2012",
-   "titulo": "Virou overload, a mecânica dos Izzet",
-   "sub": "Azul e vermelho, as cores das mágicas",
-   "narracao": "Anos depois, virou o overload dos Izzet, em Return to Ravnica.",
+   "narracao": "Num concurso de designers da Wizards, a ideia se chamava Dispersion.",
    "segundos": 4.7
   },
   {
    "tipo": "carta",
    "cor": "U",
-   "kicker": "Dois modos numa carta",
+   "kicker": "Overload: o alvo vira cada",
    "carta": "pauta/2026-11-30/tiktok/carta-1.jpg",
-   "valor": "US$ 28,52",
-   "real": "(R$ 158,09)",
-   "sub": "Com 2 manas, volta uma. Com 7, volta tudo dos outros",
-   "fonte": "Scryfall, 29 nov 2026",
-   "narracao": "Com duas manas, devolve uma permanente. Com sete, tudo dos oponentes.",
-   "segundos": 4.7
+   "titulo": "Em 1 milhão de decks",
+   "sub": "2 manas: volta uma. 7 manas: volta tudo dos outros",
+   "valor": "R$ 175,74",
+   "real": "a R$ 199,95",
+   "fonte": "EDHREC e LigaMagic (RVR), 29 nov",
+   "narracao": "Com duas manas, devolve uma permanente. Pague sete e o alvo vira cada: volta tudo dos oponentes.",
+   "segundos": 6.9
   },
   {
-   "tipo": "texto",
+   "tipo": "combo",
    "cor": "U",
-   "kicker": "Hoje na mesa",
-   "titulo": "Mais de 1 milhão de decks no EDHREC",
-   "sub": "Sem alvo, passa até por hexproof",
-   "rodape": "Está na lista de Game Changers do Commander",
-   "narracao": "Hoje está em mais de um milhão de decks. E passa até por hexproof.",
-   "segundos": 5.8
+   "kicker": "O combo",
+   "titulo": "Rift, Brago e Archaeomancer",
+   "cartas": [
+    "pauta/2026-11-30/tiktok/carta-1.jpg",
+    "pauta/2026-11-30/tiktok/carta-2.jpg",
+    "pauta/2026-11-30/tiktok/carta-3.jpg"
+   ],
+   "passos": [
+    {
+     "txt": "Rift com overload: a mesa dos outros volta para a mão"
+    },
+    {
+     "txt": "Brago ataca sem bloqueio e pisca o Archaeomancer"
+    },
+    {
+     "txt": "O Archaeomancer devolve o Rift para a sua mão"
+    }
+   ],
+   "rodape": "Repete todo turno. 5.541 decks no EDHREC",
+   "fonte": "Commander Spellbook",
+   "narracao": "O combo: o Rift limpa a mesa, Brago ataca e pisca o Archaeomancer, e o Rift volta. Todo turno.",
+   "segundos": 7.6
   },
   {
    "tipo": "cta",
