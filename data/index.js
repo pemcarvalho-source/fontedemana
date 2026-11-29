@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Halo Fountain",
   "Prosper, Tome-Bound",
   "Mind Stone",
   "Night's Whisper",
@@ -53,6 +54,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 55,
+   "date": "2026-11-29",
+   "dateLabel": "Domingo, 29 de novembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "W"
+  },
   {
    "n": 54,
    "date": "2026-11-28",
@@ -261,13 +269,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-10-30",
    "dateLabel": "Sexta, 30 de outubro de 2026",
    "head": "Landing Party tem lista completa, com Spock e Exploration",
-   "biome": "M"
-  },
-  {
-   "n": 24,
-   "date": "2026-10-29",
-   "dateLabel": "Quinta, 29 de outubro de 2026",
-   "head": "Klingon Fury tem lista completa, com Worf atacando para comprar",
    "biome": "M"
   }
  ]
