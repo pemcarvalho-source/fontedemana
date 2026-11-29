@@ -1,0 +1,115 @@
+{
+  "data": "2026-11-30",
+  "pilar": "regra",
+  "item": "Humility com Opalescence e as camadas",
+  "tema": "Chama o Juiz #9: Humility entra com Opalescence na mesa. Qual é o tamanho dela?",
+  "cartas": [
+    "Humility",
+    "Opalescence"
+  ],
+  "fx": null,
+  "carrossel": {
+    "capa": {
+      "cor": "U",
+      "chip": "Chama o Juiz #9",
+      "kicker": "Humility e Opalescence",
+      "titulo": "A Opalescence está na mesa. <b>Aí entra a Humility.</b>",
+      "sub": "Ela vira criatura e perde a própria habilidade. Qual é o tamanho dela? A mesa costuma errar essa.",
+      "arte": "pauta/2026-11-30/original/arte.jpg",
+      "credito": "Arte: Humility, Phil Foglio"
+    },
+    "cartoes": [
+      {
+        "cor": "U",
+        "titulo": "Qual é a certa?",
+        "itens": [
+          {
+            "cor": "U",
+            "html": "<b>A)</b> 4/4, porque a Opalescence usa o custo de mana dela"
+          },
+          {
+            "cor": "U",
+            "html": "<b>B)</b> 1/1, como todas as outras criaturas"
+          },
+          {
+            "cor": "U",
+            "html": "<b>C)</b> Ela nem vira criatura, porque perdeu a habilidade"
+          }
+        ],
+        "nota": {
+          "rotulo": "Antes de arrastar",
+          "texto": "pensa na sua resposta. Cada camada tem uma ordem."
+        },
+        "fonte": "Fonte: Regras Abrangentes, 613"
+      },
+      {
+        "cor": "U",
+        "titulo": "Letra B: ela fica 1/1",
+        "itens": [
+          {
+            "cor": "U",
+            "html": "A Opalescence transforma a Humility em criatura primeiro: <b>tipo vem antes</b> (camada 4)."
+          },
+          {
+            "cor": "U",
+            "html": "A Humility tira as habilidades de todas, até dela. <b>Mas o efeito dela já começou</b> e vai até o fim (613.6)."
+          },
+          {
+            "cor": "U",
+            "html": "No tamanho, vale a ordem de chegada: <b>a mais nova aplica por último</b> (613.7). A Humility chegou depois: 1/1."
+          }
+        ],
+        "fonte": "Fonte: Regras Abrangentes, 613.6 e 613.7"
+      },
+      {
+        "cor": "W",
+        "titulo": "O erro comum",
+        "carta": "pauta/2026-11-30/original/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "A mesa acha que, sem habilidade, a Humility para de funcionar. Não para: o efeito que já começou vai até o fim."
+          },
+          {
+            "cor": "W",
+            "html": "A outra confusão: achar que a Opalescence sempre vence. No tamanho, quem decide é <b>quem chegou por último</b>."
+          }
+        ],
+        "fonte": "Fonte: ruling oficial da Humility, Scryfall"
+      },
+      {
+        "cor": "W",
+        "titulo": "E se fosse ao contrário?",
+        "carta": "pauta/2026-11-30/original/carta-2.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "Se a Opalescence chegar depois, a Humility vira <b>4/4</b>, sem habilidades. As criaturas comuns seguem 1/1."
+          },
+          {
+            "cor": "W",
+            "html": "Mesmas duas cartas, resultados diferentes: só a ordem de entrada muda o jogo."
+          }
+        ],
+        "fonte": "Fonte: ruling oficial da Opalescence, Scryfall"
+      }
+    ],
+    "cta": {
+      "pergunta": "Você teria <b>acertado de primeira</b>?",
+      "quando": "Toda sexta tem um caso novo do Chama o Juiz",
+      "salvar": "Guarde para a próxima vez que essas duas se encontrarem na mesa"
+    }
+  },
+  "legenda": "Chama o Juiz no Commander: Humility e Opalescence na mesma mesa. Qual é o tamanho da Humility?\n\nA Opalescence já estava lá. A Humility entra, vira criatura e perde a própria habilidade.\nA) 4/4, B) 1/1 ou C) nem vira criatura?\nA resposta está nas camadas: tipo primeiro, habilidades depois e o tamanho no fim, pela ordem de chegada.\n\nFontes: Regras Abrangentes 613.6 e 613.7 e os rulings oficiais das duas cartas (Scryfall).\nMais regras em fontedemana.com.br\n\nVocê teria acertado de primeira?\n\n#humility #commander #mtg",
+  "threads": {
+    "texto": "Regra de camadas é a parte do Magic que quase ninguém na mesa sabe de cabeça.\n\nExemplo: Opalescence e Humility juntas. A mesma Humility pode ser 1/1 ou 4/4, e quem decide é só qual das duas entrou por último. Tem gente que acha lindo, porque a regra resolve qualquer caso. Tem gente que acha que carta assim só trava a partida.\n\nNa sua mesa, quando aparece uma interação dessas, vocês param para conferir a regra ou decidem no bom senso e seguem?",
+    "obs": "Se perguntarem a resposta: entrou por último a Humility, ela fica 1/1; entrou por último a Opalescence, fica 4/4."
+  },
+  "enquete": {
+    "pergunta": "Interação de camadas na mesa: o que vocês fazem?",
+    "opcoes": [
+      "Paramos e conferimos",
+      "Bom senso e segue"
+    ]
+  }
+}

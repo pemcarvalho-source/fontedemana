@@ -1,0 +1,87 @@
+{
+  "data": "2026-11-30",
+  "fx": "Reais pela cotação de 27 nov (Banco Central, PTAX).",
+  "avisos": [
+    {
+      "id": "gravacao",
+      "dia": "2026-11-29",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "História de uma carta #3: o Cyclonic Rift nasceu de uma ideia de concurso chamada Dispersion. São 6 falas curtas, uns 29 s no total. Leia com calma, como quem conta uma curiosidade.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (para ver o tempo de cada cena)",
+          "url": "https://fontedemana.com.br/pauta/2026-11-30/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 5 s",
+          "tela": "A carta que limpa a mesa nasceu num concurso. E com outro nome: Dispersion",
+          "fala": "O Cyclonic Rift, que limpa a mesa, nasceu de uma ideia de concurso."
+        },
+        {
+          "cena": "Cena 2, uns 5 s",
+          "tela": "Ken Nagle mandou a Dispersion. A mesma mágica vale para um alvo ou para todos",
+          "fala": "No concurso de designers da Wizards, a ideia se chamava Dispersion."
+        },
+        {
+          "cena": "Cena 3, uns 4 s",
+          "tela": "Virou overload, a mecânica dos Izzet. Azul e vermelho, as cores das mágicas",
+          "fala": "Anos depois, virou o overload dos Izzet, em Return to Ravnica."
+        },
+        {
+          "cena": "Cena 4, uns 5 s",
+          "tela": "Carta do Cyclonic Rift. Com 2 manas, volta uma. Com 7, volta tudo dos outros. US$ 28,52 (R$ 158,09)",
+          "fala": "Com duas manas, devolve uma permanente. Com sete, tudo dos oponentes."
+        },
+        {
+          "cena": "Cena 5, uns 5 s",
+          "tela": "Mais de 1 milhão de decks no EDHREC. Sem alvo, passa até por hexproof. Está na lista de Game Changers do Commander",
+          "fala": "Hoje está em mais de um milhão de decks. E passa até por hexproof."
+        },
+        {
+          "cena": "Cena 6, uns 3 s",
+          "tela": "Você joga o Rift? Em qual comandante?. @fontedemana",
+          "fala": "Você joga essa carta? Em qual comandante?"
+        }
+      ],
+      "passos": [
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Nomeie os áudios cena_1, cena_2, cena_3, cena_4, cena_5 e cena_6.",
+        "Fale Cyclonic Rift como se lê em inglês, sem pressa. Na cena 4, dê uma pausa curta entre os dois modos.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo: áudios do TikTok de 2026-11-30."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Postar o TikTok: a história do Cyclonic Rift",
+      "oQue": "História de uma carta #3. Vídeo de uns 29 s sobre o Cyclonic Rift, do concurso de designers ao milhão de decks no EDHREC.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok",
+          "url": "https://fontedemana.com.br/pauta/2026-11-30/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Cyclonic Rift, a carta de Magic que limpa a mesa no Commander: você joga? Em qual comandante?\n\nA mecânica dela, o overload, nasceu como Dispersion, uma ideia do Ken Nagle no concurso de designers da Wizards (Making Magic, Mark Rosewater).\nVirou a cara dos Izzet em Return to Ravnica, de 2012.\nHoje está em mais de 1 milhão de decks no EDHREC e na lista de Game Changers.\nUS$ 28,52 (R$ 158,09) a impressão original, no Scryfall.\n\nReais pela cotação de 27 nov (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#cyclonicrift #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você joga o Cyclonic Rift? Em qual comandante? História de uma carta, toda semana na Fonte de Mana. fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Poste o vídeo com uma música em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Cole a legenda e fixe o comentário logo depois de postar.",
+        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+      ]
+    }
+  ]
+}
