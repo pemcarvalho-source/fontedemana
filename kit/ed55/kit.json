@@ -1,0 +1,104 @@
+{
+ "n": 55,
+ "data": "29 nov",
+ "carrossel": {
+  "capa": {
+   "cor": "W",
+   "titulo": "Domingo calmo, Halo Fountain no Topdeck",
+   "sub": "Nada novo no Commander hoje. Amanhã tem <b>janela de banimentos</b> e Duna, e a fonte do Topdeck vem no drop Spice.",
+   "credito": "Arte: Rest for the Weary, James Paick"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nos próximos dias",
+    "itens": [
+     {"cor": "A", "html": "<b>30 nov</b>: venda do Secret Lair de Duna, às 14h de Brasília."},
+     {"cor": "B", "html": "<b>30 nov</b>: próxima janela de banimentos do Commander."},
+     {"cor": "A", "html": "<b>até 30 nov</b>: último dia do Secret Lair do Extra Life."},
+     {"cor": "A", "html": "<b>9 dez</b>: nova janela de 24 horas para comprar o Zeta Set."}
+    ],
+    "fonte": "Fontes: Wizards e WPN"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Halo Fountain",
+   "habilidades": [
+    {"rotulo": "Cidadão", "texto": "Uma mana branca e desvira uma criatura virada: sai uma ficha 1/1."},
+    {"rotulo": "Compra", "texto": "Duas manas brancas e desvira duas criaturas viradas: compra um card."},
+    {"rotulo": "Vitória", "texto": "Cinco manas brancas e desvira quinze criaturas viradas: você ganha."}
+   ],
+   "extra": "Em <b>89.590 decks</b> no EDHREC. Volta amanhã no Secret Lair de Duna. US$ 7,31 (R$ 40,52) no Scryfall. Reais: cotação PTAX de 27 nov",
+   "credito": "Ilustração de Anastasia Ovchinnikova"
+  },
+  "ban": {
+   "numero": "1",
+   "unidade": "DIA",
+   "texto": "Para a próxima janela de banimentos, em 30 de novembro, o mesmo dia da venda do Secret Lair de Duna."
+  },
+  "turnos": [
+   {"cor": "A", "data": "30 nov", "texto": "Venda do Secret Lair de Duna"},
+   {"cor": "B", "data": "30 nov", "texto": "Janela de banimentos"},
+   {"cor": "A", "data": "9 dez", "texto": "Nova janela do Zeta Set"},
+   {"cor": "W", "data": "11 dez", "texto": "2ª rodada da Festa de Star Trek"},
+   {"cor": "A", "data": "17 dez", "texto": "Promo do Doctor Doom no cinema"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Domingo calmo, Halo Fountain no Topdeck",
+   "pilulas": ["Sem fato novo", "Fonte de fichas", "Ban amanhã"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nos próximos dias",
+   "itens": [
+    "30 nov: venda do Secret Lair de Duna, às 14h.",
+    "30 nov: próxima janela de banimentos.",
+    "Até 30 nov: último dia do Secret Lair do Extra Life."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Halo Fountain</b> desvira criaturas e gera fichas e cartas.",
+    "Com quinze criaturas viradas, ela ganha o jogo.",
+    "Volta amanhã no Secret Lair de Duna."
+   ]
+  },
+  "cena4": {
+   "texto": "Falta 1 dia para 30 de novembro, dia da janela de banimentos e da venda de Duna.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, Magic e uma carta que ganha o jogo no Topdeck: domingo calmo, sem fato novo confirmado.\n\nAmanhã, 30 de novembro, abre a venda do Secret Lair de Duna, às 14h de Brasília, e tem a próxima janela de banimentos do Commander, no mesmo dia. O Secret Lair do Extra Life fica à venda até amanhã.\n\nNo Topdeck do Dia, Halo Fountain. Ela desvira criaturas viradas para criar fichas de Cidadão e comprar cartas, e com quinze criaturas viradas na mesa você ganha o jogo. Está em 89.590 decks no EDHREC, sai a US$ 7,31 (R$ 40,52) no Scryfall e volta amanhã como Water of Life, no drop Spice do Secret Lair de Duna.\n\nVocê já ganhou uma partida pela Halo Fountain?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Rest for the Weary, James Paick. Topdeck: Halo Fountain, Anastasia Ovchinnikova.\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX).\n\n#secretlair #commander #mtg",
+  "legendaVideo": "Commander e Magic num domingo calmo: falta 1 dia para a janela de banimentos e a venda do Secret Lair de Duna.\n\nNo Topdeck, Halo Fountain, o artefato branco que desvira criaturas para fazer fichas, comprar cartas e até ganhar o jogo. Está em 89.590 decks no EDHREC.\n\nHalo Fountain no seu deck de fichas ou não cabe?\n\nTudo em fontedemana.com.br\n\n#secretlair #commander #mtg",
+  "threadsPost": "Domingo calmo no Commander, sem fato novo confirmado. No Topdeck, Halo Fountain: ela desvira criaturas viradas para fazer fichas e comprar cartas, e com quinze criaturas viradas você ganha o jogo. Está em 89.590 decks no EDHREC, sai a US$ 7,31 (R$ 40,52) e volta amanhã no Secret Lair de Duna. Você jogaria com ela? fontedemana.com.br\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX).",
+  "threadsFio": [
+   "Domingo calmo no Commander, sem fato novo confirmado. O Secret Lair de Duna e a janela de banimentos seguem marcados para amanhã, 30 de novembro.",
+   "O Secret Lair do Extra Life, com Balefire Dragon em estilo PS1, fica à venda só até amanhã.",
+   "No Topdeck do Dia, Halo Fountain. Com uma mana branca, ela desvira uma criatura virada e cria uma ficha 1/1. Com duas, desvira duas e compra um card. Com cinco e quinze criaturas viradas, você ganha o jogo.",
+   "Pega no pulo: a Fonte não vira as criaturas, ela desvira. Você precisa delas já viradas, depois de atacar. E a própria Fonte vira no custo.",
+   "Halo Fountain está em 89.590 decks no EDHREC, sai a US$ 7,31 (R$ 40,52) no Scryfall e volta amanhã como Water of Life no drop Spice de Duna. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Halo Fountain ganha o jogo com quinze criaturas viradas. Qual carta de vitória alternativa você mais gosta de ver na mesa de Commander?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Domingo sem fato novo sobre Commander; Duna e o ban de 30 nov já estavam na agenda.",
+  "storyPergunta": "Qual carta de vitória alternativa você mais gosta?",
+  "enquete": {
+   "pergunta": "Halo Fountain no seu deck?",
+   "opcoes": ["Já jogo", "Vou testar", "Não cabe"]
+  }
+ }
+}
