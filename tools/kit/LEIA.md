@@ -75,7 +75,7 @@ Números entre parênteses são o máximo de caracteres (sem contar as tags).
 
 `textos.narracao`, `textos.threadsCarrossel` e `textos.threadsVideo` não são mais postados e não precisam ser escritos. Se aparecerem, o script ainda confere e mostra na página.
 
-O primeiro `threadsAvulsos` é a pergunta do Threads das 10:30 nos dias fortes: curta, ligada à Notícia Lendária e, quando der, com `obs` dizendo as opções de enquete.
+O primeiro `threadsAvulsos` é a pergunta do Threads das 10:30 nos dias fortes: curta, ligada à Notícia Lendária e, quando der, com `obs` dizendo as opções de enquete. Desde 30/11/2026 ela segue as regras de `plano.json` > `threadsRegras` (número ou preço, ou opinião que divide a mesa, na primeira linha; pergunta que se responde pela experiência na última frase; sem quiz de opções A, B e C).
 
 ## Como o vídeo se organiza
 

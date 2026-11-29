@@ -182,6 +182,7 @@ if (!SO_PUB) {
     const soCena1 = (R.soCena1 || []).includes(p.id) && !(p.ajuste && p.ajuste.rosto);
     if (vale(plano.rosto) && vale(plano.video) && (rostoPilar || (p.ajuste && p.ajuste.rosto))) out.push(`Paulo no vídeo (cena do tipo rosto, desde ${plano.rosto.desde}; formato no tools/pauta/LEIA.md): ${soCena1 ? 'NESTE PILAR, SÓ A CENA 1 TEM O PAULO (ele fala o gancho para a câmera); todas as outras cenas seguem geradas, com a voz dele. ' : ''}${plano.rosto.regras.join(' ')} No aviso de gravação, cada linha do roteiro leva "como" (o que ele faz e mostra na cena, com "Rosto" ou "Só a voz"), e os passos levam estas dicas: ${plano.rosto.gravacao.join(' ')} Na mensagem final, diga logo na primeira linha que amanhã o Paulo aparece no vídeo e mande o roteiro cena a cena, com o que gravar em cada uma.`);
     if (vale(plano.legenda)) out.push('Legendas: ' + plano.legenda.regras.join(' '));
+    if (vale(plano.threadsRegras)) out.push(`Threads (post das 10:30, regras desde ${plano.threadsRegras.desde}; valem para o campo threads do original.json): ${plano.threadsRegras.regras.join(' ')}`);
     const cx = plano.carrosselExtra;
     if (cx && cx.desde && DATA >= cx.desde && cx.dia === p.dia && cx.pilar !== p.id && (plano.pilares || {})[cx.pilar] && !p.visita) {
       const def = plano.pilares[cx.pilar], usadosCx = usadosDaFila(), filaCx = (plano.filas || {})[def.fila || cx.pilar] || [];

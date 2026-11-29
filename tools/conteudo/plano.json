@@ -1,5 +1,5 @@
 {
-  "versao": "2026-11-28 v5.13",
+  "versao": "2026-11-29 v5.14",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -37,6 +37,19 @@
   "reels": {"desde": "2026-10-26", "fonte": "original", "nota": "O Reels das 19:00 é o vídeo original do dia (o mesmo arquivo do TikTok, narrado ou mudo). O vídeo do jornal com música saiu da grade: alcançava quem não segue, mas não gerava conversa nem compartilhamento."},
 
   "threads": {"desde": "2026-10-26", "fio": false, "topico": "MTG", "nota": "Às 15:00, a notícia inteira num post só (kit.textos.threadsPost; sem ele, o primeiro post do fio). Nos fios, quase ninguém passava do primeiro post."},
+
+  "threadsRegras": {
+    "desde": "2026-11-30",
+    "nota": "Avaliação do Threads de novembro, aprovada pelo Paulo em 29/11/2026 (os números ficam no documento privado). Os posts que passaram do piso tinham número ou preço na primeira linha, opinião que divide a mesa ou pergunta que qualquer um responde pela experiência; acessório, estatística seca e quiz ficaram no piso. Valem para o post de debate do original (post das 10:30), escrito pela tarefa da noite.",
+    "regras": [
+      "Primeira linha: um número ou preço que surpreende (reais, decks no EDHREC, quantidade de cartas) ou uma opinião que divide a mesa (ex.: \"Tutor no Commander divide a mesa.\"). Quem rola o feed decide ali.",
+      "Última frase: uma pergunta que qualquer jogador responde pela própria experiência (\"na sua mesa...\", \"qual foi a sua...\"), com a posição de cada lado escrita no post. Nunca pedir letra, palavra, curtida ou marcação (isca de engajamento).",
+      "Um post só, sem fio, texto puro. O fato do Paulo (comprei, joguei, abri) entra quando existir, mas o gancho continua sendo o número ou a opinião.",
+      "Chama o Juiz: o quiz com opções A, B e C não vai para o Threads (fica no carrossel e no vídeo). No Threads, a mesma situação vira uma pergunta de experiência (\"já perdeu uma partida por isso?\") ou uma opinião (\"a regra é justa?\").",
+      "Acessório (sleeve, deckbox, protetor) e estatística seca (\"X% dos decks\") não são post de Threads sozinhos: só entram com preço ou com uma escolha que divide a mesa (ex.: a sleeve cara contra a básica)."
+    ]
+  },
+  "threadsConversa": {"desde": "2026-11-30", "hora": "10:45", "nota": "Avaliação do Threads de novembro: quase todo o público do Threads vem da recomendação e não segue a conta. Responder com conteúdo posts de Magic e Commander de outras contas põe a conta na frente de quem já gosta do assunto. A pauta põe um aviso de uns 10 minutos 15 minutos depois do post do dia (muda junto com o teste threads-12h30). Aprovado pelo Paulo em 29/11/2026."},
 
   "legenda": {
     "desde": "2026-10-26",
@@ -82,7 +95,9 @@
     {"id": "tiktok-18h", "de": "2026-11-02", "ate": "2026-11-08", "hora": {"tiktok": "18:00"}, "mede": "Visualizações do TikTok nas primeiras 24 h, contra a mediana da semana anterior às 11:30."},
     {"id": "reel-teste", "dias": ["2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-10"], "hora": "18:40", "nota": "De 3 a 6/11 o Reel de teste também é o Reel extra da meta de seguidores de novembro (11 Reels na semana C): mais uma chance por dia de chegar a quem não segue, ao custo de um áudio a mais (cena_1b). Em 3/11 (Dicionário com o Paulo), o gancho B é de texto, então o teste compara com rosto e sem rosto.", "mede": "Views em 72 h do Reel de teste (só não seguidores, gancho B) contra as views de não seguidores do Reels normal do mesmo dia (print do Insights do Reel). Sai antes do Reels das 19:00 porque o Instagram corta o alcance de Reel de teste com conteúdo já postado. Gancho B que ganhar vira o molde de gancho."},
     {"id": "sem-hashtag", "dias": ["2026-11-09", "2026-11-11", "2026-11-13", "2026-11-15"], "hashtags": 0, "mede": "Visualizações e alcance dos dias sem hashtag contra os dias com 3 hashtags da mesma semana (10, 12 e 14 nov)."},
-    {"id": "reels-21h-sabado", "dias": ["2026-11-07", "2026-11-14", "2026-11-21", "2026-11-28"], "hora": {"reels": "21:00"}, "nota": "Recap de outubro do Instagram (4/11): os seguidores ficam mais ativos no sábado das 21h à meia-noite, e o Reels saía às 19h. Aprovado pelo Paulo em 4/11.", "mede": "Views do Reels de sábado às 21:00 em 72 h contra a mediana dos Reels das 19:00 da mesma semana e as do sábado anterior."}
+    {"id": "reels-21h-sabado", "dias": ["2026-11-07", "2026-11-14", "2026-11-21", "2026-11-28"], "hora": {"reels": "21:00"}, "nota": "Recap de outubro do Instagram (4/11): os seguidores ficam mais ativos no sábado das 21h à meia-noite, e o Reels saía às 19h. Aprovado pelo Paulo em 4/11.", "mede": "Views do Reels de sábado às 21:00 em 72 h contra a mediana dos Reels das 19:00 da mesma semana e as do sábado anterior."},
+    {"id": "threads-12h30", "dias": ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-11", "2026-12-13"], "hora": {"threads-manha": "12:30", "threads-conversa": "12:45"}, "nota": "Aprovado pelo Paulo em 29/11/2026, depois da avaliação do Threads de novembro: o pico de público do Threads é de segunda a quinta, das 12h às 15h, e o post saía às 10:30. Dias alternados (7 em cada horário) de 1 a 14/12, para os dois horários pegarem a mesma mistura de dias da semana.", "mede": "Mediana de views do post do Threads nos dias de 12:30 contra os dias de 10:30 da mesma janela (no Metricool, THPO02 vem em UTC: 15:30 contra 13:30), mais respostas e seguidores novos do Threads por semana. Com 7 posts em cada horário, só vira regra se a diferença for grande e se repetir na semana seguinte. Decisão na revisão de 21/12, junto com o critério da v5.14 (tools/conteudo/ESTRATEGIA.md)."},
+    {"id": "threads-topico", "de": "2026-12-01", "ate": "2026-12-07", "topico": "Magic the Gathering", "nota": "Aprovado pelo Paulo em 29/11/2026: o tópico do Threads é \"Magic the Gathering\" em vez de MTG por uma semana. Hipótese: o tópico MTG não está puxando a comunidade de Magic (poucos viewers do Threads têm Magic como interesse). O plantão (plantao.cjs) segue com o tópico do plano.", "mede": "Interesses do público no Insights do Threads (aba Público, 7 dias, gravação do Paulo): quantos têm Magic the Gathering como interesse, contra os 30 dias anteriores (a base fica no documento privado)."}
   ],
 
   "anuncio": {
@@ -592,7 +607,7 @@
       "fontes": "Regras Abrangentes e rulings do Gatherer ou Scryfall (obrigatório confirmar e citar o número da regra), coluna de regras do EDHREC, Draftsim e MTGRocks como ponto de partida.",
       "gancho": "A situação em uma frase de mesa (ex.: \"roubaram seu comandante e bateram em você com ele\").",
       "pergunta": "E aí, qual é a certa?",
-      "formato": "TikTok: gancho (a situação), quiz (pergunta, 3 opcoes, contagem 5), resposta (as mesmas opcoes, certa, sub com o porquê, fonte com o número da regra) e cta. Carrossel: capa com a situação; tela com a pergunta e as opções A, B e C nos itens; tela com a resposta e a regra; tela com a carta envolvida e o erro comum. Threads: a pergunta com as três opções; em obs, a resposta para o Paulo responder no próprio post às 15h.",
+      "formato": "TikTok: gancho (a situação), quiz (pergunta, 3 opcoes, contagem 5), resposta (as mesmas opcoes, certa, sub com o porquê, fonte com o número da regra) e cta. Carrossel: capa com a situação; tela com a pergunta e as opções A, B e C nos itens; tela com a resposta e a regra; tela com a carta envolvida e o erro comum. Threads (desde 30/11/2026, plano.json > threadsRegras): sem as três opções; a mesma situação vira pergunta de experiência (já te aconteceu?) ou opinião (a regra é justa?), e a resposta do quiz fica no carrossel e no vídeo. Antes de 30/11, a pergunta com as três opções.",
       "fila": "regra"
     },
     "termometro": {

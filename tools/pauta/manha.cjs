@@ -34,7 +34,9 @@ const hora = id => horaTeste(id) || (grade.find(g => g.id === id) || {}).hora;
 const vale = b => !!(b && b.desde && DATA >= b.desde);
 const REELS_ORIG = vale(plano.reels) && plano.reels.fonte === 'original';
 const THREADS_UM = vale(plano.threads) && plano.threads.fio === false;
-const TOPICO = THREADS_UM ? (plano.threads.topico || 'MTG') : null;
+// o teste threads-topico (plano.testes) troca o tópico por alguns dias
+const topicoTeste = (testesHoje.find(x => x.topico) || {}).topico;
+const TOPICO = THREADS_UM ? (topicoTeste || plano.threads.topico || 'MTG') : null;
 const maxTags = (() => { const t = testesHoje.find(x => x.hashtags != null); return t ? t.hashtags : (vale(plano.legenda) ? plano.legenda.hashtags : null); })();
 // no máximo maxTags hashtags: primeiro a do assunto (a que não é geral), depois as gerais na ordem de GERAIS; sem regra, devolve o texto como veio
 const GERAIS = ['commander', 'mtg', 'edh', 'magicthegathering', 'mtgcommander', 'mtgbrasil', 'magicbrasil', 'edhbrasil', 'cartasdemagic', 'cartademagic', 'deckdecommander', 'fontedemana'];
@@ -108,7 +110,7 @@ const comTopico = passos => TOPICO ? passos.slice(0, -1).concat(['Toque em Adici
 /* ---------- avisos ---------- */
 const anterior = json('pauta/' + DATA + '/pauta.json');
 // mantém tudo o que não é montado aqui (gravação e TikTok da noite, e qualquer aviso avulso); o resto é refeito
-const MONTADOS = ['threads-manha', 'stories-manha', 'feed', 'stories-meio-dia', 'threads-tarde', 'stories-tarde', 'reels', 'reels-teste', 'threads-noite', 'comentarios', 'stories-parceria'];
+const MONTADOS = ['threads-manha', 'threads-conversa', 'stories-manha', 'feed', 'stories-meio-dia', 'threads-tarde', 'stories-tarde', 'reels', 'reels-teste', 'threads-noite', 'comentarios', 'stories-parceria'];
 const daNoite = (anterior && anterior.avisos || []).filter(a => !MONTADOS.includes(a.id));
 const gerados = [];
 const add = a => { if (a.hora) gerados.push(a); };
@@ -140,6 +142,16 @@ if (!tiktok) avisosLog.push('não há TikTok preparado para hoje (a tarefa da no
       textos: [{ rotulo: 'Post', texto: av.texto }],
       passos: comTopico(['Abra o Threads e cole o Post.'].concat(av.obs ? ['Dica: ' + plain(av.obs)] : [], ['Publique e responda quem comentar na primeira hora.'])) });
   }
+}
+
+// Threads, conversa (plano.threadsConversa, desde 30/11/2026): uns 10 minutos respondendo posts de outras contas, 15 minutos depois do post do dia
+if (vale(plano.threadsConversa)) {
+  add({ id: 'threads-conversa', hora: horaTeste('threads-conversa') || plano.threadsConversa.hora || '10:45', rede: 'Threads', titulo: 'Responder posts de Magic e Commander de outras contas',
+    oQue: 'Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.',
+    passos: ['No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.',
+      'Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.',
+      'Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.',
+      'Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto.'] });
 }
 
 // 10:30 Stories: capa do jornal com pergunta
