@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-11-26-gravacao@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T001500Z
 DURATION:PT15M
 SUMMARY:21:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-tiktok@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Top 5 #9: comandantes por menos de 10 reais
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #9: comandantes fortes por menos de 10
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-feed@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #9: comandantes fortes por menos de 10 
@@ -173,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-reels@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #9: comandantes fortes por meno
@@ -254,7 +254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-comentarios@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -276,7 +276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-gravacao@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -319,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels-26-atrasado@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T121500Z
 DURATION:PT15M
 SUMMARY:09:15 Reels: Reels de ontem: Top 5 #9\, comandantes por menos de 10
@@ -362,7 +362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Bolsa de Mana da Black Friday: a mesma carta
@@ -388,7 +388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-tiktok@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a mesma carta\, 178 vezes mais cara
@@ -425,7 +425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-feed@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana da Black Friday: a mesma carta 
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -492,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -512,7 +512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261127T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Bolsa de Mana da Black Friday: a mesm
@@ -558,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-comentarios@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261128T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -580,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-gravacao@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261125T013000Z
 DURATION:PT15M
 SUMMARY:22:30 Gravação: Gravar o vídeo de 28/11 (você aparece)
@@ -626,7 +626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-tiktok@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261128T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok do deckbox da Viper
@@ -657,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261128T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck\, fichas e dado numa caixa só: o Deckb
@@ -681,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-feed@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Deck\, fichas e dado 
@@ -721,7 +721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -740,7 +740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261128T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -760,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-reels@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Deck\, fichas e dado numa caixa só: 
@@ -797,7 +797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-comentarios@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -819,7 +819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261126T224500Z
 DURATION:PT15M
 SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
@@ -866,7 +866,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
@@ -904,7 +904,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
@@ -928,7 +928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
@@ -975,7 +975,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -999,7 +999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1023,7 +1023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
@@ -1070,7 +1070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261130T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1092,7 +1092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1132,33 +1132,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261129T225755Z
+DTSTAMP:20261129T231551Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
 DESCRIPTION:História de uma carta #3. Vídeo de uns 29 s sobre o Cyclonic 
  Rift\, do concurso de designers ao combo com Brago e Archaeomancer.\n\nArq
- uivos:\n- Vídeo do TikTok: https://fontedemana.com.br/pauta/2026-11-30/ti
- ktok/tiktok-mudo.mp4\n\nLegenda:\nCyclonic Rift\, a carta de Magic que lim
- pa a mesa no Commander: você joga? Em qual comandante?\n\nA mecânica del
- a\, o overload\, nasceu como Dispersion\, uma ideia do Ken Nagle no concur
- so de designers da Wizards (Making Magic\, Mark Rosewater).\nEm Return to 
- Ravnica\, de 2012\, virou a mecânica dos Izzet: pague 7 manas e o alvo vi
- ra cada.\nHoje está em mais de 1 milhão de decks no EDHREC.\nCombo: Brag
- o\, King Eternal e Archaeomancer devolvem o Rift para a mão todo turno (C
- ommander Spellbook\, 5.541 decks).\nNa LigaMagic\, a de Ravnica Remastered
-  vai de R$ 175\,74 a R$ 199\,95.\n\nMais em fontedemana.com.br\n\n#cycloni
- crift #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted
-  under the Fan Content Policy. Not approved/endorsed by Wizards. Portions 
- of the materials used are property of Wizards of the Coast. ©Wizards of t
- he Coast LLC.\n\nComentário fixado:\nVocê joga o Cyclonic Rift? Em qual 
- comandante? História de uma carta\, toda semana na Fonte de Mana. fontede
- mana.com.br\n\nPasso a passo:\n1. Poste o vídeo com uma música em alta d
- a biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz própria não
-  precisa de rótulo de IA.\n3. Cole a legenda e fixe o comentário logo de
- pois de postar.\n4. Se os áudios não chegarem\, poste o vídeo mudo com 
- música em alta.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-
- 11-30/#tiktok
+ uivos:\n- Vídeo narrado do TikTok: https://fontedemana.com.br/pauta/2026-
+ 11-30/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCyclonic Rift\, a carta de Ma
+ gic que limpa a mesa no Commander: você joga? Em qual comandante?\n\nA me
+ cânica dela\, o overload\, nasceu como Dispersion\, uma ideia do Ken Nagl
+ e no concurso de designers da Wizards (Making Magic\, Mark Rosewater).\nEm
+  Return to Ravnica\, de 2012\, virou a mecânica dos Izzet: pague 7 manas 
+ e o alvo vira cada.\nHoje está em mais de 1 milhão de decks no EDHREC.\n
+ Combo: Brago\, King Eternal e Archaeomancer devolvem o Rift para a mão to
+ do turno (Commander Spellbook\, 5.541 decks).\nNa LigaMagic\, a de Ravnica
+  Remastered vai de R$ 175\,74 a R$ 199\,95.\n\nMais em fontedemana.com.br\
+ n\n#cyclonicrift #commander #mtg\n\nFonte de Mana is unofficial Fan Conten
+ t permitted under the Fan Content Policy. Not approved/endorsed by Wizards
+ . Portions of the materials used are property of Wizards of the Coast. ©W
+ izards of the Coast LLC.\n\nComentário fixado:\nVocê joga o Cyclonic Rif
+ t? Em qual comandante? História de uma carta\, toda semana na Fonte de Ma
+ na. fontedemana.com.br\n\nPasso a passo:\n1. Poste o vídeo com uma músic
+ a em alta da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz pr
+ ópria não precisa de rótulo de IA.\n3. Cole a legenda e fixe o comentá
+ rio logo depois de postar.\n\nPauta completa: https://fontedemana.com.br/p
+ auta/2026-11-30/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-11-30/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
