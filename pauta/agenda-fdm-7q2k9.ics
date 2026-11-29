@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-11-26-gravacao@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T001500Z
 DURATION:PT15M
 SUMMARY:21:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-tiktok@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Top 5 #9: comandantes por menos de 10 reais
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #9: comandantes fortes por menos de 10
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-feed@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #9: comandantes fortes por menos de 10 
@@ -173,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-reels@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #9: comandantes fortes por meno
@@ -254,7 +254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-26-comentarios@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -276,7 +276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-gravacao@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -319,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels-26-atrasado@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T121500Z
 DURATION:PT15M
 SUMMARY:09:15 Reels: Reels de ontem: Top 5 #9\, comandantes por menos de 10
@@ -362,7 +362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Bolsa de Mana da Black Friday: a mesma carta
@@ -388,7 +388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-tiktok@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a mesma carta\, 178 vezes mais cara
@@ -425,7 +425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-feed@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana da Black Friday: a mesma carta 
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -492,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -512,7 +512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261127T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Bolsa de Mana da Black Friday: a mesm
@@ -558,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-comentarios@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261128T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -580,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-gravacao@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261125T013000Z
 DURATION:PT15M
 SUMMARY:22:30 Gravação: Gravar o vídeo de 28/11 (você aparece)
@@ -626,7 +626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-tiktok@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261128T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok do deckbox da Viper
@@ -657,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261128T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck\, fichas e dado numa caixa só: o Deckb
@@ -681,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-feed@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Deck\, fichas e dado 
@@ -721,7 +721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -740,7 +740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261128T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -760,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-reels@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Deck\, fichas e dado numa caixa só: 
@@ -797,7 +797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-comentarios@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -819,7 +819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261126T224500Z
 DURATION:PT15M
 SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
@@ -866,7 +866,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
@@ -883,12 +883,18 @@ DESCRIPTION:Toda mesa tem um #3: as frases do jogador que esquece os gatilh
  \, 26 nov). Reais pela cotação de 24 nov (Banco Central\, PTAX).\n\nMais
   em fontedemana.com.br\n\n#bitterblossom #commander #mtg\n\nComentário fi
  xado:\nQuem é esse na sua mesa: você\, o amigo\, ou ninguém confessa? T
- odo domingo tem mais um tipo do Toda mesa tem um.\n\nPasso a passo:\n1. Po
- ste o vídeo com um som em alta da biblioteca do TikTok\, com volume entre
-  15% e 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Cole a leg
- enda e fixe o comentário.\n\nValores em reais pela cotação de 27 nov\, 
- US$ 1 = R$ 5\,5430 (Banco Central\, PTAX).\n\nPauta completa: https://font
- edemana.com.br/pauta/2026-11-29/#tiktok
+ odo domingo tem mais um tipo do Toda mesa tem um.\n\nÁudio:\nEstilo: Côm
+ ico leve: trapalhada simpática\, pizzicato ou ukulele\, sem letra.\nRitmo
+ : Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, crescendo leve na 
+ carta e fim junto com a pergunta final.\nVolume: Volume baixo\, uns 10% a 
+ 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode us
+ ar música em alta. Para impulsionar\, use a biblioteca de música comerci
+ al.\nBusque por: quirky\, playful\, funny\n\nPasso a passo:\n1. Poste o v
+ ídeo com um som em alta da biblioteca do TikTok\, com volume entre 15% e 
+ 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Cole a legenda e 
+ fixe o comentário.\n\nValores em reais pela cotação de 27 nov\, US$ 1 =
+  R$ 5\,5430 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana
+ .com.br/pauta/2026-11-29/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-11-29/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -898,7 +904,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
@@ -922,7 +928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
@@ -948,11 +954,17 @@ DESCRIPTION:Carrossel original de 6 imagens (Toda mesa tem um): Toda mesa t
  \nMais em fontedemana.com.br\n\n#bitterblossom #commander #mtg\n\nFonte de
   Mana is unofficial Fan Content permitted under the Fan Content Policy. No
  t approved/endorsed by Wizards. Portions of the materials used are propert
- y of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nPasso a passo:\n
- 1. No Instagram\, toque em + e escolha Post.\n2. Selecione as 6 imagens na
-  ordem\, da 1 à 6.\n3. Toque em Adicionar música e escolha uma em alta q
- ue combine com o tema.\n4. Cole a Legenda e publique.\n\nPauta completa: h
- ttps://fontedemana.com.br/pauta/2026-11-29/#feed
+ y of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo:
+  Cômico leve: trapalhada simpática\, pizzicato ou ukulele\, sem letra.\n
+ Ritmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, crescendo lev
+ e na carta e fim junto com a pergunta final.\nVolume: Volume baixo\, uns 1
+ 0% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, só aparece o q
+ ue a conta profissional pode usar. Se a faixa não aparecer\, use a aba Ro
+ yalty free.\nBusque por: quirky\, playful\, funny\n\nPasso a passo:\n1. No
+  Instagram\, toque em + e escolha Post.\n2. Selecione as 6 imagens na orde
+ m\, da 1 à 6.\n3. Toque em Adicionar música e escolha uma em alta que co
+ mbine com o tema.\n4. Cole a Legenda e publique.\n\nPauta completa: https:
+ //fontedemana.com.br/pauta/2026-11-29/#feed
 URL:https://fontedemana.com.br/pauta/2026-11-29/#feed
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -963,16 +975,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
 DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nPasso a passo:\n1. No carrossel publicado\, toque no avião de papel 
- e em Adicionar post ao seu story.\n2. Adicione o sticker de Enquete embaix
- o do post: Gatilho esquecido na sua mesa: com Volta\, Já era e Depende.\n
- 3. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-2
- 9/#stories-meio-dia
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Gatilh
+ o esquecido na sua mesa: com Volta\, Já era e Depende.\n3. Publique.\n\nP
+ auta completa: https://fontedemana.com.br/pauta/2026-11-29/#stories-meio-d
+ ia
 URL:https://fontedemana.com.br/pauta/2026-11-29/#stories-meio-dia
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -982,17 +999,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
 DESCRIPTION:Story com a imagem de Halo Fountain no Topdeck do Dia e o stick
  er de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https
- ://fontedemana.com.br/kit/ed55/carrossel-03.jpg\n\nPasso a passo:\n1. Baix
- e a imagem e poste no Story.\n2. Adicione o sticker de Link para fontedema
- na.com.br com o texto Edição completa\, embaixo do texto do Topdeck.\n3.
-  Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-29/
- #stories-tarde
+ ://fontedemana.com.br/kit/ed55/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambien
+ te suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPo
+ nto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
+ brir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pod
+ e usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lo
+ fi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e post
+ e no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o t
+ exto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPau
+ ta completa: https://fontedemana.com.br/pauta/2026-11-29/#stories-tarde
 URL:https://fontedemana.com.br/pauta/2026-11-29/#stories-tarde
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1002,7 +1023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261129T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
@@ -1023,16 +1044,22 @@ DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
  d/endorsed by Wizards. Portions of the materials used are property of Wiza
  rds of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQuem
   é esse na sua mesa: você\, o amigo\, ou ninguém confessa? Todo domingo
-  tem mais um tipo do Toda mesa tem um.\n\nPasso a passo:\n1. No Instagram\
- , toque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o 
- salvo do TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áu
- dio\, abra a aba Royalty free (Sound Collection) e ponha uma música com v
- olume baixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel c
- om música licenciada não pode ser impulsionado.\n4. Na capa\, use o prim
- eiro quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comen
- tário e responda quem comentar na primeira hora.\n\nValores em reais pela
-  cotação de 27 nov\, US$ 1 = R$ 5\,5430 (Banco Central\, PTAX).\n\nPauta
-  completa: https://fontedemana.com.br/pauta/2026-11-29/#reels
+  tem mais um tipo do Toda mesa tem um.\n\nÁudio:\nEstilo: Cômico leve: t
+ rapalhada simpática\, pizzicato ou ukulele\, sem letra.\nRitmo: Moderado\
+ , uns 100 a 110 BPM\nPonto: Base constante\, crescendo leve na carta e fim
+  junto com a pergunta final.\nVolume: Volume baixo\, uns 10% a 20%\, sem c
+ obrir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Músi
+ ca em alta impede impulsionar.\nBusque por: quirky\, playful\, funny\n\nPa
+ sso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Escolha o v
+ ídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba vídeo 
+ com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound Collect
+ ion) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a voz. N
+ ão use música em alta: Reel com música licenciada não pode ser impulsi
+ onado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a Legen
+ da e publique.\n6. Fixe o comentário e responda quem comentar na primeira
+  hora.\n\nValores em reais pela cotação de 27 nov\, US$ 1 = R$ 5\,5430 (
+ Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta
+ /2026-11-29/#reels
 URL:https://fontedemana.com.br/pauta/2026-11-29/#reels
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1043,7 +1070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261129T102126Z
+DTSTAMP:20261129T145409Z
 DTSTART:20261130T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem

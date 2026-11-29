@@ -40,6 +40,13 @@ function validate(p) {
     (a.textos || []).forEach((t, j) => { len(t.rotulo, 40, `${n}.textos[${j}].rotulo`); len(t.texto, 2200, `${n}.textos[${j}].texto`); });
     (a.roteiro || []).forEach((r, j) => { len(r.cena, 40, `${n}.roteiro[${j}].cena`); len(r.tela, 160, `${n}.roteiro[${j}].tela`); len(r.fala, 300, `${n}.roteiro[${j}].fala`); if (r.como != null) len(r.como, 160, `${n}.roteiro[${j}].como`); });
     (a.passos || []).forEach((s, j) => len(s, 220, `${n}.passos[${j}]`));
+    if (a.audio) {
+      len(a.audio.estilo, 160, n + '.audio.estilo'); len(a.audio.ritmo, 60, n + '.audio.ritmo'); len(a.audio.ponto, 160, n + '.audio.ponto');
+      if (a.audio.volume != null) len(a.audio.volume, 80, n + '.audio.volume');
+      if (a.audio.onde != null) len(a.audio.onde, 220, n + '.audio.onde');
+      req(Array.isArray(a.audio.busca) && a.audio.busca.length >= 1 && a.audio.busca.length <= 5, n + '.audio.busca precisa ter de 1 a 5 termos');
+      (a.audio.busca || []).forEach((t, j) => len(t, 30, `${n}.audio.busca[${j}]`));
+    }
   });
   const texto = JSON.stringify(p, (k, v) => ['url'].includes(k) ? undefined : v);
   SEPS.forEach(s => req(!texto.includes(s), 'separador proibido no texto: "' + s + '"'));
@@ -62,6 +69,7 @@ function descricao(p, a) {
   if (a.arquivos && a.arquivos.length) L.push('', 'Arquivos:', ...a.arquivos.map(f => '- ' + f.nome + ': ' + f.url));
   (a.textos || []).forEach(t => L.push('', t.rotulo + ':', t.texto));
   if (a.roteiro && a.roteiro.length) { L.push('', 'Roteiro de gravação:'); a.roteiro.forEach(r => L.push(r.cena, 'Na tela: ' + r.tela, ...(r.como ? ['Como gravar: ' + r.como] : []), 'Fala: ' + r.fala, '')); }
+  if (a.audio) L.push('', 'Áudio:', 'Estilo: ' + a.audio.estilo, 'Ritmo: ' + a.audio.ritmo, 'Ponto: ' + a.audio.ponto, ...(a.audio.volume ? ['Volume: ' + a.audio.volume] : []), ...(a.audio.onde ? ['Onde: ' + a.audio.onde] : []), 'Busque por: ' + a.audio.busca.join(', '));
   if (a.passos && a.passos.length) L.push('', 'Passo a passo:', ...a.passos.map((s, i) => (i + 1) + '. ' + s));
   const temFx = p.fx && /\(R\$/.test(JSON.stringify(a));
   if (temFx) L.push('', p.fx);
@@ -108,6 +116,7 @@ h2{font-size:19px;margin:0;flex-basis:100%}p{margin:0}
 .tx{border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px}
 .tx b{font-size:14px;color:var(--muted)}pre{white-space:pre-wrap;margin:0;font:15px/1.45 Georgia,serif}
 button{align-self:flex-start;font:600 14px system-ui,sans-serif;background:var(--gold);color:#111;border:0;border-radius:99px;padding:6px 14px}
+.au{border-left:3px solid var(--gold);padding-left:10px}.au p{margin:4px 0}.au code{background:var(--line);border-radius:4px;padding:1px 6px;font-size:14px}
 .ro{display:flex;flex-direction:column;gap:8px}.ro div{border-left:3px solid var(--gold);padding-left:10px}
 ol{margin:0;padding-left:20px}.fx{font-size:13px;font-style:italic;color:var(--muted)}
 .md{display:flex;flex-direction:column;gap:8px}.th{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px}
@@ -173,9 +182,10 @@ function pagina(p) {
     const tx = (a.textos || []).map(t => { k++; return '<div class="tx"><b>' + esc(t.rotulo) + '</b><pre id="t' + k + '">' + esc(t.texto) + '</pre><button type="button" data-c="t' + k + '">Copiar</button></div>'; }).join('');
     const files = midia(a, ++k, a.textos && a.textos.length ? 't' + (k0 + 1) : '');
     const ro = a.roteiro && a.roteiro.length ? '<div class="ro"><b>Roteiro de gravação</b>' + a.roteiro.map(r => { k++; return '<div><b>' + esc(r.cena) + '</b><p>Na tela: ' + esc(r.tela) + '</p>' + (r.como ? '<p>Como gravar: ' + esc(r.como) + '</p>' : '') + '<pre id="t' + k + '">' + esc(r.fala) + '</pre><button data-c="t' + k + '">Copiar fala</button></div>'; }).join('') + '</div>' : '';
+    const au = a.audio ? '<div class="au"><b>Áudio</b><p>Estilo: ' + esc(a.audio.estilo) + '</p><p>Ritmo: ' + esc(a.audio.ritmo) + '</p><p>Ponto: ' + esc(a.audio.ponto) + '</p>' + (a.audio.volume ? '<p>Volume: ' + esc(a.audio.volume) + '</p>' : '') + (a.audio.onde ? '<p>Onde: ' + esc(a.audio.onde) + '</p>' : '') + '<p>Busque por: ' + a.audio.busca.map(t => '<code>' + esc(t) + '</code>').join(' ') + '</p></div>' : '';
     const ps = a.passos && a.passos.length ? '<ol>' + a.passos.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>' : '';
     const fx = p.fx && /\(R\$/.test(JSON.stringify(a)) ? '<p class="fx">' + esc(p.fx) + '</p>' : '';
-    return '<section class="av" id="' + esc(a.id) + '"><div class="hd"><span class="hr">' + esc(a.hora) + dia + '</span><span class="rd">' + esc(a.rede) + '</span><h2>' + esc(a.titulo) + '</h2></div><p>' + esc(a.oQue) + '</p>' + files + tx + ro + ps + fx + '</section>';
+    return '<section class="av" id="' + esc(a.id) + '"><div class="hd"><span class="hr">' + esc(a.hora) + dia + '</span><span class="rd">' + esc(a.rede) + '</span><h2>' + esc(a.titulo) + '</h2></div><p>' + esc(a.oQue) + '</p>' + files + tx + ro + au + ps + fx + '</section>';
   }).join('');
   const lbl = p.data.split('-').reverse().join('/');
   return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Pauta ' + lbl + '</title><style>' + CSS + '</style></head><body><div class="wrap"><h1>Pauta de ' + lbl + '</h1><p class="sub">O que postar em cada rede, na ordem do dia. <a href="../">Outros dias</a></p><p class="bar" id="bar">Os botões de salvar e copiar funcionam melhor no Safari. <a href="#">Abrir esta pauta no Safari</a></p>' + avs + '</div><script>' + SCRIPT + '</script></body></html>\n';

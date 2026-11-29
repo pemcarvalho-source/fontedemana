@@ -270,6 +270,16 @@ if (kVideo && kit.textos.threadsVideo) {
 
 /* ---------- gravar, validar e gerar ---------- */
 const avisos = daNoite.concat(gerados);
+// áudio (plano.audioClima): cada peça com música leva estilo, ritmo, ponto e termos de busca, pelo pilar do dia
+const AC = plano.audioClima;
+if (vale(AC)) {
+  const pilarDia = (roteiro && roteiro.pilar) || (orig && orig.o.pilar) || null;
+  const doPilar = (AC.pilares || {})[pilarDia] || AC.padrao;
+  avisos.forEach(a => {
+    const b = ['tiktok', 'reels', 'reels-teste'].includes(a.id) ? doPilar : a.id === 'feed' ? (feedOrig ? doPilar : AC.jornal) : /^stories/.test(a.id) ? AC.stories : null;
+    if (b) a.audio = Object.assign({}, b, { volume: AC.volume, onde: (AC.onde || {})[a.rede] });
+  });
+}
 if (!avisos.length) { console.log('ERROS:\n  nada para montar: sem kit de hoje, sem original e sem avisos da noite. ' + avisosLog.join('; ')); process.exit(1); }
 fs.mkdirSync(PDIR, { recursive: true });
 const pauta = { data: DATA, fx: fxNota, forca, feed: feedOrig ? 'original' : (kit ? 'jornal' : null), avisos };

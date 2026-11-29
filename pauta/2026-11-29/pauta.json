@@ -85,7 +85,19 @@
         "Poste o vídeo com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
         "Voz própria não precisa de rótulo de IA.",
         "Cole a legenda e fixe o comentário."
-      ]
+      ],
+      "audio": {
+        "estilo": "Cômico leve: trapalhada simpática, pizzicato ou ukulele, sem letra.",
+        "ritmo": "Moderado, uns 100 a 110 BPM",
+        "ponto": "Base constante, crescendo leve na carta e fim junto com a pergunta final.",
+        "busca": [
+          "quirky",
+          "playful",
+          "funny"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
     },
     {
       "id": "threads-manha",
@@ -150,7 +162,19 @@
         "Selecione as 6 imagens na ordem, da 1 à 6.",
         "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
         "Cole a Legenda e publique."
-      ]
+      ],
+      "audio": {
+        "estilo": "Cômico leve: trapalhada simpática, pizzicato ou ukulele, sem letra.",
+        "ritmo": "Moderado, uns 100 a 110 BPM",
+        "ponto": "Base constante, crescendo leve na carta e fim junto com a pergunta final.",
+        "busca": [
+          "quirky",
+          "playful",
+          "funny"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
     },
     {
       "id": "stories-meio-dia",
@@ -162,7 +186,19 @@
         "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
         "Adicione o sticker de Enquete embaixo do post: Gatilho esquecido na sua mesa: com Volta, Já era e Depende.",
         "Publique."
-      ]
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
     },
     {
       "id": "stories-tarde",
@@ -180,7 +216,19 @@
         "Baixe a imagem e poste no Story.",
         "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
         "Publique."
-      ]
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
     },
     {
       "id": "reels",
@@ -211,7 +259,19 @@
         "Na capa, use o primeiro quadro, o do gancho.",
         "Cole a Legenda e publique.",
         "Fixe o comentário e responda quem comentar na primeira hora."
-      ]
+      ],
+      "audio": {
+        "estilo": "Cômico leve: trapalhada simpática, pizzicato ou ukulele, sem letra.",
+        "ritmo": "Moderado, uns 100 a 110 BPM",
+        "ponto": "Base constante, crescendo leve na carta e fim junto com a pergunta final.",
+        "busca": [
+          "quirky",
+          "playful",
+          "funny"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
     },
     {
       "id": "comentarios",
