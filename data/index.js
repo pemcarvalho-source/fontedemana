@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Revel in Riches",
   "Halo Fountain",
   "Prosper, Tome-Bound",
   "Mind Stone",
@@ -54,6 +55,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 56,
+   "date": "2026-11-30",
+   "dateLabel": "Segunda-feira, 30 de novembro de 2026",
+   "head": "Secret Lair de Duna abre venda hoje, às 14h de Brasília",
+   "biome": "A"
+  },
   {
    "n": 55,
    "date": "2026-11-29",
@@ -262,13 +270,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-10-31",
    "dateLabel": "Sábado, 31 de outubro de 2026",
    "head": "Weekly Winners: Sphinx Sovereign sobe 223% com a The Ur-Sphinx",
-   "biome": "M"
-  },
-  {
-   "n": 25,
-   "date": "2026-10-30",
-   "dateLabel": "Sexta, 30 de outubro de 2026",
-   "head": "Landing Party tem lista completa, com Spock e Exploration",
    "biome": "M"
   }
  ]
