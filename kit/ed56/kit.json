@@ -1,0 +1,157 @@
+{
+ "n": 56,
+ "data": "30 nov",
+ "carrossel": {
+  "capa": {
+   "cor": "A",
+   "titulo": "Secret Lair de Duna abre venda hoje, às 14h",
+   "sub": "Três drops de <b>US$ 39,99 a US$ 59,99</b>, oito lendas novas para o Commander e um pacote completo de <b>US$ 174,99</b>.",
+   "credito": "Arte: Sandwurm Convergence, Svetlin Velinov"
+  },
+  "cartoes": [
+   {
+    "cor": "A",
+    "titulo": "Secret Lair de Duna, hoje",
+    "linhas": [
+     {
+      "nome": "Balance of Power",
+      "valor": "US$39,99",
+      "sub": "R$ 221,66, foil US$ 49,99",
+      "porque": "oito lendas novas, legais no Commander"
+     },
+     {
+      "nome": "Spice, só halo foil",
+      "valor": "US$59,99",
+      "sub": "R$ 332,52",
+      "porque": "Halo Fountain e Revel in Riches"
+     },
+     {
+      "nome": "Pacote Desert Power",
+      "valor": "US$ 175",
+      "sub": "US$ 174,99 (R$ 969,97)",
+      "porque": "lendas e deserto, foil e sem foil"
+     }
+    ],
+    "fonte": "Fonte: Wizards. Reais: cotação PTAX de 27 nov"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Revel in Riches",
+   "habilidades": [
+    {
+     "rotulo": "Tesouro",
+     "texto": "Cada criatura de oponente que morre vira um Tesouro para você."
+    },
+    {
+     "rotulo": "Vitória",
+     "texto": "Começou o seu turno com dez Tesouros ou mais? Ganhou o jogo."
+    }
+   ],
+   "extra": "Em <b>139.148 decks</b> no EDHREC. Vem no drop <i>Spice</i> do Secret Lair de Duna. US$ 20,50 (R$ 113,63) no Scryfall. Reais: cotação PTAX de 27 nov",
+   "credito": "Ilustração de Eric Deschamps"
+  },
+  "ban": {
+   "numero": "0",
+   "unidade": "DIAS",
+   "texto": "Janela de banimentos hoje, a última do Commander em 2026. Até a madrugada, nada tinha saído."
+  },
+  "turnos": [
+   {
+    "cor": "A",
+    "data": "30 nov",
+    "texto": "Secret Lair de Duna, às 14h"
+   },
+   {
+    "cor": "A",
+    "data": "9 dez",
+    "texto": "Nova janela do Zeta Set"
+   },
+   {
+    "cor": "W",
+    "data": "11 a 17 dez",
+    "texto": "Festa de Commander de Star Trek"
+   },
+   {
+    "cor": "G",
+    "data": "5 fev",
+    "texto": "Nauctis chega às lojas"
+   }
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Secret Lair de Duna abre venda hoje, às 14h",
+   "pilulas": [
+    "Fila às 13h",
+    "8 lendas novas",
+    "Até US$ 59,99"
+   ]
+  },
+  "cena2": {
+   "rotulo": "No bolso",
+   "cor": "A",
+   "titulo": "Quanto custa cada drop",
+   "linhas": [
+    {
+     "nome": "Lendas, sem foil",
+     "numero": 40,
+     "prefixo": "US$ ",
+     "sufixo": "",
+     "sub": "US$ 39,99 (R$ 221,66)"
+    },
+    {
+     "nome": "Spice, halo foil",
+     "numero": 60,
+     "prefixo": "US$ ",
+     "sufixo": "",
+     "sub": "US$ 59,99 (R$ 332,52)"
+    }
+   ],
+   "fonte": "Fonte: Wizards. Reais: cotação PTAX de 27 nov"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Revel in Riches</b>: criatura inimiga morreu, vira Tesouro seu.",
+    "Com dez Tesouros no começo do seu turno, ganha o jogo.",
+    "Vem no drop Spice do Secret Lair de Duna."
+   ]
+  },
+  "cena4": {
+   "texto": "Hoje tem janela de banimentos no Commander e Secret Lair de Duna às 14h.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Secret Lair de Duna no Commander: a venda abre hoje, às 14h de Brasília, com fila a partir das 13h.\n\nSão três drops. Balance of Power traz oito lendas novas de Duna, legais no Commander, por US$ 39,99 (R$ 221,66) sem foil ou US$ 49,99 (R$ 277,09) foil. Deserts of Arrakis tem Shai-Hulud e cartas como Sandwurm Convergence e Quicksilver Amulet com nome de Duna, pelos mesmos preços. Spice é todo em halo foil, com Halo Fountain, Revel in Riches e Darksteel Forge, por US$ 59,99 (R$ 332,52). O pacote Desert Power junta os dois primeiros por US$ 174,99 (R$ 969,97).\n\nNo Topdeck, Revel in Riches: cada criatura inimiga que morre vira Tesouro, e dez Tesouros no começo do seu turno ganham o jogo.\n\nHoje também tem janela de banimentos, a última do Commander em 2026.\n\nVocê vai entrar na fila ou esperar as versões sem foil nas lojas?\n\nTudo em fontedemana.com.br\n\nArtes: Sandwurm Convergence, Svetlin Velinov. Revel in Riches, Eric Deschamps.\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX).\n\n#dune #commander #mtg",
+  "legendaVideo": "Secret Lair de Duna no Commander abre hoje às 14h de Brasília. Lendas novas a partir de US$ 39,99 (R$ 221,66) e o drop Spice, todo em halo foil, por US$ 59,99 (R$ 332,52). E ainda tem janela de banimentos hoje.\n\nQual lenda de Duna você colocaria de comandante?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX).\n\n#dune #commander #mtg",
+  "threadsPost": "US$ 174,99 (R$ 969,97) é o pacote completo do Secret Lair de Duna, que abre hoje às 14h de Brasília. Os drops avulsos vão de US$ 39,99 (R$ 221,66) a US$ 59,99 (R$ 332,52), com oito lendas novas legais no Commander. Você entra na fila hoje ou espera as versões sem foil chegarem às lojas? fontedemana.com.br\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX).",
+  "threadsFio": [
+   "Secret Lair de Duna abre venda hoje, às 14h de Brasília. A fila começa às 13h e só a compra finalizada garante o produto.",
+   "Balance of Power tem oito lendas novas, como Paul Atreides e o Barão Harkonnen, legais no Commander. US$ 39,99 (R$ 221,66) sem foil e US$ 49,99 (R$ 277,09) foil. Deserts of Arrakis tem Shai-Hulud, pelos mesmos preços.",
+   "Spice é todo em halo foil, com Halo Fountain, Revel in Riches e Darksteel Forge, por US$ 59,99 (R$ 332,52). O pacote Desert Power sai por US$ 174,99 (R$ 969,97).",
+   "Topdeck do dia: Revel in Riches. Criatura inimiga morreu, você ganha Tesouro. Dez Tesouros no começo do seu turno e o jogo acabou. Está em 139.148 decks no EDHREC.",
+   "Hoje também tem janela de banimentos, a última do Commander em 2026. Tudo em fontedemana.com.br\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Secret Lair de Duna",
+    "texto": "Oito lendas novas de Duna chegam ao Commander hoje, por US$ 39,99 (R$ 221,66) o drop sem foil. Tem quem compra Secret Lair de licença só pela arte e tem quem nem olha. Na sua mesa, carta de Universes Beyond como Duna entra no deck ou fica no fichário?\n\nValores em reais pela cotação de 27 nov (Banco Central, PTAX).",
+    "obs": "Lados: entra no deck ou fica no fichário."
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Venda de Secret Lair já anunciado em 18/11, produto que não é precon nem coleção de Commander.",
+  "storyPergunta": "Qual lenda de Duna você colocaria de comandante?",
+  "enquete": {
+   "pergunta": "Secret Lair de Duna: vai entrar na fila hoje?",
+   "opcoes": [
+    "Vou na fila",
+    "Espero as lojas",
+    "Passo esse"
+   ]
+  }
+ }
+}
