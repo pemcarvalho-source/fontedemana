@@ -8,275 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-11-26-gravacao@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T001500Z
-DURATION:PT15M
-SUMMARY:21:15 Gravação: Gravar o vídeo de amanhã (você aparece)
-DESCRIPTION:Top 5 #9 da Black Friday: 5 comandantes fortes por menos de 10 
- reais\, todos no top 100 do EDHREC. Você aparece só na cena 1\, falando 
- o gancho com um comandante na mão\; nas outras\, só a voz.\n\nArquivos:\
- n- Vídeo mudo (tiktok-mudo.mp4): https://fontedemana.com.br/pauta/2026-11
- -26/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, rosto\, uns
-  3 s\nNa tela: Black Friday do Commander: 5 comandantes por menos de 10 re
- ais\nComo gravar: Rosto: Olhando para a câmera\, segura um comandante ou 
- um deck na mão e mostra para a câmera ao falar.\nFala: Cinco comandantes
-  fortes por menos de dez reais.\n\nCena 2\, só a voz\, uns 5 s\nNa tela: 
- #5 Arabella\, 79º comandante no EDHREC\, US$ 0\,70 (R$ 4\,18)\, Dano por 
- criatura pequena\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\
- nFala: Cinco: Arabella. Ataca e bate em todo mundo por cada criatura peque
- na.\n\nCena 3\, só a voz\, uns 5 s\nNa tela: #4 Queen Marchesa\, 69º com
- andante no EDHREC\, US$ 1\,12 (R$ 6\,69)\, Entra e você vira o monarca\nC
- omo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: Quatro: Quee
- n Marchesa. Vira o monarca e compra carta extra no seu turno.\n\nCena 4\, 
- só a voz\, uns 4 s\nNa tela: #3 Korvold\, 62º comandante no EDHREC\, US$
-  0\,49 (R$ 2\,93)\, Sacrificou\, comprou carta\nComo gravar: Só a voz: po
- de gravar em vídeo ou áudio\nFala: Três: Korvold. Cada coisa que você 
- sacrifica vira carta na mão.\n\nCena 5\, só a voz\, uns 4 s\nNa tela: #2
-  Hakbal\, 36º comandante no EDHREC\, US$ 0\,43 (R$ 2\,57)\, Merfolks expl
- oram e crescem\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nF
- ala: Dois: Hakbal. Todo combate\, seus merfolks exploram e crescem.\n\nCen
- a 6\, só a voz\, uns 5 s\nNa tela: #1 Lathril\, 14º comandante no EDHREC
- \, US$ 1\,16 (R$ 6\,93)\, Cada oponente perde 10\nComo gravar: Só a voz: 
- pode gravar em vídeo ou áudio\nFala: E o número um: Lathril. Junta dez 
- elfos e cada oponente perde dez.\n\n\nPasso a passo:\n1. Roteiro novo: o T
- op 5 agora é de comandantes baratos. Se já gravou o das cartas de 1 dól
- ar\, grave de novo.\n2. Grave um vídeo por cena: a cena 1 com o rosto e a
- s cenas 2 a 6 só com a voz.\n3. Celular na vertical\, câmera da frente\,
-  na altura dos olhos\, a um braço de distância.\n4. Rosto na metade de c
- ima da tela: o título entra embaixo dele\, na altura do peito.\n5. Luz de
-  frente (de frente para a janela) e fundo arrumado\; a estante de cartas 
- é ótima.\n6. Desligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) p
- ara as cores não lavarem.\n7. Um vídeo por cena\, falando para a câmera
- \, com meio segundo de silêncio antes e depois\; nomeie cena_1\, cena_2..
- . e mande todos juntos.\n8. Nas cenas sem rosto\, só a voz conta: pode gr
- avar em vídeo ou só o áudio.\n9. Na cena 1\, mostre um comandante ou um
-  deck seu para a câmera ao falar.\n10. Nas cenas de voz\, fale num lugar 
- silencioso\, com o celular a um palmo da boca.\n11. Mande os vídeos ao Cl
- aude no projeto MGT strategy (pode ser respondendo à mensagem desta taref
- a) dizendo "vídeos do TikTok de 2026-11-26".\n\nValores em reais pela cot
- ação de 24 nov\, US$ 1 = R$ 5\,8573 (Banco Central\, PTAX).\n\nPauta com
- pleta: https://fontedemana.com.br/pauta/2026-11-26/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-11-26/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar o vídeo de amanhã (você aparece)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-tiktok@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: Postar o Top 5 #9: comandantes por menos de 10 reais
-DESCRIPTION:Vídeo do Top 5 da Black Friday\, com a legenda e o comentário
-  fixado abaixo. A mesma legenda e o mesmo vídeo vão para o Reels das 19:
- 00.\n\nArquivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/p
- auta/2026-11-26/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander barato na
-  Black Friday: 5 comandantes fortes por menos de 10 reais\, todos no top 1
- 00 do EDHREC. Qual deles você montaria?\n\n#5 Arabella\, Abandoned Doll: 
- US$ 0\,70 (R$ 4\,18)\nQueen Marchesa: US$ 1\,12 (R$ 6\,69)\nKorvold\, Fae-
- Cursed King: US$ 0\,49 (R$ 2\,93)\nHakbal of the Surging Soul: US$ 0\,43 (
- R$ 2\,57)\nLathril\, Blade of the Elves: US$ 1\,16 (R$ 6\,93)\n\nPosição
-  no ranking de comandantes do EDHREC (últimos 2 anos) e preço da impress
- ão mais barata de moldura comum no Scryfall\, nov 2026. Reais pela cotaç
- ão de 23 nov (Banco Central\, PTAX). Toda quinta tem Top 5 em fontedemana
- .com.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content perm
- itted under the Fan Content Policy. Not approved/endorsed by Wizards. Port
- ions of the materials used are property of Wizards of the Coast. ©Wizards
-  of the Coast LLC.\n\nComentário fixado:\nQual deles você montaria: Lath
- ril\, Hakbal\, Korvold\, Queen Marchesa ou Arabella? Toda quinta tem um To
- p 5 novo aqui.\n\nPasso a passo:\n1. Poste com um som em alta da bibliotec
- a do TikTok\, com volume entre 15% e 20%.\n2. Voz própria não precisa de
-  rótulo de IA.\n3. Fixe o comentário logo depois de postar.\n\nValores e
- m reais pela cotação de 24 nov\, US$ 1 = R$ 5\,8573 (Banco Central\, PTA
- X).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-26/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-11-26/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: Postar o Top 5 #9: comandantes por menos de 10 reais
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Top 5 #9: comandantes fortes por menos de 10
-  reais
-DESCRIPTION:Post de debate do conteúdo original de hoje (Top 5) para puxar
-  conversa.\n\nPost:\nComandante bom não precisa custar caro. Lathril\, Ha
- kbal\, Korvold\, Queen Marchesa e Arabella saem por menos de 10 reais cada
-  e estão no top 100 de comandantes do EDHREC.\n\nNa sua mesa\, qual coman
- dante barato já ganhou partida de deck caro?\n\nPasso a passo:\n1. Abra o
-  Threads e cole o Post.\n2. Dica: Enquete: na sua mesa\, ganha mais o coma
- ndante barato ou o caro?\n3. Toque em Adicionar tópico e escolha MTG.\n4.
-  Publique e responda quem comentar na primeira hora.\n\nPauta completa: ht
- tps://fontedemana.com.br/pauta/2026-11-26/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-11-26/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Top 5 #9: comandantes fortes por menos de 10 r
- eais
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-feed@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Top 5 #9: comandantes fortes por menos de 10 
- reais
-DESCRIPTION:Carrossel original de 7 imagens (Top 5): Top 5 #9: comandantes 
- fortes por menos de 10 reais. Feito para salvar e compartilhar.\n\nArquivo
- s:\n- Imagem 1 de 7: https://fontedemana.com.br/pauta/2026-11-26/original/
- carrossel-01.jpg\n- Imagem 2 de 7: https://fontedemana.com.br/pauta/2026-1
- 1-26/original/carrossel-02.jpg\n- Imagem 3 de 7: https://fontedemana.com.b
- r/pauta/2026-11-26/original/carrossel-03.jpg\n- Imagem 4 de 7: https://fon
- tedemana.com.br/pauta/2026-11-26/original/carrossel-04.jpg\n- Imagem 5 de 
- 7: https://fontedemana.com.br/pauta/2026-11-26/original/carrossel-05.jpg\n
- - Imagem 6 de 7: https://fontedemana.com.br/pauta/2026-11-26/original/carr
- ossel-06.jpg\n- Imagem 7 de 7: https://fontedemana.com.br/pauta/2026-11-26
- /original/carrossel-07.jpg\n\nLegenda:\nCommander barato: 5 comandantes fo
- rtes por menos de 10 reais\, todos no top 100 do EDHREC. Qual deles você 
- montaria?\n\n#5 Arabella\, Abandoned Doll: US$ 0\,70 (R$ 4\,18). Ataca e c
- ausa dano a cada oponente por criatura sua de poder 2 ou menos. Monte com 
- fichas 1/1.\nQueen Marchesa: US$ 1\,12 (R$ 6\,69). Entra e você vira o mo
- narca\, com carta extra no fim do seu turno. Monte com remoção e toque m
- ortífero.\nKorvold\, Fae-Cursed King: US$ 0\,49 (R$ 2\,93). Cada sacrifí
- cio vira carta e marcador. Monte com Tesouros e fichas.\nHakbal of the Sur
- ging Soul: US$ 0\,43 (R$ 2\,57). Seus merfolks exploram todo combate. Mont
- e com merfolks.\nLathril\, Blade of the Elves: US$ 1\,16 (R$ 6\,93). Dano 
- de combate vira elfo\, e 10 elfos fazem cada oponente perder 10. Monte com
-  elfos.\n\nOs cinco juntos: US$ 3\,90 (R$ 23\,29).\n\nFontes: ranking de c
- omandantes do EDHREC (últimos 2 anos) e Scryfall (impressão mais barata 
- de moldura comum)\, nov 2026. Valores em reais pela cotação de 23 nov (B
- anco Central\, PTAX). Mais em fontedemana.com.br\n\n#commander #mtg\n\nFon
- te de Mana is unofficial Fan Content permitted under the Fan Content Polic
- y. Not approved/endorsed by Wizards. Portions of the materials used are pr
- operty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nPasso a pas
- so:\n1. No Instagram\, toque em + e escolha Post.\n2. Selecione as 7 image
- ns na ordem\, da 1 à 7.\n3. Toque em Adicionar música e escolha uma em a
- lta que combine com o tema.\n4. Cole a Legenda e publique.\n\nValores em r
- eais pela cotação de 24 nov\, US$ 1 = R$ 5\,8573 (Banco Central\, PTAX).
- \n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-26/#feed
-URL:https://fontedemana.com.br/pauta/2026-11-26/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Top 5 #9: comandantes fortes por menos de 10 re
- ais
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nPasso a passo:\n1. No carrossel publicado\, toque no avião de papel 
- e em Adicionar post ao seu story.\n2. Adicione o sticker de Enquete embaix
- o do post: Qual desses você montaria? com Lathril\, Hakbal\, Korvold e Qu
- een Marchesa.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/
- pauta/2026-11-26/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-11-26/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Night's Whisper no Topdeck do Dia e o sti
- cker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: htt
- ps://fontedemana.com.br/kit/ed52/carrossel-03.jpg\n\nPasso a passo:\n1. Ba
- ixe a imagem e poste no Story.\n2. Adicione o sticker de Link para fontede
- mana.com.br com o texto Edição completa\, embaixo do texto do Topdeck.\n
- 3. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-2
- 6/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-11-26/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-reels@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261126T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Top 5 #9: comandantes fortes por meno
- s de 10 reais
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-11-
- 26/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander barato na Black Friday
- : 5 comandantes fortes por menos de 10 reais\, todos no top 100 do EDHREC.
-  Qual deles você montaria?\n\n#5 Arabella\, Abandoned Doll: US$ 0\,70 (R$
-  4\,18)\nQueen Marchesa: US$ 1\,12 (R$ 6\,69)\nKorvold\, Fae-Cursed King: 
- US$ 0\,49 (R$ 2\,93)\nHakbal of the Surging Soul: US$ 0\,43 (R$ 2\,57)\nLa
- thril\, Blade of the Elves: US$ 1\,16 (R$ 6\,93)\n\nPosição no ranking d
- e comandantes do EDHREC (últimos 2 anos) e preço da impressão mais bara
- ta de moldura comum no Scryfall\, nov 2026. Reais pela cotação de 23 nov
-  (Banco Central\, PTAX). Toda quinta tem Top 5 em fontedemana.com.br\n\n#c
- ommander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under t
- he Fan Content Policy. Not approved/endorsed by Wizards. Portions of the m
- aterials used are property of Wizards of the Coast. ©Wizards of the Coast
-  LLC.\n\nComentário fixado:\nQual deles você montaria: Lathril\, Hakbal\
- , Korvold\, Queen Marchesa ou Arabella? Toda quinta tem um Top 5 novo aqui
- .\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Esco
- lha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba 
- vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound 
- Collection) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a 
- voz. Não use música em alta: Reel com música licenciada não pode ser i
- mpulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a
-  Legenda e publique.\n6. Fixe o comentário e responda quem comentar na pr
- imeira hora.\n\nValores em reais pela cotação de 24 nov\, US$ 1 = R$ 5\,
- 8573 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br
- /pauta/2026-11-26/#reels
-URL:https://fontedemana.com.br/pauta/2026-11-26/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Top 5 #9: comandantes fortes por menos 
- de 10 reais
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-26-comentarios@fontedemana.com.br
-DTSTAMP:20261129T231551Z
-DTSTART:20261127T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-11-26/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-11-26/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-11-27-gravacao@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261126T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -319,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels-26-atrasado@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T121500Z
 DURATION:PT15M
 SUMMARY:09:15 Reels: Reels de ontem: Top 5 #9\, comandantes por menos de 10
@@ -362,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Bolsa de Mana da Black Friday: a mesma carta
@@ -388,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-tiktok@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a mesma carta\, 178 vezes mais cara
@@ -425,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-feed@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana da Black Friday: a mesma carta 
@@ -473,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -492,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -512,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261127T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Bolsa de Mana da Black Friday: a mesm
@@ -558,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-comentarios@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261128T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -580,7 +313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-gravacao@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261125T013000Z
 DURATION:PT15M
 SUMMARY:22:30 Gravação: Gravar o vídeo de 28/11 (você aparece)
@@ -626,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-tiktok@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261128T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok do deckbox da Viper
@@ -657,7 +390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261128T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck\, fichas e dado numa caixa só: o Deckb
@@ -681,7 +414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-feed@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Deck\, fichas e dado 
@@ -721,7 +454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -740,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261128T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -760,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-reels@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Deck\, fichas e dado numa caixa só: 
@@ -797,7 +530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-comentarios@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -819,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261126T224500Z
 DURATION:PT15M
 SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
@@ -866,7 +599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
@@ -904,7 +637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
@@ -928,7 +661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
@@ -975,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -999,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1023,7 +756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
@@ -1070,7 +803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261130T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1092,7 +825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1132,13 +865,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261129T231551Z
+DTSTAMP:20261130T102149Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
 DESCRIPTION:História de uma carta #3. Vídeo de uns 29 s sobre o Cyclonic 
  Rift\, do concurso de designers ao combo com Brago e Archaeomancer.\n\nArq
- uivos:\n- Vídeo narrado do TikTok: https://fontedemana.com.br/pauta/2026-
+ uivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-
  11-30/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCyclonic Rift\, a carta de Ma
  gic que limpa a mesa no Commander: você joga? Em qual comandante?\n\nA me
  cânica dela\, o overload\, nasceu como Dispersion\, uma ideia do Ken Nagl
@@ -1153,15 +886,239 @@ DESCRIPTION:História de uma carta #3. Vídeo de uns 29 s sobre o Cyclonic
  . Portions of the materials used are property of Wizards of the Coast. ©W
  izards of the Coast LLC.\n\nComentário fixado:\nVocê joga o Cyclonic Rif
  t? Em qual comandante? História de uma carta\, toda semana na Fonte de Ma
- na. fontedemana.com.br\n\nPasso a passo:\n1. Poste o vídeo com uma músic
- a em alta da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz pr
- ópria não precisa de rótulo de IA.\n3. Cole a legenda e fixe o comentá
- rio logo depois de postar.\n\nPauta completa: https://fontedemana.com.br/p
- auta/2026-11-30/#tiktok
+ na. fontedemana.com.br\n\nÁudio:\nEstilo: Documental curioso: piano e cor
+ das suaves\, clima de descoberta.\nRitmo: Lento a moderado\, uns 70 a 90 B
+ PM\nPonto: Deixe a música crescer de leve quando a carta aparece e feche 
+ junto com a pergunta final.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
+ brir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode usar música e
+ m alta. Para impulsionar\, use a biblioteca de música comercial.\nBusque 
+ por: documentary\, curious piano\, storytelling\n\nPasso a passo:\n1. Post
+ e o vídeo com uma música em alta da biblioteca do TikTok\, com volume en
+ tre 15% e 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Cole a 
+ legenda e fixe o comentário logo depois de postar.\n\nPauta completa: htt
+ ps://fontedemana.com.br/pauta/2026-11-30/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-11-30/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:TikTok: Postar o TikTok: a história do Cyclonic Rift
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-threads-manha@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261130T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Chama o Juiz #9: Humility entra com Opalesce
+ nce na mesa.…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Chama o Juiz) par
+ a puxar conversa.\n\nPost:\nRegra de camadas é a parte do Magic que quase
+  ninguém na mesa sabe de cabeça.\n\nExemplo: Opalescence e Humility junt
+ as. A mesma Humility pode ser 1/1 ou 4/4\, e quem decide é só qual das d
+ uas entrou por último. Tem gente que acha lindo\, porque a regra resolve 
+ qualquer caso. Tem gente que acha que carta assim só trava a partida.\n\n
+ Na sua mesa\, quando aparece uma interação dessas\, vocês param para co
+ nferir a regra ou decidem no bom senso e seguem?\n\nPasso a passo:\n1. Abr
+ a o Threads e cole o Post.\n2. Dica: Se perguntarem a resposta: entrou por
+  último a Humility\, ela fica 1/1\; entrou por último a Opalescence\, fi
+ ca 4/4.\n3. Toque em Adicionar tópico e escolha MTG.\n4. Publique e respo
+ nda quem comentar na primeira hora.\n\nPauta completa: https://fontedemana
+ .com.br/pauta/2026-11-30/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-11-30/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Chama o Juiz #9: Humility entra com Opalescenc
+ e na mesa.…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-threads-conversa@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261130T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-11-30/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-11-30/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-feed@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261130T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Chama o Juiz #9: Humility entra com Opalescen
+ ce na mesa. Qual é o…
+DESCRIPTION:Carrossel original de 6 imagens (Chama o Juiz): Chama o Juiz #9
+ : Humility entra com Opalescence na mesa. Qual é o tamanho dela?. Feito p
+ ara salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedem
+ ana.com.br/pauta/2026-11-30/original/carrossel-01.jpg\n- Imagem 2 de 6: ht
+ tps://fontedemana.com.br/pauta/2026-11-30/original/carrossel-02.jpg\n- Ima
+ gem 3 de 6: https://fontedemana.com.br/pauta/2026-11-30/original/carrossel
+ -03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2026-11-30/orig
+ inal/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/2
+ 026-11-30/original/carrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.
+ com.br/pauta/2026-11-30/original/carrossel-06.jpg\n\nLegenda:\nChama o Jui
+ z no Commander: Humility e Opalescence na mesma mesa. Qual é o tamanho da
+  Humility?\n\nA Opalescence já estava lá. A Humility entra\, vira criatu
+ ra e perde a própria habilidade.\nA) 4/4\, B) 1/1 ou C) nem vira criatura
+ ?\nA resposta está nas camadas: tipo primeiro\, habilidades depois e o ta
+ manho no fim\, pela ordem de chegada.\n\nFontes: Regras Abrangentes 613.6 
+ e 613.7 e os rulings oficiais das duas cartas (Scryfall).\nMais regras em 
+ fontedemana.com.br\n\nVocê teria acertado de primeira?\n\n#humility #comm
+ ander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the 
+ Fan Content Policy. Not approved/endorsed by Wizards. Portions of the mate
+ rials used are property of Wizards of the Coast. ©Wizards of the Coast LL
+ C.\n\nÁudio:\nEstilo: Documental curioso: piano e cordas suaves\, clima d
+ e descoberta.\nRitmo: Lento a moderado\, uns 70 a 90 BPM\nPonto: Deixe a m
+ úsica crescer de leve quando a carta aparece e feche junto com a pergunta
+  final.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: E
+ m Adicionar música\, só aparece o que a conta profissional pode usar. Se
+  a faixa não aparecer\, use a aba Royalty free.\nBusque por: documentary\
+ , curious piano\, storytelling\n\nPasso a passo:\n1. No Instagram\, toque 
+ em + e escolha Post.\n2. Selecione as 6 imagens na ordem\, da 1 à 6.\n3. 
+ Toque em Adicionar música e escolha uma em alta que combine com o tema.\n
+ 4. Cole a Legenda e publique.\n\nPauta completa: https://fontedemana.com.b
+ r/pauta/2026-11-30/#feed
+URL:https://fontedemana.com.br/pauta/2026-11-30/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Chama o Juiz #9: Humility entra com Opalescence
+  na mesa. Qual é o…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261130T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Intera
+ ção de camadas na mesa: o que vocês fazem? com Paramos e conferimos e B
+ om senso e segue.\n3. Publique.\n\nPauta completa: https://fontedemana.com
+ .br/pauta/2026-11-30/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-11-30/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-stories-tarde@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261130T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Revel in Riches no Topdeck do Dia e o sti
+ cker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: htt
+ ps://fontedemana.com.br/kit/ed56/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambi
+ ente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\n
+ Ponto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem 
+ cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profissional p
+ ode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: 
+ lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e po
+ ste no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o
+  texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nP
+ auta completa: https://fontedemana.com.br/pauta/2026-11-30/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-11-30/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-reels@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261130T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: História de uma carta #3: Cyclonic R
+ ift\, do concurso…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-11-
+ 30/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCyclonic Rift\, a carta de Magic
+  que limpa a mesa no Commander: você joga? Em qual comandante?\n\nA mecâ
+ nica dela\, o overload\, nasceu como Dispersion\, uma ideia do Ken Nagle n
+ o concurso de designers da Wizards (Making Magic\, Mark Rosewater).\nEm Re
+ turn to Ravnica\, de 2012\, virou a mecânica dos Izzet: pague 7 manas e o
+  alvo vira cada.\nHoje está em mais de 1 milhão de decks no EDHREC.\nCom
+ bo: Brago\, King Eternal e Archaeomancer devolvem o Rift para a mão todo 
+ turno (Commander Spellbook\, 5.541 decks).\nNa LigaMagic\, a de Ravnica Re
+ mastered vai de R$ 175\,74 a R$ 199\,95.\n\nMais em fontedemana.com.br\n\n
+ #cyclonicrift #commander #mtg\n\nFonte de Mana is unofficial Fan Content p
+ ermitted under the Fan Content Policy. Not approved/endorsed by Wizards. P
+ ortions of the materials used are property of Wizards of the Coast. ©Wiza
+ rds of the Coast LLC.\n\nComentário fixado:\nVocê joga o Cyclonic Rift? 
+ Em qual comandante? História de uma carta\, toda semana na Fonte de Mana.
+  fontedemana.com.br\n\nÁudio:\nEstilo: Documental curioso: piano e cordas
+  suaves\, clima de descoberta.\nRitmo: Lento a moderado\, uns 70 a 90 BPM\
+ nPonto: Deixe a música crescer de leve quando a carta aparece e feche jun
+ to com a pergunta final.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobri
+ r a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música e
+ m alta impede impulsionar.\nBusque por: documentary\, curious piano\, stor
+ ytelling\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n
+ 2. Escolha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram d
+ erruba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free 
+ (Sound Collection) e ponha uma música com volume baixo (uns 10%)\, sem co
+ brir a voz. Não use música em alta: Reel com música licenciada não pod
+ e ser impulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5.
+  Cole a Legenda e publique.\n6. Fixe o comentário e responda quem comenta
+ r na primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/20
+ 26-11-30/#reels
+URL:https://fontedemana.com.br/pauta/2026-11-30/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: História de uma carta #3: Cyclonic Rif
+ t\, do concurso…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-comentarios@fontedemana.com.br
+DTSTAMP:20261130T102149Z
+DTSTART:20261201T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-11-30/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-11-30/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
