@@ -1,0 +1,72 @@
+{
+ "data": "2026-12-01",
+ "pilar": "dicionario",
+ "tema": "Dicionário do Commander #13: o que é rotação e por que o Commander não roda",
+ "item": "Rotação",
+ "arte": "pauta/2026-12-01/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-01/tiktok/carta.jpg",
+ "credito": "Arte: Lightning Bolt, Christopher Moeller",
+ "fx": null,
+ "legenda": "Commander tem rotação? Carta de Magic antiga ainda vale no seu deck? O Dicionário do Commander #13 explica o que é rotação, o termo que mais assusta quem voltou ao Magic.\n\nSó o Standard roda, segundo a Wizards. O Lightning Bolt é de 1993 e continua valendo no Commander.\n\nQue termo da mesa te confundiu no começo?\n\nMais no fontedemana.com.br\n\n#lightningbolt #commander #mtg",
+ "comentario": "Que termo da mesa te confundiu no começo? Rotação, ban, ramp ou outro? Toda terça tem um termo novo do Dicionário do Commander.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "U",
+   "chip": "Dicionário #13",
+   "kicker": "Dicionário do Commander",
+   "titulo": "Essa carta vai rodar?",
+   "sub": "O termo que assusta quem voltou ao Magic.",
+   "narracao": "Achei essa carta antiga. Será que ela roda no Commander?",
+   "gravar": "Olhando para a câmera, segura perto do rosto uma carta antiga do fichário, com cara de dúvida.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "Rotação",
+   "titulo": "A coleção sai do formato",
+   "sub": "As cartas dela param de valer ali.",
+   "narracao": "Rotação é quando as coleções mais antigas saem do formato e as cartas param de valer ali.",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "Segundo a Wizards",
+   "titulo": "Só o Standard roda",
+   "sub": "Em 2026 nem teve rotação. A próxima vem em 2027.",
+   "narracao": "A Wizards diz que só o Standard roda. E em 2026 nem teve rotação.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "kicker": "De 1993 e valendo",
+   "carta": "pauta/2026-12-01/tiktok/carta-1.jpg",
+   "titulo": "Lightning Bolt",
+   "sub": "3 de dano em qualquer alvo por 1 mana",
+   "fonte": "Scryfall",
+   "narracao": "O Lightning Bolt é de 1993. No Commander, ele vale até hoje.",
+   "segundos": 5
+  },
+  {
+   "tipo": "rosto",
+   "cor": "B",
+   "kicker": "O erro comum",
+   "titulo": "Ban não é rotação",
+   "narracao": "O erro: achar que ban é rotação. Ban tira uma carta, não a coleção.",
+   "gravar": "Para a câmera, uma carta em cada mão; ao dizer ban, tira uma delas da frente e guarda a outra.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Toda terça, um termo novo",
+   "titulo": "Que termo te confundiu?",
+   "destaque": "@fontedemana",
+   "narracao": "Que termo da mesa te confundiu no começo?",
+   "segundos": 3.6
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-01",
+  "pilar": "dicionario",
+  "item": "Rotação",
+  "tema": "Dicionário do Commander #13: o que é rotação e por que o Commander não roda",
+  "cartas": ["Lightning Bolt"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "U", "chip": "Dicionário #13", "kicker": "Dicionário do Commander", "titulo": "Essa carta <b>vai rodar</b>?",
+             "sub": "O termo que mais assusta quem voltou ao Magic, e por que o seu fichário antigo <b>ainda vale</b>.",
+             "arte": "pauta/2026-12-01/tiktok/arte.jpg", "credito": "Arte: Lightning Bolt, Christopher Moeller"},
+    "cartoes": [
+      {"cor": "U", "titulo": "O que é rotação",
+       "itens": [
+         {"cor": "U", "html": "De tempos em tempos, as <b>coleções mais antigas saem</b> de um formato."},
+         {"cor": "U", "html": "As cartas delas <b>param de valer ali</b>, mas continuam valendo em outros formatos."}
+       ],
+       "nota": {"rotulo": "Na mesa", "texto": "\"essa já rodou\" quer dizer que a carta saiu do formato, não que sumiu do jogo."},
+       "fonte": "Fonte: Wizards of the Coast"},
+      {"cor": "U", "titulo": "Só o Standard roda",
+       "itens": [
+         {"cor": "U", "html": "A Wizards diz que o Standard é o <b>único formato que roda</b>."},
+         {"cor": "U", "html": "Em 2026 <b>não teve rotação</b>. A próxima vem com a primeira coleção de 2027."},
+         {"cor": "U", "html": "Commander, Legacy e Vintage <b>não rodam</b>: cartas de todas as épocas."}
+       ],
+       "fonte": "Fonte: Wizards of the Coast, 2023 e 2024"},
+      {"cor": "R", "titulo": "De 1993 e valendo", "carta": "pauta/2026-12-01/original/carta-1.jpg",
+       "itens": [
+         {"cor": "R", "html": "O <b>Lightning Bolt</b> saiu na primeira coleção do Magic, em 1993."},
+         {"cor": "R", "html": "Hoje não vale no Standard, mas <b>entra no seu deck de Commander</b>."}
+       ],
+       "fonte": "Fonte: Scryfall, nov 2026"},
+      {"cor": "B", "titulo": "O erro comum",
+       "itens": [
+         {"cor": "B", "html": "Achar que <b>ban é rotação</b>."},
+         {"cor": "B", "html": "Ban tira <b>uma carta</b> do formato, por decisão. Rotação tira <b>coleções inteiras</b>, por calendário."},
+         {"cor": "B", "html": "No Commander pode existir ban, mas <b>rotação não</b>."}
+       ],
+       "fonte": "Fonte: Wizards of the Coast"}
+    ],
+    "cta": {"pergunta": "Que termo da mesa <b>te confundiu</b> no começo?", "quando": "Toda terça tem um termo novo do Dicionário", "salvar": "Guarde para mostrar a quem acha que o fichário antigo não vale mais"}
+  },
+  "legenda": "Commander tem rotação? Carta de Magic antiga ainda entra no deck? O Dicionário do Commander #13 explica o termo que mais assusta quem voltou ao Magic.\n\nRotação é quando as coleções mais antigas saem de um formato. Segundo a Wizards, só o Standard roda, e em 2026 nem teve rotação. No Commander, carta de 1993 como o Lightning Bolt continua valendo.\n\nO erro comum: achar que ban é rotação. Ban tira uma carta; rotação tira coleções inteiras.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.com.br\n\nQue termo da mesa te confundiu no começo?\n\n#rotacao #commander #mtg",
+  "threads": {"texto": "Uma carta de 1993 ainda entra no seu deck de Commander. O Lightning Bolt é da primeira coleção do Magic e continua valendo.\n\nSegundo a Wizards, só o Standard roda. Mesmo assim, muita gente que voltou ao Magic acha que o fichário antigo virou peso de papel.\n\nNa sua mesa, quem voltou já sabia que o Commander não roda, ou levou um susto achando que as cartas velhas não valiam mais?", "obs": null},
+  "enquete": {"pergunta": "Você sabia que o Commander não tem rotação?", "opcoes": ["Sabia", "Descobri agora"]}
+}
