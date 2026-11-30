@@ -1,0 +1,71 @@
+{
+  "data": "2026-11-30",
+  "evento": "ban-novembro",
+  "tipo": "ban",
+  "tema": "Ban de novembro: Pioneer e Modern perdem cartas, Commander passa ileso",
+  "fonte": {"nome": "Wizards of the Coast", "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026"},
+  "cartas": ["Badgermole Cub", "Monstrous Rage", "Academic Dispute", "Wildgrowth Walker", "Amalia Benavides Aguirre", "Basking Broodscale", "Malevolent Rumble", "Blade of the Bloodchief", "Minsc & Boo, Timeless Heroes", "Vampiric Tutor", "Summitfest Closing Ceremony"],
+  "fx": null,
+  "carrossel": {
+    "capa": {
+      "cor": "B",
+      "chip": "Saiu agora",
+      "kicker": "Banimentos de 30 de novembro",
+      "titulo": "Saiu o ban de novembro e o <b>Commander ficou de fora</b>",
+      "sub": "Pioneer perde quatro cartas, Modern perde duas e o Arena mexe no Timeless e no Competitive Brawl. Tudo vale desde hoje.",
+      "arte": "pauta/2026-11-30/plantao/arte.jpg",
+      "credito": "Arte: Badgermole Cub, Nathaniel Himawan"
+    },
+    "cartoes": [
+      {
+        "cor": "B",
+        "titulo": "Pioneer: quatro fora, uma volta",
+        "itens": [
+          {"cor": "B", "html": "<b>Badgermole Cub</b> e <b>Monstrous Rage</b> banidas para o formato ficar menos rápido"},
+          {"cor": "B", "html": "<b>Academic Dispute</b> banida por sufocar os decks de criatura contra o Izzet"},
+          {"cor": "G", "html": "<b>Amalia Benavides Aguirre</b> liberada, e <b>Wildgrowth Walker</b>, a outra metade do combo, banida"}
+        ],
+        "fonte": "Fonte: Wizards, 30 nov"
+      },
+      {
+        "cor": "B",
+        "titulo": "Modern: o Eldrazi perde força",
+        "carta": "pauta/2026-11-30/plantao/carta-1.jpg",
+        "itens": [
+          {"cor": "B", "html": "<b>Basking Broodscale</b> banida: fechava combo com Blade of the Bloodchief gastando pouca mana"},
+          {"cor": "B", "html": "<b>Malevolent Rumble</b> banida por render acima do aceitável no formato"}
+        ],
+        "fonte": "Fonte: Wizards, 30 nov"
+      },
+      {
+        "cor": "R",
+        "titulo": "Arena: Minsc & Boo e o Tutor",
+        "carta": "pauta/2026-11-30/plantao/carta-2.jpg",
+        "itens": [
+          {"cor": "R", "html": "<b>Minsc & Boo</b> banido como comandante no Competitive Brawl, vencendo acima do esperado"},
+          {"cor": "U", "html": "<b>Vampiric Tutor</b> restrita no Timeless para frear o Reanimator"}
+        ],
+        "fonte": "Fonte: Wizards, 30 nov"
+      },
+      {
+        "cor": "U",
+        "titulo": "E o Commander?",
+        "itens": [
+          {"cor": "U", "html": "Nenhuma carta banida ou liberada no anúncio de hoje"},
+          {"cor": "U", "html": "O Brawl do Arena também passou sem mudança"},
+          {"cor": "U", "html": "Standard, Legacy, Vintage e Pauper ficaram como estavam"}
+        ],
+        "nota": {"rotulo": "Próximo anúncio", "texto": "começo de 2027, segundo a Wizards"},
+        "fonte": "Fonte: Wizards, 30 nov"
+      }
+    ],
+    "cta": {
+      "pergunta": "Qual carta você esperava ver nessa lista?",
+      "quando": "Amanhã às 6h, a edição completa",
+      "salvar": "Salve para conferir a lista antes do próximo torneio"
+    }
+  },
+  "legenda": "Ban de novembro de Magic: o Commander passou ileso e o Pioneer perdeu quatro cartas. Qual carta você esperava ver nessa lista?\n\nPioneer: saem Badgermole Cub, Monstrous Rage, Academic Dispute e Wildgrowth Walker, e Amalia Benavides Aguirre volta.\nModern: saem Basking Broodscale e Malevolent Rumble.\nArena: Minsc & Boo banido como comandante no Competitive Brawl, Vampiric Tutor restrita no Timeless e Summitfest Closing Ceremony rebalanceada no Alchemy.\nCommander e Brawl sem mudança. Tudo vale desde hoje, e o próximo anúncio fica para o começo de 2027.\n\nFonte: anúncio da Wizards de 30 de novembro.\n\nAmanhã às 6h, a edição completa em fontedemana.com.br\n\n#banlist #commander #mtg",
+  "threads": {"texto": "Saiu o ban de 30 de novembro e o Commander passou ileso: nada banido, nada liberado, nada nos Game Changers. As mudanças ficaram no Pioneer (saem Badgermole Cub, Academic Dispute, Monstrous Rage e Wildgrowth Walker, volta Amalia), no Modern (Basking Broodscale e Malevolent Rumble) e no Arena, onde Minsc & Boo caiu no Competitive Brawl. Fonte: anúncio da Wizards. Qual carta você esperava no ban? Amanhã às 6h, edição completa em fontedemana.com.br"},
+  "enquete": {"pergunta": "Qual desses bans pesou mais?", "opcoes": ["Badgermole Cub", "Basking Broodscale", "Minsc & Boo", "Vampiric Tutor"]}
+}

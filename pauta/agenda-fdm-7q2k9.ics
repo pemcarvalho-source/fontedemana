@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-11-27-gravacao@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261126T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels-26-atrasado@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T121500Z
 DURATION:PT15M
 SUMMARY:09:15 Reels: Reels de ontem: Top 5 #9\, comandantes por menos de 10
@@ -95,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Bolsa de Mana da Black Friday: a mesma carta
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-tiktok@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a mesma carta\, 178 vezes mais cara
@@ -158,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-feed@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana da Black Friday: a mesma carta 
@@ -206,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -225,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -245,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-reels@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261127T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Bolsa de Mana da Black Friday: a mesm
@@ -291,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-27-comentarios@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261128T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -313,7 +313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-gravacao@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261125T013000Z
 DURATION:PT15M
 SUMMARY:22:30 Gravação: Gravar o vídeo de 28/11 (você aparece)
@@ -359,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-tiktok@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261128T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok do deckbox da Viper
@@ -390,7 +390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261128T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck\, fichas e dado numa caixa só: o Deckb
@@ -414,7 +414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-feed@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Deck\, fichas e dado 
@@ -454,7 +454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261128T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -493,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-reels@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Deck\, fichas e dado numa caixa só: 
@@ -530,7 +530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-comentarios@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -552,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261126T224500Z
 DURATION:PT15M
 SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
@@ -599,7 +599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
@@ -637,7 +637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
@@ -661,7 +661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
@@ -708,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -732,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -756,7 +756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
@@ -803,7 +803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -825,7 +825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -865,7 +865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
@@ -906,7 +906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #9: Humility entra com Opalesce
@@ -934,7 +934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -961,7 +961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-feed@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #9: Humility entra com Opalescen
@@ -1007,7 +1007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1031,7 +1031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1055,7 +1055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-reels@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #3: Cyclonic R
@@ -1102,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-comentarios@fontedemana.com.br
-DTSTAMP:20261130T102149Z
+DTSTAMP:20261130T212304Z
 DTSTART:20261201T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1119,6 +1119,138 @@ URL:https://fontedemana.com.br/pauta/2026-11-30/#comentarios
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-plantao-threads@fontedemana.com.br
+DTSTAMP:20261130T212304Z
+DTSTART:20261130T213000Z
+DURATION:PT15M
+SUMMARY:18:30 Threads: Plantão: Ban de novembro: Pioneer e Modern perdem c
+ artas\, Commander…
+DESCRIPTION:Saiu agora: Ban de novembro: Pioneer e Modern perdem cartas\, C
+ ommander passa ileso. O anúncio num post só\, com a capa do carrossel\, 
+ para ser o primeiro a contar.\n\nArquivos:\n- Imagem 1 de 6: https://fonte
+ demana.com.br/pauta/2026-11-30/plantao/carrossel-01.jpg\n\nPost:\nSaiu o b
+ an de 30 de novembro e o Commander passou ileso: nada banido\, nada libera
+ do\, nada nos Game Changers. As mudanças ficaram no Pioneer (saem Badgerm
+ ole Cub\, Academic Dispute\, Monstrous Rage e Wildgrowth Walker\, volta Am
+ alia)\, no Modern (Basking Broodscale e Malevolent Rumble) e no Arena\, on
+ de Minsc & Boo caiu no Competitive Brawl. Fonte: anúncio da Wizards. Qual
+  carta você esperava no ban? Amanhã às 6h\, edição completa em fonted
+ emana.com.br\n\nFonte de Mana is unofficial Fan Content permitted under th
+ e Fan Content Policy. Not approved/endorsed by Wizards. Portions of the ma
+ terials used are property of Wizards of the Coast. ©Wizards of the Coast 
+ LLC.\n\nPasso a passo:\n1. No Threads\, cole o Post e anexe a capa.\n2. Ma
+ rque o tópico MTG e publique.\n3. Responda quem comentar na primeira hora
+ .\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-30/#plantao-
+ threads
+URL:https://fontedemana.com.br/pauta/2026-11-30/#plantao-threads
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Plantão: Ban de novembro: Pioneer e Modern perdem car
+ tas\, Commander…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-plantao-feed@fontedemana.com.br
+DTSTAMP:20261130T212304Z
+DTSTART:20261130T213500Z
+DURATION:PT15M
+SUMMARY:18:35 Instagram feed: Plantão no feed: Ban de novembro: Pioneer e 
+ Modern perdem cartas\,…
+DESCRIPTION:Carrossel curto do plantão\, com 6 imagens\, sobre o anúncio 
+ de agora. Fonte: Wizards of the Coast.\n\nArquivos:\n- Imagem 1 de 6: http
+ s://fontedemana.com.br/pauta/2026-11-30/plantao/carrossel-01.jpg\n- Imagem
+  2 de 6: https://fontedemana.com.br/pauta/2026-11-30/plantao/carrossel-02.
+ jpg\n- Imagem 3 de 6: https://fontedemana.com.br/pauta/2026-11-30/plantao/
+ carrossel-03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2026-1
+ 1-30/plantao/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br
+ /pauta/2026-11-30/plantao/carrossel-05.jpg\n- Imagem 6 de 6: https://fonte
+ demana.com.br/pauta/2026-11-30/plantao/carrossel-06.jpg\n\nLegenda:\nBan d
+ e novembro de Magic: o Commander passou ileso e o Pioneer perdeu quatro ca
+ rtas. Qual carta você esperava ver nessa lista?\n\nPioneer: saem Badgermo
+ le Cub\, Monstrous Rage\, Academic Dispute e Wildgrowth Walker\, e Amalia 
+ Benavides Aguirre volta.\nModern: saem Basking Broodscale e Malevolent Rum
+ ble.\nArena: Minsc & Boo banido como comandante no Competitive Brawl\, Vam
+ piric Tutor restrita no Timeless e Summitfest Closing Ceremony rebalancead
+ a no Alchemy.\nCommander e Brawl sem mudança. Tudo vale desde hoje\, e o 
+ próximo anúncio fica para o começo de 2027.\n\nFonte: anúncio da Wizar
+ ds de 30 de novembro.\n\nAmanhã às 6h\, a edição completa em fontedema
+ na.com.br\n\n#banlist #commander #mtg\n\nFonte de Mana is unofficial Fan C
+ ontent permitted under the Fan Content Policy. Not approved/endorsed by Wi
+ zards. Portions of the materials used are property of Wizards of the Coast
+ . ©Wizards of the Coast LLC.\n\nPasso a passo:\n1. No Instagram\, toque e
+ m + e escolha Post.\n2. Selecione as 6 imagens na ordem\, da 1 à 6.\n3. T
+ oque em Adicionar música e escolha uma em alta que combine com o tema.\n4
+ . Cole a Legenda e publique.\n\nPauta completa: https://fontedemana.com.br
+ /pauta/2026-11-30/#plantao-feed
+URL:https://fontedemana.com.br/pauta/2026-11-30/#plantao-feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Plantão no feed: Ban de novembro: Pioneer e Mo
+ dern perdem cartas\,…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-plantao-tiktok@fontedemana.com.br
+DTSTAMP:20261130T212304Z
+DTSTART:20261130T214000Z
+DURATION:PT15M
+SUMMARY:18:40 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
+DESCRIPTION:As imagens do carrossel no modo foto do TikTok\, com som em alt
+ a. Chega a quem não segue sem precisar de vídeo.\n\nArquivos:\n- Imagem 
+ 1 de 6: https://fontedemana.com.br/pauta/2026-11-30/plantao/carrossel-01.j
+ pg\n- Imagem 2 de 6: https://fontedemana.com.br/pauta/2026-11-30/plantao/c
+ arrossel-02.jpg\n- Imagem 3 de 6: https://fontedemana.com.br/pauta/2026-11
+ -30/plantao/carrossel-03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/
+ pauta/2026-11-30/plantao/carrossel-04.jpg\n- Imagem 5 de 6: https://fonted
+ emana.com.br/pauta/2026-11-30/plantao/carrossel-05.jpg\n- Imagem 6 de 6: h
+ ttps://fontedemana.com.br/pauta/2026-11-30/plantao/carrossel-06.jpg\n\nLeg
+ enda:\nBan de novembro de Magic: o Commander passou ileso e o Pioneer perd
+ eu quatro cartas. Qual carta você esperava ver nessa lista?\n\nPioneer: s
+ aem Badgermole Cub\, Monstrous Rage\, Academic Dispute e Wildgrowth Walker
+ \, e Amalia Benavides Aguirre volta.\nModern: saem Basking Broodscale e Ma
+ levolent Rumble.\nArena: Minsc & Boo banido como comandante no Competitive
+  Brawl\, Vampiric Tutor restrita no Timeless e Summitfest Closing Ceremony
+  rebalanceada no Alchemy.\nCommander e Brawl sem mudança. Tudo vale desde
+  hoje\, e o próximo anúncio fica para o começo de 2027.\n\nFonte: anún
+ cio da Wizards de 30 de novembro.\n\nAmanhã às 6h\, a edição completa 
+ em fontedemana.com.br\n\n#banlist #commander #mtg\n\nFonte de Mana is unof
+ ficial Fan Content permitted under the Fan Content Policy. Not approved/en
+ dorsed by Wizards. Portions of the materials used are property of Wizards 
+ of the Coast. ©Wizards of the Coast LLC.\n\nPasso a passo:\n1. No TikTok\
+ , toque em + e escolha Foto (ou Carregar e marque as imagens).\n2. Selecio
+ ne as 6 imagens na ordem.\n3. Escolha um som em alta da biblioteca do TikT
+ ok\, com volume baixo.\n4. Cole a Legenda e publique.\n\nPauta completa: h
+ ttps://fontedemana.com.br/pauta/2026-11-30/#plantao-tiktok
+URL:https://fontedemana.com.br/pauta/2026-11-30/#plantao-tiktok
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok: Plantão no TikTok: as mesmas imagens no modo foto
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-11-30-plantao-stories@fontedemana.com.br
+DTSTAMP:20261130T212304Z
+DTSTART:20261130T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Instagram Stories: Plantão nos Stories: o post com enquete
+DESCRIPTION:O carrossel do plantão nos Stories\, com enquete\, para os seg
+ uidores verem o anúncio.\n\nPasso a passo:\n1. Abra o post do plantão no
+  feed\, toque no avião de papel e escolha Adicionar post ao story.\n2. Ad
+ icione o sticker de Enquete: Qual desses bans pesou mais? com "Badgermole 
+ Cub"\, "Basking Broodscale"\, "Minsc & Boo" e "Vampiric Tutor".\n3. Publiq
+ ue.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-30/#planta
+ o-stories
+URL:https://fontedemana.com.br/pauta/2026-11-30/#plantao-stories
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Plantão nos Stories: o post com enquete
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
