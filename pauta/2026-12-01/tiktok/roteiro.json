@@ -1,72 +1,73 @@
 {
  "data": "2026-12-01",
  "pilar": "dicionario",
- "tema": "Dicionário do Commander #13: o que é rotação e por que o Commander não roda",
+ "tema": "Dicionário do Commander #13: ban ou rotação? O ban de 30/11 e a rotação de 2027",
  "item": "Rotação",
  "arte": "pauta/2026-12-01/tiktok/arte.jpg",
  "carta": "pauta/2026-12-01/tiktok/carta.jpg",
  "credito": "Arte: Lightning Bolt, Christopher Moeller",
  "fx": null,
- "legenda": "Commander tem rotação? Carta de Magic antiga ainda vale no seu deck? O Dicionário do Commander #13 explica o que é rotação, o termo que mais assusta quem voltou ao Magic.\n\nSó o Standard roda, segundo a Wizards. O Lightning Bolt é de 1993 e continua valendo no Commander.\n\nQue termo da mesa te confundiu no começo?\n\nMais no fontedemana.com.br\n\n#lightningbolt #commander #mtg",
- "comentario": "Que termo da mesa te confundiu no começo? Rotação, ban, ramp ou outro? Toda terça tem um termo novo do Dicionário do Commander.",
+ "legenda": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Não teve rotação em 2026, e a próxima vem com a primeira coleção de 2027.\nNo Commander nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O que muda por aqui é a lista de ban.\n\nBan ou rotação: qual já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#banlist #commander #mtg",
+ "comentario": "Ban ou rotação: qual já te pegou de surpresa? Uma carta banida do seu deck ou uma coleção inteira saindo? Toda terça tem um termo novo do Dicionário do Commander.",
  "cenas": [
   {
    "tipo": "rosto",
    "cor": "U",
    "chip": "Dicionário #13",
    "kicker": "Dicionário do Commander",
-   "titulo": "Essa carta vai rodar?",
-   "sub": "O termo que assusta quem voltou ao Magic.",
-   "narracao": "Achei essa carta antiga. Será que ela roda no Commander?",
-   "gravar": "Olhando para a câmera, segura perto do rosto uma carta antiga do fichário, com cara de dúvida.",
+   "titulo": "Ban ou rotação?",
+   "sub": "Ontem saiu ban. Em 2027 tem rotação.",
+   "narracao": "Ontem saiu ban. Ano que vem tem rotação. Qual a diferença?",
+   "gravar": "Olhando para a câmera, mostra o celular com a notícia do ban de ontem e faz cara de dúvida.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "Ban é cirurgia",
+   "titulo": "Sai uma carta só",
+   "sub": "Ontem: 2 cartas banidas no Modern e 4 no Pioneer.",
+   "narracao": "Ban é cirurgia: tira uma carta que quebrou o formato, sem data marcada.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "texto",
+   "cor": "G",
+   "kicker": "Rotação é calendário",
+   "titulo": "Sai a coleção inteira",
+   "sub": "Só no Standard, uma vez por ano, com data anunciada.",
+   "narracao": "Rotação é calendário: a coleção inteira sai, com data marcada.",
    "segundos": 4.3
   },
   {
    "tipo": "texto",
-   "cor": "U",
-   "kicker": "Rotação",
-   "titulo": "A coleção sai do formato",
-   "sub": "As cartas dela param de valer ali.",
-   "narracao": "Rotação é quando as coleções mais antigas saem do formato e as cartas param de valer ali.",
-   "segundos": 6.9
-  },
-  {
-   "tipo": "texto",
-   "cor": "U",
-   "kicker": "Segundo a Wizards",
-   "titulo": "Só o Standard roda",
-   "sub": "Em 2026 nem teve rotação. A próxima vem em 2027.",
-   "narracao": "A Wizards diz que só o Standard roda. E em 2026 nem teve rotação.",
-   "segundos": 5.8
+   "cor": "W",
+   "kicker": "Saem do Standard em 2027",
+   "titulo": "6 coleções de uma vez",
+   "sub": "Eldraine, Ixalan, Karlov, Thunder Junction, Bloomburrow e Duskmourn.",
+   "rodape": "Com a primeira coleção de 2027. Em 2026 não teve rotação.",
+   "narracao": "No Standard, seis coleções saem com a primeira coleção de 2027.",
+   "segundos": 4.7
   },
   {
    "tipo": "carta",
    "cor": "R",
-   "kicker": "De 1993 e valendo",
+   "kicker": "No Commander, nada roda",
    "carta": "pauta/2026-12-01/tiktok/carta-1.jpg",
    "titulo": "Lightning Bolt",
-   "sub": "3 de dano em qualquer alvo por 1 mana",
+   "sub": "De 1993, e ainda entra no seu deck",
    "fonte": "Scryfall",
-   "narracao": "O Lightning Bolt é de 1993. No Commander, ele vale até hoje.",
-   "segundos": 5
+   "narracao": "No Commander, nada roda. O Lightning Bolt é de 1993 e vale até hoje.",
+   "segundos": 5.8
   },
   {
    "tipo": "rosto",
    "cor": "B",
-   "kicker": "O erro comum",
-   "titulo": "Ban não é rotação",
-   "narracao": "O erro: achar que ban é rotação. Ban tira uma carta, não a coleção.",
-   "gravar": "Para a câmera, uma carta em cada mão; ao dizer ban, tira uma delas da frente e guarda a outra.",
-   "segundos": 5.8
-  },
-  {
-   "tipo": "cta",
-   "cor": "M",
-   "kicker": "Toda terça, um termo novo",
-   "titulo": "Que termo te confundiu?",
-   "destaque": "@fontedemana",
-   "narracao": "Que termo da mesa te confundiu no começo?",
-   "segundos": 3.6
+   "kicker": "No Commander",
+   "titulo": "Só existe ban",
+   "narracao": "No Commander só tem ban. E a Wizards prometeu mudança ainda este ano.",
+   "gravar": "Para a câmera, segura o deck de Commander na mão e bate de leve nele ao dizer ban.",
+   "segundos": 5.4
   }
  ]
 }

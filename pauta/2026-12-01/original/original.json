@@ -1,46 +1,146 @@
 {
-  "data": "2026-12-01",
-  "pilar": "dicionario",
-  "item": "Rotação",
-  "tema": "Dicionário do Commander #13: o que é rotação e por que o Commander não roda",
-  "cartas": ["Lightning Bolt"],
-  "fx": null,
-  "carrossel": {
-    "capa": {"cor": "U", "chip": "Dicionário #13", "kicker": "Dicionário do Commander", "titulo": "Essa carta <b>vai rodar</b>?",
-             "sub": "O termo que mais assusta quem voltou ao Magic, e por que o seu fichário antigo <b>ainda vale</b>.",
-             "arte": "pauta/2026-12-01/tiktok/arte.jpg", "credito": "Arte: Lightning Bolt, Christopher Moeller"},
-    "cartoes": [
-      {"cor": "U", "titulo": "O que é rotação",
-       "itens": [
-         {"cor": "U", "html": "De tempos em tempos, as <b>coleções mais antigas saem</b> de um formato."},
-         {"cor": "U", "html": "As cartas delas <b>param de valer ali</b>, mas continuam valendo em outros formatos."}
-       ],
-       "nota": {"rotulo": "Na mesa", "texto": "\"essa já rodou\" quer dizer que a carta saiu do formato, não que sumiu do jogo."},
-       "fonte": "Fonte: Wizards of the Coast"},
-      {"cor": "U", "titulo": "Só o Standard roda",
-       "itens": [
-         {"cor": "U", "html": "A Wizards diz que o Standard é o <b>único formato que roda</b>."},
-         {"cor": "U", "html": "Em 2026 <b>não teve rotação</b>. A próxima vem com a primeira coleção de 2027."},
-         {"cor": "U", "html": "Commander, Legacy e Vintage <b>não rodam</b>: cartas de todas as épocas."}
-       ],
-       "fonte": "Fonte: Wizards of the Coast, 2023 e 2024"},
-      {"cor": "R", "titulo": "De 1993 e valendo", "carta": "pauta/2026-12-01/original/carta-1.jpg",
-       "itens": [
-         {"cor": "R", "html": "O <b>Lightning Bolt</b> saiu na primeira coleção do Magic, em 1993."},
-         {"cor": "R", "html": "Hoje não vale no Standard, mas <b>entra no seu deck de Commander</b>."}
-       ],
-       "fonte": "Fonte: Scryfall, nov 2026"},
-      {"cor": "B", "titulo": "O erro comum",
-       "itens": [
-         {"cor": "B", "html": "Achar que <b>ban é rotação</b>."},
-         {"cor": "B", "html": "Ban tira <b>uma carta</b> do formato, por decisão. Rotação tira <b>coleções inteiras</b>, por calendário."},
-         {"cor": "B", "html": "No Commander pode existir ban, mas <b>rotação não</b>."}
-       ],
-       "fonte": "Fonte: Wizards of the Coast"}
-    ],
-    "cta": {"pergunta": "Que termo da mesa <b>te confundiu</b> no começo?", "quando": "Toda terça tem um termo novo do Dicionário", "salvar": "Guarde para mostrar a quem acha que o fichário antigo não vale mais"}
+ "data": "2026-12-01",
+ "pilar": "dicionario",
+ "item": "Rotação",
+ "tema": "Dicionário do Commander #13: ban ou rotação? O ban de 30/11 e a rotação de 2027",
+ "cartas": [
+  "Lightning Bolt",
+  "Vampiric Tutor"
+ ],
+ "fx": null,
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "chip": "Dicionário #13",
+   "kicker": "Dicionário do Commander",
+   "titulo": "<b>Ban</b> ou <b>rotação</b>?",
+   "sub": "Ontem saiu ban. Em 2027 tem rotação. A diferença, e o que <b>muda no seu deck de Commander</b>.",
+   "arte": "pauta/2026-12-01/tiktok/arte.jpg",
+   "credito": "Arte: Lightning Bolt, Christopher Moeller"
   },
-  "legenda": "Commander tem rotação? Carta de Magic antiga ainda entra no deck? O Dicionário do Commander #13 explica o termo que mais assusta quem voltou ao Magic.\n\nRotação é quando as coleções mais antigas saem de um formato. Segundo a Wizards, só o Standard roda, e em 2026 nem teve rotação. No Commander, carta de 1993 como o Lightning Bolt continua valendo.\n\nO erro comum: achar que ban é rotação. Ban tira uma carta; rotação tira coleções inteiras.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.com.br\n\nQue termo da mesa te confundiu no começo?\n\n#rotacao #commander #mtg",
-  "threads": {"texto": "Uma carta de 1993 ainda entra no seu deck de Commander. O Lightning Bolt é da primeira coleção do Magic e continua valendo.\n\nSegundo a Wizards, só o Standard roda. Mesmo assim, muita gente que voltou ao Magic acha que o fichário antigo virou peso de papel.\n\nNa sua mesa, quem voltou já sabia que o Commander não roda, ou levou um susto achando que as cartas velhas não valiam mais?", "obs": null},
-  "enquete": {"pergunta": "Você sabia que o Commander não tem rotação?", "opcoes": ["Sabia", "Descobri agora"]}
+  "cartoes": [
+   {
+    "cor": "B",
+    "titulo": "Ban é cirurgia",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "Tira <b>uma carta</b> que quebrou o formato: combo forte demais ou deck dominando."
+     },
+     {
+      "cor": "B",
+      "html": "<b>Sem data fixa</b>: sai quando a Wizards decide que é preciso."
+     },
+     {
+      "cor": "B",
+      "html": "Em 30/11: <b>2 cartas banidas no Modern</b> e <b>4 no Pioneer</b>, e Vampiric Tutor restrito no Timeless."
+     }
+    ],
+    "nota": {
+     "rotulo": "Quem sente",
+     "texto": "só quem joga com aquela carta."
+    },
+    "fonte": "Fonte: Wizards of the Coast, 30 nov 2026"
+   },
+   {
+    "cor": "G",
+    "titulo": "Rotação é calendário",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "Tira <b>coleções inteiras</b> de uma vez, para renovar o formato."
+     },
+     {
+      "cor": "G",
+      "html": "<b>Data anunciada</b>: uma vez por ano, e só no Standard."
+     },
+     {
+      "cor": "G",
+      "html": "Em 2026 <b>não teve rotação</b>. A próxima vem com a primeira coleção de 2027."
+     }
+    ],
+    "nota": {
+     "rotulo": "Quem sente",
+     "texto": "todo mundo que joga Standard, que precisa refazer o deck."
+    },
+    "fonte": "Fonte: Wizards of the Coast, out 2024"
+   },
+   {
+    "cor": "W",
+    "titulo": "Saem do Standard em 2027",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "<b>Wilds of Eldraine</b> e <b>The Lost Caverns of Ixalan</b> (2023)"
+     },
+     {
+      "cor": "W",
+      "html": "<b>Murders at Karlov Manor</b> e <b>Outlaws of Thunder Junction</b> (2024)"
+     },
+     {
+      "cor": "W",
+      "html": "<b>Bloomburrow</b> e <b>Duskmourn</b> (2024), que saem antes do previsto"
+     }
+    ],
+    "nota": {
+     "rotulo": "Por quê",
+     "texto": "o Standard de 2027 fica só com coleções de 2025, 2026 e 2027."
+    },
+    "fonte": "Fonte: Wizards of the Coast"
+   },
+   {
+    "cor": "R",
+    "titulo": "No Commander, nada roda",
+    "carta": "pauta/2026-12-01/original/carta-1.jpg",
+    "itens": [
+     {
+      "cor": "R",
+      "html": "O <b>Lightning Bolt</b> saiu na primeira coleção do Magic, em 1993, e <b>vale até hoje</b> no Commander."
+     },
+     {
+      "cor": "R",
+      "html": "Carta que sai do Standard <b>continua valendo</b> no seu deck."
+     }
+    ],
+    "fonte": "Fonte: Scryfall, nov 2026"
+   },
+   {
+    "cor": "B",
+    "titulo": "O que muda no Commander",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "Por aqui só existe <b>ban</b>. O ban de 30/11 <b>não mexeu no Commander</b>."
+     },
+     {
+      "cor": "B",
+      "html": "A Wizards prometeu <b>mais uma atualização do Commander</b> ainda em 2026."
+     },
+     {
+      "cor": "B",
+      "html": "Antes de comprar carta cara, <b>confira a lista de ban</b> do formato."
+     }
+    ],
+    "fonte": "Fonte: Wizards of the Coast, nov 2026"
+   }
+  ],
+  "cta": {
+   "pergunta": "Ban ou rotação: <b>qual já te pegou</b> de surpresa?",
+   "quando": "Toda terça tem um termo novo do Dicionário",
+   "salvar": "Guarde para explicar a diferença na próxima mesa"
+  }
+ },
+ "legenda": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\n\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Em 2026 não teve rotação; com a primeira coleção de 2027 saem Wilds of Eldraine, Ixalan, Karlov Manor, Thunder Junction, Bloomburrow e Duskmourn.\n\nNo Commander nada roda: o Lightning Bolt é de 1993 e vale até hoje. O que muda por aqui é a lista de ban, e a Wizards prometeu mais uma atualização ainda em 2026.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.com.br\n\nBan ou rotação: qual já te pegou de surpresa?\n\n#banlist #commander #mtg",
+ "threads": {
+  "texto": "Ontem a Wizards baniu 6 cartas entre Modern e Pioneer. No Commander, nada mudou. E em 2027 seis coleções inteiras saem do Standard de uma vez.\n\nBan é cirurgia: tira uma carta. Rotação é calendário: tira a coleção toda. No Commander só existe a primeira, e tem gente que joga Commander justamente por isso.\n\nNa sua mesa, o que pesa mais: o medo de ver uma carta do seu deck banida, ou a liberdade de usar carta de qualquer época?",
+  "obs": null
+ },
+ "enquete": {
+  "pergunta": "O que já te pegou de surpresa no Magic?",
+  "opcoes": [
+   "Ban",
+   "Rotação",
+   "Nenhum dos dois"
+  ]
+ }
 }

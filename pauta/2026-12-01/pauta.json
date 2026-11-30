@@ -7,7 +7,7 @@
    "hora": "19:15",
    "rede": "Gravação",
    "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Dicionário do Commander #13: rotação. Você aparece nas cenas 1 e 5; nas outras, só a voz. Grave um vídeo por cena seguindo o roteiro.",
+   "oQue": "Dicionário do Commander #13: ban ou rotação, ligado ao ban de 30/11 e à rotação de 2027. Você aparece nas cenas 1 e 6; nas outras, só a voz. Grave um vídeo por cena seguindo o roteiro.",
    "arquivos": [
     {
      "nome": "Vídeo mudo (referência)",
@@ -16,40 +16,40 @@
    ],
    "roteiro": [
     {
-     "cena": "Cena 1, rosto, uns 4 s",
-     "tela": "Essa carta vai rodar?",
-     "fala": "Achei essa carta antiga. Será que ela roda no Commander?",
-     "como": "Rosto: Olhando para a câmera, segura perto do rosto uma carta antiga do fichário, com cara de dúvida."
+     "cena": "Cena 1, rosto, uns 5 s",
+     "tela": "Ban ou rotação?",
+     "fala": "Ontem saiu ban. Ano que vem tem rotação. Qual a diferença?",
+     "como": "Rosto: Olhando para a câmera, mostra o celular com a notícia do ban de ontem e faz cara de dúvida."
     },
     {
-     "cena": "Cena 2, só a voz, uns 7 s",
-     "tela": "A coleção sai do formato. As cartas dela param de valer ali.",
-     "fala": "Rotação é quando as coleções mais antigas saem do formato e as cartas param de valer ali.",
+     "cena": "Cena 2, só a voz, uns 5 s",
+     "tela": "Sai uma carta só. Ontem: 2 cartas banidas no Modern e 4 no Pioneer.",
+     "fala": "Ban é cirurgia: tira uma carta que quebrou o formato, sem data marcada.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 3, só a voz, uns 6 s",
-     "tela": "Só o Standard roda. Em 2026 nem teve rotação. A próxima vem em 2027.",
-     "fala": "A Wizards diz que só o Standard roda. E em 2026 nem teve rotação.",
+     "cena": "Cena 3, só a voz, uns 4 s",
+     "tela": "Sai a coleção inteira. Só no Standard, uma vez por ano, com data anunciada.",
+     "fala": "Rotação é calendário: a coleção inteira sai, com data marcada.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
      "cena": "Cena 4, só a voz, uns 5 s",
-     "tela": "Carta Lightning Bolt. 3 de dano em qualquer alvo por 1 mana",
-     "fala": "O Lightning Bolt é de 1993. No Commander, ele vale até hoje.",
+     "tela": "6 coleções de uma vez. Eldraine, Ixalan, Karlov, Thunder Junction, Bloomburrow e Duskmourn.",
+     "fala": "No Standard, seis coleções saem com a primeira coleção de 2027.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 5, rosto, uns 6 s",
-     "tela": "Ban não é rotação",
-     "fala": "O erro: achar que ban é rotação. Ban tira uma carta, não a coleção.",
-     "como": "Rosto: Para a câmera, uma carta em cada mão; ao dizer ban, tira uma delas da frente e guarda a outra."
+     "cena": "Cena 5, só a voz, uns 6 s",
+     "tela": "Carta Lightning Bolt. De 1993, e ainda entra no seu deck",
+     "fala": "No Commander, nada roda. O Lightning Bolt é de 1993 e vale até hoje.",
+     "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 6, só a voz, uns 4 s",
-     "tela": "Que termo te confundiu? @fontedemana",
-     "fala": "Que termo da mesa te confundiu no começo?",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
+     "cena": "Cena 6, rosto, uns 5 s",
+     "tela": "Só existe ban",
+     "fala": "No Commander só tem ban. E a Wizards prometeu mudança ainda este ano.",
+     "como": "Rosto: Para a câmera, segura o deck de Commander na mão e bate de leve nele ao dizer ban."
     }
    ],
    "passos": [
@@ -59,7 +59,7 @@
     "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
     "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
     "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-    "Separe uma carta antiga do fichário para a cena 1 e duas cartas para a cena 5.",
+    "Para a cena 1, deixe aberta no celular a notícia do ban de 30/11; para a cena 6, tenha seu deck de Commander na mão.",
     "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-01\"."
    ]
   },
@@ -67,8 +67,8 @@
    "id": "tiktok",
    "hora": "11:30",
    "rede": "TikTok",
-   "titulo": "Postar o Dicionário do Commander #13: rotação",
-   "oQue": "Vídeo do Dicionário do Commander sobre rotação, com você na abertura. Postar com som e fixar o comentário.",
+   "titulo": "Postar o Dicionário do Commander #13: ban ou rotação",
+   "oQue": "Vídeo do Dicionário do Commander sobre ban e rotação, com você na abertura e no fecho. Postar com som e fixar o comentário.",
    "arquivos": [
     {
      "nome": "Vídeo do TikTok",
@@ -78,11 +78,11 @@
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Commander tem rotação? Carta de Magic antiga ainda vale no seu deck? O Dicionário do Commander #13 explica o que é rotação, o termo que mais assusta quem voltou ao Magic.\n\nSó o Standard roda, segundo a Wizards. O Lightning Bolt é de 1993 e continua valendo no Commander.\n\nQue termo da mesa te confundiu no começo?\n\nMais no fontedemana.com.br\n\n#lightningbolt #commander #mtg"
+     "texto": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Não teve rotação em 2026, e a próxima vem com a primeira coleção de 2027.\nNo Commander nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O que muda por aqui é a lista de ban.\n\nBan ou rotação: qual já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#banlist #commander #mtg"
     },
     {
      "rotulo": "Comentário fixado",
-     "texto": "Que termo da mesa te confundiu no começo? Rotação, ban, ramp ou outro? Toda terça tem um termo novo do Dicionário do Commander."
+     "texto": "Ban ou rotação: qual já te pegou de surpresa? Uma carta banida do seu deck ou uma coleção inteira saindo? Toda terça tem um termo novo do Dicionário do Commander."
     }
    ],
    "passos": [
