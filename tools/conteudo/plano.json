@@ -1,5 +1,5 @@
 {
-  "versao": "2026-11-29 v5.14",
+  "versao": "2026-11-30 v5.15",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -12,7 +12,7 @@
     {"id": "stories-meio-dia", "hora": "12:00", "ativo": true},
     {"id": "threads-tarde", "hora": "15:00", "ativo": false},
     {"id": "stories-tarde", "hora": "15:00", "ativo": true},
-    {"id": "reels", "hora": "19:00", "ativo": true},
+    {"id": "reels", "hora": "19:00", "ativo": true, "porDia": {"sab": "21:00"}, "nota": "Revisão de 30/11/2026, aprovada pelo Paulo no mesmo dia: o Reels de sábado sai às 21:00 (o teste reels-21h-sabado ganhou nos quatro sábados de novembro); os outros dias seguem às 19:00."},
     {"id": "threads-noite", "hora": "19:00", "ativo": false}
   ],
 
@@ -446,7 +446,7 @@
       "cuidado": "Mesmas regras de 20/11: nada de recebido, presente, brinde ou prêmio, e a origem é só \"vieram da @mulliganjogos\". Opinião honesta, com o ponto fraco: nunca diga que é o melhor do mercado. Foco na qualidade do produto e no encaixe com o deck, não no preço (pedido do Paulo em 24/11). Não diga que proteção é obrigatória: é escolha de quem joga. Se aparecer partida, nunca mostre nem cite os adversários. Capacidade com double sleeve só aparece na ficha de uma loja: não afirme."
     }
   ],
-  "carrosselExtra": {"desde": "2026-11-09", "dia": "seg", "pilar": "regra", "motivo": "Revisão de 2/11, aprovada pelo Paulo em 4/11: o Chama o Juiz tem o maior valor do Instagram (compartilhamentos e salvamentos por alcance) em duas revisões seguidas. Na segunda, o carrossel original é um segundo caso do Chama o Juiz; o vídeo e o Threads seguem o pilar da segunda. Segunda das 12h às 15h é um dos picos do recap de outubro.", "nota": "O carrossel extra só vai para o feed em dia calmo (força do dia); em dia forte fica no banco, como todo original."},
+  "carrosselExtra": {"desde": "2026-11-09", "dia": "seg", "pilar": "todamesa", "motivo": "Revisão de 30/11/2026, aprovada pelo Paulo no mesmo dia: o carrossel extra de segunda passa do Chama o Juiz para o Toda mesa tem um, que está no topo do valor do Instagram (compartilhamentos e salvamentos por alcance) nas duas últimas revisões, enquanto o Chama o Juiz ficou no fim por três revisões seguidas. Na segunda, o carrossel original é um caso do Toda mesa tem um; o vídeo e o Threads seguem o pilar da segunda. O Chama o Juiz de sexta continua. Segunda das 12h às 15h é um dos picos do recap de outubro.", "nota": "O carrossel extra só vai para o feed em dia calmo (força do dia); em dia forte fica no banco, como todo original."},
   "parcerias": {"magicfinder": {
     "nome": "MagicFinder",
     "instagram": "@magicfinderapp",
@@ -623,6 +623,7 @@
       "fila": null
     },
     "dc500": {
+      "semTiktok": {"desde": "2026-12-01", "nota": "Revisão de 30/11/2026, aprovada pelo Paulo no mesmo dia: o Radar DC500 deixa de ir para o TikTok, onde teve a menor mediana de views entre os pilares. O vídeo continua sendo feito para o Reels, e o carrossel segue igual."},
       "nome": "Radar DC500",
       "oQue": "Duel Commander 500: um comandante barato e a ideia de lista dentro do teto, ou uma novidade do formato (banlist, torneio em loja com data confirmada).",
       "fontes": "MTGDC500 (site oficial do formato), LigaMagic (preços e eventos), EDHREC, Scryfall.",

@@ -29,7 +29,9 @@ const grade = (plano.grade || []).filter(g => g.ativo);
 // testes datados (plano.testes): trocam a hora de uma peça, tiram hashtags ou acrescentam o Reel de teste
 const testesHoje = (plano.testes || []).filter(t => (t.dias || []).includes(DATA) || (t.de && t.ate && DATA >= t.de && DATA <= t.ate));
 const horaTeste = id => { const t = testesHoje.find(x => x.hora && typeof x.hora === 'object' && x.hora[id]); return t ? t.hora[id] : null; };
-const hora = id => horaTeste(id) || (grade.find(g => g.id === id) || {}).hora;
+// hora por dia da semana (plano.grade > porDia, ex.: Reels de sábado às 21:00 desde a revisão de 30/11/2026)
+const DIA_SEM = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'][new Date(DATA + 'T12:00:00Z').getUTCDay()];
+const hora = id => { const g = grade.find(x => x.id === id) || {}; return horaTeste(id) || (g.porDia || {})[DIA_SEM] || g.hora; };
 // blocos da v5 (valem a partir de desde; antes disso a pauta sai como na v4)
 const vale = b => !!(b && b.desde && DATA >= b.desde);
 const REELS_ORIG = vale(plano.reels) && plano.reels.fonte === 'original';
@@ -281,7 +283,11 @@ if (kVideo && kit.textos.threadsVideo) {
 }
 
 /* ---------- gravar, validar e gerar ---------- */
-const avisos = daNoite.concat(gerados);
+// pilar sem TikTok (plano.pilares > semTiktok): o vídeo vai só para o Reels, o aviso do TikTok sai da pauta
+const pilarHoje = (roteiro && roteiro.pilar) || (orig && orig.o.pilar) || null;
+const stk = ((plano.pilares || {})[pilarHoje] || {}).semTiktok;
+const SEM_TIKTOK = !!(stk && (!stk.desde || DATA >= stk.desde));
+const avisos = daNoite.filter(a => !(SEM_TIKTOK && a.id === 'tiktok')).concat(gerados);
 // áudio (plano.audioClima): cada peça com música leva estilo, ritmo, ponto e termos de busca, pelo pilar do dia
 const AC = plano.audioClima;
 if (vale(AC)) {
@@ -309,7 +315,8 @@ const ord = avisos.slice().sort((a, b) => ((a.dia || DATA) + a.hora).localeCompa
 const L = [`Pauta de hoje (${DATA})`, `Dia ${forca}${forcaKit ? '' : (kit ? ' (o kit não marcou a força, ficou o jornal)' : ' (sem kit do jornal hoje)')}${kit && kit.pauta && kit.pauta.porque ? ': ' + plain(kit.pauta.porque).replace(/[.!]+$/, '') : ''}. Feed das 12:00: ${feedOrig ? 'carrossel original (' + nomePilar + ')' : (kit ? 'carrossel do jornal' : 'nenhum')}.`];
 ord.forEach(a => L.push(`${a.hora} ${a.rede}: ${a.titulo}`));
 L.push(`Página: ${SITE}/pauta/${DATA}/`);
-if (tiktok) L.push(ex('pauta/' + DATA + '/tiktok/tiktok-narrado.mp4') ? 'TikTok já narrado.' : 'TikTok ainda sem narração: mande os áudios até 11h ou poste o vídeo mudo com música.');
+if (SEM_TIKTOK) L.push('Hoje o vídeo vai só para o Reels: o pilar do dia não vai para o TikTok.');
+else if (tiktok) L.push(ex('pauta/' + DATA + '/tiktok/tiktok-narrado.mp4') ? 'TikTok já narrado.' : 'TikTok ainda sem narração: mande os áudios até 11h ou poste o vídeo mudo com música.');
 if (testesHoje.length) L.push('Teste do dia: ' + testesHoje.map(t => t.id === 'sem-hashtag' ? 'legendas sem hashtag' : t.id === 'reel-teste' ? 'Reel de teste com o gancho B' : (t.hora && typeof t.hora === 'object') ? Object.entries(t.hora).map(([k, v]) => ({ tiktok: 'TikTok', reels: 'Reels', feed: 'feed' }[k] || k) + ' às ' + v).join(' e ') : t.id).join(', ') + '.');
 L.push('Os alarmes do calendário tocam 5 minutos antes de cada horário.');
 if (avisosLog.length) L.push('Atenção: ' + avisosLog.join('; ') + '.');

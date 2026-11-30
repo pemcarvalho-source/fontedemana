@@ -151,6 +151,7 @@ if (!SO_PUB) {
     const nomeDe = id => ((plano.pilares || {})[id] || {}).nome || id;
     out.push(`Pilar: ${p.def.nome} (${p.id})${p.visita ? ', visita marcada em extras/lojas/' + DATA + '.json' : ''}${p.troca ? ', no lugar de ' + nomeDe(p.troca.antes) + ' por causa de ' + p.troca.data : ''}${p.ajuste ? ', no lugar de ' + nomeDe(p.ajuste.antes) + ' (troca combinada com o Paulo em plano.json > trocas)' : ''}`);
     out.push('O que é: ' + p.def.oQue, 'Fontes: ' + p.def.fontes, 'Gancho: ' + p.def.gancho, 'Pergunta para os comentários: ' + p.def.pergunta);
+    if (p.def.semTiktok && (!p.def.semTiktok.desde || DATA >= p.def.semTiktok.desde)) out.push('SEM TIKTOK: este pilar não vai para o TikTok (' + p.def.semTiktok.nota + ') Faça o vídeo e o aviso tiktok como sempre, porque o Reels usa o mesmo arquivo e a mesma legenda; a pauta da manhã tira o TikTok da grade. No aviso de gravação, diga que o vídeo é do Reels.');
     if (p.ajuste) {
       const a = p.ajuste;
       out.push('TROCA DO DIA: ' + a.motivo + (a.tema ? ' O tema já está decidido: ' + a.tema + '. Ele vale acima da fila e da regra de não repetir carta.' : ''));
@@ -187,7 +188,7 @@ if (!SO_PUB) {
     if (cx && cx.desde && DATA >= cx.desde && cx.dia === p.dia && cx.pilar !== p.id && (plano.pilares || {})[cx.pilar] && !p.visita) {
       const def = plano.pilares[cx.pilar], usadosCx = usadosDaFila(), filaCx = (plano.filas || {})[def.fila || cx.pilar] || [];
       const livresCx = filaCx.filter(x => ![...usadosCx].some(u => u.includes(x.toLowerCase())));
-      out.push(`CARROSSEL DO DIA: o carrossel original de hoje (original.json) é um caso do ${def.nome} (pilar "${cx.pilar}"), não o tema do vídeo. ${cx.motivo} ${cx.nota || ''} O vídeo (roteiro.json, TikTok e Reels) segue o pilar do dia acima; o Threads segue o carrossel, a não ser que a TROCA DO DIA diga outra coisa. No original.json, "pilar": "${cx.pilar}". O que é: ${def.oQue} Fontes: ${def.fontes}${def.formato ? ' Formato: ' + def.formato : ''} Próximos itens livres da fila: ${livresCx.slice(0, 3).join(' | ') || 'fila vazia, escolha um caso novo'}. Não repita o caso da sexta anterior.`);
+      out.push(`CARROSSEL DO DIA: o carrossel original de hoje (original.json) é um caso do ${def.nome} (pilar "${cx.pilar}"), não o tema do vídeo. ${cx.motivo} ${cx.nota || ''} O vídeo (roteiro.json, TikTok e Reels) segue o pilar do dia acima; o Threads segue o carrossel, a não ser que a TROCA DO DIA diga outra coisa. No original.json, "pilar": "${cx.pilar}". O que é: ${def.oQue} Fontes: ${def.fontes}${def.formato ? ' Formato: ' + def.formato : ''} Próximos itens livres da fila: ${livresCx.slice(0, 3).join(' | ') || 'fila vazia, escolha um caso novo'}. Não repita um caso já usado nem o tema do vídeo da véspera.`);
     }
     const teste = (plano.testes || []).find(t => t.id === 'reel-teste' && (t.dias || []).includes(DATA));
     if (teste && vale(plano.video)) out.push('Reel de teste neste dia: escreva também "ganchoB" no roteiro.json (outro gancho para o mesmo vídeo, com título e fala diferentes da cena 1, mesmo tipo gancho) e acrescente ao aviso de gravação a linha "Cena 1B (gancho do Reel de teste)" com a fala do ganchoB, para ser gravada por último como cena_1b. Mede: ' + teste.mede);
