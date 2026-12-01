@@ -1,0 +1,115 @@
+{
+ "n": 57,
+ "data": "1 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "titulo": "Commander fica fora do ban e tem anúncio em 14/12",
+   "sub": "O formato ganha um <b>dia só dele</b>, que pode mexer em ban, desban, Game Changers e brackets. Rhystic Study é o nome mais citado.",
+   "credito": "Arte: Delay, Ron Spears"
+  },
+  "cartoes": [
+   {
+    "cor": "U",
+    "titulo": "Commander: anúncio em 14/12",
+    "itens": [
+     {"cor": "B", "html": "O ban de 30/11 mexeu em outros formatos e <b>deixou o Commander de fora</b>"},
+     {"cor": "U", "html": "Verhey: as atualizações do formato vão além de ban e merecem <b>um dia só delas</b>"},
+     {"cor": "U", "html": "Pode mudar ban, desban, <b>Game Changers</b> e brackets, sem nada adiantado"},
+     {"cor": "B", "html": "<b>Rhystic Study</b> é a candidata a ban mais citada pelos sites"}
+    ],
+    "nota": {"rotulo": "Na sua mesa", "texto": "até o dia 14 nada muda. Vai comprar carta citada? Dá para esperar duas semanas."},
+    "fonte": "Fontes: MTG Insider e MTG Rocks, 30 nov"
+   },
+   {
+    "cor": "A",
+    "titulo": "Duna chega às lojas em 18/12",
+    "itens": [
+     {"cor": "A", "html": "<b>Balance of Power</b> e <b>Deserts of Arrakis</b>, sem foil, nas lojas WPN em 18 de dezembro"},
+     {"cor": "W", "html": "No Japão, a data é 25 de dezembro"},
+     {"cor": "A", "html": "O drop <b>Spice</b>, todo em halo foil, era exclusivo do site e não vai para as lojas"},
+     {"cor": "A", "html": "No site, cada drop sem foil saiu por <b>US$ 39,99</b>. Na loja, o preço é de cada uma"}
+    ],
+    "fonte": "Fontes: WPN e ICv2"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Rhystic Study",
+   "habilidades": [
+    {"rotulo": "Imposto", "texto": "Oponente conjurou mágica? Ou paga 1 a mais, ou você compra uma carta."},
+    {"rotulo": "Game Changer", "texto": "Já está na lista oficial e conta no limite de cartas do bracket."}
+   ],
+   "extra": "Em <b>1.150.888 decks</b> no EDHREC. Nome mais citado para um ban em 14/12. US$ 67,24 no Scryfall, versão de Prophecy.",
+   "credito": "Ilustração de Terese Nielsen"
+  },
+  "ban": {
+   "numero": "13",
+   "unidade": "DIAS",
+   "texto": "Atualização do Commander em 14 de dezembro, num dia só dela: ban, desban, Game Changers ou brackets."
+  },
+  "turnos": [
+   {"cor": "A", "data": "9 dez", "texto": "Nova janela do Zeta Set"},
+   {"cor": "W", "data": "11 a 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+   {"cor": "A", "data": "18 dez", "texto": "Secret Lair de Duna nas lojas"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"}
+  ],
+  "sussurro": "Segundo o Draftsim, o dia 14 abre um calendário próprio para o Commander, com datas numa live. Ainda não confirmado."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Commander fica fora do ban e tem anúncio em 14/12",
+   "pilulas": ["Dia só do Commander", "Game Changers em jogo", "Rhystic no radar"]
+  },
+  "cena2": {
+   "rotulo": "No bolso",
+   "cor": "A",
+   "titulo": "Duna nas lojas em 18/12",
+   "itens": [
+    "Lendas e desertos de Duna, sem foil, nas lojas WPN em 18 de dezembro.",
+    "O drop Spice, em halo foil, fica só no site e não vai para as lojas.",
+    "No site, cada drop sem foil saiu por US$ 39,99."
+   ],
+   "fonte": "Fontes: WPN e ICv2"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Rhystic Study</b>: oponente conjurou, paga 1 ou você compra.",
+    "Em 1.150.888 decks no EDHREC e já é Game Changer.",
+    "Nome mais citado para um ban no dia 14."
+   ]
+  },
+  "cena4": {
+   "texto": "Em 14 de dezembro, o Commander tem anúncio próprio. Até lá, a lista de banidas fica como está.",
+   "sussurro": "Calendário novo para o Commander? Ainda não confirmado."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander fora do ban de novembro: o formato ganha anúncio próprio em 14 de dezembro.\n\nO anúncio de banidas de 30/11 mexeu em outros formatos e deixou o Commander de lado. No mesmo dia, Gavin Verhey avisou que o formato tem atualização marcada para segunda, 14 de dezembro, num dia só dela, porque as mudanças vão além de ban e passam por brackets e pela filosofia do formato. Pode mudar ban, desban, a lista de Game Changers e os brackets. Ele não adiantou nada.\n\nRhystic Study é a candidata a ban mais citada. Nos pedidos de opinião anteriores, Iona, Sundering Titan e Griselbrand apareceram como nomes para desban.\n\nE o Secret Lair de Duna chega às lojas WPN em 18 de dezembro, só sem foil. O drop Spice, em halo foil, fica só no site.\n\nNo Topdeck, a própria Rhystic Study: em 1.150.888 decks no EDHREC.\n\nQual carta você acha que muda no dia 14?\n\nTudo em fontedemana.com.br\n\nArtes: Delay, Ron Spears. Rhystic Study, Terese Nielsen.\n\n#banlist #commander #mtg",
+  "legendaVideo": "Commander ficou fora do ban de novembro e ganha anúncio próprio em 14 de dezembro, com ban, desban, Game Changers e brackets em jogo. Rhystic Study é o nome mais citado.\n\nSe a Rhystic Study for banida, o seu deck azul sente?\n\nTudo em fontedemana.com.br\n\n#banlist #commander #mtg",
+  "threadsPost": "Rhystic Study está em 1.150.888 decks no EDHREC e é o nome mais citado para o anúncio do Commander de 14 de dezembro. O formato ficou fora do ban de 30/11 e ganhou um dia só dele, que pode mexer em ban, desban, Game Changers e brackets. Tem quem ache a Rhystic chata demais e tem quem diga que é só pagar o 1. Na sua mesa, ela merece o ban? fontedemana.com.br",
+  "threadsFio": [
+   "O Commander ficou fora do ban de 30 de novembro. A lista mexeu em outros formatos e o nosso passou ileso.",
+   "Gavin Verhey avisou que o formato tem anúncio próprio em 14 de dezembro, porque as mudanças vão além de ban: brackets e filosofia entram junto.",
+   "Pode mudar ban, desban, Game Changers e brackets. Rhystic Study é a candidata a ban mais citada. Iona, Sundering Titan e Griselbrand apareceram em pedidos de desban.",
+   "Secret Lair de Duna: as lendas e os desertos chegam às lojas WPN em 18 de dezembro, só sem foil. O Spice fica só no site.",
+   "Topdeck do dia: Rhystic Study. Oponente conjurou, paga 1 ou você compra. Tudo em fontedemana.com.br"
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Rhystic Study no dia 14",
+    "texto": "Rhystic Study está em mais de 1,1 milhão de decks e pode ser banida em 14 de dezembro. Tem quem ache que ela trava a mesa toda e tem quem diga que é só pagar o 1. Na sua mesa, você paga o imposto ou deixa comprar?",
+    "obs": "Lados: banir ou deixar como Game Changer."
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Só a data do anúncio do Commander, sem mudança na lista, e desdobramento do plantão do ban de 30/11.",
+  "storyPergunta": "Qual carta você acha que muda no Commander em 14/12?",
+  "enquete": {
+   "pergunta": "Rhystic Study deve ser banida no Commander?",
+   "opcoes": ["Sim, banir", "Não, deixa", "Tanto faz"]
+  }
+ }
+}
