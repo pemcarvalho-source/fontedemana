@@ -19,6 +19,8 @@ function pagina(ROOT, plano, opts) {
     .split('{{FONTS}}').join(furl(path.join(ROOT, 'tools/kit/fonts')))
     .split('{{LANDS}}').join(furl(path.join(ROOT, 'lands')));
   const arte = fs.readFileSync(path.join(ROOT, plano.personagem.arte), 'utf8');
+  /* rig 3D: o Three.js entra inline e o personagem é desenhado num canvas WebGL transparente entre o fundo e a cena */
+  const tres = plano.personagem.tipo === 'rig3d' ? require('./three.cjs').texto() : '';
   const NQ = plano.personagem.noQuadro;
   const fundo = plano.arte ? furl(path.join(ROOT, plano.arte)) : furl(path.join(ROOT, 'lands', 'B.jpg'));
   const pip = k => k === 'M' ? '<span class="pip p-M" style="--s:38px"><i class="wd wW"></i><i class="wd wU"></i><i class="wd wB"></i><i class="wd wR"></i><i class="wd wG"></i></span>' : `<span class="pip p-${k}" style="--s:38px"></span>`;
@@ -112,15 +114,17 @@ html,body{margin:0;background:#0F0F13}
 
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${extra}</style></head><body>
 <div class="canvas" id="cv"><div id="bg"><div id="art"></div><div id="mesa"></div>${dado}</div>
-<svg id="av" width="1080" height="1920" viewBox="0 0 1080 1920"><g id="avg"></g></svg>
+<canvas id="av" width="1080" height="1360" style="position:absolute;left:0;top:560px;width:1080px;height:1360px"></canvas>
 <div class="topo"${plano.semMarca ? ' style="display:none"' : ''}><div class="brand">Fonte <span class="de">de</span> Mana</div>${plano.chip ? `<span class="chip">${esc(plano.chip)}</span>` : ''}</div>
 ${cenas}<div id="guia">voz guia</div></div>
-<script>${arte}</script>
+<script>${tres}</script><script>${arte}</script>
 <script>
 const NQ = ${JSON.stringify(NQ)}, FADE = ${plano.fade || 0.4}, DUR = ${plano.dur};
 const cenas = [...document.querySelectorAll('.cena')];
 const els = [...document.querySelectorAll('[data-i]')];
-const av = document.getElementById('avg'), art = document.getElementById('art');
+const art = document.getElementById('art');
+/* o canvas 3D cobre só a metade de baixo (y 560 a 1920), onde o personagem fica: menos pixels por quadro */
+const palco = AVATAR3D.palco(document.getElementById('av'), { largura: 1080, altura: 1360, alvoX: NQ.x, alvoPes: NQ.pes - 560, alturaPx: NQ.altura || 980, escalaPixel: ${plano.escalaPixel || 1} });
 const suave = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
 window.guia = on => { document.getElementById('guia').style.display = on ? 'block' : 'none'; };
 window.quadro = (t, P, avatarSo) => {
@@ -155,11 +159,8 @@ window.quadro = (t, P, avatarSo) => {
     if (e.dataset.cd) { const [c0, n] = e.dataset.cd.split('|').map(Number); e.querySelector('.n').textContent = Math.max(1, Math.min(n, n - Math.floor(t - c0))); }
   });
   /* avatar */
-  if (P) {
-    const s = NQ.escala, x = NQ.x - 500 * s, y = NQ.pes - 1200 * s;
-    av.setAttribute('transform', 'translate(' + x + ' ' + y + ') scale(' + s + ')');
-    av.innerHTML = AVATAR.desenha(P);
-  }
+  if (P) palco.desenha(P);
+
   if (avatarSo) { document.getElementById('bg').style.display = 'none'; cenas.forEach(c => c.style.display = 'none'); document.querySelector('.topo').style.display = 'none'; document.documentElement.style.background = 'transparent'; document.body.style.background = 'transparent'; document.getElementById('cv').style.background = 'none'; }
 };
 </script></body></html>`;

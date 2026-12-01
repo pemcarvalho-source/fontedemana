@@ -5,7 +5,7 @@
    falas:   [{ quem: 'avatar' | 'paulo', ini, boca: [quadros de lib/boca.cjs] }]  (ini em segundos dentro da cena)
    chaves:  [{ t, pose, exp, olhar }]  pose e exp são nomes do personagem.json; olhar: camera | carta | paulo | baixo | cima
    reacoes: [{ t, tipo, dur }]  enquanto o Paulo fala: acena | franze | arregala | ri | hmm | punch (o avatar cresce 6% na revelação)
-   entrada: 'pulo' (entra pulando pela esquerda nos primeiros 0,45 s) | 'pop' | null
+   entrada: 'pulo' (entra pulando pela esquerda nos primeiros 0,45 s) | 'passo' (entra andando, 0,5 s) | 'pop' | null
    Vida própria sempre ligada: respiração, piscadas a cada 2,5 a 5 s, troca de peso entre os pés, cabeça que acompanha a voz. */
 'use strict';
 const FPS = 30;
@@ -52,7 +52,7 @@ function linha(pers, cfg) {
     let k = 0; while (k + 1 < chaves.length && chaves[k + 1].t <= t) k++;
     const cur = chaves[k], prev = chaves[Math.max(0, k - 1)];
     const b = k === 0 ? 1 : suave((t - cur.t) / TR);
-    return { de: prev[campo], para: cur[campo], b };
+    return { de: prev[campo], para: cur[campo], b, t0: cur.t };
   }
 
   function quadro(i) {
@@ -66,6 +66,19 @@ function linha(pers, cfg) {
     const pose = mistura(clone(pa), clone(pb), bOver);
     P.bracoE = pose.bracoE; P.bracoD = pose.bracoD; P.ombros = pose.ombros || 0; P.vira = pose.vira || 0;
     P.corpo.inclina = pose.inclina || 0;
+    /* rig 3D: livro na frente do peito, escrita, cabeça baixa e pulinho de comemoração */
+    const pDe = POSES[ep.de] || {}, pPara = POSES[ep.para] || {};
+    if (pPara.livro && ep.b > 0.45) P.livro = pPara.livro; else if (pDe.livro && ep.b < 0.55) P.livro = pDe.livro;
+    const escreveAgora = pPara.escreve && ep.b > 0.6;
+    if (escreveAgora && P.bracoD && P.bracoD.alvo) {
+      /* a mão corre pela linha (1,1 s) e volta para a próxima; tremidinha das letras por cima */
+      const u = ((t - ep.t0) * 0.9) % 1, ida = u < 0.82 ? u / 0.82 : 1 - (u - 0.82) / 0.18;
+      const a = P.bracoD.alvo;
+      P.bracoD = Object.assign({}, P.bracoD, { alvo: [a[0] + (ida - 0.5) * 0.22 + Math.sin(t * 2 * Math.PI * 3.3) * 0.012, a[1] - Math.floor((t - ep.t0) * 0.9) % 3 * 0.025 + Math.sin(t * 2 * Math.PI * 6.6) * 0.01, a[2]] });
+      P.escreve = t;
+    }
+    P.cabecaFrente = lerp(pDe.cabecaFrente || 0, pPara.cabecaFrente || 0, ep.b);
+    const pulo = lerp(pDe.pulo || 0, pPara.pulo || 0, ep.b);
 
     /* expressão, 0,2 s de transição */
     const ee = estadoChave(t, 'exp', 0.2);
@@ -98,12 +111,16 @@ function linha(pers, cfg) {
       const q = Math.round((t - f.ini) * FPS);
       if (q >= 0 && q < f.boca.length) { falando = f.boca[q]; env = f.boca[q].env || 0; }
     }
+    if (pulo > 0.01) { const h = Math.abs(Math.sin(t * Math.PI * 2.6)); P.corpo.y -= pulo * h * 26; P.corpo.estica = pulo * (h > 0.9 ? -0.04 : 0.03 * h); }
     if (falando) {
       const abre = falando.abre;
       P.boca = { abre, larg: falando.larg, redondo: falando.redondo, fv: falando.fv, sorriso: bocaExp.sorriso * (1 - abre * 0.6) + 0.1, assim: bocaExp.assim * 0.5 };
       P.cabeca.dy += -env * 7; P.cabeca.rot += env * 2.2 * Math.sin(t * 3.1);
       P.sobr = mistura(P.sobr, { e: { y: -12, rot: 0 }, d: { y: -12, rot: 0 } }, env * 0.35);
       P.olhos.pal = Math.max(0, P.olhos.pal - 0.06);
+      /* gesto de fala: a mão livre acompanha as sílabas e o corpo balança um pouco */
+      if (P.bracoD && P.bracoD.alvo && !escreveAgora && ep.para !== 'comemora') { const a = P.bracoD.alvo; P.bracoD = Object.assign({}, P.bracoD, { alvo: [a[0] + env * 0.03, a[1] + env * 0.07, a[2] + env * 0.04] }); }
+      P.vira += Math.sin(t * 0.9 + fase) * 0.05;
     } else P.boca = bocaExp;
 
     /* reações enquanto o Paulo fala (boca fechada, micro-movimentos) */
@@ -133,13 +150,19 @@ function linha(pers, cfg) {
         P.corpo.x = lerp(-460, 0, e); P.corpo.y += -190 * Math.sin(Math.PI * u);
         P.corpo.estica = u < 0.15 ? -0.08 : 0.06 * Math.sin(Math.PI * u);
         P.olhos.arregala = 0.6; P.boca = mistura(P.boca, { abre: 0.3, redondo: 0.6, larg: 0.6 }, 1 - u);
-        P.bracoE = mistura(P.bracoE, { ombro: 70, cotovelo: -20 }, Math.sin(Math.PI * u)); P.bracoD = mistura(P.bracoD, { ombro: 70, cotovelo: -20 }, Math.sin(Math.PI * u));
+        const braco = b => b && b.alvo ? mistura(b, { alvo: [1.15, 1.25, 0.35] }, Math.sin(Math.PI * u)) : mistura(b, { ombro: 70, cotovelo: -20 }, Math.sin(Math.PI * u));
+        P.bracoE = braco(P.bracoE); P.bracoD = braco(P.bracoD);
       } else if (u < 2.2) {
         const w = (u - 1) / 1.2; P.corpo.estica = -0.07 * Math.exp(-w * 4) * Math.cos(w * 9);
       }
+    } else if (cfg.entrada === 'passo') {
+      /* entra andando pela esquerda em dois passinhos, 0,5 s */
+      const u = t / 0.5;
+      if (u < 1) { const e = 1 - Math.pow(1 - u, 2); P.corpo.x = lerp(-300, 0, e); P.corpo.y += -Math.abs(Math.sin(u * Math.PI * 2)) * 22; P.peso = Math.sin(u * Math.PI * 2) * 1.2; P.vira += 0.25 * (1 - u); }
     } else if (cfg.entrada === 'pop') {
       const u = t / 0.35; if (u < 1) P.corpo.escala = 0.5 + 0.5 * suave(u) + Math.sin(u * Math.PI) * 0.08;
     }
+    P.cabeca.frente = (P.cabeca.frente || 0) + (P.cabecaFrente || 0);
     return P;
   }
   return { n, quadro, piscadas };

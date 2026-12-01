@@ -3,13 +3,13 @@
 ## O que é
 Duas semanas com o Cururu no lugar de uma peça que já existe (via `plano.json` > `trocas`), nunca como peça a mais. Uma variável por semana. Depois, o Paulo decide se fica, se muda ou se sai.
 
-## Semana 1: avatar na cena 1 contra Paulo na cena 1
-- **Peça:** o Chama o Juiz de sexta. O Cururu abre com a pergunta e o Paulo fica em voz fora do quadro, como no exemplo.
-- **Comparação:** os Chama o Juiz recentes com o Paulo na cena 1 (mesmo pilar, mesmo dia e hora).
-- **Carga:** até 6 falas, uns 20 s de áudio, gravados na véspera como hoje (19:15). O Paulo dubla o Cururu e faz a própria voz; não precisa aparecer em vídeo nesse dia.
+## Semana 1: com o Cururu contra sem o Cururu
+- **Peça:** o Chama o Juiz de sexta, como no exemplo: o Paulo abre em vídeo na cena 1, o Cururu responde com o palpite errado na cena 2, quiz e resposta com a voz do Paulo, e o Cururu fecha anotando no livro.
+- **Comparação:** os Chama o Juiz recentes, que têm o Paulo na cena 1 e nenhum personagem (mesmo pilar, mesmo dia e hora).
+- **Carga:** o mesmo vídeo da cena 1 de sempre, mais duas falas curtas dubladas (uns 7 s de áudio), gravadas na véspera como hoje (19:15).
 
 ## Semana 2: Chama o Juiz contra Dicionário
-- **Peça:** o Dicionário de terça com o Cururu cometendo o erro comum do termo e o Paulo corrigindo; o Chama o Juiz de sexta volta ao normal.
+- **Peça:** o Dicionário de terça: o Paulo diz a frase de mesa com o termo, o Cururu comete o erro comum e o Paulo corrige; o Chama o Juiz de sexta volta ao normal.
 - **Comparação:** o Dicionário com o Cururu contra o Chama o Juiz com o Cururu da semana 1, cada um contra a média do próprio pilar.
 
 ## Critério de decisão (qualitativo, na revisão de segunda)
@@ -21,12 +21,12 @@ Duas semanas com o Cururu no lugar de uma peça que já existe (via `plano.json`
 
 ## Se o Paulo aprovar, o que muda (ele edita o texto das tarefas agendadas; esta sessão não mexe nelas)
 1. `plano.json`: `avatar.ativo` para true e uma entrada em `trocas` por dia do piloto, com `"avatar": true` (e a revisão registra no histórico da `ESTRATEGIA.md`).
-2. **Tarefa da noite** (texto da tarefa agendada): acrescentar "quando o contexto mostrar a linha AVATAR, siga o parágrafo Avatar do passo 6 do `tools/pauta/LEIA.md`" e, na mensagem final, "amanhã tem o Cururu: você dubla as falas dele".
-3. **Juntar a narração**: nenhum texto novo na tarefa; o `LEIA.md` já diz quando usar o `render.cjs` no lugar do `tiktok.cjs`.
-4. **Ambiente das tarefas**: a voz guia não é necessária nas rotinas. O render precisa só do Playwright e do ffmpeg, que já estão lá. Se quiser a voz guia, `apt-get install -y espeak-ng mbrola mbrola-br1 mbrola-br3`.
+2. **Tarefa da noite** (texto da tarefa agendada): acrescentar "quando o contexto mostrar a linha AVATAR, siga o parágrafo Avatar do `tools/pauta/LEIA.md`" e, na mensagem final, "amanhã tem o Cururu: você dubla as falas dele".
+3. **Juntar a narração**: acrescentar "para cada cena avatar, rode o `tools/avatar/clipe.cjs` antes do `--narrar`, como diz o `LEIA.md`", com timeout longo (cada cena do Cururu leva de 1 a 2 minutos).
+4. **Ambiente das tarefas**: o render precisa do Playwright e do ffmpeg, que já estão lá, e instala o Three.js sozinho pelo npm na primeira vez. A voz guia não é necessária nas rotinas.
 5. **Pauta da manhã** e **jornal**: nada muda.
 
 ## Decisões que são do Paulo antes do piloto
-- O nome (Cururu), o visual e se quer a versão ilustrada (`personagem/cururu/PROMPTS.md`; arte de gerador de IA pode levar o rótulo "AI content" do Instagram, a do rig por código não).
+- O nome (Cururu), o visual 3D e o traje de viajante dos planos; se quiser outra versão, os prompts estão em `personagem/cururu/PROMPTS.md` (imagem de gerador de IA pode levar o rótulo "AI content" do Instagram; o modelo feito por código não usa IA).
 - Efeito na voz do Cururu (padrão: nenhum; dá para falar mais grave e mais devagar).
 - Quais dias do piloto.

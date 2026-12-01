@@ -83,7 +83,7 @@ function validate(r) {
     }
     req('WUBRGAM'.includes(c.cor || 'A') && String(c.cor || 'A').length === 1, n + '.cor inválida');
     len(c.narracao, falaMax(c, i), n + '.narracao');
-    if (c.tipo === 'avatar') req(AV, n + ': cena avatar só vale com plano.json > avatar.ativo (o avatar está desligado; ver tools/avatar/PILOTO.md)');
+    if (c.tipo === 'avatar') { req(AV, n + ': cena avatar só vale com plano.json > avatar.ativo (o avatar está desligado; ver tools/avatar/PILOTO.md)'); req(i > 0, n + ': o avatar é coadjuvante e responde ao Paulo: a cena 1 nunca é dele'); }
     if (c.tipo === 'rosto') { req(RO, n + ': cena rosto só vale a partir de ' + ((PLANO.rosto || {}).desde || 'plano.json > rosto.desde')); len(c.gravar, 140, n + '.gravar (o que o Paulo mostra e faz na gravação)'); }
     if (c.tipo === 'clipe') {
       req(V, n + ': cena clipe só vale no molde novo (plano.json > video)');
@@ -123,7 +123,7 @@ function validate(r) {
       const ajuste = (PLANO.trocas || []).find(t => t.dia === DATA && t.pilar === r.pilar);
       const rostoPilar = (RO.pilares || []).includes(r.pilar) && (!(RO.pilaresDesde || {})[r.pilar] || DATA >= RO.pilaresDesde[r.pilar]);
       if (rostoPilar && (RO.soCena1 || []).includes(r.pilar) && !(ajuste && ajuste.rosto)) req(nr <= 1, 'no pilar ' + r.pilar + ' só a cena 1 tem o Paulo (plano.json > rosto.soCena1); as outras cenas são geradas');
-      if (rostoPilar || (ajuste && ajuste.rosto)) req(r.cenas[0] && (r.cenas[0].tipo === 'rosto' || (AV && r.cenas[0].tipo === 'avatar')), 'no pilar ' + r.pilar + ' o Paulo aparece no vídeo: a cena 1 precisa ser do tipo rosto (plano.json > rosto)' + (AV ? ' ou avatar' : ''));
+      if (rostoPilar || (ajuste && ajuste.rosto)) req(r.cenas[0] && r.cenas[0].tipo === 'rosto', 'no pilar ' + r.pilar + ' o Paulo aparece no vídeo: a cena 1 precisa ser do tipo rosto (plano.json > rosto)');
       req(nr <= (RO.maxCenas || 3), `no máximo ${RO.maxCenas || 3} cenas rosto por vídeo (tem ${nr})`);
     }
     if (r.ganchoB != null) {
@@ -149,6 +149,12 @@ function validate(r) {
     const juntar = v => typeof v === 'string' ? v : Array.isArray(v) ? v.map(juntar).join('\n') : v && typeof v === 'object' ? Object.values(v).map(juntar).join('\n') : '';
     const tx = juntar([r.cenas, r.ganchoB, r.legenda, r.comentario]);
     (PLANO.isca.padroes || []).forEach(x => { const m = tx.match(new RegExp(x, 'im')); if (m) E.push(`isca de engajamento: "${tx.slice(m.index, m.index + m[0].length + 25).replace(/^[.!?:\s]+/, '').split('\n')[0]}". Troque por uma pergunta aberta ("Qual é a certa?", "Qual entra no seu deck?"), sem pedir comentário, marcação ou envio`); });
+  }
+  /* avatar coadjuvante (plano.json > avatar): nunca sozinho; o Paulo aparece em vídeo em pelo menos uma cena e o avatar tem no máximo avatar.maxCenas */
+  if (AV && (r.cenas || []).some(c => c.tipo === 'avatar')) {
+    const na = r.cenas.filter(c => c.tipo === 'avatar').length;
+    req(r.cenas.some(c => c.tipo === 'rosto' && !c.personagemVideo), 'o avatar nunca aparece sozinho: o vídeo precisa de pelo menos uma cena rosto com o Paulo');
+    req(na <= (AV.maxCenas || 2), `no máximo ${AV.maxCenas || 2} cenas do avatar por vídeo (tem ${na}): ele é coadjuvante`);
   }
   if (r.arte) req(exists(path.join(ROOT, r.arte)), 'arte não encontrada: ' + r.arte);
   if (r.carta) req(exists(path.join(ROOT, r.carta)), 'carta não encontrada: ' + r.carta);
@@ -526,7 +532,7 @@ function buildVideo(frames, lens, audios, out, conts) {
   const rp = path.join(DIR, 'roteiro.json');
   if (!exists(rp)) { console.error('Não achei ' + rp); process.exit(1); }
   const r = JSON.parse(fs.readFileSync(rp, 'utf8'));
-  if (r.avatar === true) { console.log('ERROS:\n  roteiro de episódio com o avatar: use node tools/avatar/render.cjs (tools/pauta/LEIA.md, Avatar)'); process.exit(1); }
+  if (r.avatar === true) { console.log('ERROS:\n  o avatar nunca aparece sozinho: em vez de um episódio só dele, use cenas do tipo avatar neste roteiro, respondendo ao Paulo (tools/pauta/LEIA.md, Avatar)'); process.exit(1); }
   const E = validate(r);
   if (E.length) { console.log('ERROS:\n' + E.map(e => '  ' + e).join('\n')); process.exit(1); }
   const conts = r.cenas.map((c, i) => contagemDe(c).map(n => quadroDe(i, n)));

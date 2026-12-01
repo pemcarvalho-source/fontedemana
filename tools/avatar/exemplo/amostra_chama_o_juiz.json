@@ -1,122 +1,41 @@
 {
- "modo": "guia",
- "duracao": 27.38,
- "quadros": 822,
- "segundosDeRender": 320,
+ "voz": "guia",
+ "duracao": 28.57,
  "cenas": [
   {
    "cena": 1,
-   "tipo": "gancho",
-   "ini": 0,
-   "fim": 2.99
+   "tipo": "rosto",
+   "quem": "Paulo",
+   "segundos": 3.2,
+   "fala": "Os dois a 1 de vida, um dreno cada. Quem ganha?"
   },
   {
    "cena": 2,
-   "tipo": "texto",
-   "ini": 2.99,
-   "fim": 10.33
+   "tipo": "avatar",
+   "quem": "Cururu",
+   "segundos": 5.4,
+   "fala": "Fácil! É o meu turno, então o meu dreno resolve primeiro. Ganhei!"
   },
   {
    "cena": 3,
    "tipo": "quiz",
-   "ini": 10.33,
-   "fim": 19.19
+   "quem": "Paulo",
+   "segundos": 5.5,
+   "fala": "Seu turno, board wipe, os dois drenos disparam juntos. Quem ganha? Cinco segundos."
   },
   {
    "cena": 4,
    "tipo": "resposta",
-   "ini": 19.19,
-   "fim": 23.6
+   "quem": "Paulo",
+   "segundos": 4.7,
+   "fala": "Letra C, ela. Quem está no turno empilha primeiro e resolve por último."
   },
   {
    "cena": 5,
-   "tipo": "cta",
-   "ini": 23.6,
-   "fim": 27.38
+   "tipo": "avatar",
+   "quem": "Cururu",
+   "segundos": 4.3,
+   "fala": "Então o meu dreno chega atrasado. Anotado no livro."
   }
- ],
- "falas": [
-  {
-   "arquivo": "cena_1",
-   "quem": "avatar",
-   "texto": "Os dois a 1 de vida, um dreno cada. Quem ganha?",
-   "ini": 0.1,
-   "segundos": 2.49,
-   "atrasoBocaQuadros": 0
-  },
-  {
-   "arquivo": "cena_2",
-   "quem": "paulo",
-   "texto": "É seu turno. Você joga um board wipe e as duas criaturas morrem.",
-   "ini": 3.14,
-   "segundos": 3.19,
-   "atrasoBocaQuadros": null
-  },
-  {
-   "arquivo": "cena_3",
-   "quem": "avatar",
-   "texto": "Fácil! Meu turno, meu dreno resolve primeiro. Ganhei!",
-   "ini": 6.53,
-   "segundos": 3.4,
-   "atrasoBocaQuadros": 0
-  },
-  {
-   "arquivo": "cena_4",
-   "quem": "paulo",
-   "texto": "Os dois drenos disparam juntos. Quem ganha? Cinco segundos.",
-   "ini": 10.48,
-   "segundos": 3.46,
-   "atrasoBocaQuadros": null
-  },
-  {
-   "arquivo": "cena_5",
-   "quem": "paulo",
-   "texto": "Letra C, ela. Quem está no turno empilha primeiro e resolve por último.",
-   "ini": 19.34,
-   "segundos": 3.86,
-   "atrasoBocaQuadros": null
-  },
-  {
-   "arquivo": "cena_6",
-   "quem": "avatar",
-   "texto": "Então o meu dreno chega atrasado. Anotado no caderninho.",
-   "ini": 23.75,
-   "segundos": 2.89,
-   "atrasoBocaQuadros": 0
-  }
- ],
- "audioTotal": 19.28,
- "camadas": [
-  {
-   "cena": 1,
-   "arquivo": "amostra_chama_o_juiz_camadas/avatar_cena_1.webm",
-   "ini": 0,
-   "quadros": 90
-  },
-  {
-   "cena": 2,
-   "arquivo": "amostra_chama_o_juiz_camadas/avatar_cena_2.webm",
-   "ini": 2.992,
-   "quadros": 220
-  },
-  {
-   "cena": 3,
-   "arquivo": "amostra_chama_o_juiz_camadas/avatar_cena_3.webm",
-   "ini": 10.331,
-   "quadros": 266
-  },
-  {
-   "cena": 4,
-   "arquivo": "amostra_chama_o_juiz_camadas/avatar_cena_4.webm",
-   "ini": 19.191,
-   "quadros": 132
-  },
-  {
-   "cena": 5,
-   "arquivo": "amostra_chama_o_juiz_camadas/avatar_cena_5.webm",
-   "ini": 23.599,
-   "quadros": 114
-  }
- ],
- "avisos": []
+ ]
 }

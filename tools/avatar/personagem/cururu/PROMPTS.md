@@ -1,6 +1,6 @@
-# Cururu: prompts para a versão ilustrada (Rota B)
+# Cururu: prompts para uma versão em outro gerador (Rota B)
 
-Para o Paulo gerar o Cururu em outro gerador de imagens, se quiser uma versão ilustrada à mão (traço e textura) além do rig por código. Use a `folha_de_modelo.png` como referência de imagem quando o gerador aceitar.
+O Cururu oficial é o modelo 3D feito por código (`arte3d.js`). Estes prompts servem só se o Paulo quiser uma versão em outro gerador de imagens. Use a `folha_de_modelo.png` como referência de imagem quando o gerador aceitar.
 
 **Lembretes antes de gerar**
 - Só gerador gratuito ou que você já usa, e só imagem sem nada da Wizards: o personagem nunca segura carta, nunca aparece com moldura, símbolo de mana, logotipo ou nome de carta. As cartas reais entram depois, no vídeo, por cima da cena.
@@ -11,13 +11,13 @@ Para o Paulo gerar o Cururu em outro gerador de imagens, se quiser uma versão i
 ## Prompt principal (pose A, de frente)
 
 ```
-Original cartoon character design, full body, standing, front view: a friendly veteran cane toad (Brazilian "cururu" toad) who is a board game table regular. Wide flat head with two big round eye domes on top, golden irises with round black pupils and bright highlights, heavy brow ridges, small bumps and warts on olive-brown skin (#86813F), cream throat pouch (#EBDDAE), wide closed smile, soft blush on the cheeks. Wears a turquoise hoodie (#1F8A84) with a small embroidered gold fountain emblem on the chest, hood down, cream drawstrings with gold tips, kangaroo pocket, dark charcoal shorts (#2C2B37). Short bowed legs, big webbed feet with round toe pads, four long fingers with round fingertip pads. Pear-shaped body, big head, confident and welcoming expression. Clean dark ink outline with slight line weight variation, flat colors with soft cel shading, subtle paper grain texture, hand-drawn look. Plain flat background (#E9E4D6), soft ground shadow under the feet, whole body in frame with margin, no text.
+Original stylized 3D character, full body, standing, front view, soft studio lighting, render like a high-quality animated film: a friendly cane toad (Brazilian "cururu" toad) who is a wandering arcane traveler between worlds and a board game table regular. Wide head with two big round eyes on top, golden irises with round black pupils and bright highlights, heavy brow ridges, a few soft warts on olive skin (#7D7A38), cream throat (#E6D6A2), wide closed smile. Outfit: long midnight-blue robe (#1D2847) with a hem band of small golden diamond-and-wave patterns, a thin gold trim down the front, brown leather belt with a small pouch; short turquoise mantle (#1F8A84) over the shoulders with rounded gold-rimmed pauldrons, a high collar and a turquoise cape on the back; a round gold brooch on the chest with a small fountain engraved on it; wide sleeves with gold cuffs. Four fingers with round fingertip pads, big webbed feet. Tiny golden motes of light floating around him. Confident and welcoming expression. Plain flat background (#E9E4D6), soft ground shadow under the feet, whole body in frame with margin, no text.
 ```
 
 ## Prompt negativo
 
 ```
-text, letters, watermark, logo, signature, playing cards, trading cards, card frames, mana symbols, game logos, dice with numbers, d20, medieval clothes, cape, robe, armor, sword, staff, wizard hat, crown, realistic photo, 3D render, plastic look, glossy, creepy, slimy, horror, droopy sad eyes, red lips, felt puppet, collar with points, mushroom cap, extra fingers, extra limbs, cropped feet, cut off head, busy background, sexualized, gore, blood
+text, letters, runes that look like letters, watermark, logo, signature, playing cards, trading cards, card frames, mana symbols, planeswalker symbol, game logos, dice with numbers, d20, existing characters, hood over the eyes, wizard hat, crown, weapon, sword, staff, leaf or acorn motifs, storybook woodland style, realistic photo, plastic toy look, creepy, slimy, horror, droopy sad eyes, red lips, felt puppet, collar with points, extra fingers, extra limbs, cropped feet, cut off head, busy background, sexualized, gore, blood
 ```
 
 ## Variações (use a imagem aprovada como referência e mude só o que está escrito)
@@ -43,7 +43,7 @@ text, letters, watermark, logo, signature, playing cards, trading cards, card fr
 - conta nos dedos `one hand raised showing two fingers, the other hand pointing at them`
 - "para!" `one hand raised with the palm facing the viewer`
 - comemora `both fists raised above the head, eyes closed in joy`
-- caderninho `holding a small brown leather notebook with five colored tabs (white, blue, black, red, green) on its side`
+- anota no livro `holding an open brown leather book with five small colored tabs (white, blue, black, red, green) on one edge in one hand, writing on the page with a quill in the other hand, head tilted down`
 
 ## Consistência
 1. Gere de 4 a 8 versões do prompt principal e escolha a mais fiel à folha de modelo (silhueta da cabeça com os dois domos, moletom turquesa, pés grandes).

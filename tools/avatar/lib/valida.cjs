@@ -19,14 +19,13 @@ function valida(ROOT, r, pers, duracoes) {
   if (falas.length > maxFalas) E.push(`${falas.length} falas no episódio (máximo ${maxFalas}): a carga de gravação do Paulo já é diária`);
   const nomes = new Set();
   falas.forEach((f, k) => {
-    const lim = k === 0 ? fm.cena1 : fm.demais, n = String(f.texto || '').replace(/<\/?(b|i)>/g, '').length;
+    const lim = k === 0 && r.inicio !== false ? fm.cena1 : fm.demais, n = String(f.texto || '').replace(/<\/?(b|i)>/g, '').length;
     if (!f.texto) E.push(`fala ${k + 1} sem texto`);
-    if (n > lim) E.push(`fala ${k + 1} (${f.quem}) tem ${n} caracteres (máximo ${lim}${k === 0 ? ', primeira fala' : ''}): "${f.texto}"`);
+    if (n > lim) E.push(`fala ${k + 1} (${f.quem}) tem ${n} caracteres (máximo ${lim}${k === 0 && r.inicio !== false ? ', primeira fala' : ''}): "${f.texto}"`);
     if (!['avatar', 'paulo'].includes(f.quem)) E.push(`fala ${k + 1}: quem precisa ser "avatar" ou "paulo"`);
     if (!/^cena_\d+$/.test(f.arquivo || '')) E.push(`fala ${k + 1}: arquivo precisa ser cena_N (é o nome do áudio que o Paulo grava)`);
     if (nomes.has(f.arquivo)) E.push(`fala ${k + 1}: arquivo ${f.arquivo} repetido`); nomes.add(f.arquivo);
   });
-  if (falas[0] && falas[0].quem !== 'avatar' && r.pilar === 'regra' && (A.cena1 || 'avatar') === 'avatar') E.push('a primeira fala (a pergunta, a promessa) é do avatar neste molde');
   /* isca de engajamento e separadores */
   const tudo = JSON.stringify([r.cenas, r.legenda, r.comentario]);
   if (plano.isca && plano.isca.padroes) {

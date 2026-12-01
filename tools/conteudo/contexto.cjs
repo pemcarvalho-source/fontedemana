@@ -186,7 +186,7 @@ if (!SO_PUB) {
     const AV = plano.avatar;
     if (AV && AV.ativo === true && vale(AV) && vale(plano.video) && ((AV.pilares || []).includes(p.id) || (p.ajuste && p.ajuste.avatar))) {
       let pers = null; try { pers = JSON.parse(ler(AV.personagem)); } catch (e) {}
-      out.push(`AVATAR (${pers ? pers.nome : 'personagem'}, ${AV.personagem}): ${pers ? pers.resumo + ' ' : ''}${(AV.regras || []).join(' ')} Orçamento do episódio: até ${AV.falasPorEpisodio} falas e ${AV.audioMaxSegundos} s de áudio; fala de até ${AV.falaMax.cena1} caracteres na primeira e ${AV.falaMax.demais} nas outras. Cada fala marca quem fala ("avatar" ou "paulo") e o arquivo do áudio (cena_1, cena_2...). No aviso de gravação, uma linha por fala com quem fala e a entonação, como em tools/avatar/exemplo/GRAVAR.md.${pers ? ' Bíblia: ' + pers.biblia + '.' : ''}`);
+      out.push(`AVATAR (${pers ? pers.nome : 'personagem'}, ${AV.personagem}): ${pers ? pers.resumo + ' ' : ''}${(AV.regras || []).join(' ')} Limites: até ${AV.maxCenas || 2} cenas do avatar, fala dele de até ${AV.falaMax.demais} caracteres, e a cena 1 é do Paulo em vídeo. No aviso de gravação, a linha de cada cena do avatar diz que o Paulo dubla só a voz, com a entonação.${pers ? ' Bíblia: ' + pers.biblia + '.' : ''}`);
     }
     if (vale(plano.legenda)) out.push('Legendas: ' + plano.legenda.regras.join(' '));
     if (vale(plano.threadsRegras)) out.push(`Threads (post das 10:30, regras desde ${plano.threadsRegras.desde}; valem para o campo threads do original.json): ${plano.threadsRegras.regras.join(' ')}`);

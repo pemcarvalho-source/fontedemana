@@ -1,99 +1,122 @@
 {
- "avatar": true,
  "data": "2026-12-04",
  "pilar": "regra",
- "tema": "Chama o Juiz com o Cururu: dois drenos, um board wipe e os dois a 1 de vida. Quem ganha?",
+ "tema": "Chama o Juiz com o Cururu: dois drenos, board wipe e os dois a 1 de vida",
  "item": null,
- "personagem": "tools/avatar/personagem/cururu/personagem.json",
- "chip": "Chama o Juiz",
- "arte": "tools/avatar/exemplo/cartas/arte-susurian-voidborn.jpg",
+ "arte": "pauta/2026-12-04/tiktok/arte.jpg",
+ "carta": null,
  "credito": "Arte: Susurian Voidborn, Jehan Choo",
+ "fx": null,
  "legenda": "Commander e drenos: board wipe com os dois a 1 de vida, quem ganha a partida?\n\nNo 1 contra 1, é o seu turno. Você tem Blood Artist, ela tem Susurian Voidborn, e vocês dois estão com 1 de vida. Você joga um board wipe e as duas criaturas morrem juntas. Os dois drenos disparam ao mesmo tempo.\n\nA) Você, porque o turno é seu\nB) Empate, os dois zeram juntos\nC) Ela, o dreno dela resolve antes\n\nA resposta está no vídeo, com a regra 603.3b das Regras Abrangentes.\n\nMais regras em fontedemana.com.br\n\n#bloodartist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
  "comentario": "Na sua mesa, quando dois drenos disparam juntos: vocês conferem a ordem da pilha ou resolvem tudo junto e seguem o jogo? Toda sexta tem uma regra nova no Chama o Juiz.",
  "cenas": [
   {
-   "tipo": "gancho", "cor": "B", "kicker": "Chama o Juiz", "titulo": "Os dois a 1 de vida. Quem ganha?",
+   "tipo": "rosto",
+   "cor": "B",
+   "chip": "Chama o Juiz",
+   "kicker": "Chama o Juiz",
+   "titulo": "Os dois a 1 de vida. Quem ganha?",
+   "sub": "Board wipe com Blood Artist contra Susurian Voidborn",
+   "narracao": "Os dois a 1 de vida, um dreno cada. Quem ganha?",
+   "falar": "Os dois a um de vida, um dreno cada. Quem ganha?",
+   "gravar": "Você olhando para a câmera, com cara de quem já viu essa treta na mesa; se tiver as duas cartas, mostre."
+  },
+  {
+   "tipo": "avatar",
+   "cor": "B",
+   "kicker": "O Cururu tem certeza",
+   "titulo": "Meu turno, meu dreno primeiro",
+   "narracao": "Fácil! É o meu turno, então o meu dreno resolve primeiro. Ganhei!",
    "cartas": [
-    {"carta": "tools/avatar/exemplo/cartas/blood-artist.jpg", "rotulo": "Você", "x": 600, "y": 478, "w": 286, "rot": -4},
-    {"carta": "tools/avatar/exemplo/cartas/susurian-voidborn.jpg", "rotulo": "Ela", "x": 640, "y": 905, "w": 286, "rot": 4}
-   ],
-   "credito": true, "credito_x": 560, "credito_y": 1340,
-   "falas": [
-    {"arquivo": "cena_1", "quem": "avatar", "texto": "Os dois a 1 de vida, um dreno cada. Quem ganha?", "falar": "Os dois a um de vida, um dreno cada. Quem ganha?", "entonacao": "Pergunta de quem acha que já sabe a resposta, animado, rápido.", "legendaY": 1380}
+    {
+     "carta": "pauta/2026-12-04/tiktok/carta-1.jpg",
+     "rotulo": "Você"
+    },
+    {
+     "carta": "pauta/2026-12-04/tiktok/carta-2.jpg",
+     "rotulo": "Ela"
+    }
    ],
    "avatar": {
-    "entrada": "pulo",
     "chaves": [
-     {"t": 0, "pose": "idle", "exp": "fala", "olhar": "camera"},
-     {"fala": 1, "frac": 0.45, "pose": "aponta", "exp": "fala", "olhar": "carta"},
-     {"fala": 1, "momento": "fim", "pose": "aponta", "exp": "confiante", "olhar": "camera"}
+     {
+      "t": 0,
+      "pose": "apresenta",
+      "exp": "confiante",
+      "olhar": "carta"
+     },
+     {
+      "frac": 0.3,
+      "pose": "conta",
+      "exp": "confiante",
+      "olhar": "camera"
+     },
+     {
+      "frac": 0.8,
+      "pose": "comemora",
+      "exp": "comemora",
+      "olhar": "camera"
+     }
     ]
    }
   },
   {
-   "tipo": "texto", "cor": "B", "kicker": "A situação", "titulo": "Seu turno. Você joga um board wipe",
-   "cartas": [
-    {"carta": "tools/avatar/exemplo/cartas/blood-artist.jpg", "rotulo": "Você", "x": 585, "y": 470, "w": 176, "rot": -3, "morre": {"fala": 1, "frac": 0.72}},
-    {"carta": "tools/avatar/exemplo/cartas/susurian-voidborn.jpg", "rotulo": "Ela", "x": 776, "y": 478, "w": 176, "rot": 3, "morre": {"fala": 1, "frac": 0.78}}
+   "tipo": "quiz",
+   "cor": "U",
+   "chip": "Valendo",
+   "kicker": "Chama o Juiz",
+   "titulo": "Board wipe, os dois drenos disparam. Quem ganha?",
+   "opcoes": [
+    "Você, o turno é seu",
+    "Empate, zeram juntos",
+    "Ela, o dreno dela vem antes"
    ],
-   "falas": [
-    {"arquivo": "cena_2", "quem": "paulo", "texto": "É seu turno. Você joga um board wipe e as duas criaturas morrem.", "falar": "É seu turno. Você joga um bórd uaipe e as duas criaturas morrem.", "entonacao": "Narrador calmo, montando a cena.", "legendaY": 760},
-    {"arquivo": "cena_3", "quem": "avatar", "texto": "Fácil! Meu turno, meu dreno resolve primeiro. Ganhei!", "entonacao": "Convencido, quase cantando o 'Ganhei!'.", "legendaY": 1040}
-   ],
-   "avatar": {
-    "chaves": [
-     {"t": 0, "pose": "idle", "exp": "neutra", "olhar": "paulo"},
-     {"fala": 1, "frac": 0.72, "pose": "idle", "exp": "surpresa", "olhar": "carta"},
-     {"fala": 2, "frac": 0, "pose": "conta", "exp": "confiante", "olhar": "camera"},
-     {"fala": 2, "frac": 0.7, "pose": "comemora", "exp": "comemora", "olhar": "camera"}
-    ],
-    "reacoes": [{"fala": 1, "frac": 0.1, "tipo": "acena", "dur": 1.0}]
-   }
+   "contagem": 5,
+   "narracao": "Seu turno, board wipe, os dois drenos disparam juntos. Quem ganha? Cinco segundos.",
+   "falar": "Seu turno, bórd uaipe, os dois drenos disparam juntos. Quem ganha? Cinco segundos."
   },
   {
-   "tipo": "quiz", "cor": "U", "kicker": "Valendo", "titulo": "Quem ganha?",
-   "opcoes": ["Você, o turno é seu", "Empate, zeram juntos", "Ela, o dreno dela vem antes"], "opcoesFala": 1,
-   "contagemY": 850,
-   "falas": [
-    {"arquivo": "cena_4", "quem": "paulo", "texto": "Os dois drenos disparam juntos. Quem ganha? Cinco segundos.", "falar": "Os dois drenos disparam juntos. Quem ganha? Cinco segundos.", "entonacao": "Pergunta de quiz, pausa curta antes de 'Cinco segundos'.", "legendaY": 1150, "contagem": 5}
+   "tipo": "resposta",
+   "cor": "U",
+   "chip": "Resposta",
+   "kicker": "Chama o Juiz",
+   "titulo": "Letra C: ela ganha",
+   "opcoes": [
+    "Você, o turno é seu",
+    "Empate, zeram juntos",
+    "Ela, o dreno dela vem antes"
    ],
-   "avatar": {
-    "chaves": [
-     {"t": 0, "pose": "idle", "exp": "confiante", "olhar": "paulo"},
-     {"fala": 1, "frac": 0.6, "pose": "idle", "exp": "duvida", "olhar": "carta"},
-     {"fala": 1, "momento": "fim", "atraso": 0.3, "pose": "queixo", "exp": "pensando", "olhar": "cima"},
-     {"fala": 1, "momento": "fim", "atraso": 3.2, "pose": "queixo", "exp": "duvida", "olhar": "camera"}
-    ],
-    "reacoes": [{"fala": 1, "momento": "fim", "frac": 1, "atraso": 1.8, "tipo": "hmm", "dur": 1.2}]
-   }
+   "certa": "C",
+   "sub": "Quem está no turno põe os gatilhos na pilha primeiro. O último a entrar, o dela, resolve antes.",
+   "fonte": "Regras Abrangentes, 603.3b",
+   "narracao": "Letra C, ela. Quem está no turno empilha primeiro e resolve por último."
   },
   {
-   "tipo": "resposta", "cor": "U", "kicker": "Resposta", "titulo": "Letra C: ela ganha",
-   "opcoes": ["Você, o turno é seu", "Empate, zeram juntos", "Ela, o dreno dela vem antes"], "certa": "C",
-   "regra": {"numero": "603.3b", "linhas": ["Quem está no turno põe os gatilhos na pilha primeiro.", "O último a entrar resolve antes: o dela."], "y": 770, "entra": {"fala": 1, "frac": 0.35}},
-   "falas": [
-    {"arquivo": "cena_5", "quem": "paulo", "texto": "Letra C, ela. Quem está no turno empilha primeiro e resolve por último.", "entonacao": "Firme e didático, sem pressa.", "legendaY": 1140}
-   ],
+   "tipo": "avatar",
+   "cor": "M",
+   "kicker": "Regra de mesa",
+   "titulo": "Quem está no turno resolve por último",
+   "narracao": "Então o meu dreno chega atrasado. Anotado no livro.",
    "avatar": {
     "chaves": [
-     {"t": 0, "pose": "queixo", "exp": "surpresa", "olhar": "paulo"},
-     {"fala": 1, "frac": 0.5, "pose": "ombros", "exp": "sem_graca", "olhar": "camera"}
-    ],
-    "reacoes": [{"fala": 1, "frac": 0.05, "tipo": "arregala", "dur": 0.9}, {"fala": 1, "frac": 0, "tipo": "punch", "dur": 1.4}]
-   }
-  },
-  {
-   "tipo": "cta", "cor": "M", "kicker": "Regra de mesa", "titulo": "Quem está no turno resolve por último",
-   "escolha": {"pergunta": "Na sua mesa, com dois drenos:", "opcoes": ["Confere a ordem da pilha", "Resolve tudo junto e segue"], "y": 470, "entra": {"fala": 1, "frac": 0.15}},
-   "minimo": 3.2,
-   "falas": [
-    {"arquivo": "cena_6", "quem": "avatar", "texto": "Então o meu dreno chega atrasado. Anotado no caderninho.", "entonacao": "Sem graça, depois rindo de si mesmo no 'anotado'.", "legendaY": 930}
-   ],
-   "avatar": {
-    "chaves": [
-     {"t": 0, "pose": "ombros", "exp": "sem_graca", "olhar": "camera"},
-     {"fala": 1, "frac": 0.5, "pose": "caderno", "exp": "fala", "olhar": "baixo"},
-     {"fala": 1, "momento": "fim", "atraso": 0.15, "pose": "caderno", "exp": "deboche", "olhar": "camera"}
+     {
+      "t": 0,
+      "pose": "ombros",
+      "exp": "sem_graca",
+      "olhar": "camera"
+     },
+     {
+      "frac": 0.3,
+      "pose": "escreve",
+      "exp": "fala",
+      "olhar": "baixo"
+     },
+     {
+      "frac": 1.0,
+      "pose": "escreve",
+      "exp": "deboche",
+      "olhar": "camera"
+     }
     ]
    }
   }

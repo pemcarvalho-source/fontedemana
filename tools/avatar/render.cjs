@@ -147,7 +147,7 @@ function plano(r, pers, tempos) {
   const html = path.join(TMP, 'cena.html');
   fs.writeFileSync(html, pagina(ROOT, PL, {}));
   const pw = loadPlaywright(), exe = chromePath();
-  const browser = await pw.chromium.launch(exe ? { executablePath: exe } : {});
+  const browser = await pw.chromium.launch(Object.assign({ args: require('./lib/three.cjs').ARGS_WEBGL }, exe ? { executablePath: exe } : {}));
   const pg = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   await pg.goto('file://' + html);
   await pg.evaluate(() => document.fonts.ready);

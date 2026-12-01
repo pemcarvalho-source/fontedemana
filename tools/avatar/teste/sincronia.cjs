@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Prova da sincronia labial: forma de onda, volume e abertura da boca quadro a quadro, com o atraso medido.
    Uso: node tools/avatar/teste/sincronia.cjs [audio] [saida.png]
-   Sem áudio, gera a voz guia da fala 3 do exemplo. Saída padrão: tools/avatar/teste/sincronia.png */
+   Sem áudio, gera a voz guia da primeira fala do Cururu no exemplo. Saída padrão: tools/avatar/teste/sincronia.png */
 'use strict';
 const fs = require('fs'), path = require('path'), os = require('os'), cp = require('child_process');
 const ROOT = path.resolve(__dirname, '../../..');
@@ -12,9 +12,9 @@ const boca = require('../lib/boca.cjs'), voz = require('../lib/voz.cjs');
   let audio = process.argv[2], rotulo;
   if (!audio) {
     const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/avatar/exemplo/roteiro.json'), 'utf8'));
-    const f = r.cenas[1].falas[1];
-    audio = voz.gera('avatar', f.falar || f.texto, path.join(tmp, 'f.wav')).arquivo;
-    rotulo = `voz guia, fala ${f.arquivo}: "${f.texto}"`;
+    const c = r.cenas.find(x => x.tipo === 'avatar');
+    audio = voz.gera('avatar', c.falar || c.narracao, path.join(tmp, 'f.wav')).arquivo;
+    rotulo = `voz guia, fala do Cururu: "${c.narracao}"`;
   } else rotulo = path.basename(audio);
   const saida = path.resolve(process.argv[3] || path.join(ROOT, 'tools/avatar/teste/sincronia.png'));
   const x = boca.pcm(audio), Q = boca.analisa(audio), lag = boca.atraso(Q);
