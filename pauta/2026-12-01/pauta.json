@@ -1,95 +1,312 @@
 {
- "data": "2026-12-01",
- "avisos": [
-  {
-   "id": "gravacao",
-   "dia": "2026-11-30",
-   "hora": "19:15",
-   "rede": "Gravação",
-   "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Dicionário do Commander #13: ban ou rotação, ligado ao ban de 30/11 e à rotação de 2027. Você aparece nas cenas 1 e 6; nas outras, só a voz. Grave um vídeo por cena seguindo o roteiro.",
-   "arquivos": [
+  "data": "2026-12-01",
+  "fx": null,
+  "forca": "calmo",
+  "feed": "original",
+  "avisos": [
     {
-     "nome": "Vídeo mudo (referência)",
-     "url": "https://fontedemana.com.br/pauta/2026-12-01/tiktok/tiktok-mudo.mp4"
+      "id": "gravacao",
+      "dia": "2026-11-30",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Dicionário do Commander #13: ban ou rotação, ligado ao ban de 30/11 e à rotação de 2027. Você aparece nas cenas 1 e 6; nas outras, só a voz. Grave um vídeo por cena seguindo o roteiro.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (referência)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 5 s",
+          "tela": "Ban ou rotação?",
+          "fala": "Ontem saiu ban. Ano que vem tem rotação. Qual a diferença?",
+          "como": "Rosto: Olhando para a câmera, mostra o celular com a notícia do ban de ontem e faz cara de dúvida."
+        },
+        {
+          "cena": "Cena 2, só a voz, uns 5 s",
+          "tela": "Sai uma carta só. Ontem: 2 cartas banidas no Modern e 4 no Pioneer.",
+          "fala": "Ban é cirurgia: tira uma carta que quebrou o formato, sem data marcada.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 4 s",
+          "tela": "Sai a coleção inteira. Só no Standard, uma vez por ano, com data anunciada.",
+          "fala": "Rotação é calendário: a coleção inteira sai, com data marcada.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, só a voz, uns 5 s",
+          "tela": "6 coleções de uma vez. Eldraine, Ixalan, Karlov, Thunder Junction, Bloomburrow e Duskmourn.",
+          "fala": "No Standard, seis coleções saem com a primeira coleção de 2027.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 5, só a voz, uns 6 s",
+          "tela": "Carta Lightning Bolt. De 1993, e ainda entra no seu deck",
+          "fala": "No Commander, nada roda. O Lightning Bolt é de 1993 e vale até hoje.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 6, rosto, uns 6 s",
+          "tela": "Próximo anúncio: 14/12",
+          "fala": "No Commander só tem ban. E o próximo anúncio sai em 14 de dezembro.",
+          "como": "Rosto: Para a câmera, segura o deck de Commander na mão e bate de leve nele ao dizer ban."
+        }
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto na metade de cima da tela: o título entra embaixo dele, na altura do peito.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
+        "Para a cena 1, deixe aberta no celular a notícia do ban de 30/11; para a cena 6, tenha seu deck de Commander na mão.",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-01\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Postar o Dicionário do Commander #13: ban ou rotação",
+      "oQue": "Vídeo do Dicionário do Commander sobre ban e rotação, com você na abertura e no fecho. Postar com som e fixar o comentário.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Não teve rotação em 2026, e a próxima vem com a primeira coleção de 2027.\nNo Commander nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O que muda por aqui é a lista de ban, e o próximo anúncio do Commander sai em 14 de dezembro, separado dos outros formatos.\n\nBan ou rotação: qual já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Ban ou rotação: qual já te pegou de surpresa? Uma carta banida do seu deck ou uma coleção inteira saindo? Toda terça tem um termo novo do Dicionário do Commander."
+        }
+      ],
+      "passos": [
+        "Postar com um som em alta da biblioteca do TikTok, com o volume da música entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixar o comentário logo depois de postar."
+      ],
+      "audio": {
+        "estilo": "Leve e didático: pop eletrônico suave ou lo-fi, sem letra.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, sem picos: a explicação é o foco.",
+        "busca": [
+          "upbeat lofi",
+          "light pop",
+          "explainer"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "12:30",
+      "rede": "Threads",
+      "titulo": "Debate: Dicionário do Commander #13: ban ou rotação? O ban de 30/11…",
+      "oQue": "Post de debate do conteúdo original de hoje (Dicionário do Commander) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Ontem a Wizards baniu 6 cartas entre Modern e Pioneer. No Commander, nada mudou: o formato tem anúncio próprio, em 14 de dezembro.\n\nBan é cirurgia: tira uma carta. Rotação é calendário: tira a coleção toda, e em 2027 seis coleções saem do Standard. No Commander só existe ban, e tem gente que joga Commander só por isso.\n\nNa sua mesa, o que pesa mais: o medo de ver uma carta do seu deck banida, ou a liberdade de usar carta de qualquer época?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Toque em Adicionar tópico e escolha Magic the Gathering.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "12:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Dicionário do Commander #13: ban ou rotação? O ban de 30/11 e a…",
+      "origem": "original:2026-12-01",
+      "oQue": "Carrossel original de 7 imagens (Dicionário do Commander): Dicionário do Commander #13: ban ou rotação? O ban de 30/11 e a rotação de 2027. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-07.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\n\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Em 2026 não teve rotação; com a primeira coleção de 2027 saem Wilds of Eldraine, Ixalan, Karlov Manor, Thunder Junction, Bloomburrow e Duskmourn.\n\nNo Commander nada roda: o Lightning Bolt é de 1993 e vale até hoje. O que muda por aqui é a lista de ban, e o próximo anúncio do Commander sai em 14 de dezembro, separado dos outros formatos, podendo mexer em ban, desban, Game Changers e brackets.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.com.br\n\nBan ou rotação: qual já te pegou de surpresa?\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Leve e didático: pop eletrônico suave ou lo-fi, sem letra.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, sem picos: a explicação é o foco.",
+        "busca": [
+          "upbeat lofi",
+          "light pop",
+          "explainer"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: O que já te pegou de surpresa no Magic? com Ban, Rotação e Nenhum dos dois.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Rhystic Study no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed57/carrossel-04.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Dicionário do Commander #13: ban ou rotação? O ban…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-01/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Não teve rotação em 2026, e a próxima vem com a primeira coleção de 2027.\nNo Commander nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O que muda por aqui é a lista de ban, e o próximo anúncio do Commander sai em 14 de dezembro, separado dos outros formatos.\n\nBan ou rotação: qual já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Ban ou rotação: qual já te pegou de surpresa? Uma carta banida do seu deck ou uma coleção inteira saindo? Toda terça tem um termo novo do Dicionário do Commander."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Leve e didático: pop eletrônico suave ou lo-fi, sem letra.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, sem picos: a explicação é o foco.",
+        "busca": [
+          "upbeat lofi",
+          "light pop",
+          "explainer"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
+      ]
     }
-   ],
-   "roteiro": [
-    {
-     "cena": "Cena 1, rosto, uns 5 s",
-     "tela": "Ban ou rotação?",
-     "fala": "Ontem saiu ban. Ano que vem tem rotação. Qual a diferença?",
-     "como": "Rosto: Olhando para a câmera, mostra o celular com a notícia do ban de ontem e faz cara de dúvida."
-    },
-    {
-     "cena": "Cena 2, só a voz, uns 5 s",
-     "tela": "Sai uma carta só. Ontem: 2 cartas banidas no Modern e 4 no Pioneer.",
-     "fala": "Ban é cirurgia: tira uma carta que quebrou o formato, sem data marcada.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 3, só a voz, uns 4 s",
-     "tela": "Sai a coleção inteira. Só no Standard, uma vez por ano, com data anunciada.",
-     "fala": "Rotação é calendário: a coleção inteira sai, com data marcada.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 4, só a voz, uns 5 s",
-     "tela": "6 coleções de uma vez. Eldraine, Ixalan, Karlov, Thunder Junction, Bloomburrow e Duskmourn.",
-     "fala": "No Standard, seis coleções saem com a primeira coleção de 2027.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 5, só a voz, uns 6 s",
-     "tela": "Carta Lightning Bolt. De 1993, e ainda entra no seu deck",
-     "fala": "No Commander, nada roda. O Lightning Bolt é de 1993 e vale até hoje.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 6, rosto, uns 6 s",
-     "tela": "Próximo anúncio: 14/12",
-     "fala": "No Commander só tem ban. E o próximo anúncio sai em 14 de dezembro.",
-     "como": "Rosto: Para a câmera, segura o deck de Commander na mão e bate de leve nele ao dizer ban."
-    }
-   ],
-   "passos": [
-    "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
-    "Rosto na metade de cima da tela: o título entra embaixo dele, na altura do peito.",
-    "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
-    "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
-    "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
-    "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-    "Para a cena 1, deixe aberta no celular a notícia do ban de 30/11; para a cena 6, tenha seu deck de Commander na mão.",
-    "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-01\"."
-   ]
-  },
-  {
-   "id": "tiktok",
-   "hora": "11:30",
-   "rede": "TikTok",
-   "titulo": "Postar o Dicionário do Commander #13: ban ou rotação",
-   "oQue": "Vídeo do Dicionário do Commander sobre ban e rotação, com você na abertura e no fecho. Postar com som e fixar o comentário.",
-   "arquivos": [
-    {
-     "nome": "Vídeo narrado do TikTok",
-     "url": "https://fontedemana.com.br/pauta/2026-12-01/tiktok/tiktok-narrado.mp4"
-    }
-   ],
-   "textos": [
-    {
-     "rotulo": "Legenda",
-     "texto": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Não teve rotação em 2026, e a próxima vem com a primeira coleção de 2027.\nNo Commander nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O que muda por aqui é a lista de ban, e o próximo anúncio do Commander sai em 14 de dezembro, separado dos outros formatos.\n\nBan ou rotação: qual já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#banlist #commander #mtg"
-    },
-    {
-     "rotulo": "Comentário fixado",
-     "texto": "Ban ou rotação: qual já te pegou de surpresa? Uma carta banida do seu deck ou uma coleção inteira saindo? Toda terça tem um termo novo do Dicionário do Commander."
-    }
-   ],
-   "passos": [
-    "Postar com um som em alta da biblioteca do TikTok, com o volume da música entre 15% e 20%.",
-    "Voz própria não precisa de rótulo de IA.",
-    "Fixar o comentário logo depois de postar."
-   ]
-  }
- ]
+  ]
 }

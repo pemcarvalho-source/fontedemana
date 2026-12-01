@@ -8,312 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-11-27-gravacao@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261126T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
-DESCRIPTION:Bolsa de Mana da Black Friday: a mesma carta custa até 178 vez
- es mais conforme a edição\, e por quê. São 6 cenas\, uns 30 s de fala.
-  Grave um áudio por cena.\n\nArquivos:\n- Vídeo mudo do TikTok: https://
- fontedemana.com.br/pauta/2026-11-27/tiktok/tiktok-mudo.mp4\n\nRoteiro de g
- ravação:\nCena 1\, uns 4 s\nNa tela: Mesma carta\, 178 vezes mais cara. 
- US$ 0\,37 (R$ 2\,17) ou US$ 66\,12 (R$ 387\,28). O que muda é a edição.
- \nFala: Mesma carta\, 178 vezes mais cara. Culpa da edição.\n\nCena 2\, 
- uns 5 s\nNa tela: Arcane Signet\, edição de Final Fantasy: US$ 0\,37 (R$
-  2\,17). Mana de qualquer cor do comandante.\nFala: Arcane Signet: 37 cent
- avos\, uns 2 reais. No Secret Lair\, 178 vezes mais.\n\nCena 3\, uns 5 s\n
- Na tela: Path to Exile\, edição de Star Trek: US$ 0\,71 (R$ 4\,16). Exil
- a a criatura por 1 mana branca.\nFala: Path to Exile de Star Trek: 71 cent
- avos\, uns 4 reais.\n\nCena 4\, uns 4 s\nNa tela: Solemn Simulacrum\, edi
- ção de Final Fantasy: US$ 0\,25 (R$ 1\,46). Busca terreno e compra quand
- o morre.\nFala: Solemn Simulacrum: 25 centavos\, um real e meio.\n\nCena 5
- \, uns 6 s\nNa tela: Por que muda o preço? Tiragem e acabamento. Precon i
- mprime aos montes. Secret Lair vende por pouco tempo\, com arte especial.\
- nFala: Por quê? Precon imprime aos montes. Secret Lair vende pouco tempo\
- , com arte especial.\n\nCena 6\, uns 5 s\nNa tela: Peça a edição exata.
-  Confira o estado (Near Mint ou Slightly Played) e o mínimo por carta da 
- loja. A mais barata ou a mais bonita?\nFala: Na mesa é igual. Peça a edi
- ção exata. Mais barata ou mais bonita?\n\n\nPasso a passo:\n1. Assista a
- o vídeo mudo uma vez para pegar o ritmo de cada cena.\n2. Grave um áudio
-  por cena no Gravador do iPhone\, num lugar silencioso\, com o celular a u
- m palmo da boca.\n3. Nomeie os áudios cena_1\, cena_2\, cena_3\, cena_4\,
-  cena_5 e cena_6.\n4. Mande os áudios ao Claude no projeto MGT strategy (
- pode ser respondendo à mensagem desta tarefa) dizendo "áudios do TikTok 
- de 2026-11-27".\n\nValores em reais pela cotação de 25 nov\, US$ 1 = R$ 
- 5\,8825 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com
- .br/pauta/2026-11-27/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-11-27/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar a narração do TikTok de amanhã
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-reels-26-atrasado@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T121500Z
-DURATION:PT15M
-SUMMARY:09:15 Reels: Reels de ontem: Top 5 #9\, comandantes por menos de 10
-  reais
-DESCRIPTION:O Reels de 26/11 não foi postado. Sai hoje cedo porque o tema 
- é a Black Friday\, que é hoje\, e fica longe do carrossel das 12h e do R
- eels das 19h. Mesmo vídeo e mesma legenda de ontem\; no TikTok ele já sa
- iu\, não poste de novo.\n\nArquivos:\n- Vídeo original narrado: https://
- fontedemana.com.br/pauta/2026-11-26/tiktok/tiktok-narrado.mp4\n\nLegenda:\
- nCommander barato na Black Friday: 5 comandantes fortes por menos de 10 re
- ais\, todos no top 100 do EDHREC. Qual deles você montaria?\n\n#5 Arabell
- a\, Abandoned Doll: US$ 0\,70 (R$ 4\,18)\nQueen Marchesa: US$ 1\,12 (R$ 6\
- ,69)\nKorvold\, Fae-Cursed King: US$ 0\,49 (R$ 2\,93)\nHakbal of the Surgi
- ng Soul: US$ 0\,43 (R$ 2\,57)\nLathril\, Blade of the Elves: US$ 1\,16 (R$
-  6\,93)\n\nPosição no ranking de comandantes do EDHREC (últimos 2 anos)
-  e preço da impressão mais barata de moldura comum no Scryfall\, nov 202
- 6. Reais pela cotação de 23 nov (Banco Central\, PTAX). Toda quinta tem 
- Top 5 em fontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is unoffic
- ial Fan Content permitted under the Fan Content Policy. Not approved/endor
- sed by Wizards. Portions of the materials used are property of Wizards of 
- the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQual deles 
- você montaria: Lathril\, Hakbal\, Korvold\, Queen Marchesa ou Arabella? T
- oda quinta tem um Top 5 novo aqui.\n\nPasso a passo:\n1. No Instagram\, to
- que em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salv
- o do TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áudio\
- , abra a aba Royalty free (Sound Collection) e ponha uma música com volum
- e baixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel com m
- úsica licenciada não pode ser impulsionado.\n4. Na capa\, use o primeiro
-  quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentár
- io e responda quem comentar na primeira hora.\n\nValores em reais pela cot
- ação de 25 nov\, US$ 1 = R$ 5\,8825 (Banco Central\, PTAX).\n\nPauta com
- pleta: https://fontedemana.com.br/pauta/2026-11-27/#reels-26-atrasado
-URL:https://fontedemana.com.br/pauta/2026-11-27/#reels-26-atrasado
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Reels de ontem: Top 5 #9\, comandantes por menos de 10 r
- eais
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Bolsa de Mana da Black Friday: a mesma carta
-  de 37 centavos…
-DESCRIPTION:Post de debate do conteúdo original de hoje (Bolsa de Mana) pa
- ra puxar conversa.\n\nPost:\nBlack Friday no Commander. O Arcane Signet da
-  edição de Final Fantasy sai por US$ 0\,37 (R$ 2\,17). O do Secret Lair\
- , US$ 66\,12 (R$ 387\,28). Na mesa\, os dois fazem exatamente a mesma cois
- a.\n\nQuando você completa o deck\, paga pela edição bonita ou pega a m
- ais barata e guarda o dinheiro para a próxima carta?\n\nPasso a passo:\n1
- . Abra o Threads e cole o Post.\n2. Dica: Enquete com duas opções: a mai
- s barata\, a mais bonita\n3. Toque em Adicionar tópico e escolha MTG.\n4.
-  Publique e responda quem comentar na primeira hora.\n\nValores em reais p
- ela cotação de 25 nov\, US$ 1 = R$ 5\,8825 (Banco Central\, PTAX).\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-11-27/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-11-27/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Bolsa de Mana da Black Friday: a mesma carta d
- e 37 centavos…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-tiktok@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: a mesma carta\, 178 vezes mais cara
-DESCRIPTION:Vídeo da Bolsa de Mana da Black Friday: Arcane Signet\, Path t
- o Exile e Solemn Simulacrum\, a edição barata e a do Secret Lair\, e o q
- ue conferir antes de pagar.\n\nArquivos:\n- Vídeo do TikTok narrado: http
- s://fontedemana.com.br/pauta/2026-11-27/tiktok/tiktok-narrado.mp4\n\nLegen
- da:\nBlack Friday no Commander: a mesma carta de Magic pode custar 178 vez
- es mais\, e o que muda é a edição. Você compra a mais barata ou a edi
- ção bonita?\n\nArcane Signet\, Path to Exile e Solemn Simulacrum estão 
- entre as cartas mais jogadas do formato e têm impressão por menos de US$
-  1 (R$ 5\,86). No Secret Lair\, a mesma carta vai de US$ 13\,69 (R$ 80\,19
- ) a US$ 66\,12 (R$ 387\,28). Por que a diferença? O precon é impresso em
-  grande quantidade\, e o Secret Lair fica à venda por pouco tempo\, com a
- rte especial e acabamento diferente. Na mesa\, as duas fazem a mesma coisa
- . Antes de comprar\, peça a edição exata\, confira o estado (Near Mint 
- ou Slightly Played) e veja se a loja cobra um mínimo por carta.\n\nPreço
- s do Scryfall (TCGplayer) em 26 nov e decks do EDHREC. Reais pela cotaçã
- o de 24 nov (Banco Central\, PTAX). Não é recomendação de investimento
- .\n\nMais em fontedemana.com.br\n\n#blackfriday #commander #mtg\n\nComent
- ário fixado:\nNa Black Friday\, você compra a edição mais barata ou a 
- mais bonita? Bolsa de Mana\, a carta que mexeu no preço.\n\nPasso a passo
- :\n1. Poste o vídeo com um som em alta da biblioteca do TikTok\, com volu
- me entre 15% e 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Co
- le a legenda e fixe o comentário.\n\nValores em reais pela cotação de 2
- 5 nov\, US$ 1 = R$ 5\,8825 (Banco Central\, PTAX).\n\nPauta completa: http
- s://fontedemana.com.br/pauta/2026-11-27/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-11-27/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: a mesma carta\, 178 vezes mais cara
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-feed@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Bolsa de Mana da Black Friday: a mesma carta 
- de 37 centavos a 66…
-DESCRIPTION:Carrossel original de 7 imagens (Bolsa de Mana): Bolsa de Mana 
- da Black Friday: a mesma carta de 37 centavos a 66 dólares. Feito para sa
- lvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https://fontedemana.co
- m.br/pauta/2026-11-27/original/carrossel-01.jpg\n- Imagem 2 de 7: https://
- fontedemana.com.br/pauta/2026-11-27/original/carrossel-02.jpg\n- Imagem 3 
- de 7: https://fontedemana.com.br/pauta/2026-11-27/original/carrossel-03.jp
- g\n- Imagem 4 de 7: https://fontedemana.com.br/pauta/2026-11-27/original/c
- arrossel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com.br/pauta/2026-11
- -27/original/carrossel-05.jpg\n- Imagem 6 de 7: https://fontedemana.com.br
- /pauta/2026-11-27/original/carrossel-06.jpg\n- Imagem 7 de 7: https://font
- edemana.com.br/pauta/2026-11-27/original/carrossel-07.jpg\n\nLegenda:\nBla
- ck Friday no Commander: a mesma carta de Magic pode custar 178 vezes mais.
-  Você compra a edição mais barata ou a mais bonita?\n\nArcane Signet\, 
- Path to Exile e Solemn Simulacrum estão entre as cartas mais jogadas do f
- ormato e têm impressão por menos de US$ 1 (R$ 5\,86). No Secret Lair\, a
- s mesmas cartas vão de US$ 13\,69 (R$ 80\,19) a US$ 66\,12 (R$ 387\,28).\
- n\nPor que a diferença? O precon é impresso em grande quantidade. O Secr
- et Lair fica à venda por pouco tempo\, com arte especial e acabamento dif
- erente\, e atrai quem coleciona. Na mesa\, as duas fazem a mesma coisa.\n\
- nAntes de pagar:\n1. Peça a edição exata\, com coleção e número.\n2.
-  Confira o estado: Near Mint e Slightly Played têm preços diferentes.\n3
- . Veja se a loja cobra um mínimo por carta.\n\nFontes: Scryfall (preço d
- o TCGplayer em 26 nov) e EDHREC. Valores em reais pela cotação de 24 nov
-  (Banco Central\, PTAX). Não é recomendação de investimento.\n\nMais e
- m fontedemana.com.br\n\n#blackfriday #commander #mtg\n\nFonte de Mana is u
- nofficial Fan Content permitted under the Fan Content Policy. Not approved
- /endorsed by Wizards. Portions of the materials used are property of Wizar
- ds of the Coast. ©Wizards of the Coast LLC.\n\nPasso a passo:\n1. No Inst
- agram\, toque em + e escolha Post.\n2. Selecione as 7 imagens na ordem\, d
- a 1 à 7.\n3. Toque em Adicionar música e escolha uma em alta que combine
-  com o tema.\n4. Cole a Legenda e publique.\n\nValores em reais pela cota
- ção de 25 nov\, US$ 1 = R$ 5\,8825 (Banco Central\, PTAX).\n\nPauta comp
- leta: https://fontedemana.com.br/pauta/2026-11-27/#feed
-URL:https://fontedemana.com.br/pauta/2026-11-27/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Bolsa de Mana da Black Friday: a mesma carta de
-  37 centavos a 66…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nPasso a passo:\n1. No carrossel publicado\, toque no avião de papel 
- e em Adicionar post ao seu story.\n2. Adicione o sticker de Enquete embaix
- o do post: Na Black Friday\, qual edição você compra? com A mais barata
-  e A mais bonita.\n3. Publique.\n\nPauta completa: https://fontedemana.com
- .br/pauta/2026-11-27/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-11-27/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Mind Stone no Topdeck do Dia e o sticker 
- de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https://
- fontedemana.com.br/kit/ed53/carrossel-03.jpg\n\nPasso a passo:\n1. Baixe a
-  imagem e poste no Story.\n2. Adicione o sticker de Link para fontedemana.
- com.br com o texto Edição completa\, embaixo do texto do Topdeck.\n3. Pu
- blique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-11-27/#st
- ories-tarde
-URL:https://fontedemana.com.br/pauta/2026-11-27/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-reels@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261127T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Bolsa de Mana da Black Friday: a mesm
- a carta de 37…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-11-
- 27/tiktok/tiktok-narrado.mp4\n\nLegenda:\nBlack Friday no Commander: a mes
- ma carta de Magic pode custar 178 vezes mais\, e o que muda é a edição.
-  Você compra a mais barata ou a edição bonita?\n\nArcane Signet\, Path 
- to Exile e Solemn Simulacrum estão entre as cartas mais jogadas do format
- o e têm impressão por menos de US$ 1 (R$ 5\,86). No Secret Lair\, a mesm
- a carta vai de US$ 13\,69 (R$ 80\,19) a US$ 66\,12 (R$ 387\,28). Por que a
-  diferença? O precon é impresso em grande quantidade\, e o Secret Lair f
- ica à venda por pouco tempo\, com arte especial e acabamento diferente. N
- a mesa\, as duas fazem a mesma coisa. Antes de comprar\, peça a edição 
- exata\, confira o estado (Near Mint ou Slightly Played) e veja se a loja c
- obra um mínimo por carta.\n\nPreços do Scryfall (TCGplayer) em 26 nov e 
- decks do EDHREC. Reais pela cotação de 24 nov (Banco Central\, PTAX). N
- ão é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#b
- lackfriday #commander #mtg\n\nFonte de Mana is unofficial Fan Content perm
- itted under the Fan Content Policy. Not approved/endorsed by Wizards. Port
- ions of the materials used are property of Wizards of the Coast. ©Wizards
-  of the Coast LLC.\n\nComentário fixado:\nNa Black Friday\, você compra 
- a edição mais barata ou a mais bonita? Bolsa de Mana\, a carta que mexeu
-  no preço.\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel
- .\n2. Escolha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagra
- m derruba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty fr
- ee (Sound Collection) e ponha uma música com volume baixo (uns 10%)\, sem
-  cobrir a voz. Não use música em alta: Reel com música licenciada não 
- pode ser impulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\
- n5. Cole a Legenda e publique.\n6. Fixe o comentário e responda quem come
- ntar na primeira hora.\n\nValores em reais pela cotação de 25 nov\, US$ 
- 1 = R$ 5\,8825 (Banco Central\, PTAX).\n\nPauta completa: https://fontedem
- ana.com.br/pauta/2026-11-27/#reels
-URL:https://fontedemana.com.br/pauta/2026-11-27/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Bolsa de Mana da Black Friday: a mesma 
- carta de 37…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-27-comentarios@fontedemana.com.br
-DTSTAMP:20261201T013414Z
-DTSTART:20261128T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-11-27/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-11-27/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-11-28-gravacao@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261125T013000Z
 DURATION:PT15M
 SUMMARY:22:30 Gravação: Gravar o vídeo de 28/11 (você aparece)
@@ -359,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-tiktok@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261128T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok do deckbox da Viper
@@ -390,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261128T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck\, fichas e dado numa caixa só: o Deckb
@@ -414,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-feed@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Deck\, fichas e dado 
@@ -454,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -473,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261128T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -493,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-reels@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Deck\, fichas e dado numa caixa só: 
@@ -530,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-comentarios@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -552,7 +248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261126T224500Z
 DURATION:PT15M
 SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
@@ -599,7 +295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
@@ -637,7 +333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
@@ -661,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
@@ -708,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -732,7 +428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -756,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
@@ -803,7 +499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -825,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -865,7 +561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
@@ -906,7 +602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #9: Humility entra com Opalesce
@@ -934,7 +630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -961,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-feed@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #9: Humility entra com Opalescen
@@ -1007,7 +703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1031,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1055,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-reels@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #3: Cyclonic R
@@ -1102,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-comentarios@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261201T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1124,7 +820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-threads@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T213000Z
 DURATION:PT15M
 SUMMARY:18:30 Threads: Plantão: Ban de novembro: Pioneer e Modern perdem c
@@ -1156,7 +852,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-feed@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T213500Z
 DURATION:PT15M
 SUMMARY:18:35 Instagram feed: Plantão no feed: Ban de novembro: Pioneer e 
@@ -1197,7 +893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T214000Z
 DURATION:PT15M
 SUMMARY:18:40 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -1236,7 +932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-stories@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -1256,7 +952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-gravacao@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261130T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1307,14 +1003,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-tiktok@fontedemana.com.br
-DTSTAMP:20261201T013414Z
+DTSTAMP:20261201T102137Z
 DTSTART:20261201T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Dicionário do Commander #13: ban ou rotaç
  ão
 DESCRIPTION:Vídeo do Dicionário do Commander sobre ban e rotação\, com 
  você na abertura e no fecho. Postar com som e fixar o comentário.\n\nArq
- uivos:\n- Vídeo narrado do TikTok: https://fontedemana.com.br/pauta/2026-
+ uivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-
  12-01/tiktok/tiktok-narrado.mp4\n\nLegenda:\nBan ou rotação no Magic: qu
  al a diferença e o que muda no seu deck de Commander? O Dicionário do Co
  mmander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\n
@@ -1325,18 +1021,248 @@ DESCRIPTION:Vídeo do Dicionário do Commander sobre ban e rotação\, com
  mander nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O qu
  e muda por aqui é a lista de ban\, e o próximo anúncio do Commander sai
   em 14 de dezembro\, separado dos outros formatos.\n\nBan ou rotação: qu
- al já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#banlist #co
- mmander #mtg\n\nComentário fixado:\nBan ou rotação: qual já te pegou d
- e surpresa? Uma carta banida do seu deck ou uma coleção inteira saindo? 
- Toda terça tem um termo novo do Dicionário do Commander.\n\nPasso a pass
- o:\n1. Postar com um som em alta da biblioteca do TikTok\, com o volume da
-  música entre 15% e 20%.\n2. Voz própria não precisa de rótulo de IA.\
- n3. Fixar o comentário logo depois de postar.\n\nPauta completa: https://
- fontedemana.com.br/pauta/2026-12-01/#tiktok
+ al já te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#commander #
+ mtg\n\nComentário fixado:\nBan ou rotação: qual já te pegou de surpres
+ a? Uma carta banida do seu deck ou uma coleção inteira saindo? Toda ter
+ ça tem um termo novo do Dicionário do Commander.\n\nÁudio:\nEstilo: Lev
+ e e didático: pop eletrônico suave ou lo-fi\, sem letra.\nRitmo: Moderad
+ o\, uns 90 a 105 BPM\nPonto: Constante\, sem picos: a explicação é o fo
+ co.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Bibli
+ oteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar
+ \, use a biblioteca de música comercial.\nBusque por: upbeat lofi\, light
+  pop\, explainer\n\nPasso a passo:\n1. Postar com um som em alta da biblio
+ teca do TikTok\, com o volume da música entre 15% e 20%.\n2. Voz própria
+  não precisa de rótulo de IA.\n3. Fixar o comentário logo depois de pos
+ tar.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-01/#tikto
+ k
 URL:https://fontedemana.com.br/pauta/2026-12-01/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:TikTok: Postar o Dicionário do Commander #13: ban ou rotação
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-threads-manha@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261201T153000Z
+DURATION:PT15M
+SUMMARY:12:30 Threads: Debate: Dicionário do Commander #13: ban ou rotaç
+ ão? O ban de 30/11…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Dicionário do Co
+ mmander) para puxar conversa.\n\nPost:\nOntem a Wizards baniu 6 cartas ent
+ re Modern e Pioneer. No Commander\, nada mudou: o formato tem anúncio pr
+ óprio\, em 14 de dezembro.\n\nBan é cirurgia: tira uma carta. Rotação 
+ é calendário: tira a coleção toda\, e em 2027 seis coleções saem do 
+ Standard. No Commander só existe ban\, e tem gente que joga Commander só
+  por isso.\n\nNa sua mesa\, o que pesa mais: o medo de ver uma carta do se
+ u deck banida\, ou a liberdade de usar carta de qualquer época?\n\nPasso 
+ a passo:\n1. Abra o Threads e cole o Post.\n2. Toque em Adicionar tópico 
+ e escolha Magic the Gathering.\n3. Publique e responda quem comentar na pr
+ imeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-0
+ 1/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-01/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Dicionário do Commander #13: ban ou rotação
+ ? O ban de 30/11…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-threads-conversa@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261201T154500Z
+DURATION:PT15M
+SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-01/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-01/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-feed@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261201T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Dicionário do Commander #13: ban ou rotaçã
+ o? O ban de 30/11 e a…
+DESCRIPTION:Carrossel original de 7 imagens (Dicionário do Commander): Dic
+ ionário do Commander #13: ban ou rotação? O ban de 30/11 e a rotação 
+ de 2027. Feito para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: 
+ https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-01.jpg\n- I
+ magem 2 de 7: https://fontedemana.com.br/pauta/2026-12-01/original/carross
+ el-02.jpg\n- Imagem 3 de 7: https://fontedemana.com.br/pauta/2026-12-01/or
+ iginal/carrossel-03.jpg\n- Imagem 4 de 7: https://fontedemana.com.br/pauta
+ /2026-12-01/original/carrossel-04.jpg\n- Imagem 5 de 7: https://fontedeman
+ a.com.br/pauta/2026-12-01/original/carrossel-05.jpg\n- Imagem 6 de 7: http
+ s://fontedemana.com.br/pauta/2026-12-01/original/carrossel-06.jpg\n- Image
+ m 7 de 7: https://fontedemana.com.br/pauta/2026-12-01/original/carrossel-0
+ 7.jpg\n\nLegenda:\nBan ou rotação no Magic: qual a diferença e o que mu
+ da no seu deck de Commander? O Dicionário do Commander #13 explica com o 
+ ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma 
+ carta que quebrou o formato\, sem data fixa. Em 30/11 a Wizards baniu 2 ca
+ rtas no Modern e 4 no Pioneer.\n\nRotação é calendário: coleções int
+ eiras saem do Standard de uma vez. Em 2026 não teve rotação\; com a pri
+ meira coleção de 2027 saem Wilds of Eldraine\, Ixalan\, Karlov Manor\, T
+ hunder Junction\, Bloomburrow e Duskmourn.\n\nNo Commander nada roda: o Li
+ ghtning Bolt é de 1993 e vale até hoje. O que muda por aqui é a lista d
+ e ban\, e o próximo anúncio do Commander sai em 14 de dezembro\, separad
+ o dos outros formatos\, podendo mexer em ban\, desban\, Game Changers e br
+ ackets.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.co
+ m.br\n\nBan ou rotação: qual já te pegou de surpresa?\n\n#commander #mt
+ g\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Conte
+ nt Policy. Not approved/endorsed by Wizards. Portions of the materials use
+ d are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁu
+ dio:\nEstilo: Leve e didático: pop eletrônico suave ou lo-fi\, sem letra
+ .\nRitmo: Moderado\, uns 90 a 105 BPM\nPonto: Constante\, sem picos: a exp
+ licação é o foco.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a 
+ voz.\nOnde: Em Adicionar música\, só aparece o que a conta profissional 
+ pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por:
+  upbeat lofi\, light pop\, explainer\n\nPasso a passo:\n1. No Instagram\, 
+ toque em + e escolha Post.\n2. Selecione as 7 imagens na ordem\, da 1 à 7
+ .\n3. Toque em Adicionar música e escolha uma em alta que combine com o t
+ ema.\n4. Cole a Legenda e publique.\n\nPauta completa: https://fontedemana
+ .com.br/pauta/2026-12-01/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-01/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Dicionário do Commander #13: ban ou rotação?
+  O ban de 30/11 e a…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261201T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: O que 
+ já te pegou de surpresa no Magic? com Ban\, Rotação e Nenhum dos dois.\
+ n3. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-
+ 01/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-01/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-stories-tarde@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261201T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Rhystic Study no Topdeck do Dia e o stick
+ er de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https
+ ://fontedemana.com.br/kit/ed57/carrossel-04.jpg\n\nÁudio:\nEstilo: Ambien
+ te suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPo
+ nto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
+ brir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pod
+ e usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lo
+ fi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e post
+ e no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o t
+ exto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPau
+ ta completa: https://fontedemana.com.br/pauta/2026-12-01/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-01/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-reels@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261201T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #13: ban ou 
+ rotação? O ban…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 01/tiktok/tiktok-narrado.mp4\n\nLegenda:\nBan ou rotação no Magic: qual 
+ a diferença e o que muda no seu deck de Commander? O Dicionário do Comma
+ nder #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan
+  é cirurgia: tira uma carta que quebrou o formato\, sem data fixa. Em 30/
+ 11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\nRotação é calend
+ ário: coleções inteiras saem do Standard de uma vez. Não teve rotaçã
+ o em 2026\, e a próxima vem com a primeira coleção de 2027.\nNo Command
+ er nada roda: carta de 1993 como o Lightning Bolt vale até hoje. O que mu
+ da por aqui é a lista de ban\, e o próximo anúncio do Commander sai em 
+ 14 de dezembro\, separado dos outros formatos.\n\nBan ou rotação: qual j
+ á te pegou de surpresa?\n\nMais no fontedemana.com.br\n\n#commander #mtg\
+ n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content
+  Policy. Not approved/endorsed by Wizards. Portions of the materials used 
+ are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComen
+ tário fixado:\nBan ou rotação: qual já te pegou de surpresa? Uma carta
+  banida do seu deck ou uma coleção inteira saindo? Toda terça tem um te
+ rmo novo do Dicionário do Commander.\n\nÁudio:\nEstilo: Leve e didático
+ : pop eletrônico suave ou lo-fi\, sem letra.\nRitmo: Moderado\, uns 90 a 
+ 105 BPM\nPonto: Constante\, sem picos: a explicação é o foco.\nVolume: 
+ Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Ro
+ yalty free (Sound Collection). Música em alta impede impulsionar.\nBusque
+  por: upbeat lofi\, light pop\, explainer\n\nPasso a passo:\n1. No Instagr
+ am\, toque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca
+  o salvo do TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em 
+ Áudio\, abra a aba Royalty free (Sound Collection) e ponha uma música co
+ m volume baixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Ree
+ l com música licenciada não pode ser impulsionado.\n4. Na capa\, use o p
+ rimeiro quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o co
+ mentário e responda quem comentar na primeira hora.\n\nPauta completa: ht
+ tps://fontedemana.com.br/pauta/2026-12-01/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-01/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Dicionário do Commander #13: ban ou ro
+ tação? O ban…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-01-comentarios@fontedemana.com.br
+DTSTAMP:20261201T102137Z
+DTSTART:20261202T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-01/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-01/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
