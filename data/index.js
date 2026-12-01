@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Rhystic Study",
   "Revel in Riches",
   "Halo Fountain",
   "Prosper, Tome-Bound",
@@ -55,6 +56,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 57,
+   "date": "2026-12-01",
+   "dateLabel": "Terça-feira, 1 de dezembro de 2026",
+   "head": "Commander fica fora do ban e ganha anúncio próprio em 14 de dezembro",
+   "biome": "U"
+  },
   {
    "n": 56,
    "date": "2026-11-30",
@@ -264,13 +272,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Domingo, 1º de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "W"
-  },
-  {
-   "n": 26,
-   "date": "2026-10-31",
-   "dateLabel": "Sábado, 31 de outubro de 2026",
-   "head": "Weekly Winners: Sphinx Sovereign sobe 223% com a The Ur-Sphinx",
-   "biome": "M"
   }
  ]
 };
