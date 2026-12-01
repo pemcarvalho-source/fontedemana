@@ -114,25 +114,29 @@
      },
      {
       "cor": "B",
-      "html": "A Wizards prometeu <b>mais uma atualização do Commander</b> ainda em 2026."
+      "html": "Próximo anúncio do Commander: <b>14 de dezembro</b>, separado dos outros formatos."
      },
      {
       "cor": "B",
       "html": "Antes de comprar carta cara, <b>confira a lista de ban</b> do formato."
      }
     ],
-    "fonte": "Fonte: Wizards of the Coast, nov 2026"
+    "fonte": "Fonte: Wizards e Gavin Verhey, 30 nov 2026",
+    "nota": {
+     "rotulo": "Em jogo",
+     "texto": "ban, desban, Game Changers e brackets. Rhystic Study é o nome mais citado."
+    }
    }
   ],
   "cta": {
    "pergunta": "Ban ou rotação: <b>qual já te pegou</b> de surpresa?",
-   "quando": "Toda terça tem um termo novo do Dicionário",
+   "quando": "Em 14/12 tem anúncio do Commander",
    "salvar": "Guarde para explicar a diferença na próxima mesa"
   }
  },
- "legenda": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\n\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Em 2026 não teve rotação; com a primeira coleção de 2027 saem Wilds of Eldraine, Ixalan, Karlov Manor, Thunder Junction, Bloomburrow e Duskmourn.\n\nNo Commander nada roda: o Lightning Bolt é de 1993 e vale até hoje. O que muda por aqui é a lista de ban, e a Wizards prometeu mais uma atualização ainda em 2026.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.com.br\n\nBan ou rotação: qual já te pegou de surpresa?\n\n#banlist #commander #mtg",
+ "legenda": "Ban ou rotação no Magic: qual a diferença e o que muda no seu deck de Commander? O Dicionário do Commander #13 explica com o ban de 30 de novembro e a rotação de 2027.\n\nBan é cirurgia: tira uma carta que quebrou o formato, sem data fixa. Em 30/11 a Wizards baniu 2 cartas no Modern e 4 no Pioneer.\n\nRotação é calendário: coleções inteiras saem do Standard de uma vez. Em 2026 não teve rotação; com a primeira coleção de 2027 saem Wilds of Eldraine, Ixalan, Karlov Manor, Thunder Junction, Bloomburrow e Duskmourn.\n\nNo Commander nada roda: o Lightning Bolt é de 1993 e vale até hoje. O que muda por aqui é a lista de ban, e o próximo anúncio do Commander sai em 14 de dezembro, separado dos outros formatos, podendo mexer em ban, desban, Game Changers e brackets.\n\nFontes: Wizards of the Coast e Scryfall. Mais no fontedemana.com.br\n\nBan ou rotação: qual já te pegou de surpresa?\n\n#banlist #commander #mtg",
  "threads": {
-  "texto": "Ontem a Wizards baniu 6 cartas entre Modern e Pioneer. No Commander, nada mudou. E em 2027 seis coleções inteiras saem do Standard de uma vez.\n\nBan é cirurgia: tira uma carta. Rotação é calendário: tira a coleção toda. No Commander só existe a primeira, e tem gente que joga Commander justamente por isso.\n\nNa sua mesa, o que pesa mais: o medo de ver uma carta do seu deck banida, ou a liberdade de usar carta de qualquer época?",
+  "texto": "Ontem a Wizards baniu 6 cartas entre Modern e Pioneer. No Commander, nada mudou: o formato tem anúncio próprio, em 14 de dezembro.\n\nBan é cirurgia: tira uma carta. Rotação é calendário: tira a coleção toda, e em 2027 seis coleções saem do Standard. No Commander só existe ban, e tem gente que joga Commander só por isso.\n\nNa sua mesa, o que pesa mais: o medo de ver uma carta do seu deck banida, ou a liberdade de usar carta de qualquer época?",
   "obs": null
  },
  "enquete": {
