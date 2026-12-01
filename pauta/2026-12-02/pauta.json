@@ -1,0 +1,91 @@
+{
+ "data": "2026-12-02",
+ "fx": "Valores em reais pela cotação de 27 nov (Banco Central, PTAX).",
+ "avisos": [
+  {
+   "id": "gravacao",
+   "dia": "2026-12-01",
+   "hora": "19:15",
+   "rede": "Gravação",
+   "titulo": "Gravar a narração do TikTok de amanhã",
+   "oQue": "Deck em 40 segundos: Krenko, Mob Boss vence no turno 6 sem atacar. Sete cenas curtas, uma fala por cena, uns 45 s no total.",
+   "arquivos": [
+    {
+     "nome": "Vídeo mudo",
+     "url": "https://fontedemana.com.br/pauta/2026-12-02/tiktok/tiktok-mudo.mp4"
+    }
+   ],
+   "roteiro": [
+    {
+     "cena": "Cena 1, uns 6 s",
+     "tela": "Krenko, Mob Boss. 48 de dano em cada oponente no turno 6. Sem atacar. Plano em três passos, bracket 2 ou 3",
+     "fala": "Krenko tira 48 de vida de cada oponente no turno 6. E nem precisa atacar."
+    },
+    {
+     "cena": "Cena 2, uns 8 s",
+     "tela": "Krenko, Mob Boss. Vira e cria um goblin para cada goblin seu. US$ 2,51 (R$ 13,91)",
+     "fala": "Custa 2 dólares e meio, uns 14 reais. Cada vez que vira, cria um goblin para cada goblin que você tem."
+    },
+    {
+     "cena": "Cena 3, uns 8 s",
+     "tela": "Turno 3: Goblin Warchief. Goblin custa 1 a menos e já pode virar. US$ 1,20 (R$ 6,65)",
+     "fala": "Turno 3, Goblin Warchief. No turno 4 o Krenko sai mais barato e já vira: dois goblins viram quatro."
+    },
+    {
+     "cena": "Cena 4, uns 7 s",
+     "tela": "Turno 5: Thousand-Year Elixir. Desvira o Krenko: duas ativações no turno. US$ 16,44 (R$ 91,13)",
+     "fala": "Turno 5, Thousand-Year Elixir. Ele desvira o Krenko, que ativa duas vezes: de 4 para 16 goblins."
+    },
+    {
+     "cena": "Cena 5, uns 6 s",
+     "tela": "Turno 6: Impact Tremors. Cada goblin que entra tira 1 de cada oponente. US$ 2,38 (R$ 13,19)",
+     "fala": "Turno 6, Impact Tremors. Duas ativações criam 48 goblins: 48 de dano em cada oponente."
+    },
+    {
+     "cena": "Cena 6, uns 9 s",
+     "tela": "A lista inteira. Perto de US$ 320 (R$ 1.775,09). Lista média do EDHREC, somada no Scryfall. O risco: um board wipe antes do turno 6",
+     "fala": "A lista média do EDHREC sai perto de 320 dólares, uns 1.780 reais. O perigo é um board wipe antes da hora."
+    },
+    {
+     "cena": "Cena 7, uns 3 s",
+     "tela": "Todo dia no Instagram. Que carta você colocaria nesse deck? @fontedemana",
+     "fala": "Que carta você colocaria nesse deck?"
+    }
+   ],
+   "passos": [
+    "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+    "Nomeie os áudios cena_1, cena_2, até cena_7, na ordem do roteiro.",
+    "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-02\"."
+   ]
+  },
+  {
+   "id": "tiktok",
+   "hora": "11:30",
+   "rede": "TikTok",
+   "titulo": "Postar o TikTok: Krenko vence no turno 6",
+   "oQue": "Deck em 40 segundos do Krenko, Mob Boss: o plano em três passos, com Goblin Warchief, Thousand-Year Elixir e Impact Tremors.",
+   "arquivos": [
+    {
+     "nome": "Vídeo do TikTok",
+     "url": "https://fontedemana.com.br/pauta/2026-12-02/tiktok/tiktok-mudo.mp4"
+    }
+   ],
+   "textos": [
+    {
+     "rotulo": "Legenda",
+     "texto": "Deck de Commander do Krenko, Mob Boss: 48 de dano em cada oponente no turno 6, sem atacar. Que carta você colocaria nesse deck?\n\nO plano em três passos: Goblin Warchief no turno 3, Thousand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º comandante mais jogado do EDHREC, com mais de 45 mil decks. O plano cabe no bracket 2 ou 3 e a lista média do EDHREC sai perto de US$ 320 (R$ 1.775,09) no Scryfall.\n\nReais pela cotação de 27 nov (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#krenko #commander #mtg"
+    },
+    {
+     "rotulo": "Comentário fixado",
+     "texto": "Que carta você colocaria nesse deck? Purphoros, Goblin Chieftain ou outra? Deck em 40 segundos: um comandante e o plano em três passos. Lista e fontes em fontedemana.com.br"
+    }
+   ],
+   "passos": [
+    "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
+    "Voz própria não precisa de rótulo de IA.",
+    "Fixe o comentário logo depois de postar.",
+    "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+   ]
+  }
+ ]
+}

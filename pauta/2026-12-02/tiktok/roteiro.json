@@ -1,0 +1,95 @@
+{
+ "data": "2026-12-02",
+ "pilar": "deck",
+ "tema": "Krenko, Mob Boss vence no turno 6 sem atacar",
+ "item": null,
+ "arte": "pauta/2026-12-02/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-02/tiktok/carta.jpg",
+ "credito": "Arte: Krenko, Mob Boss, Lie Setiawan",
+ "fx": "Reais pela cotação de 27 nov (Banco Central, PTAX)",
+ "legenda": "Deck de Commander do Krenko, Mob Boss: 48 de dano em cada oponente no turno 6, sem atacar. Que carta você colocaria nesse deck?\n\nO plano em três passos: Goblin Warchief no turno 3, Thousand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º comandante mais jogado do EDHREC, com mais de 45 mil decks. O plano cabe no bracket 2 ou 3 e a lista média do EDHREC sai perto de US$ 320 (R$ 1.775,09) no Scryfall.\n\nReais pela cotação de 27 nov (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#krenko #commander #mtg",
+ "comentario": "Que carta você colocaria nesse deck? Purphoros, Goblin Chieftain ou outra? Deck em 40 segundos: um comandante e o plano em três passos. Lista e fontes em fontedemana.com.br",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "R",
+   "chip": "Deck em 40 s",
+   "kicker": "Krenko, Mob Boss",
+   "titulo": "48 de dano em cada oponente no turno 6",
+   "sub": "Sem atacar. Plano em três passos, bracket 2 ou 3",
+   "narracao": "Krenko tira 48 de vida de cada oponente no turno 6. E nem precisa atacar.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "chip": "O comandante",
+   "kicker": "Krenko, Mob Boss",
+   "carta": "pauta/2026-12-02/tiktok/carta-1.jpg",
+   "valor": "US$ 2,51",
+   "real": "(R$ 13,91)",
+   "sub": "Vira e cria um goblin para cada goblin seu",
+   "fonte": "Scryfall, 1 dez 2026",
+   "narracao": "Custa 2 dólares e meio, uns 14 reais. Cada vez que vira, cria um goblin para cada goblin que você tem.",
+   "segundos": 8.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "chip": "Passo 1, início",
+   "kicker": "Turno 3: Goblin Warchief",
+   "carta": "pauta/2026-12-02/tiktok/carta-2.jpg",
+   "valor": "US$ 1,20",
+   "real": "(R$ 6,65)",
+   "sub": "Goblin custa 1 a menos e já pode virar",
+   "fonte": "Scryfall, 1 dez 2026",
+   "narracao": "Turno 3, Goblin Warchief. No turno 4 o Krenko sai mais barato e já vira: dois goblins viram quatro.",
+   "segundos": 7.6
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "chip": "Passo 2, meio",
+   "kicker": "Turno 5: Thousand-Year Elixir",
+   "carta": "pauta/2026-12-02/tiktok/carta-3.jpg",
+   "valor": "US$ 16,44",
+   "real": "(R$ 91,13)",
+   "sub": "Desvira o Krenko: duas ativações no turno",
+   "fonte": "Scryfall, 1 dez 2026",
+   "narracao": "Turno 5, Thousand-Year Elixir. Ele desvira o Krenko, que ativa duas vezes: de 4 para 16 goblins.",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "chip": "Passo 3, vitória",
+   "kicker": "Turno 6: Impact Tremors",
+   "carta": "pauta/2026-12-02/tiktok/carta-4.jpg",
+   "valor": "US$ 2,38",
+   "real": "(R$ 13,19)",
+   "sub": "Cada goblin que entra tira 1 de cada oponente",
+   "fonte": "Scryfall, 1 dez 2026",
+   "narracao": "Turno 6, Impact Tremors. Duas ativações criam 48 goblins: 48 de dano em cada oponente.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "A",
+   "kicker": "A lista inteira",
+   "titulo": "Perto de US$ 320 (R$ 1.775,09)",
+   "sub": "Lista média do EDHREC, somada no Scryfall",
+   "rodape": "O risco: um board wipe antes do turno 6",
+   "narracao": "A lista média do EDHREC sai perto de 320 dólares, uns 1.780 reais. O perigo é um board wipe antes da hora.",
+   "segundos": 8.7
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Todo dia no Instagram",
+   "titulo": "Que carta você colocaria nesse deck?",
+   "destaque": "@fontedemana",
+   "narracao": "Que carta você colocaria nesse deck?",
+   "segundos": 2.8
+  }
+ ]
+}
