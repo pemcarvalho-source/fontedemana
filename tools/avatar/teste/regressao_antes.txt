@@ -1,0 +1,22 @@
+Regressão da Fonte de Mana (2026-12-01 10:13 UTC)
+  jornal ed57        ok
+      OK, edição 57 válida. 2 manchetes, 2 sussurros, Topdeck: Rhystic Study
+  kit    ed57        ok
+  kit    ed56        ok
+  kit    ed55        ok
+  kit    ed54        ok
+  kit    ed53        ok
+  kit    ed52        ok
+  kit    ed51        ok
+  pauta  2026-11-25  ok
+  pauta  2026-11-26  ok
+  pauta  2026-11-27  diferente
+      mudou: .avisos[2].id, .avisos[2].hora, .avisos[2].rede, .avisos[2].titulo, .avisos[2].oQue, .avisos[2].textos[0].rotulo, .avisos[2].textos[0].texto, .avisos[2].textos[1]
+  pauta  2026-11-28  ok
+  pauta  2026-11-29  ok
+  pauta  2026-11-30  diferente
+      mudou: .avisos[2].id, .avisos[2].hora, .avisos[2].titulo, .avisos[2].oQue, .avisos[2].textos[0].texto, .avisos[2].passos[0], .avisos[2].passos[1], .avisos[2].passos[2]
+  pauta  2026-12-01  diferente
+      mudou: .avisos[1].arquivos[0].nome, .avisos[1].textos[0].texto, .avisos[1].audio, .avisos[2], .avisos[3], .avisos[4], .avisos[5], .avisos[6]
+RESULTADO: rodou, com diferenças
+exit 2

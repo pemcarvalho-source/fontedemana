@@ -182,6 +182,12 @@ if (!SO_PUB) {
     const R = plano.rosto || {}, rostoPilar = (R.pilares || []).includes(p.id) && (!(R.pilaresDesde || {})[p.id] || DATA >= R.pilaresDesde[p.id]);
     const soCena1 = (R.soCena1 || []).includes(p.id) && !(p.ajuste && p.ajuste.rosto);
     if (vale(plano.rosto) && vale(plano.video) && (rostoPilar || (p.ajuste && p.ajuste.rosto))) out.push(`Paulo no vídeo (cena do tipo rosto, desde ${plano.rosto.desde}; formato no tools/pauta/LEIA.md): ${soCena1 ? 'NESTE PILAR, SÓ A CENA 1 TEM O PAULO (ele fala o gancho para a câmera); todas as outras cenas seguem geradas, com a voz dele. ' : ''}${plano.rosto.regras.join(' ')} No aviso de gravação, cada linha do roteiro leva "como" (o que ele faz e mostra na cena, com "Rosto" ou "Só a voz"), e os passos levam estas dicas: ${plano.rosto.gravacao.join(' ')} Na mensagem final, diga logo na primeira linha que amanhã o Paulo aparece no vídeo e mande o roteiro cena a cena, com o que gravar em cada uma.`);
+    /* avatar (tools/avatar, plano.json > avatar): só com ativo true; desligado, esta saída não muda */
+    const AV = plano.avatar;
+    if (AV && AV.ativo === true && vale(AV) && vale(plano.video) && ((AV.pilares || []).includes(p.id) || (p.ajuste && p.ajuste.avatar))) {
+      let pers = null; try { pers = JSON.parse(ler(AV.personagem)); } catch (e) {}
+      out.push(`AVATAR (${pers ? pers.nome : 'personagem'}, ${AV.personagem}): ${pers ? pers.resumo + ' ' : ''}${(AV.regras || []).join(' ')} Orçamento do episódio: até ${AV.falasPorEpisodio} falas e ${AV.audioMaxSegundos} s de áudio; fala de até ${AV.falaMax.cena1} caracteres na primeira e ${AV.falaMax.demais} nas outras. Cada fala marca quem fala ("avatar" ou "paulo") e o arquivo do áudio (cena_1, cena_2...). No aviso de gravação, uma linha por fala com quem fala e a entonação, como em tools/avatar/exemplo/GRAVAR.md.${pers ? ' Bíblia: ' + pers.biblia + '.' : ''}`);
+    }
     if (vale(plano.legenda)) out.push('Legendas: ' + plano.legenda.regras.join(' '));
     if (vale(plano.threadsRegras)) out.push(`Threads (post das 10:30, regras desde ${plano.threadsRegras.desde}; valem para o campo threads do original.json): ${plano.threadsRegras.regras.join(' ')}`);
     const cx = plano.carrosselExtra;

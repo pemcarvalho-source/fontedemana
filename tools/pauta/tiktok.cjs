@@ -14,6 +14,9 @@
    Cena "carta": uma carta grande na tela, com o preço logo abaixo (Top 5, Deck, listas de cartas: uma carta por cena).
    Cena "clipe": um trecho de vídeo já gravado pelo Paulo (ex.: extras/lote/lote-01-bolha.mp4) no fundo, com o título por cima
    como na cena rosto; a voz vem do áudio da narração, como nas cenas geradas. No vídeo mudo, o trecho entra sem som.
+   Cena "avatar" (plano.json > avatar, só com avatar.ativo): o Cururu, o avatar da Fonte de Mana, falando na cena. No vídeo mudo
+   ela sai como cena de texto; na narração, o arquivo dessa cena é o clipe que o tools/avatar/clipe.cjs gera (o avatar com a
+   boca na voz do Paulo), e ele entra como o vídeo da cena rosto, com o título no alto.
    Formato do roteiro.json em tools/pauta/LEIA.md. */
 'use strict';
 const fs = require('fs'), path = require('path'), os = require('os'), cp = require('child_process');
@@ -26,7 +29,7 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(DATA)) { console.error('Uso: node tools/pauta/ti
 const DIR = path.join(ROOT, 'pauta', DATA, 'tiktok');
 const FPS = 30, FADE = 0.4;
 const SEPS = [' · ', ' – ', ' — ', '—'];
-const TIPOS = ['gancho', 'lista', 'texto', 'cta', 'quiz', 'resposta', 'combo', 'rosto', 'carta', 'clipe'];
+const TIPOS = ['gancho', 'lista', 'texto', 'cta', 'quiz', 'resposta', 'combo', 'rosto', 'carta', 'clipe', 'avatar'];
 /* Zona segura no quadro de 1080x1920 (medida num iPhone em 17 out 2026 e conferida com o guia de zonas seguras do TikTok):
    o app amplia o vídeo para preencher a tela e corta as laterais, o zoom do movimento corta mais 26 px por lado,
    os botões ocupam a direita da metade de baixo e a legenda ocupa o rodapé. Texto entre x 120 e 880 e acima de y 1560. */
@@ -39,6 +42,8 @@ const PLANO = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, '
 const V = PLANO.video && PLANO.video.desde && DATA >= PLANO.video.desde ? PLANO.video : null;
 /* Paulo no vídeo (plano.json > rosto): cena do tipo rosto, gravada por ele em vídeo, nos pilares da lista */
 const RO = V && PLANO.rosto && PLANO.rosto.desde && DATA >= PLANO.rosto.desde ? PLANO.rosto : null;
+/* Avatar (plano.json > avatar, tools/avatar): cena do tipo avatar só com avatar.ativo; desligado, ela é recusada e nada muda */
+const AV = V && PLANO.avatar && PLANO.avatar.ativo === true && (!PLANO.avatar.desde || DATA >= PLANO.avatar.desde) ? PLANO.avatar : null;
 
 const exists = p => { try { return fs.statSync(p).size > 0; } catch (e) { return false; } };
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -61,7 +66,7 @@ function validate(r) {
   req(Array.isArray(r.cenas) && r.cenas.length >= cmin && r.cenas.length <= cmax, `cenas precisa de ${cmin} a ${cmax} itens`);
   /* cena rosto curta (plano.json > rosto.fala, desde 29/10/2026): a tela não pode ficar no rosto muito tempo antes de trocar */
   const RF = RO && RO.fala && DATA >= RO.fala.desde ? RO.fala : null;
-  const falaMax = (c, i) => !V ? 260 : (RF && c.tipo === 'rosto') ? (i === 0 ? RF.cena1 : RF.outras) : (c.tipo === 'gancho' || (c.tipo === 'rosto' && i === 0)) ? V.ganchoMax : c.tipo === 'cta' ? V.ctaMax : V.narracaoMax;
+  const falaMax = (c, i) => !V ? 260 : (AV && c.tipo === 'avatar') ? (i === 0 ? AV.falaMax.cena1 : AV.falaMax.demais) : (RF && c.tipo === 'rosto') ? (i === 0 ? RF.cena1 : RF.outras) : (c.tipo === 'gancho' || (c.tipo === 'rosto' && i === 0)) ? V.ganchoMax : c.tipo === 'cta' ? V.ctaMax : V.narracaoMax;
   (r.cenas || []).forEach((c, i) => {
     const n = 'cenas[' + i + ']';
     req(TIPOS.includes(c.tipo), n + '.tipo precisa ser ' + TIPOS.join(', '));
@@ -78,6 +83,7 @@ function validate(r) {
     }
     req('WUBRGAM'.includes(c.cor || 'A') && String(c.cor || 'A').length === 1, n + '.cor inválida');
     len(c.narracao, falaMax(c, i), n + '.narracao');
+    if (c.tipo === 'avatar') req(AV, n + ': cena avatar só vale com plano.json > avatar.ativo (o avatar está desligado; ver tools/avatar/PILOTO.md)');
     if (c.tipo === 'rosto') { req(RO, n + ': cena rosto só vale a partir de ' + ((PLANO.rosto || {}).desde || 'plano.json > rosto.desde')); len(c.gravar, 140, n + '.gravar (o que o Paulo mostra e faz na gravação)'); }
     if (c.tipo === 'clipe') {
       req(V, n + ': cena clipe só vale no molde novo (plano.json > video)');
@@ -117,7 +123,7 @@ function validate(r) {
       const ajuste = (PLANO.trocas || []).find(t => t.dia === DATA && t.pilar === r.pilar);
       const rostoPilar = (RO.pilares || []).includes(r.pilar) && (!(RO.pilaresDesde || {})[r.pilar] || DATA >= RO.pilaresDesde[r.pilar]);
       if (rostoPilar && (RO.soCena1 || []).includes(r.pilar) && !(ajuste && ajuste.rosto)) req(nr <= 1, 'no pilar ' + r.pilar + ' só a cena 1 tem o Paulo (plano.json > rosto.soCena1); as outras cenas são geradas');
-      if (rostoPilar || (ajuste && ajuste.rosto)) req(r.cenas[0] && r.cenas[0].tipo === 'rosto', 'no pilar ' + r.pilar + ' o Paulo aparece no vídeo: a cena 1 precisa ser do tipo rosto (plano.json > rosto)');
+      if (rostoPilar || (ajuste && ajuste.rosto)) req(r.cenas[0] && (r.cenas[0].tipo === 'rosto' || (AV && r.cenas[0].tipo === 'avatar')), 'no pilar ' + r.pilar + ' o Paulo aparece no vídeo: a cena 1 precisa ser do tipo rosto (plano.json > rosto)' + (AV ? ' ou avatar' : ''));
       req(nr <= (RO.maxCenas || 3), `no máximo ${RO.maxCenas || 3} cenas rosto por vídeo (tem ${nr})`);
     }
     if (r.ganchoB != null) {
@@ -135,7 +141,7 @@ function validate(r) {
       const soma = est.reduce((a, b) => a + b, 0);
       const teto = (V.longos || []).includes(r.pilar) ? V.segundosLongos : V.segundos[1];
       req(soma <= teto + 2, `a fala soma uns ${soma.toFixed(0)} s (máximo ${teto} s${r.pilar ? ' para o pilar ' + r.pilar : ''}, sem contar a contagem): encurte as falas ou tire uma cena`);
-      r.cenas.forEach((c, i) => { if (c.tipo === 'rosto' || c.tipo === 'clipe') return; const b = nBlocos(c), cada = est[i] / b; req(cada <= V.parado, `cena ${i + 1} fica uns ${cada.toFixed(1)} s com a mesma tela (${b} ${b > 1 ? 'partes' : 'parte'} para ${est[i].toFixed(1)} s de fala): encurte a fala, acrescente sub ou rodapé, ou divida em duas cenas`); });
+      r.cenas.forEach((c, i) => { if (c.tipo === 'rosto' || c.tipo === 'clipe' || c.tipo === 'avatar') return; const b = nBlocos(c), cada = est[i] / b; req(cada <= V.parado, `cena ${i + 1} fica uns ${cada.toFixed(1)} s com a mesma tela (${b} ${b > 1 ? 'partes' : 'parte'} para ${est[i].toFixed(1)} s de fala): encurte a fala, acrescente sub ou rodapé, ou divida em duas cenas`); });
     }
   } else req(r.ganchoB == null, 'ganchoB só vale a partir de ' + ((PLANO.video || {}).desde || 'a data do molde novo'));
   // isca de engajamento (plano.json > isca, desde 26 out 2026): fala, tela, legenda e comentário sem "comenta X", "marca quem" ou "manda pro amigo"
@@ -299,7 +305,7 @@ h1{font-family:CZ;font-weight:700;font-size:80px;line-height:1.05;margin-top:22p
       <div class="body" style="top:1050px"><div class="kicker"${h(1)}>${pip(c.cor || 'M')} ${esc(c.kicker)}</div>
       <h1 style="font-size:76px">${rich(c.titulo)}</h1>${c.destaque ? '<div class="big"' + h(2) + '>' + esc(c.destaque) + '</div>' : ''}${fx}</div>`;
   } else {
-    const g = c.tipo === 'gancho' || (c.tipo === 'rosto' && i === 0);   /* cena rosto sem o vídeo do Paulo: sai como texto (ou gancho, se for a 1) */
+    const g = c.tipo === 'gancho' || ((c.tipo === 'rosto' || c.tipo === 'avatar') && i === 0);   /* cena rosto sem o vídeo do Paulo: sai como texto (ou gancho, se for a 1) */
     const t = g ? 1000 : 860;
     ah = g ? 1000 : 820;
     inner = `<div class="art"></div>${top}${cred}<div class="body" style="top:${t}px"><div class="kicker"${h(1)}>${pip(c.cor || 'A')} ${esc(c.kicker)}</div>
@@ -319,7 +325,7 @@ function overlayHTML(r, c) {
   /* "caixa": "cima" numa cena rosto (desde 9/11/2026): para quando o rosto ficou na metade de baixo do vídeo gravado */
   const baixo = c.tipo === 'rosto' && c.caixa !== 'cima' && c.caixa !== 'topo';
   /* "caixa": "topo" (desde 9/11/2026): marca e caixa mais para cima, para o título ficar acima da cabeça quando o rosto está alto */
-  const alto = c.caixa === 'topo';
+  const alto = c.caixa === 'topo' || (c.tipo === 'avatar' && c.caixa !== 'cima');
   const cor = c.cor || 'A';
   const pip = cor === 'M' ? '<span class="pip p-M" style="--s:40px"><i class="wd wW"></i><i class="wd wU"></i><i class="wd wB"></i><i class="wd wR"></i><i class="wd wG"></i></span>' : `<span class="pip p-${cor}" style="--s:40px"></span>`;
   const extra = `html,body{background:transparent!important}
@@ -361,7 +367,7 @@ async function renderFrames(r) {
     await shot(pageHTML(r, c, i, null), 'cena-' + tag, rotulo, true);
     if (V) for (let k = 1; k < nBlocos(c); k++) await shot(pageHTML(r, c, i, null, k), 'cena-' + tag + '-p' + k, rotulo, false);
     for (const n of contagemDe(c)) await shot(pageHTML(r, c, i, n), 'cena-' + tag + '-c' + n, rotulo, true);
-    if ((c.tipo === 'rosto' || c.tipo === 'clipe') && tag !== '1b') {
+    if ((c.tipo === 'rosto' || c.tipo === 'clipe' || c.tipo === 'avatar') && tag !== '1b') {
       const f = path.join(tmp, 'cena-' + tag + '-rosto.html');
       fs.writeFileSync(f, overlayHTML(r, c));
       await pg.goto(furl(f)); await pg.evaluate(() => document.fonts.ready); await pg.waitForTimeout(250);
@@ -520,6 +526,7 @@ function buildVideo(frames, lens, audios, out, conts) {
   const rp = path.join(DIR, 'roteiro.json');
   if (!exists(rp)) { console.error('Não achei ' + rp); process.exit(1); }
   const r = JSON.parse(fs.readFileSync(rp, 'utf8'));
+  if (r.avatar === true) { console.log('ERROS:\n  roteiro de episódio com o avatar: use node tools/avatar/render.cjs (tools/pauta/LEIA.md, Avatar)'); process.exit(1); }
   const E = validate(r);
   if (E.length) { console.log('ERROS:\n' + E.map(e => '  ' + e).join('\n')); process.exit(1); }
   const conts = r.cenas.map((c, i) => contagemDe(c).map(n => quadroDe(i, n)));
@@ -545,13 +552,13 @@ function buildVideo(frames, lens, audios, out, conts) {
       console.log('OK, ' + n + ' cenas em ' + nQuadros + ' quadros (cada parte entra em até ' + V.parado + ' s)' + (nConta ? ' com contagem de ' + nConta + ' s depois da pergunta' : '') + ', vídeo mudo de ' + total.toFixed(1) + ' s em pauta/' + DATA + '/tiktok/tiktok-mudo.mp4' + msgB);
     } else {
       if (AUDIOS.length !== n && !(B && AUDIOS.length === n + 1)) { console.log('ERROS:\n  mande um áudio por cena' + (B ? ' e, por último, o do gancho B' : '') + ': o roteiro tem ' + n + ' cenas' + (B ? ' mais o gancho B' : '') + ' e chegaram ' + AUDIOS.length + ' áudios'); process.exit(1); }
-      const overlays = r.cenas.map((c, i) => c.tipo === 'rosto' || c.tipo === 'clipe' ? overlayDe(i) : null).filter(Boolean);
+      const overlays = r.cenas.map((c, i) => c.tipo === 'rosto' || c.tipo === 'clipe' || c.tipo === 'avatar' ? overlayDe(i) : null).filter(Boolean);
       const todos = steps.concat(B ? [stepsB[0]] : []).every(s => s.every(exists)) && conts.every(l => l.every(exists)) && overlays.every(exists);
       if (!todos) await renderFrames(r);
       const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fdm-narr-'));
       /* cada arquivo pode ser áudio ou vídeo: na cena rosto, o vídeo entra na tela; nas outras, só a voz */
       const prep = AUDIOS.map((a, i) => {
-        if (i < n && r.cenas[i].tipo === 'rosto' && temVideo(a)) return cenaRosto(a, overlayDe(i), tmp, i + 1);
+        if (i < n && (r.cenas[i].tipo === 'rosto' || r.cenas[i].tipo === 'avatar') && temVideo(a)) return cenaRosto(a, overlayDe(i), tmp, i + 1);
         const o = path.join(tmp, 'c' + (i + 1) + '.wav');
         run(['-y', '-loglevel', 'error', '-i', a, '-vn', '-af', 'silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.15,areverse,aresample=48000', '-ac', '2', o]);
         return { audio: o };
@@ -564,7 +571,8 @@ function buildVideo(frames, lens, audios, out, conts) {
       /* cena clipe: o trecho gravado entra no lugar do quadro, com a voz da narração por cima */
       r.cenas.forEach((c, i) => { if (c.tipo === 'clipe' && !prep[i].video) stepsN[i] = { video: cenaClipe(c, overlayDe(i), tmp, i + 1, lens[i]) }; });
       const total = buildVideoV(stepsN, lens, principais, path.join(DIR, 'tiktok-narrado.mp4'), conts, leads);
-      const comRosto = prep.slice(0, n).map((x, i) => x.video ? i + 1 : 0).filter(Boolean);
+      const comRosto = prep.slice(0, n).map((x, i) => x.video && r.cenas[i].tipo !== 'avatar' ? i + 1 : 0).filter(Boolean);
+      const comAvatar = r.cenas.map((c, i) => c.tipo === 'avatar' && prep[i] && prep[i].video ? i + 1 : 0).filter(Boolean);
       const faltaRosto = r.cenas.map((c, i) => c.tipo === 'rosto' && !prep[i].video ? i + 1 : 0).filter(Boolean);
       if (RO) { r.rostoGravado = comRosto.length > 0; fs.writeFileSync(rp, JSON.stringify(r, null, 1) + '\n'); }
       let msgB = '';
@@ -573,7 +581,7 @@ function buildVideo(frames, lens, audios, out, conts) {
         const tB = buildVideoV([stepsB[0]].concat(stepsN.slice(1)), [dur(aB) + 0.8].concat(lens.slice(1)), [aB].concat(principais.slice(1)), path.join(DIR, 'tiktok-teste-narrado.mp4'), contsB, [0.35].concat(leads.slice(1)));
         msgB = '; versão de teste narrada de ' + tB.toFixed(1) + ' s em pauta/' + DATA + '/tiktok/tiktok-teste-narrado.mp4' + (clean[n] ? '' : ' (sem o áudio do gancho B: usei a fala da cena 1)');
       }
-      console.log('OK, vídeo narrado de ' + total.toFixed(1) + ' s em pauta/' + DATA + '/tiktok/tiktok-narrado.mp4 (cenas de ' + lens.map(x => x.toFixed(1)).join(', ') + ' s)' + (comRosto.length ? '; com o Paulo na tela na' + (comRosto.length > 1 ? 's cenas ' : ' cena ') + comRosto.join(', ') : '') + (faltaRosto.length ? '; sem vídeo na' + (faltaRosto.length > 1 ? 's cenas rosto ' : ' cena rosto ') + faltaRosto.join(', ') + ' (saiu como texto)' : '') + msgB);
+      console.log('OK, vídeo narrado de ' + total.toFixed(1) + ' s em pauta/' + DATA + '/tiktok/tiktok-narrado.mp4 (cenas de ' + lens.map(x => x.toFixed(1)).join(', ') + ' s)' + (comRosto.length ? '; com o Paulo na tela na' + (comRosto.length > 1 ? 's cenas ' : ' cena ') + comRosto.join(', ') : '') + (comAvatar.length ? '; com o avatar na' + (comAvatar.length > 1 ? 's cenas ' : ' cena ') + comAvatar.join(', ') : '') + (faltaRosto.length ? '; sem vídeo na' + (faltaRosto.length > 1 ? 's cenas rosto ' : ' cena rosto ') + faltaRosto.join(', ') + ' (saiu como texto)' : '') + msgB);
     }
   } else if (!AUDIOS) {
     const frames = await renderFrames(r);

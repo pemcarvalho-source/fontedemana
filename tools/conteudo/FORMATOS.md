@@ -178,6 +178,17 @@ As mãos do Paulo na mesa, filmadas de cima, com a carta física e os marcadores
 
 Uma mecânica em duas peças. **Lado B**: as 5 subestimadas, com poucos decks do tema no EDHREC (número e percentual na tela), preço baixo e um motivo claro para entrar. **Lado A**: as 5 mais jogadas do tema no EDHREC. A segunda peça lembra a primeira ("lembra das subestimadas?"). Começa com marcadores +1/+1 (filas do `plano.json`); depois fichas, sacrifício, landfall e proliferar, com aprovação do Paulo. "Subestimada" e "mais jogada" sempre com o número do EDHREC, nunca opinião solta, e o texto da carta conferido no Scryfall. Cartas de carrossel de referência não entram (regra de ouro).
 
+## Avatar: o Cururu (proposta de 1 dez 2026, desligado)
+
+Um personagem original da Fonte de Mana que aparece com o Paulo nos vídeos: o **Cururu**, sapo-cururu veterano de moletom turquesa, que dá palpite em toda jogada, tem certeza de tudo e confere no caderninho de regras quando erra. O Paulo dubla a voz dele. Bíblia em `tools/avatar/personagem/cururu/BIBLIA.md`, ferramentas em `tools/avatar/README.md`, piloto proposto em `tools/avatar/PILOTO.md`. Só entra quando o Paulo aprovar e `plano.json` > `avatar.ativo` virar true.
+
+- **Dupla**: o Cururu faz a pergunta (a promessa), defende a resposta "óbvia" da mesa e comemora antes da hora; o Paulo, em voz fora do quadro, traz a regra com o número; o Cururu se corrige com graça. O erro é sempre a dúvida comum, nunca deboche de quem joga.
+- **Na tela**: o Cururu de corpo inteiro à esquerda, com metade da altura do quadro, em pé na mesa; marca, título, cartas, opções e regra no alto e à direita. Falas com legenda: balão claro para o Cururu, caixa escura com "Paulo" para a voz dele.
+- **Carga**: no máximo 6 falas e 60 s de áudio, um áudio por fala (cena_1, cena_2...). Primeira fala até 60 caracteres, as outras até 80. Substitui uma peça que já existe (troca), nunca soma.
+- **Cartas**: só a imagem oficial, ao lado do Cururu, nunca na mão dele nem redesenhadas.
+- **Encaixe**: melhor no Chama o Juiz, no Dicionário (ele comete o erro comum), no Qual entra? e no Debate (ele defende um lado), no Toda mesa tem um (com cuidado de humor) e no Combo (conta os gatilhos nos dedos). Pouco encaixe em notícia, Bolsa de Mana e Vitrine.
+- **Exemplo pronto**: Chama o Juiz dos dois drenos com board wipe, em `tools/avatar/exemplo/`.
+
 ## Formatos dos pilares que já existiam
 
 - **Top 5**: uma carta por tela com imagem, decks no EDHREC e preço; número no título da capa; CTA com motivo para salvar.

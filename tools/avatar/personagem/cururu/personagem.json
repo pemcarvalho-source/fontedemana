@@ -1,0 +1,59 @@
+{
+ "nome": "Cururu",
+ "slug": "cururu",
+ "tipo": "rig",
+ "versao": 1,
+ "resumo": "Sapo-cururu veterano de mesa, de moletom da Fonte de Mana: dá palpite em toda jogada, tem certeza de tudo e confere no caderninho quando erra.",
+ "arte": "tools/avatar/personagem/cururu/arte.js",
+ "biblia": "tools/avatar/personagem/cururu/BIBLIA.md",
+ "caixa": {"largura": 1000, "altura": 1260, "chao": 1200, "centro": 500},
+ "noQuadro": {"escala": 0.92, "x": 310, "pes": 1700, "nota": "No quadro de 1080x1920: centro dos pés em x 310 e y 1700, cerca de 960 px de altura (50% do quadro), à esquerda; cartas e título ficam no alto e à direita."},
+ "paleta": {
+  "fundoMarca": "#0F0F13",
+  "acento": "#1F8A84",
+  "acentoClaro": "#3BB0A6",
+  "acentoSombra": "#14625E",
+  "pele": "#86813F",
+  "peleClara": "#A9A55E",
+  "peleSombra": "#5E5B2B",
+  "barriga": "#EBDDAE",
+  "olho": "#D9A633",
+  "traco": "#2A1D12",
+  "bermuda": "#2C2B37",
+  "ouro": "#D6B860",
+  "caderno": "#6E4026",
+  "detalhesCincoCores": {"W": "#E4DECB", "U": "#1C6BAD", "B": "#2E2A29", "R": "#C33F2B", "G": "#1F6B3F"},
+  "nota": "As cinco cores aparecem só nas abas do caderninho e nas gotinhas do bordado da fonte, em fila, nunca em círculo nem como símbolo de mana."
+ },
+ "bocas": {
+  "formas": ["fechada", "entreaberta", "aberta", "bem_aberta", "redonda", "fv"],
+  "rhubarb": {"A": "fechada", "B": "entreaberta", "C": "aberta", "D": "bem_aberta", "E": "redonda", "F": "redonda", "G": "fv", "H": "entreaberta", "X": "fechada"}
+ },
+ "expressoes": {
+  "neutra": {"olhos": {"pal": 0.18, "palBaixo": 0.08, "arregala": 0, "feliz": 0}, "sobr": {"e": {"y": 0, "rot": 0}, "d": {"y": 0, "rot": 0}}, "boca": {"sorriso": 0.3, "assim": 0}, "cabeca": {"rot": 0}},
+  "fala": {"olhos": {"pal": 0.1, "palBaixo": 0.05, "arregala": 0, "feliz": 0}, "sobr": {"e": {"y": -10, "rot": 0}, "d": {"y": -10, "rot": 0}}, "boca": {"sorriso": 0.2, "assim": 0}, "cabeca": {"rot": 0}},
+  "confiante": {"olhos": {"pal": 0.3, "palBaixo": 0.12, "arregala": 0, "feliz": 0}, "sobr": {"e": {"y": -4, "rot": 4}, "d": {"y": -16, "rot": -6}}, "boca": {"sorriso": 0.5, "assim": 0.4}, "cabeca": {"rot": -3}},
+  "surpresa": {"olhos": {"pal": 0, "palBaixo": 0, "arregala": 1, "feliz": 0}, "sobr": {"e": {"y": -34, "rot": -6}, "d": {"y": -34, "rot": -6}}, "boca": {"sorriso": 0, "assim": 0, "abre": 0.6, "larg": 0.55, "redondo": 0.7}, "cabeca": {"rot": 0}},
+  "duvida": {"olhos": {"pal": 0.2, "palBaixo": 0.05, "arregala": 0, "feliz": 0}, "sobr": {"e": {"y": -26, "rot": -10}, "d": {"y": 8, "rot": 14}}, "boca": {"sorriso": -0.35, "assim": 0.6}, "cabeca": {"rot": -5}},
+  "deboche": {"olhos": {"pal": 0.45, "palBaixo": 0.2, "arregala": 0, "feliz": 0}, "sobr": {"e": {"y": 4, "rot": 6}, "d": {"y": -20, "rot": -8}}, "boca": {"sorriso": 0.55, "assim": 0.9}, "cabeca": {"rot": 3}},
+  "comemora": {"olhos": {"pal": 0, "palBaixo": 0, "arregala": 0, "feliz": 1}, "sobr": {"e": {"y": -24, "rot": 0}, "d": {"y": -24, "rot": 0}}, "boca": {"sorriso": 1, "assim": 0, "abre": 0.85}, "cabeca": {"rot": 0}},
+  "pensando": {"olhos": {"pal": 0.25, "palBaixo": 0.05, "arregala": 0, "feliz": 0, "x": 0.7, "y": -0.8}, "sobr": {"e": {"y": -18, "rot": -8}, "d": {"y": 2, "rot": 6}}, "boca": {"sorriso": 0, "assim": -0.5, "abre": 0.12, "larg": 0.45, "redondo": 0.9}, "cabeca": {"rot": 6}},
+  "sem_graca": {"olhos": {"pal": 0.3, "palBaixo": 0.15, "arregala": 0, "feliz": 0}, "sobr": {"e": {"y": -14, "rot": -12}, "d": {"y": -14, "rot": -12}}, "boca": {"sorriso": 0.35, "assim": -0.4}, "cabeca": {"rot": -4}}
+ },
+ "poses": {
+  "idle": {"bracoE": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "bracoD": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "ombros": 0, "inclina": 0, "vira": 0},
+  "aponta": {"bracoE": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "bracoD": {"ombro": 112, "cotovelo": -6, "pulso": 0, "mao": "aponta"}, "ombros": 0, "inclina": 2, "vira": 0.25},
+  "apresenta": {"bracoE": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "bracoD": {"ombro": 62, "cotovelo": -44, "pulso": -30, "mao": "palma"}, "ombros": 0, "inclina": 2, "vira": 0.2},
+  "queixo": {"bracoE": {"ombro": -11, "cotovelo": -139, "pulso": 0, "mao": "punho"}, "bracoD": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "ombros": 0.2, "inclina": -1, "vira": -0.1},
+  "ombros": {"bracoE": {"ombro": 38, "cotovelo": -78, "pulso": -20, "mao": "palma"}, "bracoD": {"ombro": 38, "cotovelo": -78, "pulso": -20, "mao": "palma"}, "ombros": 1, "inclina": 0, "vira": 0},
+  "conta": {"bracoE": {"ombro": -16, "cotovelo": -150, "pulso": -20, "mao": "conta2"}, "bracoD": {"ombro": -12, "cotovelo": -120, "pulso": 10, "mao": "aponta"}, "ombros": 0, "inclina": 0, "vira": 0},
+  "para": {"bracoE": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "bracoD": {"ombro": 40, "cotovelo": -100, "pulso": -10, "mao": "palma"}, "ombros": 0.3, "inclina": -2, "vira": 0.1},
+  "comemora": {"bracoE": {"ombro": 150, "cotovelo": 20, "pulso": 0, "mao": "punho"}, "bracoD": {"ombro": 150, "cotovelo": 20, "pulso": 0, "mao": "punho"}, "ombros": 0.4, "inclina": 0, "vira": 0},
+  "caderno": {"bracoE": {"ombro": 2, "cotovelo": -128, "pulso": 0, "mao": "segura", "objeto": "caderno-aberto"}, "bracoD": {"ombro": -4, "cotovelo": -92, "pulso": -10, "mao": "aponta"}, "ombros": 0.1, "inclina": 1, "vira": 0},
+  "segura_caderno": {"bracoE": {"ombro": 4, "cotovelo": -40, "pulso": 0, "mao": "segura", "objeto": "caderno"}, "bracoD": {"ombro": 6, "cotovelo": -26, "pulso": 8, "mao": "relax"}, "ombros": 0, "inclina": 0, "vira": 0}
+ },
+ "olhar": {"camera": {"x": 0, "y": 0}, "carta": {"x": 0.75, "y": -0.55}, "paulo": {"x": 0.95, "y": 0.05}, "baixo": {"x": 0.15, "y": 0.85}, "cima": {"x": 0.55, "y": -0.9}},
+ "falaMax": {"cena1": 60, "demais": 80},
+ "falasPorEpisodio": 6,
+ "audioMaxSegundos": 60
+}

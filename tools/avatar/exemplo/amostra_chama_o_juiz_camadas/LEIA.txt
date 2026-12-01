@@ -1,0 +1,2 @@
+Clipes do avatar com fundo transparente (WebM VP9 com alfa), um por cena, em 1080x1920 e 30 fps, no mesmo lugar do vídeo final.
+Para sobrepor: ffmpeg -i fundo.mp4 -c:v libvpx-vp9 -i avatar_cena_1.webm -filter_complex "[0:v][1:v]overlay=0:0" saida.mp4
