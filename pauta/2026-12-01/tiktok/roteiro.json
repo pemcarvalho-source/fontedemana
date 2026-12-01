@@ -19,7 +19,8 @@
    "sub": "Ontem saiu ban. Em 2027 tem rotação.",
    "narracao": "Ontem saiu ban. Ano que vem tem rotação. Qual a diferença?",
    "gravar": "Olhando para a câmera, mostra o celular com a notícia do ban de ontem e faz cara de dúvida.",
-   "segundos": 4.7
+   "segundos": 4.7,
+   "caixa": "topo"
   },
   {
    "tipo": "texto",
@@ -68,7 +69,9 @@
    "narracao": "No Commander só tem ban. E o próximo anúncio sai em 14 de dezembro.",
    "gravar": "Para a câmera, segura o deck de Commander na mão e bate de leve nele ao dizer ban.",
    "sub": "Próximo anúncio do Commander: 14 de dezembro.",
-   "segundos": 5.8
+   "segundos": 5.8,
+   "caixa": "topo"
   }
- ]
+ ],
+ "rostoGravado": true
 }
