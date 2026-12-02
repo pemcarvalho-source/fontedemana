@@ -17,6 +17,7 @@ Valem para o jornal, o Kit de Redes, a pauta e os conteúdos originais. Cada rot
 - Fontes primárias valem sozinhas: anúncios da Wizards (magic.wizards.com, wpn.wizards.com, magic.gg) e páginas da LigaMagic (fonte da verdade no Brasil; em regra, ban ou lista oficial, se divergir, vale a Wizards). Preço em dólar do MTGStocks ou do Scryfall vale sozinho como preço. Anúncio de evento da própria loja vale para aquele evento.
 - Todo o resto precisa de duas fontes independentes. Fonte única, rumor, vazamento ou estimativa só como rumor (Sussurros), dizendo que não foi confirmado.
 - Dado de carta sempre do Scryfall; número de decks do EDHREC; combo do Commander Spellbook; regra das Regras Abrangentes ou dos rulings oficiais.
+- MTG Wiki (mtg.wiki, índice de regras em `mtg.wiki/page/Portal:Rules`; incluído a pedido do Paulo em 2/12/2026) é a base de consulta para entender e explicar regra, mecânica, palavra-chave, tipo de carta, estrutura do turno, regras de multiplayer e de Commander e o histórico de mudanças de regra (`Comprehensive_Rules/Changes`). Serve para achar o número da regra e o exemplo, não para fechar a resposta: é wiki de fã, pode estar atrás da versão vigente e mistura formatos de fã (ex.: Pendragon) com os oficiais. Antes de citar, confirme o número e o texto nas Regras Abrangentes vigentes da Wizards ou nos rulings do Scryfall. Histórico (quando uma mecânica ou regra surgiu ou mudou) pode sair citando "mtg.wiki" ao lado de uma segunda fonte, como na legenda do Dicionário de 10/11/2026.
 - Nunca inventar número, data, preço ou estatística. Parafrasear sempre; no máximo uma citação de menos de 15 palavras por fonte.
 - Vídeo de criador nunca é fonte de fato sozinho.
 
@@ -31,6 +32,7 @@ Valem para o jornal, o Kit de Redes, a pauta e os conteúdos originais. Cada rot
   - MTG Salvation: ["mtgsalvation.com"], "MTG Salvation news <mês> <ano>" (notícias em `/news`, cartas reveladas em `/spoilers`). Notícia dele é fonte secundária e o fórum é rumor.
   - EDHREC: "edhrec <Nome da Carta>". `edhrec.com` e `edhrecstatic.com` têm o mesmo conteúdo e valem igual.
   - Commander Spellbook: ["commanderspellbook.com"], "<Nome da Carta> combo". Vale o link da busca (`/search/?q=...`) ou os de combo (`/combo/...`).
+  - MTG Wiki: ["mtg.wiki"], o termo em inglês (ex.: "Commander format rules command zone", "Ward keyword", "Comprehensive Rules changes"). Volta a página do termo com as regras citadas por número; o portal `Portal:Rules` organiza keywords, ações, tipos, turno, multiplayer e mudanças de regra.
   - Cotação: "cotação dólar PTAX hoje" (ver Moeda).
 - O WebFetch de um link da busca falhou ou pediu permissão? Não repita nem contorne: use outro resultado ou o trecho da própria busca, e conte na mensagem final.
 - Nada de WebFetch no próprio site para conferir publicação: a conferência é pelo GitHub (ver "Repositório e convivência").

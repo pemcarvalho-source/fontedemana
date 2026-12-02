@@ -79,7 +79,7 @@ Pedido do Paulo em 23 out, a partir das melhores práticas do Instagram (rosto n
 
 Quiz de regra. A situação em uma frase, a pergunta, 3 respostas, 5 segundos de contagem e a resposta com o número da regra.
 
-- **Respostas erradas plausíveis**: o que a mesa costuma achar. Só uma certa, e a letra certa varia de um episódio para o outro (não deixe sempre na A). Confirme nas Regras Abrangentes e cite o número na `fonte` da cena resposta.
+- **Respostas erradas plausíveis**: o que a mesa costuma achar. Só uma certa, e a letra certa varia de um episódio para o outro (não deixe sempre na A). Para achar a regra e montar as respostas erradas, comece pelo MTG Wiki (ver `tools/REGRAS.md`); depois confirme nas Regras Abrangentes vigentes e cite o número na `fonte` da cena resposta.
 - **TikTok** (`roteiro.json`): 4 cenas.
 
       {"tipo": "gancho", "cor": "U", "chip": "Chama o Juiz #1", "kicker": (40), "titulo": a situação (64), "narracao": ...}
