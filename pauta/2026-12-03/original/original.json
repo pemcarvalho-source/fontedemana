@@ -1,0 +1,133 @@
+{
+  "data": "2026-12-03",
+  "pilar": "top5",
+  "item": null,
+  "tema": "Top 5 Lado B: 5 cartas de marcador +1/+1 que quase ninguém joga no Commander",
+  "cartas": [
+    "Enduring Scalelord",
+    "Abzan Falconer",
+    "Armorcraft Judge",
+    "Necropolis Regent",
+    "Retribution of the Ancients",
+    "Hardened Scales",
+    "Edgar Markov"
+  ],
+  "fx": "Valores em reais pela cotação de 30 nov (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {
+      "cor": "G",
+      "chip": "Top 5 Lado B",
+      "kicker": "Marcadores +1/+1",
+      "titulo": "5 cartas de marcador que <b>quase ninguém joga</b>",
+      "sub": "Hardened Scales está em 11% dos decks. Estas cinco ficam abaixo de 3%, e juntas saem por <b>US$ 1,45 (R$ 8,05)</b>.",
+      "arte": "pauta/2026-12-03/tiktok/arte.jpg",
+      "credito": "Arte: Necropolis Regent, Winona Nelson"
+    },
+    "cartoes": [
+      {
+        "cor": "M",
+        "titulo": "#5 Enduring Scalelord",
+        "cheia": true,
+        "carta": "pauta/2026-12-03/original/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "M",
+            "html": "<b>10 mil decks no EDHREC (0,45%)</b>, US$ 0,13 (R$ 0,72)"
+          },
+          {
+            "cor": "M",
+            "html": "Dragão voador: cada marcador no time põe um nele também"
+          }
+        ],
+        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+      },
+      {
+        "cor": "W",
+        "titulo": "#4 Abzan Falconer",
+        "cheia": true,
+        "carta": "pauta/2026-12-03/original/carta-2.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "<b>116 mil decks no EDHREC (2,4%)</b>, US$ 0,23 (R$ 1,28)"
+          },
+          {
+            "cor": "W",
+            "html": "Toda criatura sua com marcador ganha voar: o time inteiro passa por cima"
+          }
+        ],
+        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+      },
+      {
+        "cor": "G",
+        "titulo": "#3 Armorcraft Judge",
+        "cheia": true,
+        "carta": "pauta/2026-12-03/original/carta-3.jpg",
+        "itens": [
+          {
+            "cor": "G",
+            "html": "<b>45,9 mil decks no EDHREC (0,97%)</b>, US$ 0,22 (R$ 1,22)"
+          },
+          {
+            "cor": "G",
+            "html": "Entra e compra uma carta por criatura sua com marcador"
+          }
+        ],
+        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+      },
+      {
+        "cor": "B",
+        "titulo": "#2 Necropolis Regent",
+        "cheia": true,
+        "carta": "pauta/2026-12-03/original/carta-4.jpg",
+        "itens": [
+          {
+            "cor": "B",
+            "html": "<b>40,5 mil decks no EDHREC (0,75%)</b>, US$ 0,44 (R$ 2,44)"
+          },
+          {
+            "cor": "B",
+            "html": "Criatura sua bateu 3 no jogador? Ganha 3 marcadores. E é vampiro"
+          }
+        ],
+        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+      },
+      {
+        "cor": "B",
+        "titulo": "#1 Retribution",
+        "cheia": true,
+        "carta": "pauta/2026-12-03/original/carta-5.jpg",
+        "itens": [
+          {
+            "cor": "B",
+            "html": "<b>23,3 mil decks no EDHREC (0,43%)</b>, US$ 0,43 (R$ 2,39)"
+          },
+          {
+            "cor": "B",
+            "html": "Um mana: tira X marcadores dos seus e a criatura do outro leva -X/-X"
+          }
+        ],
+        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+      }
+    ],
+    "cta": {
+      "pergunta": "Qual delas <b>entra no seu deck</b> de marcadores?",
+      "quando": "Toda quinta tem um Top 5 novo",
+      "salvar": "Salva para a próxima compra: as cinco custam menos de 10 reais"
+    }
+  },
+  "legenda": "Commander de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga e que custam menos de 3 reais cada. Qual delas entra no seu deck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0,45%), US$ 0,13 (R$ 0,72). Dragão voador que ganha um marcador sempre que outra criatura sua ganha.\n#4 Abzan Falconer: 116 mil decks (2,4%), US$ 0,23 (R$ 1,28). Toda criatura sua com marcador passa a voar.\n#3 Armorcraft Judge: 45,9 mil decks (0,97%), US$ 0,22 (R$ 1,22). Entra e compra uma carta por criatura com marcador.\n#2 Necropolis Regent: 40,5 mil decks (0,75%), US$ 0,44 (R$ 2,44). O dano de combate no jogador vira marcador na criatura que bateu.\n#1 Retribution of the Ancients: 23,3 mil decks (0,43%), US$ 0,43 (R$ 2,39). Por um mana, seus marcadores viram -X/-X na criatura do oponente.\n\nPra comparar: Hardened Scales está em 520 mil decks (11%). As cinco juntas saem por US$ 1,45 (R$ 8,05).\n\nFontes: EDHREC (decks e inclusão) e Scryfall (impressão mais barata de moldura comum), dez 2026. Valores em reais pela cotação de 30 nov (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#marcadores #commander #mtg",
+  "threads": {
+    "texto": "Hardened Scales está em 520 mil decks no EDHREC. Retribution of the Ancients, que transforma marcador +1/+1 em remoção por um mana, está em 23 mil, e custa uns 2 reais.\n\nNo seu deck de marcadores, marcador é para crescer e bater ou também vale gastar como recurso?",
+    "obs": "Enquete: marcador é para crescer e bater ou para gastar como recurso?"
+  },
+  "enquete": {
+    "pergunta": "Qual entra no seu deck de marcadores?",
+    "opcoes": [
+      "Retribution",
+      "Necropolis Regent",
+      "Armorcraft Judge",
+      "Abzan Falconer"
+    ]
+  }
+}
