@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Doctor Doom, King of Latveria",
   "Rhystic Study",
   "Revel in Riches",
   "Halo Fountain",
@@ -56,6 +57,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 58,
+   "date": "2026-12-02",
+   "dateLabel": "Quarta-feira, 2 de dezembro de 2026",
+   "head": "Secret Lair do Doctor Doom chega em 16 de dezembro",
+   "biome": "A"
+  },
   {
    "n": 57,
    "date": "2026-12-01",
@@ -265,13 +273,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Segunda, 2 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "B"
-  },
-  {
-   "n": 27,
-   "date": "2026-11-01",
-   "dateLabel": "Domingo, 1º de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "W"
   }
  ]
 };
