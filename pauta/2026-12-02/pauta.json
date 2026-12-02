@@ -255,8 +255,8 @@
       "id": "stories-parceria",
       "hora": "18:00",
       "rede": "Instagram Stories",
-      "titulo": "Publi MagicFinder: scanner em lote",
-      "oQue": "Mostrar o scanner em lote, que é grátis e sem limite de cartas, catalogando cartas do fichário. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
+      "titulo": "Publi MagicFinder: nota do deck",
+      "oQue": "Mostrar a IA do app dando nota ao Rosa Sedenta (Score deck, 3 créditos): 71 de 100, com os pontos fortes e fracos. A nota é do app, não da Fonte. Serve de prévia da peça de sábado (5/12), em que o Paulo diz se concorda. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
       "textos": [
         {
           "rotulo": "Link de indicação",
@@ -264,8 +264,10 @@
         }
       ],
       "passos": [
-        "Grave a tela do celular escaneando umas 10 cartas do fichário em lote, no modo Lote.",
-        "Story 1: o vídeo, com o texto Publi e quantas cartas entraram (o número que aparecer no app).",
+        "Baixe a gravação daqui e corte de 5 a 16 s: o toque em Score deck, a nota 71/100 e os pontos fortes e fracos.",
+        "Story 1: o vídeo, com Publi e o texto: A IA do MagicFinder deu 71 de 100 para o Rosa Sedenta. Nota por IA, 3 créditos.",
+        "Story 2: sticker de Enquete: 71 de 100 é justo? (Justo, Merecia mais, Merecia menos) e o texto: Sábado eu conto se concordo.",
+        "Não use o sistema de graduação do Paulo como se fosse do app: a nota é do MagicFinder.",
         "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
         "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
         "Se aparecer recurso de IA, escreva na tela que gasta crédito; scanner, coleção e decks podem ser chamados de grátis.",
@@ -282,7 +284,13 @@
         ],
         "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
         "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
-      }
+      },
+      "arquivos": [
+        {
+          "nome": "Gravação da nota do deck",
+          "url": "https://fontedemana.com.br/extras/magicfinder/nota-do-deck.mp4"
+        }
+      ]
     },
     {
       "id": "comentarios",

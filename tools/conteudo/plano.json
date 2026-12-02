@@ -473,6 +473,8 @@
       "desde": "2026-12-02",
       "dia": "qua",
       "hora": "18:00",
+      "datas": {"2026-12-02": "nota do deck", "2026-12-05": "scanner em lote"},
+      "datasMotivo": "Pedido do Paulo em 2/12/2026: a publi da nota (graduação) do deck no lugar do scanner em lote em 2/12, e o scanner em lote no sábado 5/12. O rodízio das quartas segue a partir de 9/12 com as outras ideias.",
       "comum": [
         "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
         "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
@@ -480,6 +482,18 @@
         "Publique."
       ],
       "ideias": [
+        {
+          "titulo": "nota do deck",
+          "soNaData": true,
+          "oQue": "Mostrar a IA do app dando nota ao Rosa Sedenta (Score deck, 3 créditos): 71 de 100, com os pontos fortes e fracos. A nota é do app, não da Fonte. Serve de prévia da peça de sábado (5/12), em que o Paulo diz se concorda.",
+          "arquivos": [{"nome": "Gravação da nota do deck", "caminho": "extras/magicfinder/nota-do-deck.mp4"}],
+          "passos": [
+            "Baixe a gravação daqui e corte de 5 a 16 s: o toque em Score deck, a nota 71/100 e os pontos fortes e fracos.",
+            "Story 1: o vídeo, com Publi e o texto: A IA do MagicFinder deu 71 de 100 para o Rosa Sedenta. Nota por IA, 3 créditos.",
+            "Story 2: sticker de Enquete: 71 de 100 é justo? (Justo, Merecia mais, Merecia menos) e o texto: Sábado eu conto se concordo.",
+            "Não use o sistema de graduação do Paulo como se fosse do app: a nota é do MagicFinder."
+          ]
+        },
         {
           "titulo": "scanner em lote",
           "oQue": "Mostrar o scanner em lote, que é grátis e sem limite de cartas, catalogando cartas do fichário.",

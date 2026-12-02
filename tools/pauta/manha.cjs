@@ -257,11 +257,26 @@ if (REELS_ORIG && tiktok && roteiro && tkVideo && legOrig) {
 Object.values(plano.parcerias || {}).forEach(pc => {
   const st = pc.stories;
   if (!st || !st.dia || !(st.ideias || []).length || (st.desde && DATA < st.desde) || (st.ate && DATA > st.ate)) return;
-  if (['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'][new Date(DATA + 'T12:00:00Z').getUTCDay()] !== st.dia) return;
-  const sem = Math.max(0, Math.round((Date.parse(DATA) - Date.parse(st.desde || DATA)) / (7 * 864e5)));
-  const ideia = st.ideias[sem % st.ideias.length];
+  // st.datas (pedido do Paulo em 2/12/2026): {"AAAA-MM-DD": "titulo da ideia"} fixa a ideia daquele dia, mesmo fora do dia da semana; "" tira o Stories do dia
+  const fixo = (st.datas || {})[DATA];
+  let ideia;
+  if (fixo !== undefined) {
+    if (!fixo) return;
+    ideia = st.ideias.find(i => i.titulo === fixo);
+    if (!ideia) { console.error('AVISO: plano.parcerias.' + pc.nome + '.stories.datas aponta para a ideia "' + fixo + '", que não existe'); return; }
+  } else {
+    if (['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'][new Date(DATA + 'T12:00:00Z').getUTCDay()] !== st.dia) return;
+    const fixas = Object.values(st.datas || {});
+    const roda = st.ideias.filter(i => !i.soNaData && !fixas.includes(i.titulo));
+    if (!roda.length) return;
+    const dow = d => ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'][new Date(d + 'T12:00:00Z').getUTCDay()];
+    const pulos = Object.keys(st.datas || {}).filter(d => d < DATA && (!st.desde || d >= st.desde) && dow(d) === st.dia).length;
+    const sem = Math.max(0, Math.round((Date.parse(DATA) - Date.parse(st.desde || DATA)) / (7 * 864e5)) - pulos);
+    ideia = roda[sem % roda.length];
+  }
   add({ id: 'stories-parceria', hora: st.hora, rede: 'Instagram Stories', titulo: corta('Publi ' + pc.nome + ': ' + ideia.titulo, 70),
     oQue: corta(ideia.oQue + ' É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.', 400),
+    arquivos: (ideia.arquivos || []).map(a => ({ nome: a.nome, url: url(a.caminho) })),
     textos: [{ rotulo: 'Link de indicação', texto: pc.link }],
     passos: (ideia.passos || []).concat(st.comum || []) });
 });
