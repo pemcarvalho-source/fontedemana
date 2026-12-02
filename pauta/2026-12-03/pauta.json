@@ -1,6 +1,6 @@
 {
  "data": "2026-12-03",
- "fx": "Valores em reais pela cotação de 30 nov (Banco Central, PTAX).",
+ "fx": null,
  "avisos": [
   {
    "id": "gravacao",
@@ -86,7 +86,7 @@
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Commander de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga e que custam menos de 3 reais. Qual delas entra no seu deck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0,45%), US$ 0,13 (R$ 0,72)\n#4 Abzan Falconer: 116 mil decks (2,4%), US$ 0,23 (R$ 1,28)\n#3 Armorcraft Judge: 45,9 mil decks (0,97%), US$ 0,22 (R$ 1,22)\n#2 Necropolis Regent: 40,5 mil decks (0,75%), US$ 0,44 (R$ 2,44)\n#1 Retribution of the Ancients: 23,3 mil decks (0,43%), US$ 0,43 (R$ 2,39)\n\nPra comparar: Hardened Scales está em 520 mil decks (11%).\n\nDecks e inclusão do EDHREC e preço da impressão mais barata de moldura comum no Scryfall, dez 2026. Reais pela cotação de 30 nov (Banco Central, PTAX). Toda quinta tem Top 5 em fontedemana.com.br\n\n#marcadores #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+     "texto": "Commander de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga, e as cinco juntas saem por R$ 8,02 na LigaMagic. Qual delas entra no seu deck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0,45%), R$ 0,55\n#4 Abzan Falconer: 116 mil decks (2,4%), R$ 0,68\n#3 Armorcraft Judge: 45,9 mil decks (0,97%), R$ 0,60\n#2 Necropolis Regent: 40,5 mil decks (0,75%), R$ 4,21\n#1 Retribution of the Ancients: 23,3 mil decks (0,43%), R$ 1,98\n\nPra comparar: Hardened Scales está em 520 mil decks (11%).\n\nDecks e inclusão do EDHREC e menor preço na LigaMagic, dez 2026. Toda quinta tem Top 5 em fontedemana.com.br\n\n#marcadores #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
     },
     {
      "rotulo": "Comentário fixado",

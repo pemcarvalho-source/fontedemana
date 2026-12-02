@@ -12,14 +12,14 @@
     "Hardened Scales",
     "Edgar Markov"
   ],
-  "fx": "Valores em reais pela cotação de 30 nov (Banco Central, PTAX).",
+  "fx": null,
   "carrossel": {
     "capa": {
       "cor": "G",
       "chip": "Top 5 Lado B",
       "kicker": "Marcadores +1/+1",
       "titulo": "5 cartas de marcador que <b>quase ninguém joga</b>",
-      "sub": "Hardened Scales está em 11% dos decks. Estas cinco ficam abaixo de 3%, e juntas saem por <b>US$ 1,45 (R$ 8,05)</b>.",
+      "sub": "Hardened Scales está em 11% dos decks. Estas cinco ficam abaixo de 3%, e juntas saem por <b>R$ 8,02</b> na LigaMagic.",
       "arte": "pauta/2026-12-03/tiktok/arte.jpg",
       "credito": "Arte: Necropolis Regent, Winona Nelson"
     },
@@ -32,14 +32,14 @@
         "itens": [
           {
             "cor": "M",
-            "html": "<b>10 mil decks no EDHREC (0,45%)</b>, US$ 0,13 (R$ 0,72)"
+            "html": "<b>10 mil decks no EDHREC (0,45%)</b>, R$ 0,55"
           },
           {
             "cor": "M",
             "html": "Dragão voador: cada marcador no time põe um nele também"
           }
         ],
-        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+        "fonte": "Fonte: EDHREC e LigaMagic, dez 2026"
       },
       {
         "cor": "W",
@@ -49,14 +49,14 @@
         "itens": [
           {
             "cor": "W",
-            "html": "<b>116 mil decks no EDHREC (2,4%)</b>, US$ 0,23 (R$ 1,28)"
+            "html": "<b>116 mil decks no EDHREC (2,4%)</b>, R$ 0,68"
           },
           {
             "cor": "W",
             "html": "Toda criatura sua com marcador ganha voar: o time inteiro passa por cima"
           }
         ],
-        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+        "fonte": "Fonte: EDHREC e LigaMagic, dez 2026"
       },
       {
         "cor": "G",
@@ -66,14 +66,14 @@
         "itens": [
           {
             "cor": "G",
-            "html": "<b>45,9 mil decks no EDHREC (0,97%)</b>, US$ 0,22 (R$ 1,22)"
+            "html": "<b>45,9 mil decks no EDHREC (0,97%)</b>, R$ 0,60"
           },
           {
             "cor": "G",
             "html": "Entra e compra uma carta por criatura sua com marcador"
           }
         ],
-        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+        "fonte": "Fonte: EDHREC e LigaMagic, dez 2026"
       },
       {
         "cor": "B",
@@ -83,14 +83,14 @@
         "itens": [
           {
             "cor": "B",
-            "html": "<b>40,5 mil decks no EDHREC (0,75%)</b>, US$ 0,44 (R$ 2,44)"
+            "html": "<b>40,5 mil decks no EDHREC (0,75%)</b>, R$ 4,21"
           },
           {
             "cor": "B",
             "html": "Criatura sua bateu 3 no jogador? Ganha 3 marcadores. E é vampiro"
           }
         ],
-        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+        "fonte": "Fonte: EDHREC e LigaMagic, dez 2026"
       },
       {
         "cor": "B",
@@ -100,14 +100,14 @@
         "itens": [
           {
             "cor": "B",
-            "html": "<b>23,3 mil decks no EDHREC (0,43%)</b>, US$ 0,43 (R$ 2,39)"
+            "html": "<b>23,3 mil decks no EDHREC (0,43%)</b>, R$ 1,98"
           },
           {
             "cor": "B",
             "html": "Um mana: tira X marcadores dos seus e a criatura do outro leva -X/-X"
           }
         ],
-        "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+        "fonte": "Fonte: EDHREC e LigaMagic, dez 2026"
       }
     ],
     "cta": {
@@ -116,9 +116,9 @@
       "salvar": "Salva para a próxima compra: as cinco custam menos de 10 reais"
     }
   },
-  "legenda": "Commander de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga e que custam menos de 3 reais cada. Qual delas entra no seu deck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0,45%), US$ 0,13 (R$ 0,72). Dragão voador que ganha um marcador sempre que outra criatura sua ganha.\n#4 Abzan Falconer: 116 mil decks (2,4%), US$ 0,23 (R$ 1,28). Toda criatura sua com marcador passa a voar.\n#3 Armorcraft Judge: 45,9 mil decks (0,97%), US$ 0,22 (R$ 1,22). Entra e compra uma carta por criatura com marcador.\n#2 Necropolis Regent: 40,5 mil decks (0,75%), US$ 0,44 (R$ 2,44). O dano de combate no jogador vira marcador na criatura que bateu.\n#1 Retribution of the Ancients: 23,3 mil decks (0,43%), US$ 0,43 (R$ 2,39). Por um mana, seus marcadores viram -X/-X na criatura do oponente.\n\nPra comparar: Hardened Scales está em 520 mil decks (11%). As cinco juntas saem por US$ 1,45 (R$ 8,05).\n\nFontes: EDHREC (decks e inclusão) e Scryfall (impressão mais barata de moldura comum), dez 2026. Valores em reais pela cotação de 30 nov (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#marcadores #commander #mtg",
+  "legenda": "Commander de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga, e as cinco juntas saem por R$ 8,02 na LigaMagic. Qual delas entra no seu deck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0,45%), R$ 0,55. Dragão voador que ganha um marcador sempre que outra criatura sua ganha.\n#4 Abzan Falconer: 116 mil decks (2,4%), R$ 0,68. Toda criatura sua com marcador passa a voar.\n#3 Armorcraft Judge: 45,9 mil decks (0,97%), R$ 0,60. Entra e compra uma carta por criatura com marcador.\n#2 Necropolis Regent: 40,5 mil decks (0,75%), R$ 4,21. O dano de combate no jogador vira marcador na criatura que bateu.\n#1 Retribution of the Ancients: 23,3 mil decks (0,43%), R$ 1,98. Por um mana, seus marcadores viram -X/-X na criatura do oponente.\n\nPra comparar: Hardened Scales está em 520 mil decks (11%).\n\nFontes: EDHREC (decks e inclusão) e LigaMagic (menor preço), dez 2026. Mais em fontedemana.com.br\n\n#marcadores #commander #mtg",
   "threads": {
-    "texto": "Hardened Scales está em 520 mil decks no EDHREC. Retribution of the Ancients, que transforma marcador +1/+1 em remoção por um mana, está em 23 mil, e custa uns 2 reais.\n\nNo seu deck de marcadores, marcador é para crescer e bater ou também vale gastar como recurso?",
+    "texto": "Hardened Scales está em 520 mil decks no EDHREC. Retribution of the Ancients, que transforma marcador +1/+1 em remoção por um mana, está em 23 mil, e sai por R$ 1,98 na LigaMagic.\n\nNo seu deck de marcadores, marcador é para crescer e bater ou também vale gastar como recurso?",
     "obs": "Enquete: marcador é para crescer e bater ou para gastar como recurso?"
   },
   "enquete": {
