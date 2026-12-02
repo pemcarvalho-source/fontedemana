@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-11-28-gravacao@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261125T013000Z
 DURATION:PT15M
 SUMMARY:22:30 Gravação: Gravar o vídeo de 28/11 (você aparece)
@@ -55,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-tiktok@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261128T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok do deckbox da Viper
@@ -86,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261128T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck\, fichas e dado numa caixa só: o Deckb
@@ -110,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-feed@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Deck\, fichas e dado 
@@ -150,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261128T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261128T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -189,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-reels@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Deck\, fichas e dado numa caixa só: 
@@ -226,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-28-comentarios@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -248,7 +248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261126T224500Z
 DURATION:PT15M
 SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
@@ -295,7 +295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
@@ -333,7 +333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
@@ -357,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
@@ -404,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -428,7 +428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -452,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
@@ -499,7 +499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -521,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -561,7 +561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
@@ -602,7 +602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #9: Humility entra com Opalesce
@@ -630,7 +630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -657,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-feed@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #9: Humility entra com Opalescen
@@ -703,7 +703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -727,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -751,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-reels@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #3: Cyclonic R
@@ -798,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-comentarios@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -820,7 +820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-threads@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T213000Z
 DURATION:PT15M
 SUMMARY:18:30 Threads: Plantão: Ban de novembro: Pioneer e Modern perdem c
@@ -852,7 +852,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-feed@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T213500Z
 DURATION:PT15M
 SUMMARY:18:35 Instagram feed: Plantão no feed: Ban de novembro: Pioneer e 
@@ -893,7 +893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T214000Z
 DURATION:PT15M
 SUMMARY:18:40 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -932,7 +932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-stories@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -952,7 +952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-gravacao@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261130T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1003,7 +1003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-tiktok@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Dicionário do Commander #13: ban ou rotaç
@@ -1044,7 +1044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-manha@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Dicionário do Commander #13: ban ou rotaç
@@ -1071,7 +1071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1098,7 +1098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-feed@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #13: ban ou rotaçã
@@ -1150,7 +1150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1174,7 +1174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1198,7 +1198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-reels@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #13: ban ou 
@@ -1246,7 +1246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-comentarios@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261202T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1268,7 +1268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1313,27 +1313,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-tiktok@fontedemana.com.br
-DTSTAMP:20261201T212555Z
+DTSTAMP:20261202T020220Z
 DTSTART:20261202T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: Krenko vence no turno 6
 DESCRIPTION:Deck em 40 segundos do Krenko\, Mob Boss: o plano em três pass
  os\, com Goblin Warchief\, Thousand-Year Elixir e Impact Tremors.\n\nArqui
- vos:\n- Vídeo do TikTok: https://fontedemana.com.br/pauta/2026-12-02/tikt
- ok/tiktok-mudo.mp4\n\nLegenda:\nDeck de Commander do Krenko\, Mob Boss: 48
-  de dano em cada oponente no turno 6\, sem atacar. Que carta você colocar
- ia nesse deck?\n\nO plano em três passos: Goblin Warchief no turno 3\, Th
- ousand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º comandante 
- mais jogado do EDHREC\, com mais de 45 mil decks. O plano cabe no bracket 
- 2 ou 3 e a lista média do EDHREC sai perto de US$ 320 (R$ 1.775\,09) no S
- cryfall.\n\nReais pela cotação de 27 nov (Banco Central\, PTAX).\nMais e
- m fontedemana.com.br\n\n#krenko #commander #mtg\n\nComentário fixado:\nQu
- e carta você colocaria nesse deck? Purphoros\, Goblin Chieftain ou outra?
-  Deck em 40 segundos: um comandante e o plano em três passos. Lista e fon
- tes em fontedemana.com.br\n\nPasso a passo:\n1. Poste com um som em alta d
- a biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz própria não
-  precisa de rótulo de IA.\n3. Fixe o comentário logo depois de postar.\n
- 4. Se os áudios não chegarem\, poste o vídeo mudo com música em alta.\
+ vos:\n- Vídeo narrado: https://fontedemana.com.br/pauta/2026-12-02/tiktok
+ /tiktok-narrado.mp4\n\nLegenda:\nDeck de Commander do Krenko\, Mob Boss: 4
+ 8 de dano em cada oponente no turno 6\, sem atacar. Que carta você coloca
+ ria nesse deck?\n\nO plano em três passos: Goblin Warchief no turno 3\, T
+ housand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º comandante
+  mais jogado do EDHREC\, com mais de 45 mil decks. O plano cabe no bracket
+  2 ou 3 e a lista média do EDHREC sai perto de US$ 320 (R$ 1.775\,09) no 
+ Scryfall.\n\nReais pela cotação de 27 nov (Banco Central\, PTAX).\nMais 
+ em fontedemana.com.br\n\n#krenko #commander #mtg\n\nComentário fixado:\nQ
+ ue carta você colocaria nesse deck? Purphoros\, Goblin Chieftain ou outra
+ ? Deck em 40 segundos: um comandante e o plano em três passos. Lista e fo
+ ntes em fontedemana.com.br\n\nPasso a passo:\n1. Poste com um som em alta 
+ da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz própria nã
+ o precisa de rótulo de IA.\n3. Fixe o comentário logo depois de postar.\
  n\nValores em reais pela cotação de 27 nov (Banco Central\, PTAX).\n\nPa
  uta completa: https://fontedemana.com.br/pauta/2026-12-02/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-02/#tiktok
