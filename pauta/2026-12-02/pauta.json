@@ -43,8 +43,8 @@
     },
     {
      "cena": "Cena 6, uns 9 s",
-     "tela": "A lista inteira. Perto de US$ 320 (R$ 1.775,09). Lista média do EDHREC, somada no Scryfall. O risco: um board wipe antes do turno 6",
-     "fala": "A lista média do EDHREC sai perto de 320 dólares, uns 1.780 reais. O perigo é um board wipe antes da hora."
+     "tela": "A lista inteira. R$ 1.494,40 na LigaMagic. Lista média do EDHREC, 100 cartas. O risco: um board wipe antes do turno 6",
+     "fala": "Na LigaMagic, a lista média do EDHREC sai por uns 1.500 reais. O perigo é um board wipe antes da hora."
     },
     {
      "cena": "Cena 7, uns 3 s",
@@ -73,7 +73,7 @@
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Deck de Commander do Krenko, Mob Boss: 48 de dano em cada oponente no turno 6, sem atacar. Que carta você colocaria nesse deck?\n\nO plano em três passos: Goblin Warchief no turno 3, Thousand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º comandante mais jogado do EDHREC, com mais de 45 mil decks. O plano cabe no bracket 2 ou 3 e a lista média do EDHREC sai perto de US$ 320 (R$ 1.775,09) no Scryfall.\n\nReais pela cotação de 27 nov (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#krenko #commander #mtg"
+     "texto": "Deck de Commander do Krenko, Mob Boss: 48 de dano em cada oponente no turno 6, sem atacar. Que carta você colocaria nesse deck?\n\nO plano em três passos: Goblin Warchief no turno 3, Thousand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º comandante mais jogado do EDHREC, com mais de 45 mil decks. O plano cabe no bracket 2 ou 3 e a lista média do EDHREC sai por R$ 1.494,40 na LigaMagic.\n\nReais pela cotação de 27 nov (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#krenko #commander #mtg"
     },
     {
      "rotulo": "Comentário fixado",
