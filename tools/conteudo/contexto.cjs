@@ -88,7 +88,7 @@ function edicoes() {
   return { idx, eds };
 }
 function pastasPauta() {
-  try { return fs.readdirSync(path.join(ROOT, 'pauta')).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d) && d >= limite).sort(); } catch (e) { return []; }
+  try { return fs.readdirSync(path.join(ROOT, 'pauta')).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort(); } catch (e) { return []; }
 }
 function publicados() {
   const L = [];

@@ -286,7 +286,7 @@ if (kVideo && kit.textos.threadsVideo) {
 // pilar sem TikTok (plano.pilares > semTiktok): o vídeo vai só para o Reels, o aviso do TikTok sai da pauta
 const pilarHoje = (roteiro && roteiro.pilar) || (orig && orig.o.pilar) || null;
 const stk = ((plano.pilares || {})[pilarHoje] || {}).semTiktok;
-const SEM_TIKTOK = !!(stk && (!stk.desde || DATA >= stk.desde));
+const SEM_TIKTOK = !!(stk && (!stk.desde || DATA >= stk.desde)) || (plano.semTiktokDias || []).some(x => x.data === DATA); // semTiktokDias: dia avulso sem TikTok (o vídeo vai só para o Reels)
 const avisos = daNoite.filter(a => !(SEM_TIKTOK && a.id === 'tiktok')).concat(gerados);
 // áudio (plano.audioClima): cada peça com música leva estilo, ritmo, ponto e termos de busca, pelo pilar do dia
 const AC = plano.audioClima;

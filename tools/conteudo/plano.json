@@ -114,6 +114,7 @@
   "metas": {"ate": "2026-11-16", "nota": "Metas da primeira rodada de ajustes, conferidas pela revisão semanal (tools/conteudo/REVISAO.md). As bases e os números de cada semana ficam só no documento privado.",
     "seguidoresOrganicos": 30, "tiktokViews": 500, "reelsViews": 300, "tiktok6s": 35, "reelsPulo": 50, "valorOriginal": 60, "conversa": 10, "conversao": 3},
 
+  "semTiktokDias": [{"data": "2026-12-02", "motivo": "Krenko com Thousand-Year Elixir e Impact Tremors já saiu no TikTok em 21/10/2026 (fora da janela de 30 dias que o contexto mostrava). O Instagram nunca recebeu, então o vídeo vai só para o Reels. Combinado com o Paulo em 2/12/2026."}],
   "trocasNota": "Troca de pilar num dia, combinada com o Paulo: vale acima do calendário e das datas comemorativas (não acima de visita marcada em extras/lojas). Lida por tools/conteudo/contexto.cjs, que mostra o motivo, o material, as fotos e o cuidado; com rosto true, o Paulo aparece no vídeo mesmo fora de rosto.pilares (o tiktok.cjs exige a cena 1 rosto).",
   "trocas": [
     {
