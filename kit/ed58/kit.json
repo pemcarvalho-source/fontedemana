@@ -1,0 +1,63 @@
+{
+  "n": 58,
+  "data": "2 dez",
+  "carrossel": {
+    "capa": {"cor": "A", "titulo": "Secret Lair do Doctor Doom chega em 16 de dezembro", "sub": "O <b>Doomsdrop</b> sai dois dias antes da estreia de <i>Avengers: Doomsday</i>. Cartas e preço ainda não foram revelados.", "credito": "Arte: Throne of the God-Pharaoh, Titus Lunter"},
+    "cartoes": [
+      {"cor": "A", "titulo": "Doomsdrop em 16 de dezembro",
+       "itens": [
+         {"cor": "A", "html": "Teaser na conta oficial do Secret Lair marcou a venda para <b>quarta, 16 de dezembro</b>."},
+         {"cor": "G", "html": "Fica a dois dias da estreia de <i>Avengers: Doomsday</i>, em 18 de dezembro."},
+         {"cor": "W", "html": "Cartas, preço e horário da venda ainda não saíram."},
+         {"cor": "A", "html": "Nos EUA, a Regal dá uma promo do Doctor Doom nas sessões de 17 a 20 de dezembro."}
+       ],
+       "nota": {"rotulo": "No seu bolso", "texto": "dezembro já tem o dia 14 do Commander e Duna nas lojas no 18. Espere a lista sair."},
+       "fonte": "Fontes: MTG Insider e MTG Rocks"}
+    ],
+    "topdeck": {"titulo": "Doctor Doom, King of Latveria",
+      "habilidades": [
+        {"rotulo": "Terreno vira dano", "texto": "Descartou terreno, cada oponente perde 2 de vida."},
+        {"rotulo": "Ameaça", "texto": "Um Vilão seu só pode ser bloqueado por duas criaturas ou mais. Pode ser ele."},
+        {"rotulo": "Conspira", "texto": "Compra e descarta. Mágica dá marcador +1/+1, terreno dá 2 de perda."}
+      ],
+      "extra": "Comanda <b>13.243 decks</b> no EDHREC e sai por US$ 2,24 (R$ 12,43) no Scryfall. Reais: PTAX de 30 nov",
+      "credito": "Ilustração de Nathaniel Himawan"},
+    "ban": {"numero": "12", "unidade": "DIAS", "texto": "Atualização do Commander em 14 de dezembro, num dia só dela. Pode trazer ban, desban, Game Changers ou mudança nos brackets."},
+    "turnos": [
+      {"cor": "A", "data": "9 dez", "texto": "Nova janela do Zeta Set"},
+      {"cor": "W", "data": "11 a 17 dez", "texto": "Festa de Commander de Star Trek"},
+      {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+      {"cor": "A", "data": "16 dez", "texto": "Secret Lair Doomsdrop"},
+      {"cor": "A", "data": "18 dez", "texto": "Secret Lair de Duna nas lojas"}
+    ],
+    "sussurro": "Jeweled Lotus vendendo 12 vezes mais antes do dia 14, segundo o MTG Insider. É aposta num desban, sem nada confirmado."
+  },
+  "video": {
+    "cena1": {"titulo": "Secret Lair do Doctor Doom chega em 16 de dezembro", "pilulas": ["Doomsdrop", "16 de dezembro", "cartas em segredo"]},
+    "cena2": {"rotulo": "No bolso", "cor": "A", "titulo": "Dezembro de Secret Lair",
+      "itens": ["16 dez: Doomsdrop, do Doctor Doom, no site do Secret Lair.", "17 a 20 dez: promo do Doom nas sessões da Regal, nos EUA.", "18 dez: Secret Lair de Duna sem foil nas lojas."],
+      "fonte": "Fontes: MTG Insider, MTG Rocks e WPN"},
+    "cena3": {"linhas": ["<b>Doctor Doom, King of Latveria</b>, o Topdeck do dia.", "Cada terreno descartado tira 2 de vida de cada oponente.", "Comanda mais de 13 mil decks no EDHREC."]},
+    "cena4": {"texto": "Faltam 12 dias para a atualização do Commander: ban, desban, Game Changers e brackets.", "sussurro": "Jeweled Lotus disparou nas vendas, aposta num desban sem confirmação."}
+  },
+  "textos": {
+    "legendaCarrossel": "Commander e Secret Lair: o Doctor Doom tem data. O Doomsdrop chega em 16 de dezembro, dois dias antes da estreia de Avengers: Doomsday.\n\nO teaser saiu na conta oficial do Secret Lair. Cartas, preço e horário ainda não foram revelados. Nos EUA, quem for às sessões da Regal de 17 a 20 de dezembro leva uma promo do Doctor Doom, King of Latveria.\n\nNo Topdeck, o próprio Doom: comandante Grixis que transforma terreno descartado em 2 de perda de vida para cada oponente. Comanda 13.243 decks no EDHREC e sai por US$ 2,24 (R$ 12,43) no Scryfall.\n\nE faltam 12 dias para a atualização do Commander de 14 de dezembro.\n\nVocê compraria um Secret Lair sem ver as cartas, só pelo personagem?\n\nTudo no fontedemana.com.br\n\nArte da capa: Throne of the God-Pharaoh, Titus Lunter. Topdeck: Doctor Doom, King of Latveria, Nathaniel Himawan.\n\nValores em reais pela cotação de 30 nov (Banco Central, PTAX).\n\n#doctordoom #commander #mtg",
+    "legendaVideo": "Commander e Secret Lair: o Doomsdrop, do Doctor Doom, chega em 16 de dezembro. Cartas e preço ainda em segredo. No Topdeck, o Doom que pune cada terreno descartado.\n\nVocê já colocou um vilão da Marvel no comando ou prefere os personagens de Magic?\n\nTudo no fontedemana.com.br\n\n#doctordoom #commander #mtg",
+    "threadsPost": "16 de dezembro: é o dia do Secret Lair do Doctor Doom, o Doomsdrop, dois dias antes da estreia de Avengers: Doomsday. A data saiu num teaser da conta oficial do Secret Lair. Cartas, preço e horário ainda não foram revelados. Tem gente que compra drop pelo personagem e tem gente que só abre a carteira depois de ver a lista. Na sua mesa, Secret Lair da Marvel é compra no escuro ou só com a lista na mão?\n\nfontedemana.com.br",
+    "threadsFio": [
+      "O Secret Lair do Doctor Doom tem data: o Doomsdrop chega em 16 de dezembro, uma quarta, fora da segunda de costume.",
+      "A data fica a dois dias da estreia de Avengers: Doomsday. Cartas, preço e horário da venda ainda não saíram. Nos EUA, a Regal dá uma promo do Doom nas sessões de 17 a 20 de dezembro.",
+      "Topdeck do dia: Doctor Doom, King of Latveria. Cada terreno descartado tira 2 de vida de cada oponente, e no combate ele dá ameaça e conspirar a um Vilão seu. Comanda 13.243 decks no EDHREC e sai por US$ 2,24 (R$ 12,43) no Scryfall.",
+      "Nos Sussurros: o MTG Insider diz que a Jeweled Lotus vendeu 12 vezes mais que o normal antes do dia 14. É aposta num desban, nada confirmado. Faltam 12 dias para a atualização do Commander.\n\nfontedemana.com.br\n\nValores em reais pela cotação de 30 nov (Banco Central, PTAX)."
+    ],
+    "threadsAvulsos": [
+      {"titulo": "Secret Lair no escuro", "texto": "Secret Lair sem lista divide a mesa. O Doomsdrop do Doctor Doom sai em 16 de dezembro e até agora ninguém viu as cartas nem o preço. Uns compram pelo personagem, outros só depois da lista. Qual foi o Secret Lair que você comprou no escuro e se arrependeu, ou adorou?", "obs": "Opções de enquete: compro no escuro, só com a lista."}
+    ]
+  },
+  "pauta": {
+    "forca": "calmo",
+    "porque": "A Notícia Lendária é a data de um Secret Lair da Marvel, produto que não é de Commander, sem ban, regra ou precon.",
+    "storyPergunta": "Você compraria o Doomsdrop sem ver as cartas?",
+    "enquete": {"pergunta": "Secret Lair: compra no escuro ou só com a lista?", "opcoes": ["No escuro", "Só com a lista"]}
+  }
+}
