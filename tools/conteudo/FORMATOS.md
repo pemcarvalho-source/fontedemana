@@ -172,7 +172,7 @@ Na cena rosto, o Paulo aponta para um lado e a carta aparece ali. Estreia: cena 
 
 ### Mesa real (vídeo)
 
-As mãos do Paulo na mesa, filmadas de cima, com a carta física e os marcadores (dados) de verdade, intercaladas com as cenas geradas da carta. Entra como cena clipe. Pedido de gravação: celular de cima, playmat no fundo, sem rosto. Combina com Top 5 de mecânica (o marcador dobrando na mesa), Combo e Do zero à mesa. Só com cartas que o Paulo tem: pergunte antes de pôr no roteiro.
+As mãos do Paulo na mesa, filmadas de cima, com a carta física e os marcadores (dados) de verdade, intercaladas com as cenas geradas da carta. Entra como cena clipe. Pedido de gravação: celular de cima e deitado (vídeo na horizontal, para enquadrar todas as cartas no playmat), sem rosto. Desde 3/12/2026 (pedido do Paulo), o vídeo horizontal entra inteiro no meio da tela vertical, com fundo desfocado em cima e embaixo (comando em `tools/pauta/LEIA.md`, Juntar a narração). No vídeo mudo, a cena da mesa usa uma chuva de cartas (`colagem.py`) em `pauta/AMANHA/tiktok/mesa.mp4` até o vídeo dele chegar. Combina com Top 5 de mecânica (o marcador dobrando na mesa), Combo e Do zero à mesa. Só com cartas que o Paulo tem: pergunte antes de pôr no roteiro.
 
 ### Série por mecânica: Lado B e Lado A (Top 5)
 
