@@ -1,0 +1,78 @@
+{
+ "data": "2026-12-04",
+ "pilar": "regra",
+ "tema": "Chama o Juiz #10: Krosan Grip no seu combo. Dá para responder ao split second?",
+ "item": "Split second",
+ "arte": "pauta/2026-12-04/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-04/tiktok/carta.jpg",
+ "credito": "Arte: Krosan Grip, Zoltan Boros e Gabor Szikszai",
+ "fx": null,
+ "legenda": "Commander: jogaram Krosan Grip, a carta de Magic com split second, no seu combo. Dá para responder?\n\nA) Anular com uma contramágica\nB) Nada, só esperar resolver\nC) Usar habilidade de mana\n\nA resposta, com o número da regra, está no vídeo. Fontes: Regras Abrangentes (702.61) e rulings do Scryfall. Mais regra explicada sem juridiquês em fontedemana.com.br\n\nQual você teria marcado?\n\n#krosangrip #commander #mtg",
+ "comentario": "Com o Krosan Grip na pilha: A) anular com contramágica, B) nada, só esperar ou C) usar habilidade de mana. Qual é a certa? Toda sexta tem um Chama o Juiz novo.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Chama o Juiz #10",
+   "kicker": "Split second na mesa",
+   "titulo": "Krosan Grip no seu combo",
+   "sub": "Dá para responder?",
+   "narracao": "Jogaram Krosan Grip no seu combo. Dá pra responder?",
+   "gravar": "Olhando para a câmera, segura uma carta de artefato do seu deck e faz cara de quem vai perder a peça do combo.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "quiz",
+   "cor": "U",
+   "chip": "Valendo",
+   "kicker": "Chama o Juiz",
+   "titulo": "Com o Krosan Grip na pilha, o que dá para fazer?",
+   "opcoes": [
+    "Anular com contramágica",
+    "Nada, só esperar resolver",
+    "Usar habilidade de mana"
+   ],
+   "contagem": 5,
+   "narracao": "Com o Krosan Grip na pilha, o que ainda dá pra fazer? Qual é a certa? Cinco segundos.",
+   "segundos": 7.3
+  },
+  {
+   "tipo": "resposta",
+   "cor": "U",
+   "chip": "Resposta",
+   "kicker": "Chama o Juiz",
+   "titulo": "Letra C: mana e gatilho continuam",
+   "opcoes": [
+    "Anular com contramágica",
+    "Nada, só esperar resolver",
+    "Usar habilidade de mana"
+   ],
+   "certa": "C",
+   "sub": "Split second trava mágica e habilidade ativada. Habilidade de mana, gatilho e virar morph seguem valendo.",
+   "fonte": "Regras Abrangentes, 702.61b",
+   "narracao": "Letra C. Split second trava mágica e habilidade ativada. Mana, gatilho e virar morph continuam.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "O erro comum",
+   "kicker": "Em mais de 210 mil decks",
+   "carta": "pauta/2026-12-04/tiktok/carta-1.jpg",
+   "titulo": "Krosan Grip",
+   "sub": "Sacrificar num altar de mana ainda vale, e o gatilho dispara",
+   "fonte": "EDHREC, dez 2026",
+   "narracao": "Sacrificar criatura num altar que dá mana ainda vale. E o gatilho de quem morreu dispara normal.",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Todo dia no Instagram",
+   "titulo": "Toda sexta tem regra nova",
+   "destaque": "@fontedemana",
+   "narracao": "Toda sexta tem uma regra nova aqui.",
+   "segundos": 3.2
+  }
+ ]
+}

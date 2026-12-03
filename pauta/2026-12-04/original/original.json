@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-04",
+  "pilar": "regra",
+  "item": "Split second",
+  "tema": "Chama o Juiz #10: Krosan Grip no seu combo. Dá para responder ao split second?",
+  "cartas": ["Krosan Grip"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Chama o Juiz #10", "kicker": "Split second na mesa", "titulo": "Jogaram <b>Krosan Grip</b> no seu combo", "sub": "A mesa toda grita que não dá para fazer nada. <b>Será?</b>", "arte": "pauta/2026-12-04/tiktok/arte.jpg", "credito": "Arte: Krosan Grip, Zoltan Boros e Gabor Szikszai"},
+    "cartoes": [
+      {"cor": "U", "titulo": "O que ainda dá para fazer?", "itens": [
+        {"cor": "U", "html": "<b>A)</b> Anular com uma contramágica"},
+        {"cor": "U", "html": "<b>B)</b> Nada, só esperar resolver"},
+        {"cor": "U", "html": "<b>C)</b> Usar habilidade de mana"}
+      ], "nota": {"rotulo": "Antes de arrastar", "texto": "pensa na sua resposta. A próxima tela entrega."}, "fonte": "Fonte: Regras Abrangentes, 702.61"},
+      {"cor": "U", "titulo": "Letra C", "itens": [
+        {"cor": "U", "html": "Com split second na pilha, ninguém <b>conjura mágica</b> nem <b>ativa habilidade</b> que não seja de mana."},
+        {"cor": "G", "html": "Mas <b>habilidade de mana</b> e <b>ação especial</b>, como virar uma criatura com morph, continuam valendo."},
+        {"cor": "W", "html": "E <b>gatilho</b> dispara e vai para a pilha normalmente."}
+      ], "fonte": "Fonte: Regras Abrangentes, 702.61b"},
+      {"cor": "G", "titulo": "O erro comum", "carta": "pauta/2026-12-04/original/carta-1.jpg", "itens": [
+        {"cor": "G", "html": "Achar que <b>nada</b> acontece. Sacrificar criatura num altar que dá mana ainda vale, e o gatilho de quem morreu dispara."},
+        {"cor": "G", "html": "Em mais de <b>210 mil decks</b> no EDHREC: destrói artefato ou encantamento sem resposta de mágica."}
+      ], "fonte": "Fonte: EDHREC, dez 2026, e rulings do Scryfall"},
+      {"cor": "U", "titulo": "E depois que resolve?", "itens": [
+        {"cor": "U", "html": "Quando o Krosan Grip sai da pilha, a trava acaba. Todo mundo pode <b>responder de novo</b>."},
+        {"cor": "U", "html": "O que já estava na pilha antes dele continua lá e resolve normal depois."}
+      ], "nota": {"rotulo": "Na mesa", "texto": "segura a contramágica para o que vem embaixo dele na pilha."}, "fonte": "Fonte: rulings do Scryfall"}
+    ],
+    "cta": {"pergunta": "Você teria acertado <b>de primeira</b>?", "quando": "Toda sexta tem um Chama o Juiz novo", "salvar": "Salva para tirar a dúvida na próxima mesa"}
+  },
+  "legenda": "Commander: jogaram Krosan Grip, a carta de Magic com split second, no seu combo. Dá para responder?\n\nA) Anular com uma contramágica\nB) Nada, só esperar resolver\nC) Usar habilidade de mana\n\nArrasta para ver a resposta com o número da regra e o erro que quase toda mesa comete.\n\nFontes: Regras Abrangentes (702.61), rulings do Scryfall e EDHREC (dez 2026). Mais regra explicada sem juridiquês em fontedemana.com.br\n\nVocê teria acertado de primeira?\n\n#krosangrip #commander #mtg",
+  "threads": {"texto": "Split second divide a mesa. Tem gente que acha que o Krosan Grip trava tudo, e tem gente que sabe que habilidade de mana e gatilho continuam valendo, e sacrifica a criatura no altar na cara do oponente.\n\nNa sua mesa, já perderam uma peça de combo para um split second achando que não dava para fazer nada? Ou você é de quem acha que a regra deixa o Krosan Grip forte demais?", "obs": "À tarde, responda no próprio post: mana, gatilho e virar morph continuam (Regras Abrangentes, 702.61b)."},
+  "enquete": {"pergunta": "Krosan Grip na pilha: dá para gerar mana?", "opcoes": ["Dá sim", "Não dá"]}
+}
