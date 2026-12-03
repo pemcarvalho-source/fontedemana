@@ -76,11 +76,11 @@
    "hora": "11:30",
    "rede": "TikTok",
    "titulo": "Top 5 Lado B: marcadores +1/+1 que quase ninguém joga",
-   "oQue": "Vídeo do Top 5 Lado B de marcadores +1/+1. Se o narrado ainda não estiver no link, poste o mudo com música em alta.",
+   "oQue": "Vídeo narrado do Top 5 Lado B de marcadores +1/+1, com você na cena 1 e a mesa na cena 2.",
    "arquivos": [
     {
-     "nome": "Vídeo do TikTok",
-     "url": "https://fontedemana.com.br/pauta/2026-12-03/tiktok/tiktok-mudo.mp4"
+     "nome": "Vídeo narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-03/tiktok/tiktok-narrado.mp4"
     }
    ],
    "textos": [
@@ -96,8 +96,7 @@
    "passos": [
     "Postar com som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
     "Voz própria não precisa de rótulo de IA.",
-    "Fixar o comentário.",
-    "Se os vídeos não chegarem a tempo, postar o vídeo mudo com música em alta."
+    "Fixar o comentário."
    ]
   }
  ]

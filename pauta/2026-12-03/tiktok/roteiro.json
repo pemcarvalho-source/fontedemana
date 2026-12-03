@@ -19,7 +19,8 @@
    "sub": "Todas abaixo de 3% dos decks no EDHREC",
    "narracao": "Cinco cartas de marcador que quase ninguém joga.",
    "gravar": "Olhando para a câmera, com o Edgar Markov numa mão e um dado na outra; mostra os dois enquanto fala.",
-   "segundos": 3.6
+   "segundos": 3.6,
+   "caixa": "topo"
   },
   {
    "tipo": "clipe",
@@ -97,5 +98,6 @@
    "narracao": "Um: Retribution. Um mana, marcador vira remoção.",
    "segundos": 3.2
   }
- ]
+ ],
+ "rostoGravado": true
 }
