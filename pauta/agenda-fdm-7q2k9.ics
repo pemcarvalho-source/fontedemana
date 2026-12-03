@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
@@ -90,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #9: Humility entra com Opalesce
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -145,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-feed@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #9: Humility entra com Opalescen
@@ -191,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -215,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -239,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-reels@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #3: Cyclonic R
@@ -286,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-comentarios@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -308,7 +308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-threads@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T213000Z
 DURATION:PT15M
 SUMMARY:18:30 Threads: Plantão: Ban de novembro: Pioneer e Modern perdem c
@@ -340,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-feed@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T213500Z
 DURATION:PT15M
 SUMMARY:18:35 Instagram feed: Plantão no feed: Ban de novembro: Pioneer e 
@@ -381,7 +381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T214000Z
 DURATION:PT15M
 SUMMARY:18:40 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -420,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-stories@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -440,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-gravacao@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261130T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -491,7 +491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-tiktok@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Dicionário do Commander #13: ban ou rotaç
@@ -532,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Dicionário do Commander #13: ban ou rotaç
@@ -559,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -586,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-feed@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #13: ban ou rotaçã
@@ -638,7 +638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -662,7 +662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -686,7 +686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-reels@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #13: ban ou 
@@ -734,7 +734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-comentarios@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -756,7 +756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -801,7 +801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
@@ -827,7 +827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -854,7 +854,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
@@ -903,7 +903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -926,7 +926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -951,7 +951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
@@ -997,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
@@ -1036,7 +1036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261203T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1058,7 +1058,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1113,32 +1113,38 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
  a
 DESCRIPTION:Vídeo narrado do Top 5 Lado B de marcadores +1/+1\, com você 
- na cena 1 e a mesa na cena 2.\n\nArquivos:\n- Vídeo narrado: https://font
- edemana.com.br/pauta/2026-12-03/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCom
- mander de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga\, e 
- as cinco juntas saem por R$ 8\,02 na LigaMagic. Qual delas entra no seu de
- ck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0\,45%)\, R$ 0\,55\n
- #4 Abzan Falconer: 116 mil decks (2\,4%)\, R$ 0\,68\n#3 Armorcraft Judge: 
- 45\,9 mil decks (0\,97%)\, R$ 0\,60\n#2 Necropolis Regent: 40\,5 mil decks
-  (0\,75%)\, R$ 4\,21\n#1 Retribution of the Ancients: 23\,3 mil decks (0\,
- 43%)\, R$ 1\,98\n\nPra comparar: Hardened Scales está em 520 mil decks (1
- 1%).\n\nDecks e inclusão do EDHREC e menor preço na LigaMagic\, dez 2026
- . Toda quinta tem Top 5 em fontedemana.com.br\n\n#marcadores #commander #m
- tg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Cont
- ent Policy. Not approved/endorsed by Wizards. Portions of the materials us
- ed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nCo
- mentário fixado:\nQual entra no seu deck de marcadores: Retribution of th
- e Ancients\, Necropolis Regent\, Armorcraft Judge\, Abzan Falconer ou Endu
- ring Scalelord? Toda quinta tem um Top 5 novo aqui.\n\nPasso a passo:\n1. 
- Postar com som em alta da biblioteca do TikTok\, volume entre 15% e 20%.\n
- 2. Voz própria não precisa de rótulo de IA.\n3. Fixar o comentário.\n\
- nPauta completa: https://fontedemana.com.br/pauta/2026-12-03/#tiktok
+ na cena 1 e a mesa na cena 2.\n\nArquivos:\n- Vídeo do TikTok narrado: ht
+ tps://fontedemana.com.br/pauta/2026-12-03/tiktok/tiktok-narrado.mp4\n\nLeg
+ enda:\nCommander de marcadores +1/+1: 5 cartas de Magic que quase ninguém
+  joga\, e as cinco juntas saem por R$ 8\,02 na LigaMagic. Qual delas entra
+  no seu deck?\n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0\,45%)\, 
+ R$ 0\,55\nAbzan Falconer: 116 mil decks (2\,4%)\, R$ 0\,68\nArmorcraft Jud
+ ge: 45\,9 mil decks (0\,97%)\, R$ 0\,60\nNecropolis Regent: 40\,5 mil deck
+ s (0\,75%)\, R$ 4\,21\nRetribution of the Ancients: 23\,3 mil decks (0\,43
+ %)\, R$ 1\,98\n\nPra comparar: Hardened Scales está em 520 mil decks (11%
+ ).\n\nDecks e inclusão do EDHREC e menor preço na LigaMagic\, dez 2026. 
+ Toda quinta tem Top 5 em fontedemana.com.br\n\n#commander #mtg\n\nFonte de
+  Mana is unofficial Fan Content permitted under the Fan Content Policy. No
+ t approved/endorsed by Wizards. Portions of the materials used are propert
+ y of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixa
+ do:\nQual entra no seu deck de marcadores: Retribution of the Ancients\, N
+ ecropolis Regent\, Armorcraft Judge\, Abzan Falconer ou Enduring Scalelord
+ ? Toda quinta tem um Top 5 novo aqui.\n\nÁudio:\nEstilo: Animado de ranki
+ ng: eletrônico ou funk instrumental com batida marcada.\nRitmo: Rápido\,
+  uns 115 a 130 BPM\nPonto: Um acento na entrada de cada posição.\nVolume
+ : Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do Ti
+ kTok: conta pessoal pode usar música em alta. Para impulsionar\, use a bi
+ blioteca de música comercial.\nBusque por: upbeat\, countdown\, energetic
+  beat\n\nPasso a passo:\n1. Postar com som em alta da biblioteca do TikTok
+ \, volume entre 15% e 20%.\n2. Voz própria não precisa de rótulo de IA.
+ \n3. Fixar o comentário.\n\nPauta completa: https://fontedemana.com.br/pa
+ uta/2026-12-03/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-03/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1147,8 +1153,230 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261203T153000Z
+DURATION:PT15M
+SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
+  quase ninguém…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Top 5) para puxar
+  conversa.\n\nPost:\nHardened Scales está em 520 mil decks no EDHREC. Ret
+ ribution of the Ancients\, que transforma marcador +1/+1 em remoção por 
+ um mana\, está em 23 mil\, e sai por R$ 1\,98 na LigaMagic.\n\nNo seu dec
+ k de marcadores\, marcador é para crescer e bater ou também vale gastar 
+ como recurso?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2. Dica
+ : Enquete: marcador é para crescer e bater ou para gastar como recurso?\n
+ 3. Toque em Adicionar tópico e escolha Magic the Gathering.\n4. Publique 
+ e responda quem comentar na primeira hora.\n\nPauta completa: https://font
+ edemana.com.br/pauta/2026-12-03/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-03/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que q
+ uase ninguém…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261203T154500Z
+DURATION:PT15M
+SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-03/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-03/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-03-feed@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261203T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
+ quase ninguém joga no…
+DESCRIPTION:Carrossel original de 7 imagens (Top 5): Top 5 Lado B: 5 cartas
+  de marcador +1/+1 que quase ninguém joga no Commander. Feito para salvar
+  e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https://fontedemana.com.br
+ /pauta/2026-12-03/original/carrossel-01.jpg\n- Imagem 2 de 7: https://font
+ edemana.com.br/pauta/2026-12-03/original/carrossel-02.jpg\n- Imagem 3 de 7
+ : https://fontedemana.com.br/pauta/2026-12-03/original/carrossel-03.jpg\n-
+  Imagem 4 de 7: https://fontedemana.com.br/pauta/2026-12-03/original/carro
+ ssel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com.br/pauta/2026-12-03/
+ original/carrossel-05.jpg\n- Imagem 6 de 7: https://fontedemana.com.br/pau
+ ta/2026-12-03/original/carrossel-06.jpg\n- Imagem 7 de 7: https://fontedem
+ ana.com.br/pauta/2026-12-03/original/carrossel-07.jpg\n\nLegenda:\nCommand
+ er de marcadores +1/+1: 5 cartas de Magic que quase ninguém joga\, e as c
+ inco juntas saem por R$ 8\,02 na LigaMagic. Qual delas entra no seu deck?\
+ n\n#5 Enduring Scalelord: 10 mil decks no EDHREC (0\,45%)\, R$ 0\,55. Drag
+ ão voador que ganha um marcador sempre que outra criatura sua ganha.\nAbz
+ an Falconer: 116 mil decks (2\,4%)\, R$ 0\,68. Toda criatura sua com marca
+ dor passa a voar.\nArmorcraft Judge: 45\,9 mil decks (0\,97%)\, R$ 0\,60. 
+ Entra e compra uma carta por criatura com marcador.\nNecropolis Regent: 40
+ \,5 mil decks (0\,75%)\, R$ 4\,21. O dano de combate no jogador vira marca
+ dor na criatura que bateu.\nRetribution of the Ancients: 23\,3 mil decks (
+ 0\,43%)\, R$ 1\,98. Por um mana\, seus marcadores viram -X/-X na criatura 
+ do oponente.\n\nPra comparar: Hardened Scales está em 520 mil decks (11%)
+ .\n\nFontes: EDHREC (decks e inclusão) e LigaMagic (menor preço)\, dez 2
+ 026. Mais em fontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is uno
+ fficial Fan Content permitted under the Fan Content Policy. Not approved/e
+ ndorsed by Wizards. Portions of the materials used are property of Wizards
+  of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo: Animado de 
+ ranking: eletrônico ou funk instrumental com batida marcada.\nRitmo: Ráp
+ ido\, uns 115 a 130 BPM\nPonto: Um acento na entrada de cada posição.\nV
+ olume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adiciona
+ r música\, só aparece o que a conta profissional pode usar. Se a faixa n
+ ão aparecer\, use a aba Royalty free.\nBusque por: upbeat\, countdown\, e
+ nergetic beat\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Po
+ st.\n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque em Adiciona
+ r música e escolha uma em alta que combine com o tema.\n4. Cole a Legenda
+  e publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-0
+ 3/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-03/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que qu
+ ase ninguém joga no…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261203T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Qual e
+ ntra no seu deck de marcadores? com Retribution\, Necropolis Regent\, Armo
+ rcraft Judge e Abzan Falconer.\n3. Publique.\n\nPauta completa: https://fo
+ ntedemana.com.br/pauta/2026-12-03/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-03/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261203T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Mr. House\, President and CEO no Topdeck 
+ do Dia e o sticker de link para a edição completa.\n\nArquivos:\n- Topde
+ ck do Dia: https://fontedemana.com.br/kit/ed59/carrossel-03.jpg\n\nÁudio:
+ \nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns
+  70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10
+ % a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o que a conta 
+ profissional pode usar. Se a faixa não aparecer\, use a aba Royalty free.
+ \nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe
+  a imagem e poste no Story.\n2. Adicione o sticker de Link para fontedeman
+ a.com.br com o texto Edição completa\, embaixo do texto do Topdeck.\n3. 
+ Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-03/#
+ stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-03/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-03-reels@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261203T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
+ /+1 que quase…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 03/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander de marcadores +1/+1: 5
+  cartas de Magic que quase ninguém joga\, e as cinco juntas saem por R$ 8
+ \,02 na LigaMagic. Qual delas entra no seu deck?\n\n#5 Enduring Scalelord:
+  10 mil decks no EDHREC (0\,45%)\, R$ 0\,55\nAbzan Falconer: 116 mil decks
+  (2\,4%)\, R$ 0\,68\nArmorcraft Judge: 45\,9 mil decks (0\,97%)\, R$ 0\,60
+ \nNecropolis Regent: 40\,5 mil decks (0\,75%)\, R$ 4\,21\nRetribution of t
+ he Ancients: 23\,3 mil decks (0\,43%)\, R$ 1\,98\n\nPra comparar: Hardened
+  Scales está em 520 mil decks (11%).\n\nDecks e inclusão do EDHREC e men
+ or preço na LigaMagic\, dez 2026. Toda quinta tem Top 5 em fontedemana.co
+ m.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitt
+ ed under the Fan Content Policy. Not approved/endorsed by Wizards. Portion
+ s of the materials used are property of Wizards of the Coast. ©Wizards of
+  the Coast LLC.\n\nComentário fixado:\nQual entra no seu deck de marcador
+ es: Retribution of the Ancients\, Necropolis Regent\, Armorcraft Judge\, A
+ bzan Falconer ou Enduring Scalelord? Toda quinta tem um Top 5 novo aqui.\n
+ \nÁudio:\nEstilo: Animado de ranking: eletrônico ou funk instrumental co
+ m batida marcada.\nRitmo: Rápido\, uns 115 a 130 BPM\nPonto: Um acento na
+  entrada de cada posição.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
+ brir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Músic
+ a em alta impede impulsionar.\nBusque por: upbeat\, countdown\, energetic 
+ beat\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. E
+ scolha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derru
+ ba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sou
+ nd Collection) e ponha uma música com volume baixo (uns 10%)\, sem cobrir
+  a voz. Não use música em alta: Reel com música licenciada não pode se
+ r impulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Col
+ e a Legenda e publique.\n6. Fixe o comentário e responda quem comentar na
+  primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-1
+ 2-03/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-03/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1/+
+ 1 que quase…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-03-comentarios@fontedemana.com.br
+DTSTAMP:20261203T102107Z
+DTSTART:20261204T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-03/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-03/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -1190,7 +1418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -1223,7 +1451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -1247,7 +1475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Fui à CCXP atrás de Magic
@@ -1281,7 +1509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Fui à CCXP atrás de Magic
@@ -1311,7 +1539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261203T094727Z
+DTSTAMP:20261203T102107Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Brasileiros que desenham Mag
