@@ -1,0 +1,168 @@
+{
+  "n": 59,
+  "data": "3 dez",
+  "carrossel": {
+    "capa": {
+      "cor": "A",
+      "titulo": "Precons de Commander lotam a loja do MTGO",
+      "sub": "São <b>30 decks</b> novos na loja e 15 antigos de volta. Os de <b>Warhammer</b> e <b>Fallout</b> saem em <b>23 de dezembro</b>.",
+      "credito": "Arte: Command Tower, Ryan Yee"
+    },
+    "cartoes": [
+      {
+        "cor": "A",
+        "titulo": "Magic Online e os precons",
+        "itens": [
+          {
+            "cor": "G",
+            "html": "30 precons novos na loja, do Commander 2015 ao Zendikar Rising."
+          },
+          {
+            "cor": "G",
+            "html": "15 decks antigos de volta, de 2011, 2013 e 2014."
+          },
+          {
+            "cor": "A",
+            "html": "Dois precons ou mais na compra: US$ 5 (R$ 27,84) de desconto até 4 jan."
+          },
+          {
+            "cor": "W",
+            "html": "Warhammer e Fallout saem em <b>23 de dezembro</b>."
+          }
+        ],
+        "nota": {
+          "rotulo": "Na prática",
+          "texto": "quem testa no MTGO antes do papel tem até o dia 23 para Fallout e Warhammer."
+        },
+        "fonte": "Fontes: Magic Online e MTG Insider. Reais: PTAX de 1º dez"
+      }
+    ],
+    "topdeck": {
+      "titulo": "Mr. House, President and CEO",
+      "habilidades": [
+        {
+          "rotulo": "Dado vira Robô",
+          "texto": "Dado com 4 ou mais vira um Robô 3/3. Com 6 ou mais, ainda vem um Tesouro."
+        },
+        {
+          "rotulo": "Sua própria roleta",
+          "texto": "Por 4 de mana rola um dado, e mais um por mana de Tesouro gasto."
+        },
+        {
+          "rotulo": "Corpo de parede",
+          "texto": "É 0/4: não ataca, mas segura os ataques do começo do jogo."
+        }
+      ],
+      "extra": "Comandante do precon <b>Hail, Caesar</b>, de Fallout, em mais de 23 mil decks no EDHREC. Foil do precon: US$ 0,77 (R$ 4,29). Reais: PTAX de 1º dez",
+      "credito": "Ilustração de Joseph Meehan"
+    },
+    "ban": {
+      "numero": "11",
+      "unidade": "DIAS",
+      "texto": "Atualização do Commander em 14 de dezembro, num dia só dela. Pode trazer ban, desban, Game Changers ou mudança nos brackets."
+    },
+    "turnos": [
+      {
+        "cor": "A",
+        "data": "9 dez",
+        "texto": "Nova janela do Zeta Set"
+      },
+      {
+        "cor": "B",
+        "data": "14 dez",
+        "texto": "Atualização do Commander"
+      },
+      {
+        "cor": "A",
+        "data": "16 dez",
+        "texto": "Secret Lair Doomsdrop"
+      },
+      {
+        "cor": "A",
+        "data": "18 dez",
+        "texto": "Secret Lair de Duna nas lojas"
+      },
+      {
+        "cor": "A",
+        "data": "23 dez",
+        "texto": "Fallout e Warhammer saem do MTGO"
+      }
+    ],
+    "sussurro": "Um escritório de advocacia dos EUA estaria juntando queixas de atraso e cartas danificadas do Secret Lair. Só o MTG Insider noticiou."
+  },
+  "video": {
+    "cena1": {
+      "titulo": "Precons de Commander lotam a loja do MTGO",
+      "pilulas": [
+        "30 decks novos",
+        "15 de volta",
+        "Saem em 23 dez"
+      ]
+    },
+    "cena2": {
+      "rotulo": "Na loja",
+      "cor": "A",
+      "titulo": "O que muda no Magic Online",
+      "linhas": [
+        {
+          "nome": "Precons novos na loja",
+          "numero": 30,
+          "prefixo": "",
+          "sufixo": "",
+          "sub": "do Commander 2015 ao ZNR"
+        },
+        {
+          "nome": "Saem do MTGO em",
+          "numero": 23,
+          "prefixo": "",
+          "sufixo": " dez",
+          "sub": "Warhammer e Fallout"
+        }
+      ],
+      "fonte": "Fontes: Magic Online e MTG Insider. Reais: PTAX de 1º dez"
+    },
+    "cena3": {
+      "linhas": [
+        "<b>Mr. House</b>, o comandante Mardu de Fallout.",
+        "Cada dado com 4 ou mais vira um Robô 3/3.",
+        "Mais de 23 mil decks no EDHREC."
+      ]
+    },
+    "cena4": {
+      "texto": "Faltam 11 dias para a atualização do Commander. Fallout e Warhammer saem do MTGO em 23 de dezembro.",
+      "sussurro": "Escritório de advocacia junta reclamações do Secret Lair? Não confirmado."
+    }
+  },
+  "textos": {
+    "legendaCarrossel": "Commander no Magic Online: 30 precons que nunca tinham passado pela loja entraram à venda, do Commander 2015 ao Zendikar Rising, e 15 decks antigos voltaram. Segundo o MTGO, a coleção de precons no digital passa de 99%.\n\nAté 4 de janeiro, dois ou mais precons na mesma compra saem com US$ 5 (R$ 27,84) de desconto, sem contar Universes Beyond. Os quatro decks de Warhammer 40.000 voltaram a US$ 39,99 (R$ 222,69) cada, mas saem da loja em 23 de dezembro junto com os de Fallout, sem previsão de volta. O motivo dado foi limite de contrato.\n\nNo Topdeck do Dia, Mr. House, President and CEO, o comandante Mardu do precon Hail, Caesar que transforma dado alto em Robô 3/3.\n\nVocê testa deck no Magic Online antes de montar no papel?\n\nEdição completa em fontedemana.com.br\n\nArtes: Command Tower, Ryan Yee. Mr. House, President and CEO, Joseph Meehan.\n\nValores em reais pela cotação de 1º dez (Banco Central, PTAX).\n\n#mtgo #commander #mtg",
+    "legendaVideo": "Commander no Magic Online: 30 precons novos na loja, 15 antigos de volta e Warhammer e Fallout saindo em 23 de dezembro. No Topdeck, Mr. House, o comandante que vira dado em Robô.\n\nQual precon você jogaria primeiro no digital?\n\nEdição completa em fontedemana.com.br\n\nValores em reais pela cotação de 1º dez (Banco Central, PTAX).\n\n#mtgo #commander #mtg",
+    "threadsPost": "O Magic Online pôs à venda 30 precons de Commander que nunca tinham ido para a loja e trouxe 15 antigos de volta. Os de Warhammer 40.000, a US$ 39,99 (R$ 222,69) cada, e os de Fallout saem em 23 de dezembro, sem previsão de volta, por limite de contrato. Você testa deck no MTGO antes de montar no papel? fontedemana.com.br\n\nValores em reais pela cotação de 1º dez (Banco Central, PTAX).",
+    "threadsFio": [
+      "O Magic Online abriu a loja para quase todos os precons de Commander. São 30 decks que nunca tinham passado por lá, do Commander 2015 ao Zendikar Rising, e mais 15 antigos de volta, do Commander 2011, 2013 e 2014.",
+      "Até 4 de janeiro, quem leva dois ou mais precons na mesma compra ganha US$ 5 (R$ 27,84) de desconto. Universes Beyond fica fora da promoção.",
+      "Os quatro decks de Warhammer 40.000 voltaram a US$ 39,99 (R$ 222,69) cada, mas saem em 23 de dezembro junto com os de Fallout. O motivo dado foi limite de contrato, e não há previsão de volta.",
+      "No Topdeck do Dia, Mr. House, President and CEO. Comandante Mardu do precon Hail, Caesar: cada dado que der 4 ou mais vira um Robô 3/3. Mais de 23 mil decks no EDHREC.",
+      "Edição completa, com agenda e sussurros, em fontedemana.com.br\n\nValores em reais pela cotação de 1º dez (Banco Central, PTAX)."
+    ],
+    "threadsAvulsos": [
+      {
+        "titulo": "MTGO antes do papel",
+        "texto": "30 precons de Commander chegaram de uma vez na loja do Magic Online, e Fallout e Warhammer saem em 23 de dezembro.\n\nVocê já testou um deck no digital antes de comprar as cartas de papel? Mudou alguma coisa na lista?",
+        "obs": "Opções de enquete: testo sempre, já testei uma vez, nunca testei"
+      }
+    ]
+  },
+  "pauta": {
+    "forca": "calmo",
+    "porque": "A Notícia Lendária é mudança na loja do Magic Online, não ban, regra nem revelação de precon ou coleção.",
+    "storyPergunta": "Qual precon antigo você jogaria primeiro no MTGO?",
+    "enquete": {
+      "pergunta": "Você testa deck no Magic Online antes do papel?",
+      "opcoes": [
+        "Sempre",
+        "Às vezes",
+        "Nunca"
+      ]
+    }
+  }
+}
