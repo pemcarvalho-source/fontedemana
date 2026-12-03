@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-06",
+  "tema": "CCXP26: dois brasileiros que desenham Magic estão no estande da Hasbro",
+  "fontes": [
+    {"nome": "Scryfall (cartas de Lucas Werneck e de Nathanna Érica, 3 dez 2026)", "url": "https://scryfall.com/search?q=a%3A%22Lucas+Werneck%22+or+a%3A%22Nathanna+%C3%89rica%22"},
+    {"nome": "Reporter Geek (Hasbro terá artistas de Magic, autógrafos nos quatro dias)", "url": "https://reportergeek.com.br/2026/11/02/ccxp26-guia-definitivo-com-convidados-ingressos-e-programacao/"},
+    {"nome": "Estação Nerd (introdução ao Magic com deck no estande da Hasbro)", "url": "https://estacaonerd.com/ccxp-26-confira-todos-os-brindes-distribuidos-no-evento"},
+    {"nome": "CCXP (Lucas Werneck no line-up; horários)", "url": "https://ccxp.com.br/en/schedule/"},
+    {"nome": "MeUGamer (mapa oficial: Hasbro é o nº 69)", "url": "https://www.meugamer.com/cultura/ccxp26-mapa-oficial-guia-completo-2026/"}
+  ],
+  "confirmar": "O estande, os autógrafos e a introdução com deck vêm de uma fonte cada. O Paulo confirma no sábado; o que não tiver acontecido sai do carrossel e da legenda antes de postar.",
+  "carrossel": {
+    "capa": {"cor": "R", "chip": "CCXP26", "kicker": "Arte brasileira no Magic",
+             "titulo": "Dois brasileiros que desenham <b>Magic</b> estão na CCXP",
+             "sub": "Lucas Werneck e Nathanna Érica autografam cards no estande da Hasbro até domingo.",
+             "arte": "pauta/2026-12-06/ccxp/arte-werneck.jpg", "credito": "Arte: Three Visits (Secret Lair), Lucas Werneck"},
+    "cartoes": [
+      {"cor": "R", "titulo": "Lucas Werneck", "cheia": true, "carta": "pauta/2026-12-06/ccxp/carta-werneck.jpg",
+       "itens": [
+         {"cor": "R", "html": "Fez o <b>Three Visits</b> do Secret Lair, a 40ª carta mais jogada do EDHREC"},
+         {"cor": "R", "html": "Quadrinista de São Paulo que desenha para a Marvel. Fez também o Ephemerate"}
+       ],
+       "fonte": "Fonte: Scryfall e EDHREC, 3 dez 2026; CCXP"},
+      {"cor": "G", "titulo": "Nathanna Érica", "cheia": true, "carta": "pauta/2026-12-06/ccxp/carta-goblin.jpg",
+       "itens": [
+         {"cor": "G", "html": "Desenhou <b>7 cartas</b> da Special Guests de janeiro de 2026"},
+         {"cor": "G", "html": "Arte que parece papel recortado: Goblin Chieftain, Risen Reef, Regal Force"}
+       ],
+       "fonte": "Fonte: Scryfall, 3 dez 2026"},
+      {"cor": "U", "titulo": "Onde achar os dois",
+       "itens": [
+         {"cor": "U", "html": "Estande da <b>Hasbro</b>, nº 69 no mapa: autógrafo em cards e em impressões de arte"},
+         {"cor": "W", "html": "No mesmo estande, <b>introdução ao Magic</b>: quem participa sai com um deck (senha em horários marcados)"},
+         {"cor": "B", "html": "Domingo é o último dia: das <b>11h às 20h</b>, no São Paulo Expo"}
+       ],
+       "fonte": "Fontes: CCXP, Reporter Geek, Estação Nerd e a visita de sábado"}
+    ],
+    "cta": {"pergunta": "Você já pegou <b>autógrafo</b> de artista de Magic?",
+            "quando": "Domingo é o último dia da CCXP26",
+            "salvar": "Salva os nomes: dá para levar as cartas deles no próximo evento"}
+  }
+}

@@ -8,281 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-11-29-gravacao@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261126T224500Z
-DURATION:PT15M
-SUMMARY:19:45 Gravação: Gravar o vídeo de domingo (você aparece)
-DESCRIPTION:Toda mesa tem um #3: o que esquece os próprios gatilhos. São 
- 5 cenas\, uns 26 s: você aparece na 1 (imitando o jogador) e na 5 (a dica
-  com o dado)\; nas outras\, só a voz.\n\nArquivos:\n- Vídeo mudo do TikT
- ok: https://fontedemana.com.br/pauta/2026-11-29/tiktok/tiktok-mudo.mp4\n\n
- Roteiro de gravação:\nCena 1\, rosto\, uns 4 s\nNa tela: O que esquece o
- s gatilhos. Toda mesa tem um.\nComo gravar: Rosto: Imita o jogador: olha p
- ara a mesa\, faz cara de quem lembrou tarde e bate a mão na testa.\nFala:
-  Toda mesa tem um que esquece os próprios gatilhos.\n\nCena 2\, só a voz
- \, uns 5 s\nNa tela: "Era pra eu ter comprado uma carta." Três turnos dep
- ois.\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: Ah\, 
- era pra eu ter comprado uma carta. Três turnos atrás.\n\nCena 3\, só a 
- voz\, uns 4 s\nNa tela: "Volta\, esqueci o upkeep!" Com o oponente já no 
- meio do ataque.\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\n
- Fala: Volta\, volta\, esqueci o upkeep. Com o oponente já atacando.\n\nCe
- na 4\, só a voz\, uns 7 s\nNa tela: Bitterblossom\, em 231 mil decks: US$
-  32\,54 (R$ 190\,60). Todo turno: perde 1 de vida e ganha uma fada.\nComo 
- gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: A carta que ele 
- ama: Bitterblossom. Todo turno\, perde 1 de vida e ganha uma fada. Quando 
- lembra.\n\nCena 5\, rosto\, uns 6 s\nNa tela: Dica de mesa: um dado em cim
- a da carta.\nComo gravar: Rosto: Põe um dado em cima de uma carta na mesa
- \, mostra para a câmera e termina com a pergunta olhando para a lente.\nF
- ala: Dica: um dado em cima da carta com gatilho. Quem é esse na sua mesa?
- \n\n\nPasso a passo:\n1. Celular na vertical\, câmera da frente\, na altu
- ra dos olhos\, a um braço de distância.\n2. Rosto na metade de cima da t
- ela: o título entra embaixo dele\, na altura do peito.\n3. Luz de frente 
- (de frente para a janela) e fundo arrumado\; a estante de cartas é ótima
- .\n4. Desligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) para as co
- res não lavarem.\n5. Um vídeo por cena\, falando para a câmera\, com me
- io segundo de silêncio antes e depois\; nomeie cena_1\, cena_2... e mande
-  todos juntos.\n6. Nas cenas sem rosto\, só a voz conta: pode gravar em v
- ídeo ou só o áudio.\n7. Mande os vídeos ao Claude no projeto MGT strat
- egy dizendo "vídeos do TikTok de 2026-11-29".\n\nValores em reais pela co
- tação de 27 nov\, US$ 1 = R$ 5\,5430 (Banco Central\, PTAX).\n\nPauta co
- mpleta: https://fontedemana.com.br/pauta/2026-11-29/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-11-29/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar o vídeo de domingo (você aparece)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-tiktok@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261129T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: o que esquece os próprios gatilhos
-DESCRIPTION:Toda mesa tem um #3: as frases do jogador que esquece os gatilh
- os\, o Bitterblossom que ele ama e a dica do dado em cima da carta.\n\nArq
- uivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-
- 11-29/tiktok/tiktok-narrado.mp4\n\nLegenda:\nToda mesa de Commander tem um
-  que esquece os próprios gatilhos. Quem é esse na sua mesa?\n\nA carta p
- referida dele é o Bitterblossom: todo começo de turno\, perde 1 de vida 
- e ganha uma fada voadora. Isso quando lembra. Dica de mesa: deixe um dado 
- em cima de cada carta com gatilho e combine antes da partida o que acontec
- e com gatilho esquecido.\n\nBitterblossom está em 231 mil decks no EDHREC
-  e custa US$ 32\,54 (R$ 190\,60) na edição Double Masters 2022 (Scryfall
- \, 26 nov). Reais pela cotação de 24 nov (Banco Central\, PTAX).\n\nMais
-  em fontedemana.com.br\n\n#bitterblossom #commander #mtg\n\nComentário fi
- xado:\nQuem é esse na sua mesa: você\, o amigo\, ou ninguém confessa? T
- odo domingo tem mais um tipo do Toda mesa tem um.\n\nÁudio:\nEstilo: Côm
- ico leve: trapalhada simpática\, pizzicato ou ukulele\, sem letra.\nRitmo
- : Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, crescendo leve na 
- carta e fim junto com a pergunta final.\nVolume: Volume baixo\, uns 10% a 
- 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode us
- ar música em alta. Para impulsionar\, use a biblioteca de música comerci
- al.\nBusque por: quirky\, playful\, funny\n\nPasso a passo:\n1. Poste o v
- ídeo com um som em alta da biblioteca do TikTok\, com volume entre 15% e 
- 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Cole a legenda e 
- fixe o comentário.\n\nValores em reais pela cotação de 27 nov\, US$ 1 =
-  R$ 5\,5430 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana
- .com.br/pauta/2026-11-29/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-11-29/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: o que esquece os próprios gatilhos
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261129T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Toda mesa tem um #3: o que esquece os própr
- ios gatilhos
-DESCRIPTION:Post de debate do conteúdo original de hoje (Toda mesa tem um)
-  para puxar conversa.\n\nPost:\nToda mesa de Commander tem um que esquece 
- os próprios gatilhos. Três turnos depois: "ah\, era pra eu ter comprado 
- uma carta".\n\nNa sua mesa\, gatilho esquecido volta ou já era? E quem é
-  o campeão de esquecer: você\, o amigo ou ninguém confessa?\n\nPasso a 
- passo:\n1. Abra o Threads e cole o Post.\n2. Dica: Enquete: volta\, já er
- a\, depende do gatilho\n3. Toque em Adicionar tópico e escolha MTG.\n4. P
- ublique e responda quem comentar na primeira hora.\n\nPauta completa: http
- s://fontedemana.com.br/pauta/2026-11-29/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-11-29/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Toda mesa tem um #3: o que esquece os próprio
- s gatilhos
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-feed@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261129T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Toda mesa tem um #3: o que esquece os própri
- os gatilhos
-DESCRIPTION:Carrossel original de 6 imagens (Toda mesa tem um): Toda mesa t
- em um #3: o que esquece os próprios gatilhos. Feito para salvar e compart
- ilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedemana.com.br/pauta/202
- 6-11-29/original/carrossel-01.jpg\n- Imagem 2 de 6: https://fontedemana.co
- m.br/pauta/2026-11-29/original/carrossel-02.jpg\n- Imagem 3 de 6: https://
- fontedemana.com.br/pauta/2026-11-29/original/carrossel-03.jpg\n- Imagem 4 
- de 6: https://fontedemana.com.br/pauta/2026-11-29/original/carrossel-04.jp
- g\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/2026-11-29/original/c
- arrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.com.br/pauta/2026-11
- -29/original/carrossel-06.jpg\n\nLegenda:\nToda mesa de Commander tem um q
- ue esquece os próprios gatilhos. Quem é esse na sua mesa?\n\nGatilho é 
- o efeito que acontece sozinho num momento certo\, e o upkeep (o começo do
-  turno\, antes de comprar) é onde ele mais some. A carta preferida desse 
- jogador é o Bitterblossom: todo upkeep\, perde 1 de vida e ganha uma fada
-  voadora. Isso quando lembra.\n\nDica de mesa: um dado em cima de cada car
- ta com gatilho e um combinado antes da partida sobre gatilho esquecido.\n\
- nFontes: Scryfall (preço do TCGplayer em 26 nov)\, EDHREC e Regras Abrang
- entes. Valores em reais pela cotação de 24 nov (Banco Central\, PTAX).\n
- \nMais em fontedemana.com.br\n\n#bitterblossom #commander #mtg\n\nFonte de
-  Mana is unofficial Fan Content permitted under the Fan Content Policy. No
- t approved/endorsed by Wizards. Portions of the materials used are propert
- y of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo:
-  Cômico leve: trapalhada simpática\, pizzicato ou ukulele\, sem letra.\n
- Ritmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, crescendo lev
- e na carta e fim junto com a pergunta final.\nVolume: Volume baixo\, uns 1
- 0% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, só aparece o q
- ue a conta profissional pode usar. Se a faixa não aparecer\, use a aba Ro
- yalty free.\nBusque por: quirky\, playful\, funny\n\nPasso a passo:\n1. No
-  Instagram\, toque em + e escolha Post.\n2. Selecione as 6 imagens na orde
- m\, da 1 à 6.\n3. Toque em Adicionar música e escolha uma em alta que co
- mbine com o tema.\n4. Cole a Legenda e publique.\n\nPauta completa: https:
- //fontedemana.com.br/pauta/2026-11-29/#feed
-URL:https://fontedemana.com.br/pauta/2026-11-29/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Toda mesa tem um #3: o que esquece os próprios
-  gatilhos
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261129T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Gatilh
- o esquecido na sua mesa: com Volta\, Já era e Depende.\n3. Publique.\n\nP
- auta completa: https://fontedemana.com.br/pauta/2026-11-29/#stories-meio-d
- ia
-URL:https://fontedemana.com.br/pauta/2026-11-29/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261129T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Halo Fountain no Topdeck do Dia e o stick
- er de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https
- ://fontedemana.com.br/kit/ed55/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambien
- te suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPo
- nto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
- brir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pod
- e usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lo
- fi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e post
- e no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o t
- exto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPau
- ta completa: https://fontedemana.com.br/pauta/2026-11-29/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-11-29/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-reels@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261129T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #3: o que esquece os
-  próprios…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-11-
- 29/tiktok/tiktok-narrado.mp4\n\nLegenda:\nToda mesa de Commander tem um qu
- e esquece os próprios gatilhos. Quem é esse na sua mesa?\n\nA carta pref
- erida dele é o Bitterblossom: todo começo de turno\, perde 1 de vida e g
- anha uma fada voadora. Isso quando lembra. Dica de mesa: deixe um dado em 
- cima de cada carta com gatilho e combine antes da partida o que acontece c
- om gatilho esquecido.\n\nBitterblossom está em 231 mil decks no EDHREC e 
- custa US$ 32\,54 (R$ 190\,60) na edição Double Masters 2022 (Scryfall\, 
- 26 nov). Reais pela cotação de 24 nov (Banco Central\, PTAX).\n\nMais em
-  fontedemana.com.br\n\n#bitterblossom #commander #mtg\n\nFonte de Mana is 
- unofficial Fan Content permitted under the Fan Content Policy. Not approve
- d/endorsed by Wizards. Portions of the materials used are property of Wiza
- rds of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQuem
-  é esse na sua mesa: você\, o amigo\, ou ninguém confessa? Todo domingo
-  tem mais um tipo do Toda mesa tem um.\n\nÁudio:\nEstilo: Cômico leve: t
- rapalhada simpática\, pizzicato ou ukulele\, sem letra.\nRitmo: Moderado\
- , uns 100 a 110 BPM\nPonto: Base constante\, crescendo leve na carta e fim
-  junto com a pergunta final.\nVolume: Volume baixo\, uns 10% a 20%\, sem c
- obrir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Músi
- ca em alta impede impulsionar.\nBusque por: quirky\, playful\, funny\n\nPa
- sso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Escolha o v
- ídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba vídeo 
- com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound Collect
- ion) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a voz. N
- ão use música em alta: Reel com música licenciada não pode ser impulsi
- onado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a Legen
- da e publique.\n6. Fixe o comentário e responda quem comentar na primeira
-  hora.\n\nValores em reais pela cotação de 27 nov\, US$ 1 = R$ 5\,5430 (
- Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta
- /2026-11-29/#reels
-URL:https://fontedemana.com.br/pauta/2026-11-29/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Toda mesa tem um #3: o que esquece os p
- róprios…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-11-29-comentarios@fontedemana.com.br
-DTSTAMP:20261203T010639Z
-DTSTART:20261130T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-11-29/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-11-29/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-11-30-gravacao@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261129T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -322,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-tiktok@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a história do Cyclonic Rift
@@ -363,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #9: Humility entra com Opalesce
@@ -391,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -418,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-feed@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #9: Humility entra com Opalescen
@@ -464,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -488,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -512,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-reels@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #3: Cyclonic R
@@ -559,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-comentarios@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -581,7 +308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-threads@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T213000Z
 DURATION:PT15M
 SUMMARY:18:30 Threads: Plantão: Ban de novembro: Pioneer e Modern perdem c
@@ -613,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-feed@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T213500Z
 DURATION:PT15M
 SUMMARY:18:35 Instagram feed: Plantão no feed: Ban de novembro: Pioneer e 
@@ -654,7 +381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T214000Z
 DURATION:PT15M
 SUMMARY:18:40 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -693,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-11-30-plantao-stories@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -713,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-gravacao@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261130T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -764,7 +491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-tiktok@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Dicionário do Commander #13: ban ou rotaç
@@ -805,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Dicionário do Commander #13: ban ou rotaç
@@ -832,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -859,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-feed@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #13: ban ou rotaçã
@@ -911,7 +638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -935,7 +662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -959,7 +686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-reels@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #13: ban ou 
@@ -1007,7 +734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-comentarios@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1029,7 +756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1074,7 +801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
@@ -1100,7 +827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1127,7 +854,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
@@ -1176,7 +903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1199,7 +926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1224,7 +951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
@@ -1270,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
@@ -1309,7 +1036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261203T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1331,7 +1058,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1386,7 +1113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261203T010639Z
+DTSTAMP:20261203T094727Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -1416,6 +1143,214 @@ URL:https://fontedemana.com.br/pauta/2026-12-03/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém joga
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
+DTSTAMP:20261203T094727Z
+DTSTART:20261205T120000Z
+DURATION:PT15M
+SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
+ ingo
+DESCRIPTION:Extra aprovado em 3/12: o Reels de domingo sai do que você gra
+ var na CCXP\, e a Bolsa de Mana continua. Vídeos curtos na vertical\, cen
+ a por cena. Nas cenas 1 e 5 você fala para a câmera\; nas outras\, só i
+ magem\, e a voz pode ser gravada em casa. Se algo do roteiro não acontece
+ r no estande\, grave o que tiver e me conte.\n\nRoteiro de gravação:\nCe
+ na 1\, rosto\, uns 3 s\nNa tela: Você na entrada\, com o letreiro da CCXP
+  atrás\nFala: Vim na CCXP procurar Magic. Achei três coisas.\n\nCena 2\,
+  só imagem\nNa tela: Estande da Hasbro aberto e a mesa de introdução de
+  longe: mãos e cartas\, sem rosto\nFala: Um: no estande da Hasbro\, quem 
+ nunca jogou aprende com instrutor e sai com um deck.\n\nCena 3\, só image
+ m\nNa tela: Os artistas desenhando ou autografando (só com autorização)
+  ou o painel com o nome deles\nFala: Dois: Lucas Werneck e Nathanna Érica
+ \, brasileiros que desenham cartas de Magic\, autografando no estande.\n\n
+ Cena 4\, só imagem\nNa tela: A placa do Palco Magic\nFala: Três: o Palco
+  Magic. Que não tem nada de Magic: é de RPG.\n\nCena 5\, rosto\, uns 4 s
+ \nNa tela: Você no corredor\, de novo para a câmera\nFala: Você levaria
+  alguém que nunca jogou para aprender aqui?\n\n\nPasso a passo:\n1. Celul
+ ar na vertical e Vídeo HDR desligado (Ajustes\, Câmera\, Gravar Vídeo).
+  Um vídeo por cena\, de 5 a 10 s.\n2. Cenas 1 e 5: fale para a câmera\, 
+ com meio segundo de silêncio antes e depois. Cenas 2 a 4: só imagem\; a 
+ voz vai em casa\, um áudio por cena.\n3. Fotos para o carrossel de doming
+ o: o estande da Hasbro e\, se os artistas toparem\, você com eles ou o au
+ tógrafo. Pergunte o @ dos dois.\n4. Confira no estande: a introdução d
+ á mesmo um deck? Os dois artistas estão lá? O que não bater sai do tex
+ to antes de postar.\n5. Nada de rosto de desconhecido em close\, de crian
+ ça ou de crachá legível. Artista só com autorização.\n\nPauta comple
+ ta: https://fontedemana.com.br/pauta/2026-12-05/#ccxp-gravar
+URL:https://fontedemana.com.br/pauta/2026-12-05/#ccxp-gravar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gravação: CCXP: o que gravar hoje para o Reels extra de domin
+ go
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
+DTSTAMP:20261203T094727Z
+DTSTART:20261205T143000Z
+DURATION:PT15M
+SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
+ r evento geek do Brasil
+DESCRIPTION:De 5 a 6 stories ao longo da visita\, nesta ordem. Localizaçã
+ o no primeiro\, #CCXP26 no último. Só o que você viu de fato: se a intr
+ odução com deck não estiver rolando\, pule o story 2\; se os artistas n
+ ão estiverem\, pule o 4.\n\nStory 1 (entrada):\nHoje é dia de CCXP. Vim 
+ atrás de Magic.\n\nStory 2 (estande da Hasbro):\nNo estande da Hasbro\, q
+ uem nunca jogou aprende Magic com instrutor e sai com um deck.\n\nStory 3 
+ (enquete):\nComo você aprendeu Magic?\n\nStory 4 (artistas):\nLucas Werne
+ ck e Nathanna Érica\, brasileiros que desenham cartas de Magic\, estão a
+ utografando aqui.\n\nStory 5 (Palco Magic):\nTem Palco Magic na CCXP. Mas 
+ é de RPG.\n\nStory 6 (fecho):\nAmanhã tem o resumo no feed.\n\nPasso a p
+ asso:\n1. Story 1: vídeo curto da entrada\, o texto e o sticker de Locali
+ zação (São Paulo Expo ou CCXP).\n2. Story 2: a mesa de introdução de 
+ longe\, com o texto.\n3. Story 3: sticker de Enquete com a pergunta e as o
+ pções Sozinho e Alguém me ensinou.\n4. Story 4: foto do estande ou do a
+ utógrafo. Marque os artistas só se eles toparem.\n5. Story 5: foto da pl
+ aca do Palco Magic. Story 6: o texto e o sticker de hashtag #CCXP26.\n6. N
+ ada de rosto de desconhecido em close nem de criança.\n\nPauta completa: 
+ https://fontedemana.com.br/pauta/2026-12-05/#ccxp-stories
+URL:https://fontedemana.com.br/pauta/2026-12-05/#ccxp-stories
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Stories ao vivo da CCXP: card game no maior 
+ evento geek do Brasil
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
+DTSTAMP:20261203T094727Z
+DTSTART:20261206T010000Z
+DURATION:PT15M
+SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
+  de domingo
+DESCRIPTION:Mande na conversa com o Claude os vídeos das cenas 1 a 5 (nome
+ ados cena_1 a cena_5)\, a voz das cenas 2 a 4\, as fotos e o que mudou no 
+ estande. O Reels extra de domingo sai disso. Se não der para gravar a voz
+  da Bolsa de Mana hoje\, o vídeo dela sai mudo com música\, como já vem
+  pronto.\n\nPasso a passo:\n1. Mande vídeos\, áudios e fotos juntos\, nu
+ ma mensagem só.\n2. Diga o @ dos artistas\, se conseguiu\, e se eles topa
+ ram ser marcados.\n3. Diga o que não bateu com o roteiro (deck da introdu
+ ção\, artistas\, Palco Magic).\n\nPauta completa: https://fontedemana.co
+ m.br/pauta/2026-12-05/#ccxp-enviar
+URL:https://fontedemana.com.br/pauta/2026-12-05/#ccxp-enviar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gravação: Mandar as gravações da CCXP para montar o Reels d
+ e domingo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
+DTSTAMP:20261203T094727Z
+DTSTART:20261206T140000Z
+DURATION:PT15M
+SUMMARY:11:00 Reels: Extra: Reels Fui à CCXP atrás de Magic
+DESCRIPTION:Peça extra aprovada em 3/12\; a Bolsa de Mana do dia continua.
+  O vídeo é montado com as gravações de sábado\, e o link entra aqui q
+ uando ficar pronto. Poste assim que estiver pronto\, de preferência até 
+ 13h: o evento fecha às 20h e o assunto esfria depois. O mesmo vídeo vai 
+ ao TikTok às 13:30.\n\nLegenda:\nCCXP26 para quem joga Magic: fui atrás 
+ de card game no maior evento geek do Brasil. Você levaria alguém que nun
+ ca jogou para aprender lá?\n\nNo estande da Hasbro\, quem nunca jogou apr
+ ende Magic com instrutor e sai com um deck (senha em horários marcados). 
+ No mesmo estande\, Lucas Werneck e Nathanna Érica\, brasileiros que desen
+ ham cartas de Magic\, autografam cards. Domingo é o último dia\, das 11h
+  às 20h\, no São Paulo Expo.\n\nMais no fontedemana.com.br\n\n#ccxp26 #c
+ ommander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under t
+ he Fan Content Policy. Not approved/endorsed by Wizards. Portions of the m
+ aterials used are property of Wizards of the Coast. ©Wizards of the Coast
+  LLC.\n\nComentário fixado:\nVocê levaria alguém que nunca jogou para a
+ prender Magic na CCXP? Na introdução do estande da Hasbro\, quem partici
+ pa sai com um deck. Mais em fontedemana.com.br\n\nPasso a passo:\n1. Poste
+  nos Reels com a sua voz como áudio (sem música por cima da fala).\n2. L
+ ocalização: São Paulo Expo.\n3. Cole a legenda e fixe o comentário.\n4
+ . Ajuste a legenda se algo não bateu com o que você viu no sábado.\n\nP
+ auta completa: https://fontedemana.com.br/pauta/2026-12-06/#ccxp-reels
+URL:https://fontedemana.com.br/pauta/2026-12-06/#ccxp-reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Extra: Reels Fui à CCXP atrás de Magic
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
+DTSTAMP:20261203T094727Z
+DTSTART:20261206T163000Z
+DURATION:PT15M
+SUMMARY:13:30 TikTok: Extra: TikTok Fui à CCXP atrás de Magic
+DESCRIPTION:O mesmo vídeo do Reels das 11:00\, com a mesma legenda. A Bols
+ a de Mana segue no horário dela.\n\nLegenda:\nCCXP26 para quem joga Magic
+ : fui atrás de card game no maior evento geek do Brasil. Você levaria al
+ guém que nunca jogou para aprender lá?\n\nNo estande da Hasbro\, quem nu
+ nca jogou aprende Magic com instrutor e sai com um deck (senha em horário
+ s marcados). No mesmo estande\, Lucas Werneck e Nathanna Érica\, brasilei
+ ros que desenham cartas de Magic\, autografam cards. Domingo é o último 
+ dia\, das 11h às 20h\, no São Paulo Expo.\n\nMais no fontedemana.com.br\
+ n\n#ccxp26 #commander #mtg\n\nFonte de Mana is unofficial Fan Content perm
+ itted under the Fan Content Policy. Not approved/endorsed by Wizards. Port
+ ions of the materials used are property of Wizards of the Coast. ©Wizards
+  of the Coast LLC.\n\nComentário fixado:\nVocê levaria alguém que nunca
+  jogou para aprender Magic na CCXP? Na introdução do estande da Hasbro\,
+  quem participa sai com um deck. Mais em fontedemana.com.br\n\nPasso a pas
+ so:\n1. Poste com a sua voz\; se quiser\, um som em alta baixinho\, entre 
+ 15% e 20%.\n2. Cole a legenda e fixe o comentário.\n\nPauta completa: htt
+ ps://fontedemana.com.br/pauta/2026-12-06/#ccxp-tiktok
+URL:https://fontedemana.com.br/pauta/2026-12-06/#ccxp-tiktok
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok: Extra: TikTok Fui à CCXP atrás de Magic
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
+DTSTAMP:20261203T094727Z
+DTSTART:20261206T193000Z
+DURATION:PT15M
+SUMMARY:16:30 Instagram feed: Extra: carrossel Brasileiros que desenham Mag
+ ic na CCXP26
+DESCRIPTION:Carrossel extra\; o da Bolsa de Mana sai ao meio-dia\, como sem
+ pre. Os dados das cartas são do Scryfall e do EDHREC\; o estande\, os aut
+ ógrafos e a introdução com deck vêm de uma fonte cada e valem pelo que
+  você viu no sábado. O que não bater sai antes de postar.\n\nArquivos:\
+ n- Tela 1 de 5: https://fontedemana.com.br/pauta/2026-12-06/ccxp/carrossel
+ -01.jpg\n- Tela 2 de 5: https://fontedemana.com.br/pauta/2026-12-06/ccxp/c
+ arrossel-02.jpg\n- Tela 3 de 5: https://fontedemana.com.br/pauta/2026-12-0
+ 6/ccxp/carrossel-03.jpg\n- Tela 4 de 5: https://fontedemana.com.br/pauta/2
+ 026-12-06/ccxp/carrossel-04.jpg\n- Tela 5 de 5: https://fontedemana.com.br
+ /pauta/2026-12-06/ccxp/carrossel-05.jpg\n\nLegenda:\nArtistas de Magic na 
+ CCXP26: dois brasileiros que desenham cartas jogadas no Commander estão n
+ o estande da Hasbro. Você já pegou autógrafo de artista de Magic?\n\nLu
+ cas Werneck\, quadrinista de São Paulo que desenha para a Marvel\, fez a 
+ arte do Three Visits do Secret Lair\, a 40ª carta mais jogada do EDHREC\,
+  e também do Ephemerate. Nathanna Érica desenhou sete cartas da Special 
+ Guests de janeiro de 2026\, como Goblin Chieftain\, Risen Reef e Regal For
+ ce\, com uma arte que parece papel recortado. Os dois autografam cards e i
+ mpressões de arte até domingo\, o último dia da CCXP\, das 11h às 20h.
+ \n\nFontes: Scryfall\, EDHREC\, CCXP\, Reporter Geek e Estação Nerd. Mai
+ s no fontedemana.com.br\n\n#ccxp26 #commander #mtg\n\nFonte de Mana is uno
+ fficial Fan Content permitted under the Fan Content Policy. Not approved/e
+ ndorsed by Wizards. Portions of the materials used are property of Wizards
+  of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nVocê j
+ á pegou autógrafo de artista de Magic? De quem? Lucas Werneck e Nathanna
+  Érica estão no estande da Hasbro até domingo. Mais em fontedemana.com.
+ br\n\nPasso a passo:\n1. Confira com o que você viu no sábado\; se algo 
+ não bateu\, me avise e eu troco a tela.\n2. Se tiver foto sua com os arti
+ stas (com autorização)\, ela pode entrar como última imagem.\n3. Marque
+  os artistas só se eles toparem.\n4. Cole a legenda e fixe o comentário.
+ \n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-06/#ccxp-feed
+URL:https://fontedemana.com.br/pauta/2026-12-06/#ccxp-feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Extra: carrossel Brasileiros que desenham Magic
+  na CCXP26
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

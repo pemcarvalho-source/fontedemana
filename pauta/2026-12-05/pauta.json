@@ -1,0 +1,100 @@
+{
+  "data": "2026-12-05",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "ccxp-gravar",
+      "hora": "09:00",
+      "rede": "Gravação",
+      "titulo": "CCXP: o que gravar hoje para o Reels extra de domingo",
+      "oQue": "Extra aprovado em 3/12: o Reels de domingo sai do que você gravar na CCXP, e a Bolsa de Mana continua. Vídeos curtos na vertical, cena por cena. Nas cenas 1 e 5 você fala para a câmera; nas outras, só imagem, e a voz pode ser gravada em casa. Se algo do roteiro não acontecer no estande, grave o que tiver e me conte.",
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 3 s",
+          "tela": "Você na entrada, com o letreiro da CCXP atrás",
+          "fala": "Vim na CCXP procurar Magic. Achei três coisas."
+        },
+        {
+          "cena": "Cena 2, só imagem",
+          "tela": "Estande da Hasbro aberto e a mesa de introdução de longe: mãos e cartas, sem rosto",
+          "fala": "Um: no estande da Hasbro, quem nunca jogou aprende com instrutor e sai com um deck."
+        },
+        {
+          "cena": "Cena 3, só imagem",
+          "tela": "Os artistas desenhando ou autografando (só com autorização) ou o painel com o nome deles",
+          "fala": "Dois: Lucas Werneck e Nathanna Érica, brasileiros que desenham cartas de Magic, autografando no estande."
+        },
+        {
+          "cena": "Cena 4, só imagem",
+          "tela": "A placa do Palco Magic",
+          "fala": "Três: o Palco Magic. Que não tem nada de Magic: é de RPG."
+        },
+        {
+          "cena": "Cena 5, rosto, uns 4 s",
+          "tela": "Você no corredor, de novo para a câmera",
+          "fala": "Você levaria alguém que nunca jogou para aprender aqui?"
+        }
+      ],
+      "passos": [
+        "Celular na vertical e Vídeo HDR desligado (Ajustes, Câmera, Gravar Vídeo). Um vídeo por cena, de 5 a 10 s.",
+        "Cenas 1 e 5: fale para a câmera, com meio segundo de silêncio antes e depois. Cenas 2 a 4: só imagem; a voz vai em casa, um áudio por cena.",
+        "Fotos para o carrossel de domingo: o estande da Hasbro e, se os artistas toparem, você com eles ou o autógrafo. Pergunte o @ dos dois.",
+        "Confira no estande: a introdução dá mesmo um deck? Os dois artistas estão lá? O que não bater sai do texto antes de postar.",
+        "Nada de rosto de desconhecido em close, de criança ou de crachá legível. Artista só com autorização."
+      ]
+    },
+    {
+      "id": "ccxp-stories",
+      "hora": "11:30",
+      "rede": "Instagram Stories",
+      "titulo": "Stories ao vivo da CCXP: card game no maior evento geek do Brasil",
+      "oQue": "De 5 a 6 stories ao longo da visita, nesta ordem. Localização no primeiro, #CCXP26 no último. Só o que você viu de fato: se a introdução com deck não estiver rolando, pule o story 2; se os artistas não estiverem, pule o 4.",
+      "textos": [
+        {
+          "rotulo": "Story 1 (entrada)",
+          "texto": "Hoje é dia de CCXP. Vim atrás de Magic."
+        },
+        {
+          "rotulo": "Story 2 (estande da Hasbro)",
+          "texto": "No estande da Hasbro, quem nunca jogou aprende Magic com instrutor e sai com um deck."
+        },
+        {
+          "rotulo": "Story 3 (enquete)",
+          "texto": "Como você aprendeu Magic?"
+        },
+        {
+          "rotulo": "Story 4 (artistas)",
+          "texto": "Lucas Werneck e Nathanna Érica, brasileiros que desenham cartas de Magic, estão autografando aqui."
+        },
+        {
+          "rotulo": "Story 5 (Palco Magic)",
+          "texto": "Tem Palco Magic na CCXP. Mas é de RPG."
+        },
+        {
+          "rotulo": "Story 6 (fecho)",
+          "texto": "Amanhã tem o resumo no feed."
+        }
+      ],
+      "passos": [
+        "Story 1: vídeo curto da entrada, o texto e o sticker de Localização (São Paulo Expo ou CCXP).",
+        "Story 2: a mesa de introdução de longe, com o texto.",
+        "Story 3: sticker de Enquete com a pergunta e as opções Sozinho e Alguém me ensinou.",
+        "Story 4: foto do estande ou do autógrafo. Marque os artistas só se eles toparem.",
+        "Story 5: foto da placa do Palco Magic. Story 6: o texto e o sticker de hashtag #CCXP26.",
+        "Nada de rosto de desconhecido em close nem de criança."
+      ]
+    },
+    {
+      "id": "ccxp-enviar",
+      "hora": "22:00",
+      "rede": "Gravação",
+      "titulo": "Mandar as gravações da CCXP para montar o Reels de domingo",
+      "oQue": "Mande na conversa com o Claude os vídeos das cenas 1 a 5 (nomeados cena_1 a cena_5), a voz das cenas 2 a 4, as fotos e o que mudou no estande. O Reels extra de domingo sai disso. Se não der para gravar a voz da Bolsa de Mana hoje, o vídeo dela sai mudo com música, como já vem pronto.",
+      "passos": [
+        "Mande vídeos, áudios e fotos juntos, numa mensagem só.",
+        "Diga o @ dos artistas, se conseguiu, e se eles toparam ser marcados.",
+        "Diga o que não bateu com o roteiro (deck da introdução, artistas, Palco Magic)."
+      ]
+    }
+  ]
+}
