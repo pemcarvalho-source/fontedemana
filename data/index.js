@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Mr. House, President and CEO",
   "Doctor Doom, King of Latveria",
   "Rhystic Study",
   "Revel in Riches",
@@ -57,6 +58,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 59,
+   "date": "2026-12-03",
+   "dateLabel": "Quinta-feira, 3 de dezembro de 2026",
+   "head": "Magic Online abre a loja para quase todos os precons de Commander, e Warhammer e Fallout saem em 23 de dezembro",
+   "biome": "A"
+  },
   {
    "n": 58,
    "date": "2026-12-02",
@@ -266,13 +274,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Terça, 3 de novembro de 2026",
    "head": "Countdown Kit da Marvel segue à venda, com limite de 2 por pessoa",
    "biome": "A"
-  },
-  {
-   "n": 28,
-   "date": "2026-11-02",
-   "dateLabel": "Segunda, 2 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "B"
   }
  ]
 };
