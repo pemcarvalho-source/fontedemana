@@ -19,7 +19,8 @@
    "sub": "Dá para responder?",
    "narracao": "Jogaram Krosan Grip no seu combo. Dá pra responder?",
    "gravar": "Olhando para a câmera, segura uma carta de artefato do seu deck e faz cara de quem vai perder a peça do combo.",
-   "segundos": 3.9
+   "segundos": 3.9,
+   "caixa": "cima"
   },
   {
    "tipo": "quiz",
@@ -74,5 +75,6 @@
    "narracao": "Toda sexta tem uma regra nova aqui.",
    "segundos": 3.2
   }
- ]
+ ],
+ "rostoGravado": true
 }
