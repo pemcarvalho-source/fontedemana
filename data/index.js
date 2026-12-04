@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Teval, the Balanced Scale",
   "Mr. House, President and CEO",
   "Doctor Doom, King of Latveria",
   "Rhystic Study",
@@ -58,6 +59,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 60,
+   "date": "2026-12-04",
+   "dateLabel": "Sexta-feira, 4 de dezembro de 2026",
+   "head": "Commander no MTG Arena fica para daqui a muitos anos, diz o gerente do Arena",
+   "biome": "A"
+  },
   {
    "n": 59,
    "date": "2026-12-03",
@@ -267,13 +275,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Quarta, 4 de novembro de 2026",
    "head": "Secret Lair do Extra Life traz Balefire Dragon e Sword of Truth and Justice em estilo PS1",
    "biome": "R"
-  },
-  {
-   "n": 29,
-   "date": "2026-11-03",
-   "dateLabel": "Terça, 3 de novembro de 2026",
-   "head": "Countdown Kit da Marvel segue à venda, com limite de 2 por pessoa",
-   "biome": "A"
   }
  ]
 };
