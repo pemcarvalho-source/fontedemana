@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-01-gravacao@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261130T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-tiktok@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Dicionário do Commander #13: ban ou rotaç
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-manha@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Dicionário do Commander #13: ban ou rotaç
@@ -128,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -155,7 +155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-feed@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #13: ban ou rotaçã
@@ -207,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -231,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -255,7 +255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-reels@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #13: ban ou 
@@ -303,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-comentarios@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -325,7 +325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
@@ -396,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -423,7 +423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
@@ -472,7 +472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -495,7 +495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -520,7 +520,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
@@ -566,7 +566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
@@ -605,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -627,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -682,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -723,7 +723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
@@ -748,7 +748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -775,7 +775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-feed@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
@@ -827,7 +827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -851,7 +851,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -876,7 +876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-reels@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
@@ -923,7 +923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-comentarios@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -945,7 +945,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -994,7 +994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -1029,7 +1029,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -1056,7 +1056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1083,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -1128,7 +1128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1152,7 +1152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1177,7 +1177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -1221,7 +1221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1243,7 +1243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -1285,7 +1285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -1318,7 +1318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -1342,49 +1342,50 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
 DESCRIPTION:Vídeo do Reels de sábado (o Radar DC500 não vai mais para o 
  TikTok\, mas o arquivo é o mesmo): a publi do MagicFinder com o Rosa Sede
- nta. Você aparece nas cenas 1 e 6\; nas outras\, só a voz por cima da gr
- avação do app e das cartas. Deixe à mão o deck e a Exquisite Blood.\n\
- nArquivos:\n- Vídeo mudo para conferir o tempo: https://fontedemana.com.b
- r/pauta/2026-12-05/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 
- 1\, rosto\, uns 5 s\nNa tela: Você na câmera\, com o título: A IA tirou
-  o meu combo\nComo gravar: Rosto: O deck Rosa Sedenta na mão\, olhando pa
- ra a câmera\; no fim da frase\, cara de quem não gostou\nFala: Pedi para
-  uma IA melhorar meu deck. Ela tirou meu combo.\n\nCena 2\, só a voz\, un
- s 5 s\nNa tela: Gravação do app (nota-do-deck.mp4): Nota do app\, 3 cré
- ditos\, 71 de 100 para o Rosa Sedenta\nComo gravar: Só a voz: pode gravar
-  em vídeo ou áudio\nFala: Nota do app: 71 de 100. Crítica: três planos
-  num deck só.\n\nCena 3\, só a voz\, uns 5 s\nNa tela: Gravação do app
-  (melhorar-resultado.mp4): Melhorar o deck\, 35 créditos\, 15 trocas com 
- o filtro Tribal\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\n
- Fala: Pedi a melhoria com o filtro Tribal de Vampiros. Vieram 15 trocas.\n
- \nCena 4\, só a voz\, uns 5 s\nNa tela: Carta Exquisite Blood: Com o Vito
- \, cada vida ganha vira dreno sem fim\nComo gravar: Só a voz: pode gravar
-  em vídeo ou áudio\nFala: Sem ser Vampiro\, a Exquisite Blood saiu. Com 
- o Vito\, é dreno infinito.\n\nCena 5\, só a voz\, uns 6 s\nNa tela: Cart
- a Vein Ripper: Cada criatura que morre tira 2\, e 4 com o Vito\nComo grava
- r: Só a voz: pode gravar em vídeo ou áudio\nFala: Das 15\, aceitei 3. V
- ein Ripper: cada morte tira 2\, e 4 com o Vito.\n\nCena 6\, rosto\, uns 5 
- s\nNa tela: Você na câmera\, com o título: O combo fica\nComo gravar: R
- osto: Levanta a Exquisite Blood para a câmera e guarda de volta no deck\n
- Fala: A IA acertou em parte\, mas o combo fica. E você\, deixaria?\n\n\nP
- asso a passo:\n1. Celular na vertical\, câmera da frente\, na altura dos 
- olhos\, a um braço de distância.\n2. Rosto na metade de cima da tela: o 
- título entra embaixo dele\, na altura do peito.\n3. Luz de frente (de fre
- nte para a janela) e fundo arrumado\; a estante de cartas é ótima.\n4. D
- esligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) para as cores nã
- o lavarem.\n5. Um vídeo por cena\, falando para a câmera\, com meio segu
- ndo de silêncio antes e depois\; nomeie cena_1\, cena_2... e mande todos 
- juntos.\n6. Nas cenas sem rosto\, só a voz conta: pode gravar em vídeo o
- u só o áudio.\n7. Mande os vídeos ao Claude no projeto MGT strategy (po
- de ser respondendo à mensagem desta tarefa) dizendo: vídeos do TikTok de
-  2026-12-05.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-0
- 5/#gravacao
+ nta\, com a lição de usar o filtro certo e conferir cada troca da IA. Vo
+ cê aparece nas cenas 1 e 6\; nas outras\, só a voz por cima da gravaçã
+ o do app e das cartas. Deixe à mão o deck e a Exquisite Blood.\n\nArquiv
+ os:\n- Vídeo mudo para conferir o tempo: https://fontedemana.com.br/pauta
+ /2026-12-05/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, ros
+ to\, uns 4 s\nNa tela: Você na câmera\, com o título: A culpa foi do fi
+ ltro que eu marquei\nComo gravar: Rosto: O deck Rosa Sedenta na mão\, olh
+ ando para a câmera\; no fim\, aponta para si mesmo com cara de quem admit
+ e o erro\nFala: A IA tirou meu combo. E a culpa foi minha.\n\nCena 2\, só
+  a voz\, uns 5 s\nNa tela: Gravação do app (nota-do-deck.mp4): Nota do a
+ pp\, 3 créditos\, 71 de 100 para o Rosa Sedenta\nComo gravar: Só a voz: 
+ pode gravar em vídeo ou áudio\nFala: A nota: 71 de 100. Crítica certeir
+ a: três planos num deck só.\n\nCena 3\, só a voz\, uns 5 s\nNa tela: Gr
+ avação do app (melhorar-configuracao.mp4): O filtro que eu marquei\, Tri
+ bal pede 30 Vampiros\nComo gravar: Só a voz: pode gravar em vídeo ou áu
+ dio\nFala: Aí marquei Tribal de Vampiros. Esse filtro exige 30 Vampiros n
+ o deck.\n\nCena 4\, só a voz\, uns 5 s\nNa tela: Carta Exquisite Blood: C
+ om o Vito\, cada vida ganha vira dreno sem fim\nComo gravar: Só a voz: po
+ de gravar em vídeo ou áudio\nFala: Por isso saiu a Exquisite Blood\, meu
+  combo com o Vito.\n\nCena 5\, só a voz\, uns 6 s\nNa tela: Carta Vein Ri
+ pper: Cada criatura que morre tira 2\, e 4 com o Vito\nComo gravar: Só a 
+ voz: pode gravar em vídeo ou áudio\nFala: As duas trocas da própria IA 
+ entraram. Vein Ripper com o Vito tira 4.\n\nCena 6\, rosto\, uns 6 s\nNa t
+ ela: Você na câmera\, com o título: Filtro certo e olho crítico\nComo 
+ gravar: Rosto: Levanta a Exquisite Blood para a câmera\, guarda no deck e
+  mostra o celular com o app\nFala: Filtro certo e olho crítico em cada tr
+ oca. Aí a IA ajuda de verdade.\n\n\nPasso a passo:\n1. Celular na vertica
+ l\, câmera da frente\, na altura dos olhos\, a um braço de distância.\n
+ 2. Rosto na metade de cima da tela: o título entra embaixo dele\, na altu
+ ra do peito.\n3. Luz de frente (de frente para a janela) e fundo arrumado\
+ ; a estante de cartas é ótima.\n4. Desligue o Vídeo HDR (Ajustes\, Câm
+ era\, Gravar Vídeo) para as cores não lavarem.\n5. Um vídeo por cena\, 
+ falando para a câmera\, com meio segundo de silêncio antes e depois\; no
+ meie cena_1\, cena_2... e mande todos juntos.\n6. Nas cenas sem rosto\, s
+ ó a voz conta: pode gravar em vídeo ou só o áudio.\n7. Mande os vídeo
+ s ao Claude no projeto MGT strategy (pode ser respondendo à mensagem dest
+ a tarefa) dizendo: vídeos do TikTok de 2026-12-05.\n\nPauta completa: htt
+ ps://fontedemana.com.br/pauta/2026-12-05/#gravacao
 URL:https://fontedemana.com.br/pauta/2026-12-05/#gravacao
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1394,49 +1395,53 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-tiktok@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
-SUMMARY:11:30 TikTok: Publi MagicFinder: a IA tirou o combo do Rosa Sedenta
+SUMMARY:11:30 TikTok: Publi MagicFinder: o filtro certo e a crítica troca 
+ a troca
 DESCRIPTION:Vídeo da parceria com o MagicFinder no Radar DC500: a nota 71 
- de 100\, as 15 trocas e as 3 que entraram. Publi: ative conteúdo de marca
-  e use o rótulo de parceria paga. O mesmo vídeo e a mesma legenda vão p
- ara o Reels das 19:00.\n\nArquivos:\n- Vídeo (mudo até chegar a narraç
- ão): https://fontedemana.com.br/pauta/2026-12-05/tiktok/tiktok-mudo.mp4\n
- \nLegenda:\nPubli com o MagicFinder. Deck de Commander: pedi para uma IA m
- elhorar meu deck de DC500 e ela tirou o meu combo. Você deixaria uma IA m
- exer no seu deck?\n\nO Rosa Sedenta é o meu deck do Vito no DC500. No app
- \, a nota do deck por IA (3 créditos) deu 71 de 100: elogiou o dreno e cr
- iticou três planos dividindo o mesmo deck. A nota é do app\, não da Fon
- te.\n\nDepois pedi para melhorar o deck (35 créditos)\, com o arquétipo 
- Tribal de Vampiros. Vieram 15 trocas. Como a escolha Tribal pede criaturas
-  da tribo\, saíram a Exquisite Blood e o Sanguine Bond\, que não são Va
- mpiros e são o meu combo com o Vito. O app separa o que a IA sugeriu do q
- ue o filtro mudou\, e dá para refazer sem o Tribal.\n\nEntraram 3: Vein R
- ipper\, Bloodghast e Wayfarer's Bauble. O combo fica.\n\nNo MagicFinder\, 
- escanear a coleção e montar decks é grátis. Toda função de IA gasta 
- crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=
- CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook\, cartas n
- o Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg\n
- \nComentário fixado:\nPubli. Você deixaria uma IA mexer no seu deck? Só
-  para dar ideia\, a decisão é minha\, ou nunca\, deck é coisa pessoal. 
- Testar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&re
- f=CCHVX88T Toda semana tem Radar DC500.\n\nPasso a passo:\n1. Postar com s
- om em alta entre 15% e 20% pela biblioteca do TikTok. Voz própria não pr
- ecisa de rótulo de IA.\n2. Ative Conteúdo de marca (parceria paga) antes
-  de publicar: é publi.\n3. Fixe o comentário com o link de indicação.\
- n4. Se a narração não chegar\, poste o vídeo mudo com música em alta.
- \n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-05/#tiktok
+ de 100\, o filtro Tribal que tirou o combo e as trocas da IA que entraram.
+  Publi: ative conteúdo de marca e use o rótulo de parceria paga. O mesmo
+  vídeo e a mesma legenda vão para o Reels das 19:00.\n\nArquivos:\n- Ví
+ deo (mudo até chegar a narração): https://fontedemana.com.br/pauta/2026
+ -12-05/tiktok/tiktok-mudo.mp4\n\nLegenda:\nPubli com o MagicFinder. Deck d
+ e Commander: a IA tirou o combo do meu deck de DC500\, e a culpa foi do fi
+ ltro que eu marquei. Você confere cada troca que a IA sugere?\n\nA nota d
+ o deck por IA (3 créditos) deu 71 de 100 para o Rosa Sedenta\, meu deck d
+ o Vito. A crítica foi certeira: três planos dividindo o mesmo deck.\n\nN
+ a melhoria (35 créditos)\, marquei o arquétipo Tribal de Vampiros. Esse 
+ filtro pede 30 criaturas da tribo\, então o app trocou o que não era Vam
+ piro\, inclusive a Exquisite Blood e o Sanguine Bond\, que fazem o combo c
+ om o Vito. O app mostra separado o que a IA sugeriu e o que o filtro mudou
+ .\n\nAs duas trocas da própria IA entraram: Vein Ripper e Wayfarer's Baub
+ le. Do filtro\, aproveitei o Bloodghast.\n\nO que aprendi: escolha o filtr
+ o pensando no combo do deck e leia cada troca antes de aceitar. Aí a IA a
+ juda de verdade.\n\nNo MagicFinder\, escanear a coleção e montar decks 
+ é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: htt
+ ps://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo confe
+ rido no Commander Spellbook\, cartas no Scryfall. Mais em fontedemana.com.
+ br\n\n#duelcommander #commander #mtg\n\nComentário fixado:\nPubli. Você 
+ confere cada troca que a IA sugere? Aceito tudo\, Leio uma por uma\, ou Ne
+ m uso IA. Testar o MagicFinder: https://www.magicfinder.app/planos?cupom=C
+ CHVX88T&ref=CCHVX88T Toda semana tem Radar DC500.\n\nPasso a passo:\n1. Po
+ star com som em alta entre 15% e 20% pela biblioteca do TikTok. Voz própr
+ ia não precisa de rótulo de IA.\n2. Ative Conteúdo de marca (parceria p
+ aga) antes de publicar: é publi.\n3. Fixe o comentário com o link de ind
+ icação.\n4. Se a narração não chegar\, poste o vídeo mudo com músic
+ a em alta.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-05/
+ #tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-05/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TikTok: Publi MagicFinder: a IA tirou o combo do Rosa Sedenta
+DESCRIPTION:TikTok: Publi MagicFinder: o filtro certo e a crítica troca a 
+ troca
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Fui à CCXP atrás de Magic
@@ -1470,7 +1475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Fui à CCXP atrás de Magic
@@ -1500,7 +1505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261204T212601Z
+DTSTAMP:20261204T215106Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Brasileiros que desenham Mag
