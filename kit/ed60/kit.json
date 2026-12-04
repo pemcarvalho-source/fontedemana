@@ -1,0 +1,108 @@
+{
+  "n": 60,
+  "data": "4 dez",
+  "carrossel": {
+    "capa": {
+      "cor": "G",
+      "titulo": "Commander de quatro no Arena? Só daqui a anos",
+      "sub": "O gerente do <b>MTG Arena</b> disse que partidas de 3 ou 4 jogadores estão a <b>pelo menos três anos</b> de distância.",
+      "credito": "Arte: Arena, Rob Alexander"
+    },
+    "cartoes": [
+      {
+        "cor": "G",
+        "titulo": "Commander no MTG Arena",
+        "itens": [
+          {"cor": "G", "html": "Dave Finseth, gerente do Arena: multiplayer a <b>pelo menos três anos</b>."},
+          {"cor": "U", "html": "Obstáculos: interface para quatro no celular e o tamanho do acervo do Commander."},
+          {"cor": "R", "html": "Sem data. Ele disse que ainda há problemas sem solução e pediu paciência."},
+          {"cor": "U", "html": "Hoje o Arena só tem Brawl, comandante em partida de dois."}
+        ],
+        "nota": {
+          "rotulo": "Na prática",
+          "texto": "Commander de quatro no digital segue no Magic Online ou na webcam."
+        },
+        "fonte": "Fontes: Wargamer e MTG Insider"
+      }
+    ],
+    "topdeck": {
+      "titulo": "Teval, the Balanced Scale",
+      "habilidades": [
+        {"rotulo": "Ataque que mói", "texto": "Ao atacar, mói 3 e pode trazer um terreno do cemitério de volta, virado."},
+        {"rotulo": "Cemitério vira Zumbi", "texto": "Toda vez que cartas saem do seu cemitério, você ganha um Zumbi 2/2."},
+        {"rotulo": "Dragão barato", "texto": "Um 4/4 voador por 4 de mana, que liga o motor sozinho."}
+      ],
+      "extra": "Comandante do precon <b>Sultai Arisen</b>, 7º do EDHREC com mais de 42 mil decks. Sem borda: US$ 8,42 (R$ 46,89). Reais: PTAX de 1º dez",
+      "credito": "Ilustração de Chris Rahn"
+    },
+    "ban": {
+      "numero": "10",
+      "unidade": "DIAS",
+      "texto": "Atualização do Commander em 14 de dezembro, num dia só dela. Pode trazer ban, desban, Game Changers ou mudança nos brackets."
+    },
+    "turnos": [
+      {"cor": "A", "data": "9 dez", "texto": "Nova janela do Zeta Set"},
+      {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+      {"cor": "A", "data": "16 dez", "texto": "Secret Lair Doomsdrop"},
+      {"cor": "A", "data": "18 dez", "texto": "Secret Lair de Duna nas lojas"},
+      {"cor": "A", "data": "23 dez", "texto": "Fallout e Warhammer saem do MTGO"}
+    ],
+    "sussurro": null
+  },
+  "video": {
+    "cena1": {
+      "titulo": "Commander de quatro no Arena? Só daqui a anos",
+      "pilulas": ["3 anos ou mais", "Sem data", "Só Brawl por ora"]
+    },
+    "cena2": {
+      "rotulo": "No Arena",
+      "cor": "G",
+      "titulo": "Por que o Commander demora",
+      "itens": [
+        "Falta uma interface para quatro jogadores no celular e no PC.",
+        "O acervo do Commander é muito maior do que o do Arena.",
+        "Hoje só tem Brawl, comandante em partida de dois."
+      ],
+      "fonte": "Fontes: Wargamer e MTG Insider"
+    },
+    "cena3": {
+      "linhas": [
+        "<b>Teval</b>, o dragão Sultai do cemitério.",
+        "Cada saída do cemitério vira um Zumbi 2/2.",
+        "5º comandante mais montado da semana."
+      ]
+    },
+    "cena4": {
+      "texto": "Faltam 10 dias para a atualização do Commander. Fallout e Warhammer saem do MTGO em 23 de dezembro.",
+      "sussurro": null
+    }
+  },
+  "textos": {
+    "legendaCarrossel": "Commander no MTG Arena: partidas de 3 ou 4 jogadores estão a pelo menos três anos de distância, segundo Dave Finseth, gerente de produto digital do Arena, numa entrevista à criadora Amy the Amazonian.\n\nOs obstáculos citados são a interface para quatro jogadores no celular e no computador e o tamanho do acervo de cartas do Commander, muito maior do que o do Arena. Ele não deu data e disse que ainda há problemas sem solução. Por enquanto, comandante no Arena é só no Brawl, em partida de dois.\n\nNo Topdeck do Dia, Teval, the Balanced Scale, o dragão Sultai que transforma cada saída do cemitério em Zumbi e está entre os 5 comandantes mais montados da semana no EDHREC.\n\nVocê jogaria Commander no Arena se ele chegasse amanhã, ou prefere a mesa de papel?\n\nEdição completa em fontedemana.com.br\n\nArtes: Arena, Rob Alexander. Teval, the Balanced Scale, Chris Rahn.\n\n#mtgarena #commander #mtg",
+    "legendaVideo": "Commander no MTG Arena só daqui a pelo menos três anos, diz o gerente do Arena. No Topdeck, Teval, o dragão Sultai que vira cemitério em Zumbi.\n\nOnde você joga Commander hoje: papel, Magic Online ou webcam?\n\nEdição completa em fontedemana.com.br\n\n#mtgarena #commander #mtg",
+    "threadsPost": "Commander de quatro no MTG Arena está a pelo menos três anos de distância, segundo Dave Finseth, gerente de produto do Arena. Os obstáculos são a interface para quatro jogadores e o tamanho do acervo do Commander. Não há data, e hoje o Arena só tem Brawl, de dois jogadores. Você trocaria a mesa de papel pelo Commander no Arena? fontedemana.com.br",
+    "threadsFio": [
+      "Commander de quatro no MTG Arena ainda vai demorar. Dave Finseth, gerente de produto digital do Arena, disse numa entrevista que partidas de 3 ou 4 jogadores estão a pelo menos três anos de distância.",
+      "Os obstáculos citados: criar uma interface para quatro jogadores no celular e no computador e trazer o acervo do Commander, muito maior do que o do Arena. Ele não deu data e pediu paciência.",
+      "Por enquanto, comandante no Arena é só no Brawl, em partida de dois. O MTG Insider estima 2029 como a data mais otimista, mas é cálculo do site, não da Wizards.",
+      "No Topdeck do Dia, Teval, the Balanced Scale. Dragão Sultai do precon Sultai Arisen: toda vez que cartas saem do seu cemitério, vem um Zumbi 2/2. É o 7º comandante do EDHREC, com mais de 42 mil decks.",
+      "Edição completa, com agenda e o Termômetro da Mesa, em fontedemana.com.br"
+    ],
+    "threadsAvulsos": [
+      {
+        "titulo": "Commander no Arena",
+        "texto": "Pelo menos 3 anos: é o que falta para o Commander de quatro chegar ao MTG Arena, segundo o gerente do Arena.\n\nSe chegasse amanhã, você jogaria lá ou continuaria na mesa de papel? Por quê?",
+        "obs": "Opções de enquete: jogaria no Arena, fico no papel, os dois"
+      }
+    ]
+  },
+  "pauta": {
+    "forca": "calmo",
+    "porque": "A Notícia Lendária é fala de entrevista sobre o Arena, não ban, regra nem revelação de precon ou coleção.",
+    "storyPergunta": "Onde você joga Commander hoje: papel, MTGO ou webcam?",
+    "enquete": {
+      "pergunta": "Commander no Arena amanhã: você jogaria?",
+      "opcoes": ["Jogaria no Arena", "Fico no papel", "Os dois"]
+    }
+  }
+}
