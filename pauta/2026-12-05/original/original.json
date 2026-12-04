@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-05",
+  "pilar": "dc500",
+  "item": null,
+  "tema": "A IA deu nota para o Rosa Sedenta: concordo?",
+  "cartas": ["Vito, Thorn of the Dusk Rose", "Exquisite Blood", "Sanguine Bond", "Vein Ripper", "Bloodghast", "Wayfarer's Bauble", "Decode Transmissions", "Cheerful Osteomancer", "Gravpack Monoist", "Rage into the Valley", "Kalitas, Traitor of Ghet"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Publi", "kicker": "Radar DC500 com o MagicFinder", "titulo": "Pedi para uma IA melhorar meu deck. <b>Ela tirou o combo.</b>", "sub": "A nota do app foi <b>71 de 100</b>. Das 15 trocas que ele sugeriu, aceitei 3. Conto quais e por quê.", "arte": "pauta/2026-12-05/tiktok/arte.jpg", "credito": "Arte: Vein Ripper, Bastien L. Deharme"},
+    "cartoes": [
+      {"cor": "G", "titulo": "A nota: 71 de 100",
+       "itens": [
+         {"cor": "G", "html": "Nota do deck por IA no MagicFinder: <b>3 créditos</b>. A nota é do app, não da Fonte."},
+         {"cor": "W", "html": "<b>Elogiou</b> o dreno, com vários pagamentos e gatilhos repetidos, e a curva inicial com muita criatura barata."},
+         {"cor": "B", "html": "<b>Criticou</b> três planos dividindo o mesmo deck: sacrifício, Vampiros e valor no atrito."}
+       ],
+       "nota": {"rotulo": "Concordo", "texto": "nesse ponto a IA acertou: três planos diluem as compras."},
+       "fonte": "Fonte: MagicFinder, nota do deck, 29 nov 2026"},
+      {"cor": "B", "titulo": "O combo que saiu", "carta": "pauta/2026-12-05/original/carta-4.jpg",
+       "itens": [
+         {"cor": "B", "html": "Na melhoria (<b>35 créditos</b>) usei o filtro Tribal de Vampiros. Exquisite Blood e Sanguine Bond não são Vampiros e saíram."},
+         {"cor": "R", "html": "Com o Vito, ganhar vida faz o oponente perder, e a perda vira vida de novo: <b>laço infinito</b>."}
+       ],
+       "fonte": "Fonte: Commander Spellbook e Scryfall, dez 2026"},
+      {"cor": "G", "titulo": "Entrou: Vein Ripper", "carta": "pauta/2026-12-05/original/carta-1.jpg",
+       "itens": [
+         {"cor": "G", "html": "No lugar do Cheerful Osteomancer. Foi a troca da própria IA."},
+         {"cor": "B", "html": "Cada criatura que morre: o oponente perde 2 e você ganha 2. <b>Com o Vito, tira 4.</b>"}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "G", "titulo": "Entrou: Bloodghast", "carta": "pauta/2026-12-05/original/carta-2.jpg",
+       "itens": [
+         {"cor": "G", "html": "No lugar do Gravpack Monoist."},
+         {"cor": "B", "html": "Volta do cemitério a cada terreno que entra: <b>sacrifício que não acaba</b>."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "A", "titulo": "Entrou: Wayfarer's Bauble", "carta": "pauta/2026-12-05/original/carta-3.jpg",
+       "itens": [
+         {"cor": "A", "html": "A IA tirava o Decode Transmissions. Ele fica: com algo saindo de campo no turno, compra 2 e o oponente perde 2."},
+         {"cor": "G", "html": "A Bauble entrou no lugar da <b>Rage into the Valley</b>."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"}
+    ],
+    "cta": {"pergunta": "Você deixaria uma <b>IA</b> mexer no seu deck?", "quando": "Recusei 12 trocas. O combo fica.", "salvar": "Antes de pedir ajuda à IA, confira o filtro: ele decide o que sai"}
+  },
+  "legenda": "Publi com o MagicFinder. Deck de Commander no DC500: pedi para uma IA melhorar meu deck e ela tirou o meu combo. Você deixaria uma IA mexer no seu deck?\n\nO Rosa Sedenta é o meu deck do Vito no Duel Commander 500. A nota do deck por IA (3 créditos) deu 71 de 100: elogiou o dreno e criticou três planos dividindo o mesmo deck. A nota é do app, não da Fonte.\n\nNa melhoria (35 créditos) escolhi o arquétipo Tribal de Vampiros. Vieram 15 trocas, e o filtro tirou a Exquisite Blood e o Sanguine Bond, que não são Vampiros e fazem o laço infinito com o Vito. O app separa o que a IA sugeriu do que o filtro mudou, e dá para refazer sem o Tribal.\n\nAceitei 3: Vein Ripper, Bloodghast e Wayfarer's Bauble. Recusei tirar o combo, as remoções e o Kalitas, que exila as criaturas do oponente em vez de deixar morrer e desliga os drenos.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nFontes: Commander Spellbook (combo) e Scryfall (cartas). Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg",
+  "threads": {"texto": "#publi Pedi para a IA do MagicFinder melhorar meu deck de Vampiros. Ela sugeriu 15 trocas e aceitei só 3.\n\nCom o filtro Tribal, saíram a Exquisite Blood e o Sanguine Bond, o combo do deck. A nota do app foi 71 de 100, e a crítica de que o deck tem três planos eu achei justa.\n\nUns dizem que IA serve para achar carta que você esqueceu. Outros, que deck é coisa pessoal e não se terceiriza. Na sua mesa, você já deixou uma IA mexer no seu deck?", "obs": "Enquete opcional: Só para dar ideia, Deixo trocar, Nunca"},
+  "enquete": {"pergunta": "Você deixaria uma IA mexer no seu deck?", "opcoes": ["Só para dar ideia", "Deixo trocar", "Nunca"]}
+}

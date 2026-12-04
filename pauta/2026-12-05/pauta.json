@@ -95,6 +95,96 @@
         "Diga o @ dos artistas, se conseguiu, e se eles toparam ser marcados.",
         "Diga o que não bateu com o roteiro (deck da introdução, artistas, Palco Magic)."
       ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-04",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Vídeo do Reels de sábado (o Radar DC500 não vai mais para o TikTok, mas o arquivo é o mesmo): a publi do MagicFinder com o Rosa Sedenta. Você aparece nas cenas 1 e 6; nas outras, só a voz por cima da gravação do app e das cartas. Deixe à mão o deck e a Exquisite Blood.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo para conferir o tempo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-05/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 5 s",
+          "tela": "Você na câmera, com o título: A IA tirou o meu combo",
+          "fala": "Pedi para uma IA melhorar meu deck. Ela tirou meu combo.",
+          "como": "Rosto: O deck Rosa Sedenta na mão, olhando para a câmera; no fim da frase, cara de quem não gostou"
+        },
+        {
+          "cena": "Cena 2, só a voz, uns 5 s",
+          "tela": "Gravação do app (nota-do-deck.mp4): Nota do app, 3 créditos, 71 de 100 para o Rosa Sedenta",
+          "fala": "Nota do app: 71 de 100. Crítica: três planos num deck só.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 5 s",
+          "tela": "Gravação do app (melhorar-resultado.mp4): Melhorar o deck, 35 créditos, 15 trocas com o filtro Tribal",
+          "fala": "Pedi a melhoria com o filtro Tribal de Vampiros. Vieram 15 trocas.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, só a voz, uns 5 s",
+          "tela": "Carta Exquisite Blood: Com o Vito, cada vida ganha vira dreno sem fim",
+          "fala": "Sem ser Vampiro, a Exquisite Blood saiu. Com o Vito, é dreno infinito.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 5, só a voz, uns 6 s",
+          "tela": "Carta Vein Ripper: Cada criatura que morre tira 2, e 4 com o Vito",
+          "fala": "Das 15, aceitei 3. Vein Ripper: cada morte tira 2, e 4 com o Vito.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 6, rosto, uns 5 s",
+          "tela": "Você na câmera, com o título: O combo fica",
+          "fala": "A IA acertou em parte, mas o combo fica. E você, deixaria?",
+          "como": "Rosto: Levanta a Exquisite Blood para a câmera e guarda de volta no deck"
+        }
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto na metade de cima da tela: o título entra embaixo dele, na altura do peito.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo: vídeos do TikTok de 2026-12-05."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Publi MagicFinder: a IA tirou o combo do Rosa Sedenta",
+      "oQue": "Vídeo da parceria com o MagicFinder no Radar DC500: a nota 71 de 100, as 15 trocas e as 3 que entraram. Publi: ative conteúdo de marca e use o rótulo de parceria paga. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
+      "arquivos": [
+        {
+          "nome": "Vídeo (mudo até chegar a narração)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-05/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Publi com o MagicFinder. Deck de Commander: pedi para uma IA melhorar meu deck de DC500 e ela tirou o meu combo. Você deixaria uma IA mexer no seu deck?\n\nO Rosa Sedenta é o meu deck do Vito no DC500. No app, a nota do deck por IA (3 créditos) deu 71 de 100: elogiou o dreno e criticou três planos dividindo o mesmo deck. A nota é do app, não da Fonte.\n\nDepois pedi para melhorar o deck (35 créditos), com o arquétipo Tribal de Vampiros. Vieram 15 trocas. Como a escolha Tribal pede criaturas da tribo, saíram a Exquisite Blood e o Sanguine Bond, que não são Vampiros e são o meu combo com o Vito. O app separa o que a IA sugeriu do que o filtro mudou, e dá para refazer sem o Tribal.\n\nEntraram 3: Vein Ripper, Bloodghast e Wayfarer's Bauble. O combo fica.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook, cartas no Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Publi. Você deixaria uma IA mexer no seu deck? Só para dar ideia, a decisão é minha, ou nunca, deck é coisa pessoal. Testar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T Toda semana tem Radar DC500."
+        }
+      ],
+      "passos": [
+        "Postar com som em alta entre 15% e 20% pela biblioteca do TikTok. Voz própria não precisa de rótulo de IA.",
+        "Ative Conteúdo de marca (parceria paga) antes de publicar: é publi.",
+        "Fixe o comentário com o link de indicação.",
+        "Se a narração não chegar, poste o vídeo mudo com música em alta."
+      ]
     }
   ]
 }

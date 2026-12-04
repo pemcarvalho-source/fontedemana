@@ -1,0 +1,77 @@
+{
+ "data": "2026-12-05",
+ "pilar": "dc500",
+ "tema": "A IA deu nota para o Rosa Sedenta: concordo?",
+ "item": null,
+ "arte": "pauta/2026-12-05/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-05/tiktok/carta.jpg",
+ "credito": "Arte: Vein Ripper, Bastien L. Deharme",
+ "fx": null,
+ "legenda": "Publi com o MagicFinder. Deck de Commander: pedi para uma IA melhorar meu deck de DC500 e ela tirou o meu combo. Você deixaria uma IA mexer no seu deck?\n\nO Rosa Sedenta é o meu deck do Vito no DC500. No app, a nota do deck por IA (3 créditos) deu 71 de 100: elogiou o dreno e criticou três planos dividindo o mesmo deck. A nota é do app, não da Fonte.\n\nDepois pedi para melhorar o deck (35 créditos), com o arquétipo Tribal de Vampiros. Vieram 15 trocas. Como a escolha Tribal pede criaturas da tribo, saíram a Exquisite Blood e o Sanguine Bond, que não são Vampiros e são o meu combo com o Vito. O app separa o que a IA sugeriu do que o filtro mudou, e dá para refazer sem o Tribal.\n\nEntraram 3: Vein Ripper, Bloodghast e Wayfarer's Bauble. O combo fica.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook, cartas no Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg",
+ "comentario": "Publi. Você deixaria uma IA mexer no seu deck? Só para dar ideia, a decisão é minha, ou nunca, deck é coisa pessoal. Testar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T Toda semana tem Radar DC500.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Publi",
+   "kicker": "Rosa Sedenta, DC500",
+   "titulo": "A IA tirou o meu combo",
+   "sub": "Pedi para uma IA melhorar meu deck de Vampiros.",
+   "narracao": "Pedi para uma IA melhorar meu deck. Ela tirou meu combo.",
+   "gravar": "O deck Rosa Sedenta na mão, olhando para a câmera; no fim da frase, cara de quem não gostou",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "clipe",
+   "cor": "G",
+   "kicker": "Nota do app, 3 créditos",
+   "titulo": "71 de 100 para o Rosa Sedenta",
+   "video": "extras/magicfinder/nota-do-deck.mp4",
+   "inicio": 9.5,
+   "narracao": "Nota do app: 71 de 100. Crítica: três planos num deck só.",
+   "segundos": 5
+  },
+  {
+   "tipo": "clipe",
+   "cor": "G",
+   "kicker": "Melhorar o deck, 35 créditos",
+   "titulo": "15 trocas com o filtro Tribal",
+   "video": "extras/magicfinder/melhorar-resultado.mp4",
+   "inicio": 3,
+   "narracao": "Pedi a melhoria com o filtro Tribal de Vampiros. Vieram 15 trocas.",
+   "segundos": 5
+  },
+  {
+   "tipo": "carta",
+   "cor": "B",
+   "chip": "Saiu",
+   "kicker": "O combo que a IA tirou",
+   "carta": "pauta/2026-12-05/tiktok/carta-1.jpg",
+   "titulo": "Exquisite Blood",
+   "sub": "Com o Vito, cada vida ganha vira dreno sem fim",
+   "narracao": "Sem ser Vampiro, a Exquisite Blood saiu. Com o Vito, é dreno infinito.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "Entrou",
+   "kicker": "Aceitei 3 de 15",
+   "carta": "pauta/2026-12-05/tiktok/carta-2.jpg",
+   "titulo": "Vein Ripper",
+   "sub": "Cada criatura que morre tira 2, e 4 com o Vito",
+   "narracao": "Das 15, aceitei 3. Vein Ripper: cada morte tira 2, e 4 com o Vito.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "rosto",
+   "cor": "M",
+   "kicker": "Meu veredito",
+   "titulo": "O combo fica",
+   "sub": "Você deixaria uma IA mexer no seu deck?",
+   "narracao": "A IA acertou em parte, mas o combo fica. E você, deixaria?",
+   "gravar": "Levanta a Exquisite Blood para a câmera e guarda de volta no deck",
+   "segundos": 5
+  }
+ ]
+}
