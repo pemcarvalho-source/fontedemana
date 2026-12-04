@@ -1,6 +1,8 @@
 {
   "data": "2026-12-04",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 1º dez, US$ 1 = R$ 5,5686 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "gravacao",
@@ -65,7 +67,7 @@
       "oQue": "Quiz de regra: Krosan Grip no seu combo, o que dá para fazer com o split second na pilha. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
       "arquivos": [
         {
-          "nome": "Vídeo do TikTok (narrado)",
+          "nome": "Vídeo do TikTok narrado",
           "url": "https://fontedemana.com.br/pauta/2026-12-04/tiktok/tiktok-narrado.mp4"
         }
       ],
@@ -83,6 +85,217 @@
         "Postar com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
         "Voz própria não precisa de rótulo de IA.",
         "Fixar o comentário."
+      ],
+      "audio": {
+        "estilo": "Suspense de quiz: tique-taque, tensão leve e alívio na revelação.",
+        "ritmo": "Moderado, uns 90 a 110 BPM",
+        "ponto": "Tensão na contagem de 5 a 1 e acento forte na resposta certa.",
+        "busca": [
+          "suspense",
+          "ticking clock",
+          "quiz"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Chama o Juiz #10: Krosan Grip no seu combo. Dá para…",
+      "oQue": "Post de debate do conteúdo original de hoje (Chama o Juiz) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Split second divide a mesa. Tem gente que acha que o Krosan Grip trava tudo, e tem gente que sabe que habilidade de mana e gatilho continuam valendo, e sacrifica a criatura no altar na cara do oponente.\n\nNa sua mesa, já perderam uma peça de combo para um split second achando que não dava para fazer nada? Ou você é de quem acha que a regra deixa o Krosan Grip forte demais?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: À tarde, responda no próprio post: mana, gatilho e virar morph continuam (Regras Abrangentes, 702.61b).",
+        "Toque em Adicionar tópico e escolha Magic the Gathering.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Chama o Juiz #10: Krosan Grip no seu combo. Dá para responder ao…",
+      "origem": "original:2026-12-04",
+      "oQue": "Carrossel original de 6 imagens (Chama o Juiz): Chama o Juiz #10: Krosan Grip no seu combo. Dá para responder ao split second?. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/original/carrossel-06.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander: jogaram Krosan Grip, a carta de Magic com split second, no seu combo. Dá para responder?\n\nA) Anular com uma contramágica\nB) Nada, só esperar resolver\nC) Usar habilidade de mana\n\nArrasta para ver a resposta com o número da regra e o erro que quase toda mesa comete.\n\nFontes: Regras Abrangentes (702.61), rulings do Scryfall e EDHREC (dez 2026). Mais regra explicada sem juridiquês em fontedemana.com.br\n\nVocê teria acertado de primeira?\n\n#krosangrip #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 6 imagens na ordem, da 1 à 6.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Suspense de quiz: tique-taque, tensão leve e alívio na revelação.",
+        "ritmo": "Moderado, uns 90 a 110 BPM",
+        "ponto": "Tensão na contagem de 5 a 1 e acento forte na resposta certa.",
+        "busca": [
+          "suspense",
+          "ticking clock",
+          "quiz"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Krosan Grip na pilha: dá para gerar mana? com Dá sim e Não dá.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Teval, the Balanced Scale no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed60/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Chama o Juiz #10: Krosan Grip no seu combo. Dá para…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-04/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander: jogaram Krosan Grip, a carta de Magic com split second, no seu combo. Dá para responder?\n\nA) Anular com uma contramágica\nB) Nada, só esperar resolver\nC) Usar habilidade de mana\n\nA resposta, com o número da regra, está no vídeo. Fontes: Regras Abrangentes (702.61) e rulings do Scryfall. Mais regra explicada sem juridiquês em fontedemana.com.br\n\nQual você teria marcado?\n\n#krosangrip #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Com o Krosan Grip na pilha: A) anular com contramágica, B) nada, só esperar ou C) usar habilidade de mana. Qual é a certa? Toda sexta tem um Chama o Juiz novo."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Suspense de quiz: tique-taque, tensão leve e alívio na revelação.",
+        "ritmo": "Moderado, uns 90 a 110 BPM",
+        "ponto": "Tensão na contagem de 5 a 1 e acento forte na resposta certa.",
+        "busca": [
+          "suspense",
+          "ticking clock",
+          "quiz"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]
