@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-01-gravacao@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261130T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-tiktok@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Dicionário do Commander #13: ban ou rotaç
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-manha@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Dicionário do Commander #13: ban ou rotaç
@@ -128,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -155,7 +155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-feed@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #13: ban ou rotaçã
@@ -207,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -231,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -255,7 +255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-reels@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #13: ban ou 
@@ -303,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-01-comentarios@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -325,7 +325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
@@ -396,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -423,7 +423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
@@ -472,7 +472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -495,7 +495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -520,7 +520,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
@@ -566,7 +566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
@@ -605,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -627,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -682,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -723,7 +723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
@@ -748,7 +748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -775,7 +775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-feed@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
@@ -827,7 +827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -851,7 +851,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -876,7 +876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-reels@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
@@ -923,7 +923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-comentarios@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -945,7 +945,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -994,7 +994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -1029,7 +1029,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -1056,7 +1056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1083,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -1128,7 +1128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1152,7 +1152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1177,7 +1177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -1221,7 +1221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1243,7 +1243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -1285,7 +1285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -1318,7 +1318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -1342,7 +1342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1396,7 +1396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-tiktok@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Publi MagicFinder: a IA tirou meu combo e o que apren
@@ -1405,34 +1405,33 @@ DESCRIPTION:Vídeo da parceria com o MagicFinder no Radar DC500: a nota 71
  de 100\, o filtro errado que tirou o combo\, as cartas boas que a IA suger
  iu e o olho crítico em cada troca. Publi: ative conteúdo de marca e use 
  o rótulo de parceria paga. O mesmo vídeo e a mesma legenda vão para o R
- eels das 19:00.\n\nArquivos:\n- Vídeo (mudo até chegar a narração): ht
- tps://fontedemana.com.br/pauta/2026-12-05/tiktok/tiktok-mudo.mp4\n\nLegend
- a:\nPubli com o MagicFinder. Deck de Commander: a IA tirou o combo do meu 
- deck de DC500\, e foi isso que aprendi. Você confere cada troca que a IA 
- sugere?\n\nA nota do deck por IA (3 créditos) deu 71 de 100 para o Rosa S
- edenta\, meu deck do Vito. A crítica foi certeira: três planos dividindo
-  o mesmo deck.\n\nNa melhoria (35 créditos)\, marquei o arquétipo Tribal
-  de Vampiros. Esse filtro pede 30 criaturas da tribo\, então o app trocou
-  o que não era Vampiro\, inclusive a Exquisite Blood e o Sanguine Bond\, 
- que fazem o combo com o Vito. O app mostra separado o que a IA sugeriu e o
-  que o filtro mudou.\n\nAs duas trocas da própria IA entraram: Vein Rippe
- r e Wayfarer's Bauble. Do filtro\, aproveitei o Bloodghast.\n\nO que apren
- di: escolher o filtro errado pode levar a IA a tirar peças importantes. M
- esmo assim\, ela sugeriu cartas boas. A IA do MagicFinder ajuda de verdade
- \, mas vale ter olho crítico em cada troca.\n\nNo MagicFinder\, escanear 
- a coleção e montar decks é grátis. Toda função de IA gasta crédito.
- \nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&
- ref=CCHVX88T\n\nCombo conferido no Commander Spellbook\, cartas no Scryfal
- l. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg\n\nComent
- ário fixado:\nPubli. Você confere cada troca que a IA sugere? Aceito tud
- o\, Leio uma por uma\, ou Nem uso IA. Testar o MagicFinder: https://www.ma
- gicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T Toda semana tem Radar DC5
- 00.\n\nPasso a passo:\n1. Postar com som em alta entre 15% e 20% pela bibl
- ioteca do TikTok. Voz própria não precisa de rótulo de IA.\n2. Ative Co
- nteúdo de marca (parceria paga) antes de publicar: é publi.\n3. Fixe o c
- omentário com o link de indicação.\n4. Se a narração não chegar\, po
- ste o vídeo mudo com música em alta.\n\nPauta completa: https://fontedem
- ana.com.br/pauta/2026-12-05/#tiktok
+ eels das 19:00.\n\nArquivos:\n- Vídeo narrado: https://fontedemana.com.br
+ /pauta/2026-12-05/tiktok/tiktok-narrado.mp4\n\nLegenda:\nPubli com o Magic
+ Finder. Deck de Commander: a IA tirou o combo do meu deck de DC500\, e foi
+  isso que aprendi. Você confere cada troca que a IA sugere?\n\nA nota do 
+ deck por IA (3 créditos) deu 71 de 100 para o Rosa Sedenta\, meu deck do 
+ Vito. A crítica foi certeira: três planos dividindo o mesmo deck.\n\nNa 
+ melhoria (35 créditos)\, marquei o arquétipo Tribal de Vampiros. Esse fi
+ ltro pede 30 criaturas da tribo\, então o app trocou o que não era Vampi
+ ro\, inclusive a Exquisite Blood e o Sanguine Bond\, que fazem o combo com
+  o Vito. O app mostra separado o que a IA sugeriu e o que o filtro mudou.\
+ n\nAs duas trocas da própria IA entraram: Vein Ripper e Wayfarer's Bauble
+ . Do filtro\, aproveitei o Bloodghast.\n\nO que aprendi: escolher o filtro
+  errado pode levar a IA a tirar peças importantes. Mesmo assim\, ela suge
+ riu cartas boas. A IA do MagicFinder ajuda de verdade\, mas vale ter olho 
+ crítico em cada troca.\n\nNo MagicFinder\, escanear a coleção e montar 
+ decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinde
+ r: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo
+  conferido no Commander Spellbook\, cartas no Scryfall. Mais em fontedeman
+ a.com.br\n\n#duelcommander #commander #mtg\n\nComentário fixado:\nPubli. 
+ Você confere cada troca que a IA sugere? Aceito tudo\, Leio uma por uma\,
+  ou Nem uso IA. Testar o MagicFinder: https://www.magicfinder.app/planos?c
+ upom=CCHVX88T&ref=CCHVX88T Toda semana tem Radar DC500.\n\nPasso a passo:\
+ n1. Postar com som em alta entre 15% e 20% pela biblioteca do TikTok. Voz 
+ própria não precisa de rótulo de IA.\n2. Ative Conteúdo de marca (parc
+ eria paga) antes de publicar: é publi.\n3. Fixe o comentário com o link 
+ de indicação.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-1
+ 2-05/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-05/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1442,7 +1441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Fui à CCXP atrás de Magic
@@ -1476,7 +1475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Fui à CCXP atrás de Magic
@@ -1506,7 +1505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261205T005459Z
+DTSTAMP:20261205T014551Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Brasileiros que desenham Mag

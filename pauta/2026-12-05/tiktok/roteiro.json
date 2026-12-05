@@ -19,7 +19,8 @@
    "sub": "Pedi para a IA do MagicFinder melhorar meu deck de Vampiros.",
    "narracao": "A IA tirou o combo do meu deck. Foi isso que aprendi.",
    "gravar": "O deck Rosa Sedenta na mão, olhando para a câmera, tom de quem vai contar uma lição",
-   "segundos": 5
+   "segundos": 5,
+   "caixa": "cima"
   },
   {
    "tipo": "clipe",
@@ -73,5 +74,6 @@
    "gravar": "Mostra o celular com o app aberto e depois o deck na mão, olhando para a câmera",
    "segundos": 5.8
   }
- ]
+ ],
+ "rostoGravado": true
 }
