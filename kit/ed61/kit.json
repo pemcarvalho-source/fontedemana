@@ -1,0 +1,106 @@
+{
+  "n": 61,
+  "data": "5 dez",
+  "carrossel": {
+    "capa": {
+      "cor": "W",
+      "titulo": "Sol Ring foil de brinde na loja da esquina",
+      "sub": "Gastou <b>US$ 50 (R$ 279,56)</b> em lacrado na loja física, levou um Sol Ring de moldura antiga. No Brasil, a partir de <b>8 de janeiro</b>.",
+      "credito": "Arte: Sol Ring, Mike Bierek"
+    },
+    "cartoes": [
+      {
+        "cor": "W",
+        "titulo": "Love Your Local Game Store",
+        "itens": [
+          {"cor": "W", "html": "Sol Ring foil de moldura antiga para quem gastar <b>US$ 50 (R$ 279,56)</b> em lacrado numa visita."},
+          {"cor": "W", "html": "<b>11 dez</b> na América do Norte, Ásia-Pacífico e Japão. <b>8 jan</b> no resto do mundo, Brasil incluído."},
+          {"cor": "U", "html": "Um por cliente, enquanto durar o estoque. Inscrição em evento não conta."},
+          {"cor": "A", "html": "O Sol Ring da edição de 2022 está em US$ 6,02 (R$ 33,66) no Scryfall."}
+        ],
+        "nota": {
+          "rotulo": "No seu bolso",
+          "texto": "compra grande em janeiro? Faça na loja física e pergunte pelo Sol Ring."
+        },
+        "fonte": "Fontes: Wizards e Scryfall. Reais: PTAX de 2 dez"
+      }
+    ],
+    "topdeck": {
+      "titulo": "Vraska, Soul of Stone",
+      "habilidades": [
+        {"rotulo": "Mágica vira ficha", "texto": "Cada mágica que não é criatura gera uma Escultura 1/1."},
+        {"rotulo": "Ficha que é mana", "texto": "A Escultura é Tesouro: vire e sacrifique para um mana de qualquer cor."},
+        {"rotulo": "Ataca e defende", "texto": "Suas criaturas artefato têm vigilância."}
+      ],
+      "extra": "Górgona Jeskai de Reality Fracture, <b>4º comandante da semana</b> no EDHREC e 407 combos no Spellbook. US$ 0,54 (R$ 3,02). Reais: PTAX de 2 dez",
+      "credito": "Ilustração de Kieran Yanner"
+    },
+    "ban": {
+      "numero": "9",
+      "unidade": "DIAS",
+      "texto": "Atualização do Commander em 14 de dezembro, num dia só dela. Pode trazer ban, desban, Game Changers ou mudança nos brackets."
+    },
+    "turnos": [
+      {"cor": "A", "data": "9 dez", "texto": "Nova janela do Zeta Set"},
+      {"cor": "W", "data": "11 dez", "texto": "Sol Ring nas lojas dos EUA"},
+      {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+      {"cor": "A", "data": "16 dez", "texto": "Secret Lair Doomsdrop"},
+      {"cor": "W", "data": "8 jan", "texto": "Sol Ring nas lojas do Brasil"}
+    ],
+    "sussurro": null
+  },
+  "video": {
+    "cena1": {
+      "titulo": "Sol Ring foil de brinde na loja da esquina",
+      "pilulas": ["US$ 50 em lacrado", "Brasil: 8 jan", "Um por cliente"]
+    },
+    "cena2": {
+      "rotulo": "No bolso",
+      "cor": "A",
+      "titulo": "Quanto custa levar o anel",
+      "linhas": [
+        {"nome": "Compra mínima", "numero": 50, "prefixo": "US$ ", "sufixo": "", "sub": "R$ 279,56 em lacrado"}
+      ],
+      "fonte": "Fonte: Wizards. Reais: PTAX de 2 dez"
+    },
+    "cena3": {
+      "linhas": [
+        "<b>Vraska, Soul of Stone</b>, a Górgona Jeskai.",
+        "Cada mágica vira uma ficha que também é mana.",
+        "4º comandante mais montado da semana."
+      ]
+    },
+    "cena4": {
+      "texto": "Faltam 9 dias para a atualização do Commander. O Sol Ring chega às lojas do Brasil em 8 de janeiro.",
+      "sussurro": null
+    }
+  },
+  "textos": {
+    "legendaCarrossel": "Sol Ring de brinde na loja de Magic: o Love Your Local Game Store voltou. Quem gastar US$ 50 (R$ 279,56) ou o equivalente em produto lacrado de Magic, numa visita só a uma loja participante, leva um Sol Ring foil com moldura antiga.\n\nNa América do Norte, na Ásia-Pacífico e no Japão começa em 11 de dezembro. No resto do mundo, grupo em que o Brasil entra, em 8 de janeiro de 2027. É um por cliente, enquanto durar o estoque, só em compra presencial. Inscrição em evento não conta.\n\nNo Topdeck do Dia, Vraska, Soul of Stone, a Górgona Jeskai que transforma cada mágica em ficha de Tesouro e é o 4º comandante mais montado da semana no EDHREC.\n\nVocê já guarda compra de lacrado para pegar promo de loja, ou compra quando sai?\n\nEdição completa em fontedemana.com.br\n\nValores em reais pela cotação de 2 dez (Banco Central, PTAX).\n\nArtes: Sol Ring, Mike Bierek. Vraska, Soul of Stone, Kieran Yanner.\n\n#solring #commander #mtg",
+    "legendaVideo": "Sol Ring foil de brinde para quem gastar US$ 50 (R$ 279,56) em lacrado na loja física. No Brasil, a partir de 8 de janeiro. No Topdeck, Vraska, Soul of Stone.\n\nQual foi o último promo de loja que você pegou?\n\nEdição completa em fontedemana.com.br\n\nValores em reais pela cotação de 2 dez (Banco Central, PTAX).\n\n#solring #commander #mtg",
+    "threadsPost": "Sol Ring foil de moldura antiga de brinde: o Love Your Local Game Store voltou. Gastou US$ 50 (R$ 279,56) em lacrado numa visita à loja física, leva um, enquanto durar o estoque. Nos EUA começa em 11 de dezembro e no Brasil em 8 de janeiro. Você vai segurar a compra de janeiro para pegar o seu? fontedemana.com.br\n\nValores em reais pela cotação de 2 dez (Banco Central, PTAX).",
+    "threadsFio": [
+      "O Love Your Local Game Store voltou, e o brinde é um Sol Ring foil com moldura antiga. Vale para quem gastar US$ 50 (R$ 279,56) ou o equivalente em produto lacrado de Magic, numa visita só a uma loja participante.",
+      "Na América do Norte, na Ásia-Pacífico e no Japão começa em 11 de dezembro. No resto do mundo, grupo em que o Brasil entra, em 8 de janeiro de 2027.",
+      "Regras: um por cliente, enquanto durar o estoque. Inscrição em evento não conta, compras de visitas diferentes não somam e pedido enviado pelo correio fica de fora.",
+      "No Topdeck do Dia, Vraska, Soul of Stone. Górgona Jeskai de Reality Fracture: toda mágica que não é criatura vira uma Escultura 1/1 que também é Tesouro. É o 4º comandante mais montado da semana no EDHREC.",
+      "Edição completa, com agenda e o Termômetro da Mesa, em fontedemana.com.br\n\nValores em reais pela cotação de 2 dez (Banco Central, PTAX)."
+    ],
+    "threadsAvulsos": [
+      {
+        "titulo": "Sol Ring de brinde",
+        "texto": "US$ 50 em lacrado na loja física e um Sol Ring foil de brinde, a partir de 8 de janeiro no Brasil.\n\nVocê já mudou uma compra de loja online para a física por causa de promo? O que foi?",
+        "obs": "Opções de enquete: já mudei, nunca mudei, vou mudar agora"
+      }
+    ]
+  },
+  "pauta": {
+    "forca": "calmo",
+    "porque": "A Notícia Lendária é promo de loja, não ban, regra nem revelação de precon ou coleção de Commander.",
+    "storyPergunta": "Qual foi o último promo de loja que você pegou?",
+    "enquete": {
+      "pergunta": "Sol Ring de brinde: vai segurar a compra para janeiro?",
+      "opcoes": ["Vou segurar", "Compro antes", "Não compro lacrado"]
+    }
+  }
+}
