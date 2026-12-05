@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Vraska, Soul of Stone",
   "Teval, the Balanced Scale",
   "Mr. House, President and CEO",
   "Doctor Doom, King of Latveria",
@@ -59,6 +60,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 61,
+   "date": "2026-12-05",
+   "dateLabel": "Sábado, 5 de dezembro de 2026",
+   "head": "Sol Ring foil de moldura antiga volta de brinde nas lojas, e no Brasil chega em 8 de janeiro",
+   "biome": "A"
+  },
   {
    "n": 60,
    "date": "2026-12-04",
@@ -268,13 +276,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Quinta, 5 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "U"
-  },
-  {
-   "n": 30,
-   "date": "2026-11-04",
-   "dateLabel": "Quarta, 4 de novembro de 2026",
-   "head": "Secret Lair do Extra Life traz Balefire Dragon e Sword of Truth and Justice em estilo PS1",
-   "biome": "R"
   }
  ]
 };
