@@ -1,0 +1,81 @@
+{
+ "data": "2026-12-06",
+ "pilar": "bolsa",
+ "tema": "Kiora, Sovereign of the Deep quase quadruplica com Nauctis",
+ "item": null,
+ "arte": "pauta/2026-12-06/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-06/tiktok/carta.jpg",
+ "credito": "Arte: Kiora, Sovereign of the Deep, Chris Rallis",
+ "fx": "Reais pela cotação de 2 dez (Banco Central, PTAX)",
+ "legenda": "Carta de Magic que quase quadruplicou em semanas: Kiora, Sovereign of the Deep, comandante de Commander dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45), com Nauctis, a coleção do fundo do mar, chegando. Hoje o Scryfall marca US$ 6,48 (R$ 36,23).\n\nFontes: MTG Rocks, Wargamer, Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 2 dez (Banco Central, PTAX).\n\n#kiora #commander #mtg",
+ "comentario": "Kiora subiu com Nauctis. Você compra agora para jogar ou espera o preço assentar? Bolsa de Mana: a carta de Commander que mexeu de preço.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "A",
+   "chip": "Bolsa de Mana",
+   "kicker": "Kiora, Sovereign of the Deep",
+   "titulo": "Quase 4 vezes o preço em semanas",
+   "sub": "De US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45) no TCGplayer",
+   "narracao": "Essa comandante quase quadruplicou de preço em semanas. E não foi ban.",
+   "segundos": 5
+  },
+  {
+   "tipo": "carta",
+   "cor": "A",
+   "kicker": "O que ela faz",
+   "carta": "pauta/2026-12-06/tiktok/carta-1.jpg",
+   "valor": "US$ 6,48",
+   "real": "(R$ 36,23)",
+   "sub": "Conjurou monstro marinho? Ganha outra mágica grátis",
+   "fonte": "Scryfall, 5 dez 2026",
+   "narracao": "Kiora joga com kraken, leviatã, polvo e serpente. Cada um que sai da mão puxa uma mágica grátis do topo.",
+   "segundos": 8
+  },
+  {
+   "tipo": "texto",
+   "cor": "G",
+   "kicker": "Por que subiu",
+   "titulo": "Nauctis, a coleção do fundo do mar",
+   "sub": "A primeira prévia saiu em 13 de novembro",
+   "narracao": "O motivo é Nauctis, a coleção do fundo do mar. O preço pulou logo depois da prévia.",
+   "rodape": "Monstro marinho virou o assunto da vez",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "lista",
+   "cor": "A",
+   "chip": "No bolso",
+   "kicker": "Kiora hoje",
+   "linhas": [
+    {
+     "nome": "Comum",
+     "valor": "US$ 6,48",
+     "real": "(R$ 36,23)"
+    },
+    {
+     "nome": "Arte estendida",
+     "valor": "US$ 7,89",
+     "real": "(R$ 44,11)"
+    },
+    {
+     "nome": "Halo foil",
+     "valor": "US$ 57,15",
+     "real": "(R$ 319,54)"
+    }
+   ],
+   "fonte": "Scryfall, 5 dez 2026",
+   "narracao": "Hoje, no Scryfall, a comum sai por uns 36 reais. A halo foil passa de 57 dólares.",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "E agora?",
+   "titulo": "Compra agora ou espera cair?",
+   "sub": "Uns 7,9 mil decks de Commander têm a Kiora no EDHREC",
+   "narracao": "Quase 8 mil decks usam a Kiora. Compra agora ou espera assentar?",
+   "segundos": 5
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "data": "2026-12-06",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 2 dez (Banco Central, PTAX).",
   "avisos": [
     {
       "id": "ccxp-reels",
@@ -89,6 +89,82 @@
         "Se tiver foto sua com os artistas (com autorização), ela pode entrar como última imagem.",
         "Marque os artistas só se eles toparem.",
         "Cole a legenda e fixe o comentário."
+      ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-05",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "Bolsa de Mana: Kiora, Sovereign of the Deep quase quadruplicou de preço com Nauctis. São 5 falas curtas, uma por cena.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-06/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 4 s",
+          "tela": "Quase 4 vezes o preço em semanas. De US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45) no TCGplayer",
+          "fala": "Essa comandante quase quadruplicou de preço em semanas. E não foi ban."
+        },
+        {
+          "cena": "Cena 2, uns 7 s",
+          "tela": "O que ela faz: a carta da Kiora, US$ 6,48 (R$ 36,23), conjurou monstro marinho? Ganha outra mágica grátis",
+          "fala": "Kiora joga com kraken, leviatã, polvo e serpente. Cada um que sai da mão puxa uma mágica grátis do topo."
+        },
+        {
+          "cena": "Cena 3, uns 5 s",
+          "tela": "Nauctis, a coleção do fundo do mar. A primeira prévia saiu em 13 de novembro",
+          "fala": "O motivo é Nauctis, a coleção do fundo do mar. O preço pulou logo depois da prévia."
+        },
+        {
+          "cena": "Cena 4, uns 5 s",
+          "tela": "Kiora hoje: comum US$ 6,48 (R$ 36,23), arte estendida US$ 7,89 (R$ 44,11), halo foil US$ 57,15 (R$ 319,54)",
+          "fala": "Hoje, no Scryfall, a comum sai por uns 36 reais. A halo foil passa de 57 dólares."
+        },
+        {
+          "cena": "Cena 5, uns 4 s",
+          "tela": "Compra agora ou espera cair? Uns 7,9 mil decks de Commander têm a Kiora no EDHREC",
+          "fala": "Quase 8 mil decks usam a Kiora. Compra agora ou espera assentar?"
+        }
+      ],
+      "passos": [
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Fale do jeito que diria na mesa, sem pressa, com meio segundo de silêncio antes e depois.",
+        "Nomeie os áudios cena_1, cena_2, cena_3, cena_4 e cena_5.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-06\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Kiora quase quadruplicou com Nauctis",
+      "oQue": "Bolsa de Mana do domingo: quanto a Kiora subiu, por quê e o preço de hoje para quem quer jogar. O mesmo vídeo e a mesma legenda vão ao Reels das 19:00.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok (mudo)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-06/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic que quase quadruplicou em semanas: Kiora, Sovereign of the Deep, comandante de Commander dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45), com Nauctis, a coleção do fundo do mar, chegando. Hoje o Scryfall marca US$ 6,48 (R$ 36,23).\n\nFontes: MTG Rocks, Wargamer, Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 2 dez (Banco Central, PTAX).\n\n#kiora #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Kiora subiu com Nauctis. Você compra agora para jogar ou espera o preço assentar? Bolsa de Mana: a carta de Commander que mexeu de preço."
+        }
+      ],
+      "passos": [
+        "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Cole a legenda e fixe o comentário.",
+        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
       ]
     }
   ]
