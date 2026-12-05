@@ -102,7 +102,7 @@
       "hora": "19:15",
       "rede": "Gravação",
       "titulo": "Gravar o vídeo de amanhã (você aparece)",
-      "oQue": "Vídeo do Reels de sábado (o Radar DC500 não vai mais para o TikTok, mas o arquivo é o mesmo): a publi do MagicFinder com o Rosa Sedenta, com a lição de usar o filtro certo e conferir cada troca da IA. Você aparece nas cenas 1 e 6; nas outras, só a voz por cima da gravação do app e das cartas. Deixe à mão o deck e a Exquisite Blood.",
+      "oQue": "Vídeo do Reels de sábado (o Radar DC500 não vai mais para o TikTok, mas o arquivo é o mesmo): a publi do MagicFinder com o Rosa Sedenta, com o que você aprendeu: o filtro errado tirou o combo, a IA sugeriu cartas boas e vale ter olho crítico em cada troca. Você aparece nas cenas 1 e 6; nas outras, só a voz por cima da gravação do app e das cartas. Deixe à mão o deck e a Exquisite Blood.",
       "arquivos": [
         {
           "nome": "Vídeo mudo para conferir o tempo",
@@ -111,10 +111,10 @@
       ],
       "roteiro": [
         {
-          "cena": "Cena 1, rosto, uns 4 s",
-          "tela": "Você na câmera, com o título: A culpa foi do filtro que eu marquei",
-          "fala": "A IA tirou meu combo. E a culpa foi minha.",
-          "como": "Rosto: O deck Rosa Sedenta na mão, olhando para a câmera; no fim, aponta para si mesmo com cara de quem admite o erro"
+          "cena": "Cena 1, rosto, uns 5 s",
+          "tela": "Você na câmera, com o título: A IA tirou meu combo. Foi isso que aprendi",
+          "fala": "A IA tirou o combo do meu deck. Foi isso que aprendi.",
+          "como": "Rosto: O deck Rosa Sedenta na mão, olhando para a câmera, tom de quem vai contar uma lição"
         },
         {
           "cena": "Cena 2, só a voz, uns 5 s",
@@ -123,9 +123,9 @@
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
-          "cena": "Cena 3, só a voz, uns 5 s",
-          "tela": "Gravação do app (melhorar-configuracao.mp4): O filtro que eu marquei, Tribal pede 30 Vampiros",
-          "fala": "Aí marquei Tribal de Vampiros. Esse filtro exige 30 Vampiros no deck.",
+          "cena": "Cena 3, só a voz, uns 6 s",
+          "tela": "Gravação do app (melhorar-configuracao.mp4): O filtro que eu marquei, Filtro errado tira peça importante",
+          "fala": "Escolher o filtro errado pode levar a IA a tirar peças importantes do deck.",
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
@@ -135,16 +135,16 @@
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
-          "cena": "Cena 5, só a voz, uns 6 s",
+          "cena": "Cena 5, só a voz, uns 5 s",
           "tela": "Carta Vein Ripper: Cada criatura que morre tira 2, e 4 com o Vito",
-          "fala": "As duas trocas da própria IA entraram. Vein Ripper com o Vito tira 4.",
+          "fala": "Apesar do filtro, a IA sugeriu cartas boas, como o Vein Ripper.",
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
           "cena": "Cena 6, rosto, uns 6 s",
-          "tela": "Você na câmera, com o título: Filtro certo e olho crítico",
-          "fala": "Filtro certo e olho crítico em cada troca. Aí a IA ajuda de verdade.",
-          "como": "Rosto: Levanta a Exquisite Blood para a câmera, guarda no deck e mostra o celular com o app"
+          "tela": "Você na câmera, com o título: Ajuda de verdade, com olho crítico",
+          "fala": "A IA do MagicFinder ajuda de verdade, mas tenha olho crítico em cada troca.",
+          "como": "Rosto: Mostra o celular com o app aberto e depois o deck na mão, olhando para a câmera"
         }
       ],
       "passos": [
@@ -161,8 +161,8 @@
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "Publi MagicFinder: o filtro certo e a crítica troca a troca",
-      "oQue": "Vídeo da parceria com o MagicFinder no Radar DC500: a nota 71 de 100, o filtro Tribal que tirou o combo e as trocas da IA que entraram. Publi: ative conteúdo de marca e use o rótulo de parceria paga. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
+      "titulo": "Publi MagicFinder: a IA tirou meu combo e o que aprendi",
+      "oQue": "Vídeo da parceria com o MagicFinder no Radar DC500: a nota 71 de 100, o filtro errado que tirou o combo, as cartas boas que a IA sugeriu e o olho crítico em cada troca. Publi: ative conteúdo de marca e use o rótulo de parceria paga. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
       "arquivos": [
         {
           "nome": "Vídeo (mudo até chegar a narração)",
@@ -172,7 +172,7 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Publi com o MagicFinder. Deck de Commander: a IA tirou o combo do meu deck de DC500, e a culpa foi do filtro que eu marquei. Você confere cada troca que a IA sugere?\n\nA nota do deck por IA (3 créditos) deu 71 de 100 para o Rosa Sedenta, meu deck do Vito. A crítica foi certeira: três planos dividindo o mesmo deck.\n\nNa melhoria (35 créditos), marquei o arquétipo Tribal de Vampiros. Esse filtro pede 30 criaturas da tribo, então o app trocou o que não era Vampiro, inclusive a Exquisite Blood e o Sanguine Bond, que fazem o combo com o Vito. O app mostra separado o que a IA sugeriu e o que o filtro mudou.\n\nAs duas trocas da própria IA entraram: Vein Ripper e Wayfarer's Bauble. Do filtro, aproveitei o Bloodghast.\n\nO que aprendi: escolha o filtro pensando no combo do deck e leia cada troca antes de aceitar. Aí a IA ajuda de verdade.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook, cartas no Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg"
+          "texto": "Publi com o MagicFinder. Deck de Commander: a IA tirou o combo do meu deck de DC500, e foi isso que aprendi. Você confere cada troca que a IA sugere?\n\nA nota do deck por IA (3 créditos) deu 71 de 100 para o Rosa Sedenta, meu deck do Vito. A crítica foi certeira: três planos dividindo o mesmo deck.\n\nNa melhoria (35 créditos), marquei o arquétipo Tribal de Vampiros. Esse filtro pede 30 criaturas da tribo, então o app trocou o que não era Vampiro, inclusive a Exquisite Blood e o Sanguine Bond, que fazem o combo com o Vito. O app mostra separado o que a IA sugeriu e o que o filtro mudou.\n\nAs duas trocas da própria IA entraram: Vein Ripper e Wayfarer's Bauble. Do filtro, aproveitei o Bloodghast.\n\nO que aprendi: escolher o filtro errado pode levar a IA a tirar peças importantes. Mesmo assim, ela sugeriu cartas boas. A IA do MagicFinder ajuda de verdade, mas vale ter olho crítico em cada troca.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook, cartas no Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg"
         },
         {
           "rotulo": "Comentário fixado",

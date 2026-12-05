@@ -1,13 +1,13 @@
 {
  "data": "2026-12-05",
  "pilar": "dc500",
- "tema": "A IA tirou meu combo, e a culpa foi do filtro que eu marquei",
+ "tema": "A IA tirou o combo do meu deck, e foi isso que aprendi",
  "item": null,
  "arte": "pauta/2026-12-05/tiktok/arte.jpg",
  "carta": "pauta/2026-12-05/tiktok/carta.jpg",
  "credito": "Arte: Vein Ripper, Bastien L. Deharme",
  "fx": null,
- "legenda": "Publi com o MagicFinder. Deck de Commander: a IA tirou o combo do meu deck de DC500, e a culpa foi do filtro que eu marquei. Você confere cada troca que a IA sugere?\n\nA nota do deck por IA (3 créditos) deu 71 de 100 para o Rosa Sedenta, meu deck do Vito. A crítica foi certeira: três planos dividindo o mesmo deck.\n\nNa melhoria (35 créditos), marquei o arquétipo Tribal de Vampiros. Esse filtro pede 30 criaturas da tribo, então o app trocou o que não era Vampiro, inclusive a Exquisite Blood e o Sanguine Bond, que fazem o combo com o Vito. O app mostra separado o que a IA sugeriu e o que o filtro mudou.\n\nAs duas trocas da própria IA entraram: Vein Ripper e Wayfarer's Bauble. Do filtro, aproveitei o Bloodghast.\n\nO que aprendi: escolha o filtro pensando no combo do deck e leia cada troca antes de aceitar. Aí a IA ajuda de verdade.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook, cartas no Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg",
+ "legenda": "Publi com o MagicFinder. Deck de Commander: a IA tirou o combo do meu deck de DC500, e foi isso que aprendi. Você confere cada troca que a IA sugere?\n\nA nota do deck por IA (3 créditos) deu 71 de 100 para o Rosa Sedenta, meu deck do Vito. A crítica foi certeira: três planos dividindo o mesmo deck.\n\nNa melhoria (35 créditos), marquei o arquétipo Tribal de Vampiros. Esse filtro pede 30 criaturas da tribo, então o app trocou o que não era Vampiro, inclusive a Exquisite Blood e o Sanguine Bond, que fazem o combo com o Vito. O app mostra separado o que a IA sugeriu e o que o filtro mudou.\n\nAs duas trocas da própria IA entraram: Vein Ripper e Wayfarer's Bauble. Do filtro, aproveitei o Bloodghast.\n\nO que aprendi: escolher o filtro errado pode levar a IA a tirar peças importantes. Mesmo assim, ela sugeriu cartas boas. A IA do MagicFinder ajuda de verdade, mas vale ter olho crítico em cada troca.\n\nNo MagicFinder, escanear a coleção e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no Commander Spellbook, cartas no Scryfall. Mais em fontedemana.com.br\n\n#duelcommander #commander #mtg",
  "comentario": "Publi. Você confere cada troca que a IA sugere? Aceito tudo, Leio uma por uma, ou Nem uso IA. Testar o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T Toda semana tem Radar DC500.",
  "cenas": [
   {
@@ -15,11 +15,11 @@
    "cor": "G",
    "chip": "Publi",
    "kicker": "Rosa Sedenta, DC500",
-   "titulo": "A culpa foi do filtro que eu marquei",
-   "sub": "Pedi para uma IA melhorar meu deck e ela tirou o combo.",
-   "narracao": "A IA tirou meu combo. E a culpa foi minha.",
-   "gravar": "O deck Rosa Sedenta na mão, olhando para a câmera; no fim, aponta para si mesmo com cara de quem admite o erro",
-   "segundos": 4.3
+   "titulo": "A IA tirou meu combo. Foi isso que aprendi",
+   "sub": "Pedi para a IA do MagicFinder melhorar meu deck de Vampiros.",
+   "narracao": "A IA tirou o combo do meu deck. Foi isso que aprendi.",
+   "gravar": "O deck Rosa Sedenta na mão, olhando para a câmera, tom de quem vai contar uma lição",
+   "segundos": 5
   },
   {
    "tipo": "clipe",
@@ -35,11 +35,11 @@
    "tipo": "clipe",
    "cor": "G",
    "kicker": "O filtro que eu marquei",
-   "titulo": "Tribal pede 30 Vampiros",
+   "titulo": "Filtro errado tira peça importante",
    "video": "extras/magicfinder/melhorar-configuracao.mp4",
    "inicio": 4,
-   "narracao": "Aí marquei Tribal de Vampiros. Esse filtro exige 30 Vampiros no deck.",
-   "segundos": 5
+   "narracao": "Escolher o filtro errado pode levar a IA a tirar peças importantes do deck.",
+   "segundos": 5.8
   },
   {
    "tipo": "carta",
@@ -56,21 +56,21 @@
    "tipo": "carta",
    "cor": "G",
    "chip": "Entrou",
-   "kicker": "Troca da própria IA",
+   "kicker": "Mesmo assim, carta boa",
    "carta": "pauta/2026-12-05/tiktok/carta-2.jpg",
    "titulo": "Vein Ripper",
    "sub": "Cada criatura que morre tira 2, e 4 com o Vito",
-   "narracao": "As duas trocas da própria IA entraram. Vein Ripper com o Vito tira 4.",
-   "segundos": 5.8
+   "narracao": "Apesar do filtro, a IA sugeriu cartas boas, como o Vein Ripper.",
+   "segundos": 5
   },
   {
    "tipo": "rosto",
    "cor": "M",
    "kicker": "O que aprendi",
-   "titulo": "Filtro certo e olho crítico",
+   "titulo": "Ajuda de verdade, com olho crítico",
    "sub": "Você confere cada troca que a IA sugere?",
-   "narracao": "Filtro certo e olho crítico em cada troca. Aí a IA ajuda de verdade.",
-   "gravar": "Levanta a Exquisite Blood para a câmera, guarda no deck e mostra o celular com o app",
+   "narracao": "A IA do MagicFinder ajuda de verdade, mas tenha olho crítico em cada troca.",
+   "gravar": "Mostra o celular com o app aberto e depois o deck na mão, olhando para a câmera",
    "segundos": 5.8
   }
  ]
