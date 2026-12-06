@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-06 v5.16",
+  "versao": "2026-12-06 v5.17",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -423,6 +423,37 @@
       ],
       "sugestao": "Carrossel de 7 telas, cada uma com um selo: FATO (anúncio da Wizards ou duas fontes), RUMOR (tem pista, sem confirmação) ou DESEJO (sem pista). Telas: 1 capa \"Elden Ring no Magic? Fato ou boato\"; 2 FATO, o calendário de 2027; 3 FATO, por que ainda não sabemos (Rosewater e Hasbro); 4 RUMOR, Elden Ring, com a pista e o contra-argumento; 5 RUMOR, Dune; 6 DESEJO, a lista do ComicBook (Transformers já teve 15 cartas); 7 CTA \"Qual universo você quer em agosto?\" e \"Salva: quando a Wizards anunciar, a gente volta aqui\". Vídeo: cena 1 rosto \"Elden Ring no Magic? É fato ou boato?\"; uma cena por item com o selo entrando (FATO verde, RUMOR amarelo, DESEJO cinza); fecho com a pergunta. Stories: enquete \"Qual universo você quer em 2027?\" com Elden Ring, Dune, Warcraft e Outro.",
       "cuidado": "Nenhuma imagem de Elden Ring, Dune, Warcraft ou de outra marca que não seja carta de Magic: use arte de carta do Scryfall (o Dune do Secret Lair, os Transformers de 2022, as cartas da Marvel) e texto. Rumor nunca vira fato no título, na capa nem no gancho. Não diga que o Rosewater falou de Warcraft. Acabamento na Picsart (tools/conteudo/FORMATOS.md, seção Picsart)."
+    },
+    {
+      "dia": "2027-01-19",
+      "pilar": "dicionario",
+      "motivo": "Pedido do Paulo em 6/12/2026, a partir da matéria da Draftsim de 3/12 (https://draftsim.com/mtg-nauctis-the-sunken-realm-prerelease/). A notícia não tem urgência: o pré-lançamento é de 29/1 a 4/2/2027. A peça sai dez dias antes, a tempo de reservar vaga na loja, e uma semana antes do Dicionário da rotação (26/1). É o pilar do dia, só com o tema fixado.",
+      "tema": "Pré-lançamento (prerelease): o que é e por que quem joga Commander deveria ir ao de Nauctis",
+      "material": [
+        "FATO (Wizards): pré-lançamento de 29/1 a 4/2/2027; MTG Arena em 2/2; lançamento na mesa em 5/2/2027. A rotação do Standard é no mesmo dia em que começa o pré-lançamento (29/1). Fontes oficiais: https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm, https://wpn.wizards.com/en/news/nauctis-the-sunken-realm-dates-and-details e https://wpn.wizards.com/en/event/prerelease-nauctis-the-sunken-realm.",
+        "FATO (Wizards): a caixa do pré-lançamento traz 6 boosters de Nauctis, 1 rara ou mítica em foil tradicional, 1 deck box e 1 dado de 20 faces (spindown). O formato é Selado: cada um monta um deck de 40 cartas com o que abriu, e os terrenos básicos ficam por conta da loja; a Wizards recomenda nível casual.",
+        "FATO (WPN): durante o pré-lançamento, as lojas da WPN podem vender os produtos da coleção uma semana antes do lançamento. Confirme com a loja se os precons entram nisso antes de afirmar.",
+        "Gancho de Commander (Wizards): 4 decks de Commander, Merfolk Regiment, Terrors of the Abyss, Blood in the Water e Seal the Deal (tubarões, sereianos, monstros do abismo e focas). Preço nos EUA: US$ 49,99 cada; Premium Edition, US$ 79,99. Depois do lançamento vêm a Two-Headed Giant Commander Night (5/2 a 1/4) e a Commander Party (12 a 18/2 e 19 a 25/3, com a promo Broadside Barrage).",
+        "Preço no Brasil: confira o valor da inscrição em pelo menos duas lojas de São Paulo perto da data (Instagram das lojas ou eventos da LigaMagic). Os US$ 30 da Draftsim são expectativa para os EUA, não preço daqui. Sem preço conferido, não ponha preço.",
+        "Mecânicas: oficialmente, só que a coleção não tem voar e que a equipe \"reimaginou a evasão num mundo sem voar\" (Wizards). A Draftsim cita descend e tokens de Blood sem fonte, e o Dive vazou por material da Commander Party (MTG Rocks): só entre o que estiver nas prévias oficiais até a véspera.",
+        "Carta de exemplo do Dicionário: uma carta de Nauctis já revelada pela Wizards (as prévias começam em janeiro), com a imagem do Scryfall."
+      ],
+      "sugestao": "Vídeo com o Paulo na cena 1: \"Você só joga Commander. Vale ir ao pré-lançamento?\". Carrossel: 1 capa com o gancho; 2 o que é (Selado, 40 cartas, 6 boosters, clima casual); 3 o que vem na caixa; 4 as datas (29/1 a 4/2, Arena 2/2, mesa 5/2); 5 por que quem joga Commander vai (abre antes de todo mundo, a foil garantida, a coleção à venda na loja uma semana antes e os 4 precons); 6 o erro mais comum: achar que precisa levar deck pronto, quando o deck sai das 6 caixinhas na hora; 7 CTA \"Vai em qual loja?\" e \"Salva para levar no dia\". Stories: enquete \"Vai ao pré-lançamento de Nauctis?\" com Vou, Não vou e Ainda não sei.",
+      "cuidado": "Preço só de loja conferida, com a data. Mecânica só das prévias oficiais. Se o Paulo for a um pré-lançamento e gravar, nunca mostre nem cite os adversários. Acabamento na Picsart (tools/conteudo/FORMATOS.md, seção Picsart)."
+    },
+    {
+      "dia": "2027-01-29",
+      "pilar": "regra",
+      "motivo": "Pedido do Paulo em 6/12/2026: primeiro dia do pré-lançamento de Nauctis (29/1 a 4/2/2027) e da rotação do Standard. O Chama o Juiz do dia usa a dúvida que vai aparecer nas mesas do fim de semana. É o pilar do dia, só com o tema fixado.",
+      "tema": "Chama o Juiz de pré-lançamento: a evasão nova de Nauctis, a coleção sem voar",
+      "material": [
+        "Na noite de 28/1, procure as Release Notes de Nauctis em magic.wizards.com e a mecânica de evasão nas prévias oficiais. A dúvida tem que ser de mesa e não pode estar respondida no texto da carta: quem pode bloquear a criatura, o que acontece com as criaturas que têm voar de coleções antigas, como ela interage com alcance.",
+        "Se a Wizards ainda não tiver publicado as Release Notes ou a regra nas Regras Abrangentes, use o próximo tema da fila do Chama o Juiz e só mantenha os Stories abaixo.",
+        "FATO (Wizards): a coleção não tem voar; a equipe \"reimaginou a evasão num mundo sem voar\". O nome Dive veio de vazamento (MTG Rocks, 13/11/2026), então só vale se aparecer nas prévias oficiais.",
+        "Fontes oficiais: https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm, https://wpn.wizards.com/en/news/nauctis-the-sunken-realm-dates-and-details e https://wpn.wizards.com/en/event/prerelease-nauctis-the-sunken-realm."
+      ],
+      "sugestao": "Chama o Juiz no molde de sempre, com a regra e a fonte na resposta. Stories extra de manhã: \"Começou hoje o pré-lançamento de Nauctis\", com o link do Dicionário de 19/1 (o que é e o que vem na caixa) e a pergunta \"Vai em qual loja?\".",
+      "cuidado": "Nenhuma regra sem fonte oficial (Release Notes ou Regras Abrangentes com o número). Acabamento na Picsart."
     },
     {
       "dia": "2026-11-25",
