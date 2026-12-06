@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-12",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "ligafest-stories",
+      "hora": "10:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories: começou a LigaFest e a Nathanna está lá",
+      "oQue": "Lembrete da série As cartas da Nathanna (Chefe Goblin na terça, Fada Macabra na sexta). Antes de postar, confira no site da LigaFest (ligafest.com.br) os dias e os horários dela; se o site não mostrar, não ponha horário.",
+      "textos": [
+        {
+          "rotulo": "Story 1",
+          "texto": "Começou a LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita."
+        },
+        {
+          "rotulo": "Story 2",
+          "texto": "A Nathanna Érica, que fez o Chefe Goblin e a Fada Macabra de papel recortado, está entre as presenças especiais. Que carta você levaria para ela autografar?"
+        }
+      ],
+      "passos": [
+        "Story 1: o sticker de link para ligafest.com.br.",
+        "Story 2: a foto da sua Fada Macabra autografada (pauta/2026-12-06/ccxp/capa-faerie.jpg) e a caixa de perguntas com o texto.",
+        "Marque @theartofnathannaerica no story 2."
+      ]
+    }
+  ]
+}

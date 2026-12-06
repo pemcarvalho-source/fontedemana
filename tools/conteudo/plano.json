@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-06 v5.18",
+  "versao": "2026-12-06 v5.19",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -469,6 +469,39 @@
       ],
       "sugestao": "Lore em 1 minuto, só com a voz do Paulo (o pilar não tem rosto). Vídeo: 1 \"Amanhã estreia Harry Potter. E se Hogwarts fosse Strixhaven?\"; 2 Strixhaven é a universidade de magia do Magic, cada faculdade junta duas cores; 3 a 6 uma casa por cena, com a arte da Command da faculdade e as duas cores; 7 \"Sobrou a Prismari. Em que casa você coloca?\". Carrossel com a mesma ordem: capa, uma tela por par casa e faculdade, a Prismari sobrando e o CTA. Comentário fixado: \"Prismari, azul e vermelho: Grifinória, Corvinal, Sonserina ou Lufa-Lufa? E qual é a sua faculdade de Strixhaven?\". Stories: enquete \"Qual é a sua faculdade de Strixhaven?\" (quatro opções; a quinta vai na caixa de perguntas).",
       "cuidado": "Nada de imagem, brasão, logotipo ou foto de Harry Potter, da série ou da CCXP: só arte de carta de Magic e o nome das casas em texto. Deixe claro que a associação é leitura da Fonte de Mana, não oficial. Acabamento na Picsart (tools/conteudo/FORMATOS.md, seção Picsart)."
+    },
+    {
+      "dia": "2026-12-08",
+      "pilar": "historia",
+      "motivo": "Pedido do Paulo em 6/12/2026: série curta \"As cartas da Nathanna\", com duas cartas que a Nathanna Érica ilustrou, aproveitando a onda da CCXP e chegando na LigaFest (12 e 13/12), onde ela é presença especial. Entra no lugar do Dicionário de terça; a fila do Dicionário só anda uma semana. É a #1; a #2 (Faerie Macabre) sai na sexta 11/12, e na quarta 9/12 sai o carrossel extra do processo de papel recortado dela.",
+      "tema": "Goblin Chieftain (Chefe Goblin): o chefe que dá ímpeto a todos os goblins, na versão de papel recortado da Nathanna Érica",
+      "material": [
+        "A carta: {1}{R}{R}, Criatura — Goblin 2/2, ímpeto; os outros goblins que você controla recebem +1/+1 e ímpeto. Primeira impressão: Magic 2010 (2009), rara, arte de Sam Wood. São 10 impressões, entre elas M11, M12, Duel Decks Merfolk vs. Goblins (2017), Jumpstart (2020), dois Secret Lair e a Special Guests de janeiro de 2026 (nº 135), com arte da Nathanna. Fonte: Scryfall. Nome em português: Chefe Goblin (LigaMagic).",
+        "A arte de papel recortado da Special Guests de Lorwyn Eclipsed (janeiro de 2026) é da Nathanna Érica, ilustradora de São Paulo que o Paulo entrevistou na CCXP26 (Reels de 6/12 em collab com @theartofnathannaerica; carrossel do processo dela na quarta 9/12).",
+        "Decks: está entre as cartas mais jogadas nas páginas de goblins do EDHREC (Goblins e Mono-Red Goblins), e o Krenko, Mob Boss é o comandante mais comum do tema. Antes de publicar, pegue o número de decks atual na página da carta (WebSearch \"edhrec Goblin Chieftain\").",
+        "Combo: o EDHREC lista Krenko, Mob Boss + Goblin Chieftain + Skirk Prospector (com mais um pré-requisito) em 29.834 decks, com goblins infinitos com ímpeto (6/12/2026, https://edhrec.com/combos/goblin-chieftain). Confira os passos e o pré-requisito no Commander Spellbook antes de explicar.",
+        "Como usar: o ímpeto é o ponto. Os tokens que entram (Krenko, Siege-Gang Commander, Goblin Rally) atacam no mesmo turno, sem dar tempo de board wipe. Ligação com o Deck em 40 segundos do Krenko (2/12), que perguntou \"Purphoros ou Goblin Chieftain?\".",
+        "Valor (Scryfall, 6/12/2026): a impressão da Nathanna (Special Guests 135) a US$ 5,24, foil US$ 7,05; a primeira (M10) a US$ 4,52, foil US$ 26,95. No Brasil: LigaMagic (Chefe Goblin) no dia, com a data."
+      ],
+      "sugestao": "História de uma carta, série \"As cartas da Nathanna\" #1. Vídeo: gancho \"Este goblin é de 2009 e ainda é um dos mais jogados do Commander\"; a carta original e a de papel lado a lado; o que ela faz; o combo com o Krenko; quanto vale. Carrossel: capa com a arte da Nathanna; a carta; a história (2009, Sam Wood, as reimpressões); quem joga (EDHREC); como usar (ímpeto para os tokens); o combo; o valor; CTA \"Você joga de goblins? Com qual comandante?\" e \"Na sexta tem a #2: a Fada Macabra\". Marque @theartofnathannaerica na legenda; collab só se ela topar de novo.",
+      "cuidado": "Preço com US$ primeiro e R$ entre parênteses, com a cotação do dia; valor de mercado não é valor de venda. Imagens do Scryfall com o crédito do artista. Acabamento na Picsart (tools/conteudo/FORMATOS.md, seção Picsart)."
+    },
+    {
+      "dia": "2026-12-11",
+      "pilar": "historia",
+      "motivo": "Pedido do Paulo em 6/12/2026: #2 da série \"As cartas da Nathanna\", na véspera da LigaFest (12 e 13/12), onde ela é presença especial. Entra no lugar do Chama o Juiz de sexta (a fila só anda uma semana), e a regra da carta entra dentro da peça.",
+      "tema": "Faerie Macabre (Fada Macabra): a fada que limpa cemitério sem gastar mana, e a cópia autografada do Paulo",
+      "material": [
+        "A carta: {1}{B}{B}, Criatura — Faerie Rogue 2/2, voar; \"Discard this card: Exile up to two target cards from graveyards.\" Primeira impressão: Shadowmoor (2008), comum, arte de rk post. São 6 impressões, entre elas Modern Masters (2013), Duel Decks Garruk vs. Liliana, Mystery Booster 2 e a Special Guests de janeiro de 2026 (nº 134), com arte da Nathanna. Fonte: Scryfall. Nome em português: Fada Macabra (LigaMagic).",
+        "A arte de papel recortado da Special Guests de Lorwyn Eclipsed (janeiro de 2026) é da Nathanna Érica, ilustradora de São Paulo que o Paulo entrevistou na CCXP26 (Reels de 6/12 em collab com @theartofnathannaerica; carrossel do processo dela na quarta 9/12).",
+        "Como usar: a habilidade é ativada da mão, sem mana; descartar a carta é o custo. Serve de resposta a reanimação: exile o alvo em resposta e a mágica fica sem alvo. Contra Living Death, que não tem alvo, exilar antes de ela resolver diminui o que volta. Confira os rulings no Scryfall e cite a regra das Regras Abrangentes com o número antes de afirmar.",
+        "Decks: 5.412 decks no EDHREC (página da carta, 6/12/2026: https://edhrec.com/cards/faerie-macabre). Aparece em listas de cEDH (Rev, Tithe Extractor; Gix, Yawgmoth Praetor) ao lado do Vito, Thorn of the Dusk Rose, o comandante do Rosa Sedenta do Paulo. Atualize o número antes de publicar.",
+        "Valor (Scryfall, 6/12/2026): a impressão da Nathanna é a mais cara das normais, US$ 8,91 (foil US$ 11,69). A foil original de Shadowmoor sai a US$ 93,03. No Brasil: LigaMagic (Fada Macabra) no dia, com a data.",
+        "Fotos que já estão no repositório: pauta/2026-12-06/ccxp/capa-faerie.jpg (a Faerie Macabre foil autografada do Paulo), foto-autografo.jpg (ela autografando), foto-print-faerie.jpg (o print autografado) e foto-telao.jpg (a carta no telão da Hasbro). Use pelo menos a carta autografada.",
+        "LigaFest: 5ª edição, 12 e 13/12/2026, Centro de Convenções Frei Caneca, São Paulo, entrada gratuita (Band, 16/10/2026: https://www.band.com.br/entretenimento/ligafest-chega-a-5a-edicao-em-sp-com-entrada-gratis-e-premio-de-r-200-mil). A Nathanna Érica aparece em \"Presenças especiais\" no site oficial (https://www.ligafest.com.br/). Na edição de julho ela autografou cartas ilustradas por ela (Jam Games). Confira no site os dias e os horários dela antes de publicar; sem horário no site, não ponha horário."
+      ],
+      "sugestao": "História de uma carta, série \"As cartas da Nathanna\" #2. Vídeo: gancho \"Descartar esta fada não custa mana e apaga o cemitério do adversário\"; o que ela faz; a resposta à reanimação; quem joga; quanto vale; fecho com a cópia autografada e a LigaFest. Carrossel: capa com a carta autografada do Paulo; a carta; a história (2008, rk post, de comum a carta de cEDH); como usar (com a regra e a fonte); quem joga; valor; CTA \"A Nathanna está na LigaFest neste fim de semana. Que carta você levaria para autografar?\". Marque @theartofnathannaerica.",
+      "cuidado": "Não diga dia ou horário da Nathanna na LigaFest que o site não mostre. Preço com US$ primeiro e R$ entre parênteses, com a cotação; valor de mercado não é valor de venda. Acabamento na Picsart."
     },
     {
       "dia": "2026-11-25",
