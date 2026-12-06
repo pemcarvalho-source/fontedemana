@@ -1,0 +1,44 @@
+{
+  "data": "2026-12-07",
+  "pilar": "todamesa",
+  "item": "O que pede pra ler a carta de novo",
+  "tema": "Toda mesa tem um #4: o que pede pra ler a carta de novo",
+  "cartas": ["Possibility Storm"],
+  "fx": "Valores em reais pela cotação de 2 dez, US$ 1 = R$ 5,5912 (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "R", "chip": "Toda mesa tem um #4", "kicker": "Tipos de jogador de Commander",
+             "titulo": "O que pede pra <b>ler a carta de novo</b>",
+             "sub": "E a carta favorita dele faz <b>a mesa inteira</b> ler de novo.",
+             "arte": "pauta/2026-12-07/original/arte.jpg", "credito": "Arte: Possibility Storm, Jason Felix"},
+    "cartoes": [
+      {"cor": "R", "titulo": "O que ele sempre diz",
+       "itens": [
+         {"cor": "R", "html": "\"Pera, deixa eu ler de novo.\""},
+         {"cor": "R", "html": "\"Tá, mas isso faz o quê com a <b>minha</b> criatura?\""},
+         {"cor": "R", "html": "\"Ah, é a cada mágica? Volta, volta.\""}
+       ],
+       "nota": {"rotulo": "Na mesa", "texto": "a carta já está na mesa há três turnos."},
+       "fonte": "Fonte: Fonte de Mana"},
+      {"cor": "R", "titulo": "A carta que ele adora", "carta": "pauta/2026-12-07/original/carta-1.jpg",
+       "itens": [
+         {"cor": "R", "html": "<b>Possibility Storm</b>: toda mágica jogada da mão é exilada e vira outra carta do mesmo tipo, de graça."},
+         {"cor": "A", "html": "Ou seja, toda jogada vira uma carta nova para ler. US$ 1,08 (R$ 6,04)."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "U", "titulo": "E ele está certo",
+       "itens": [
+         {"cor": "U", "html": "Pedir o <b>texto oficial</b> de uma carta que você consegue descrever é direito de todo jogador."},
+         {"cor": "U", "html": "Em torneio, o juiz atende sempre que der. Em mesa casual, ninguém joga bem sem saber o que a carta faz."}
+       ],
+       "nota": {"rotulo": "Dica de mesa", "texto": "carta nova na mesa? Leia em voz alta para todo mundo na primeira vez."},
+       "fonte": "Fonte: Magic Tournament Rules, seção 3.6"}
+    ],
+    "cta": {"pergunta": "Na sua mesa, quem pede pra <b>ler a carta de novo</b>?",
+            "quando": "Você, sempre a mesma pessoa ou todo mundo?",
+            "salvar": "Salva para lembrar da dica na próxima partida"}
+  },
+  "legenda": "Commander: toda mesa tem um jogador que pede pra ler a carta de novo. Quem é na sua?\n\nToda mesa tem um #4. Ele lê, relê e pergunta o que a carta faz com a criatura dele. E a carta favorita dele é a Possibility Storm, que transforma cada mágica em outra carta para ler.\n\nA boa notícia: ele está certo. Pelas regras de torneio da Wizards (seção 3.6), todo jogador tem direito de ver o texto oficial de uma carta que consegue descrever. Na mesa casual, a dica é simples: carta nova, leia em voz alta na primeira vez.\n\nNa sua mesa, quem pede pra ler de novo: você, sempre a mesma pessoa ou todo mundo?\n\nFontes: Scryfall (texto e preço), Magic Tournament Rules e o blog de regras dos juízes de Magic. Valores em reais pela cotação de 2 dez (Banco Central, PTAX).\nfontedemana.com.br\n\n#possibilitystorm #commander #mtg",
+  "threads": {"texto": "Pedir pra ler a carta de novo não é chatice. É regra.\n\nNas regras de torneio da Wizards, todo jogador pode pedir o texto oficial de uma carta que consegue descrever. Mesmo assim tem mesa que bufa quando alguém pede pela terceira vez, e tem quem jogue com a Possibility Storm só pra ver todo mundo relendo.\n\nNa sua mesa, quem pede pra ler mais: quem está começando ou quem joga há anos?",
+              "obs": "Enquete: quem está começando ou quem joga há anos"},
+  "enquete": {"pergunta": "Na sua mesa, quem pede pra ler a carta de novo?", "opcoes": ["Eu mesmo", "Sempre a mesma pessoa", "Todo mundo"]}
+}

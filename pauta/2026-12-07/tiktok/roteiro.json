@@ -1,0 +1,90 @@
+{
+ "data": "2026-12-07",
+ "pilar": "top5",
+ "tema": "Top 5 #10: as 5 cartas de marcador +1/+1 mais jogadas no Commander (Lado A)",
+ "item": "Marcadores +1/+1, Lado A: as 5 mais jogadas do tema no EDHREC (lembra o Lado B da semana anterior)",
+ "arte": "pauta/2026-12-07/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-07/tiktok/carta.jpg",
+ "credito": "Arte: Doubling Season, Chuck Lukacs",
+ "fx": "Reais pela cotação de 2 dez (Banco Central, PTAX)",
+ "legenda": "Commander de marcadores +1/+1: qual carta de marcador não sai do seu deck?\n\nLembra das 5 subestimadas do Lado B? Agora o Lado A, as mais jogadas, contadas pelo número de decks no EDHREC.\n\n5. Walking Ballista, 298.040 decks\n4. Branching Evolution, 332.182 decks\n3. The Ozolith, 365.568 decks\n2. Inspiring Call, 410.651 decks\n1. Doubling Season, 498.214 decks\n\nFaltou alguma? Qual seria a sua número 1?\n\nFontes: EDHREC (decks) e Scryfall (texto e preço). Reais pela cotação de 2 dez (Banco Central, PTAX).\nTodo dia tem mais em fontedemana.com.br\n\n#doublingseason #commander #mtg",
+ "comentario": "Faltou alguma? Qual seria a sua número 1: Doubling Season, Inspiring Call, The Ozolith ou outra que você joga? Toda quinta tem Top 5 aqui, e o Lado B dos marcadores saiu em 3/12. fontedemana.com.br",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Top 5 #10",
+   "kicker": "Marcadores +1/+1, Lado A",
+   "titulo": "As 5 mais jogadas do tema",
+   "sub": "Lembra das subestimadas? Agora as que estão em centenas de milhares de decks.",
+   "narracao": "Lembra das subestimadas? Agora as 5 mais jogadas.",
+   "gravar": "Olhando para a câmera, com um dado na mão como marcador +1/+1. Na palavra \"jogadas\", vira o dado para a câmera.",
+   "segundos": 3.6
+  },
+  {
+   "tipo": "carta",
+   "cor": "A",
+   "chip": "#5",
+   "kicker": "298.040 decks no EDHREC",
+   "carta": "pauta/2026-12-07/tiktok/carta-1.jpg",
+   "valor": "US$ 6,88",
+   "real": "(R$ 38,47)",
+   "sub": "Cada marcador vira 1 de dano onde você quiser",
+   "fonte": "EDHREC e Scryfall, 2026",
+   "narracao": "Número 5: Walking Ballista. Cada marcador vira um tiro de 1 de dano.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "#4",
+   "kicker": "332.182 decks no EDHREC",
+   "carta": "pauta/2026-12-07/tiktok/carta-2.jpg",
+   "valor": "US$ 7,76",
+   "real": "(R$ 43,39)",
+   "sub": "Todo marcador +1/+1 nas suas criaturas vem em dobro",
+   "fonte": "EDHREC e Scryfall, 2026",
+   "narracao": "Número 4: Branching Evolution. Todo marcador entra em dobro.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "carta",
+   "cor": "A",
+   "chip": "#3",
+   "kicker": "365.568 decks no EDHREC",
+   "carta": "pauta/2026-12-07/tiktok/carta-3.jpg",
+   "valor": "US$ 56,84",
+   "real": "(R$ 317,80)",
+   "sub": "Guarda os marcadores de quem sai e passa adiante",
+   "fonte": "EDHREC e Scryfall, 2026",
+   "narracao": "Número 3: The Ozolith. A criatura morre, mas os marcadores ficam.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "#2",
+   "kicker": "410.651 decks no EDHREC",
+   "carta": "pauta/2026-12-07/tiktok/carta-4.jpg",
+   "valor": "US$ 0,31",
+   "real": "(R$ 1,73)",
+   "sub": "1 carta por criatura com marcador, e todas indestrutíveis",
+   "fonte": "EDHREC e Scryfall, 2026",
+   "narracao": "Número 2: Inspiring Call. Compra cartas e escapa do board wipe.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "carta",
+   "cor": "M",
+   "chip": "#1",
+   "kicker": "498.214 decks no EDHREC",
+   "carta": "pauta/2026-12-07/tiktok/carta-5.jpg",
+   "valor": "US$ 35,12",
+   "real": "(R$ 196,36)",
+   "sub": "Dobra os marcadores e as fichas que você cria",
+   "fonte": "EDHREC e Scryfall, 2026",
+   "narracao": "E a número 1: Doubling Season, em quase 500 mil decks.",
+   "segundos": 4.7
+  }
+ ]
+}
