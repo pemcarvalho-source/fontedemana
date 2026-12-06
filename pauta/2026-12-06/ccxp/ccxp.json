@@ -1,46 +1,102 @@
 {
-  "data": "2026-12-06",
-  "tema": "CCXP26: fui atrás de Magic (fotos do Paulo, sábado 5/12)",
-  "fontes": [
-    {"nome": "Visita da Fonte de Mana à CCXP26 (fotos, vídeos e entrevista do Paulo, 5 dez 2026)", "url": "https://fontedemana.com.br"},
-    {"nome": "Scryfall (cartas de Nathanna Érica, 3 dez 2026)", "url": "https://scryfall.com/search?q=a%3A%22Nathanna+%C3%89rica%22"},
-    {"nome": "CCXP (horários)", "url": "https://ccxp.com.br/en/schedule/"}
-  ],
-  "confirmar": "Revisto em 5/12 com o material do Paulo: o Lucas Werneck e o Palco Magic saíram porque não foram vistos.",
-  "carrossel": {
-    "capa": {"cor": "B", "chip": "CCXP26", "kicker": "Diário de evento",
-             "titulo": "Fui à CCXP atrás de <b>Magic</b>",
-             "sub": "E voltei com uma carta autografada que foi parar no telão da Hasbro.",
-             "arte": "pauta/2026-12-06/ccxp/capa-faerie.jpg", "credito": "Faerie Macabre, arte de Nathanna Érica"},
-    "cartoes": [
-      {"cor": "B", "titulo": "A carta no telão", "cheia": true, "carta": "pauta/2026-12-06/ccxp/foto-telao.jpg",
-       "itens": [
-         {"cor": "B", "html": "Durante o painel da <b>Nathanna Érica</b> no estande da Hasbro, a minha Faerie Macabre apareceu na tela"}
-       ],
-       "fonte": "Foto: Fonte de Mana, 5 dez 2026"},
-      {"cor": "U", "titulo": "Autógrafo na hora", "cheia": true, "carta": "pauta/2026-12-06/ccxp/foto-autografo.jpg",
-       "itens": [
-         {"cor": "U", "html": "Ela fez <b>7 cartas</b> da Special Guests de Lorwyn, todas com arte de papel recortado"}
-       ],
-       "fonte": "Fonte: Scryfall e entrevista à Fonte de Mana"},
-      {"cor": "G", "titulo": "Os originais são de papel", "cheia": true, "carta": "pauta/2026-12-06/ccxp/foto-originais.jpg",
-       "itens": [
-         {"cor": "G", "html": "Sketch, papel manteiga e papel colorido recortado: \"parece um bonequinho de <b>stop motion</b>\""}
-       ],
-       "fonte": "Fonte: painel da Nathanna Érica no estande da Hasbro"},
-      {"cor": "R", "titulo": "Mesa para aprender", "cheia": true, "carta": "pauta/2026-12-06/ccxp/foto-mesa.jpg",
-       "itens": [
-         {"cor": "R", "html": "Partida com instrutor e <b>Jumpstart</b> de Marvel Super Heroes para quem nunca jogou"}
-       ],
-       "fonte": "Foto: Fonte de Mana, 5 dez 2026"},
-      {"cor": "W", "titulo": "E dá para virar carta", "cheia": true, "carta": "pauta/2026-12-06/ccxp/foto-doom.jpg",
-       "itens": [
-         {"cor": "W", "html": "O <b>Doctor Doom</b> de Marvel Super Heroes em tamanho gigante, para tirar foto"}
-       ],
-       "fonte": "Foto: Fonte de Mana, 5 dez 2026"}
-    ],
-    "cta": {"pergunta": "Você levaria alguém que nunca jogou para <b>aprender</b> lá?",
-            "quando": "Domingo é o último dia da CCXP26, das 11h às 20h",
-            "salvar": "A entrevista com a Nathanna está no Reels"}
+ "data": "2026-12-06",
+ "tema": "CCXP26: fui atrás de Magic (fotos do Paulo, sábado 5/12)",
+ "fontes": [
+  {
+   "nome": "Visita da Fonte de Mana à CCXP26 (fotos, vídeos e entrevista do Paulo, 5 dez 2026)",
+   "url": "https://fontedemana.com.br"
+  },
+  {
+   "nome": "Scryfall (cartas de Nathanna Érica, 3 dez 2026)",
+   "url": "https://scryfall.com/search?q=a%3A%22Nathanna+%C3%89rica%22"
+  },
+  {
+   "nome": "CCXP (horários)",
+   "url": "https://ccxp.com.br/en/schedule/"
   }
+ ],
+ "confirmar": "Revisto em 5/12 com o material do Paulo: o Lucas Werneck e o Palco Magic saíram porque não foram vistos. Revisto em 6/12 com o Paulo: no painel foram mostrados prints (cópias dos originais); a carta dele, já autografada, foi pedida para o telão; na hora ela autografou um print da Faerie Macabre; ele também comprou dois desenhos autografados (Goblin Chieftain e Animais Fantásticos).",
+ "carrossel": {
+  "capa": {
+   "cor": "B",
+   "chip": "CCXP26",
+   "kicker": "Diário de evento",
+   "titulo": "Fui à CCXP atrás de <b>Magic</b>",
+   "sub": "E voltei com uma carta autografada que foi parar no telão da Hasbro.",
+   "arte": "pauta/2026-12-06/ccxp/capa-faerie.jpg",
+   "credito": "Faerie Macabre, arte de Nathanna Érica"
+  },
+  "cartoes": [
+   {
+    "cor": "B",
+    "titulo": "A carta no telão",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-telao.jpg",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "Quando mostraram os prints das artes, pediram a minha <b>Faerie Macabre</b> autografada pela Nathanna Érica para exibir no painel"
+     }
+    ],
+    "fonte": "Foto: Fonte de Mana, 5 dez 2026"
+   },
+   {
+    "cor": "U",
+    "titulo": "Autógrafo na hora",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-autografo.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "No painel, ela autografou para mim um <b>print</b> da Faerie Macabre"
+     }
+    ],
+    "fonte": "Foto: Fonte de Mana, 5 dez 2026"
+   },
+   {
+    "cor": "G",
+    "titulo": "Prints dos originais",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-originais.jpg",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "Cópias das artes de <b>papel recortado</b> das 7 cartas da Special Guests de Lorwyn"
+     }
+    ],
+    "fonte": "Fonte: Scryfall e painel da Nathanna Érica no estande da Hasbro"
+   },
+   {
+    "cor": "R",
+    "titulo": "Mesa para aprender",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-mesa.jpg",
+    "itens": [
+     {
+      "cor": "R",
+      "html": "Partida com instrutor e <b>Jumpstart</b> de Marvel Super Heroes para quem nunca jogou"
+     }
+    ],
+    "fonte": "Foto: Fonte de Mana, 5 dez 2026"
+   },
+   {
+    "cor": "W",
+    "titulo": "E dá para virar carta",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-doom.jpg",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "O <b>Doctor Doom</b> de Marvel Super Heroes em tamanho gigante, para tirar foto"
+     }
+    ],
+    "fonte": "Foto: Fonte de Mana, 5 dez 2026"
+   }
+  ],
+  "cta": {
+   "pergunta": "Você levaria alguém que nunca jogou para <b>aprender</b> lá?",
+   "quando": "Domingo é o último dia da CCXP26, das 11h às 20h",
+   "salvar": "A entrevista com a Nathanna está no Reels"
+  }
+ }
 }
