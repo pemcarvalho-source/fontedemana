@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-06 v5.17",
+  "versao": "2026-12-06 v5.18",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -454,6 +454,21 @@
       ],
       "sugestao": "Chama o Juiz no molde de sempre, com a regra e a fonte na resposta. Stories extra de manhã: \"Começou hoje o pré-lançamento de Nauctis\", com o link do Dicionário de 19/1 (o que é e o que vem na caixa) e a pergunta \"Vai em qual loja?\".",
       "cuidado": "Nenhuma regra sem fonte oficial (Release Notes ou Regras Abrangentes com o número). Acabamento na Picsart."
+    },
+    {
+      "dia": "2026-12-24",
+      "pilar": "lore",
+      "motivo": "Pedido do Paulo em 6/12/2026: a peça Hogwarts × Strixhaven ia ser gravada na ativação de Harry Potter da CCXP26 e não foi feita. Sai do plano a versão com imagens da CCXP e fica a peça, feita de outro jeito, na véspera da estreia da série de Harry Potter na HBO Max (25/12/2026, às 5h de Brasília, com dois episódios). Entra no lugar do Top 5 de quinta, porque o Natal já põe um Top 5 na sexta (25/12).",
+      "tema": "Se Hogwarts fosse Strixhaven: as 4 casas nas faculdades de magia do Magic, e uma faculdade sobra",
+      "material": [
+        "Strixhaven é a universidade de magia do Magic: cinco faculdades, cada uma de duas cores. A coleção Strixhaven saiu em 2021 e o plano voltou em Secrets of Strixhaven (abril de 2026). Fontes: mtg.wiki (Strixhaven) e Scryfall (set:stx).",
+        "Associação (leitura da Fonte de Mana, não oficial): Grifinória = Lorehold (vermelho e branco: aventureiros e historiadores, coragem); Corvinal = Quandrix (verde e azul: matemática, padrões e fractais); Sonserina = Silverquill (branco e preto: palavras afiadas, ambição); Lufa-Lufa = Witherbloom (preto e verde: plantas e poções, a estufa em versão gótica). Sobra a Prismari (azul e vermelho, os artistas dos elementos).",
+        "Cartas para as imagens, uma por faculdade, do Scryfall com o crédito do artista: Lorehold Command, Quandrix Command, Silverquill Command, Witherbloom Command e Prismari Command (todas de Strixhaven, 2021).",
+        "Gancho de Commander: cada faculdade tem um comandante de duas cores em Strixhaven (confira no Scryfall antes de citar e escolha um por faculdade).",
+        "Estreia da série: HBO Max, 25/12/2026, 5h de Brasília, dois episódios; a temporada tem oito. Fontes: Critical Hits e Showmetech (as duas citam a HBO Max)."
+      ],
+      "sugestao": "Lore em 1 minuto, só com a voz do Paulo (o pilar não tem rosto). Vídeo: 1 \"Amanhã estreia Harry Potter. E se Hogwarts fosse Strixhaven?\"; 2 Strixhaven é a universidade de magia do Magic, cada faculdade junta duas cores; 3 a 6 uma casa por cena, com a arte da Command da faculdade e as duas cores; 7 \"Sobrou a Prismari. Em que casa você coloca?\". Carrossel com a mesma ordem: capa, uma tela por par casa e faculdade, a Prismari sobrando e o CTA. Comentário fixado: \"Prismari, azul e vermelho: Grifinória, Corvinal, Sonserina ou Lufa-Lufa? E qual é a sua faculdade de Strixhaven?\". Stories: enquete \"Qual é a sua faculdade de Strixhaven?\" (quatro opções; a quinta vai na caixa de perguntas).",
+      "cuidado": "Nada de imagem, brasão, logotipo ou foto de Harry Potter, da série ou da CCXP: só arte de carta de Magic e o nome das casas em texto. Deixe claro que a associação é leitura da Fonte de Mana, não oficial. Acabamento na Picsart (tools/conteudo/FORMATOS.md, seção Picsart)."
     },
     {
       "dia": "2026-11-25",
