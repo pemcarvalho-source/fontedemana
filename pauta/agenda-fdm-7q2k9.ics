@@ -8,310 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261201T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
-DESCRIPTION:Deck em 40 segundos: Krenko\, Mob Boss vence no turno 6 sem ata
- car. Sete cenas curtas\, uma fala por cena\, uns 45 s no total.\n\nArquivo
- s:\n- Vídeo mudo: https://fontedemana.com.br/pauta/2026-12-02/tiktok/tikt
- ok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, uns 6 s\nNa tela: Krenko\,
-  Mob Boss. 48 de dano em cada oponente no turno 6. Sem atacar. Plano em tr
- ês passos\, bracket 2 ou 3\nFala: Krenko tira 48 de vida de cada oponente
-  no turno 6. E nem precisa atacar.\n\nCena 2\, uns 8 s\nNa tela: Krenko\, 
- Mob Boss. Vira e cria um goblin para cada goblin seu. US$ 2\,51 (R$ 13\,91
- )\nFala: Custa 2 dólares e meio\, uns 14 reais. Cada vez que vira\, cria 
- um goblin para cada goblin que você tem.\n\nCena 3\, uns 8 s\nNa tela: Tu
- rno 3: Goblin Warchief. Goblin custa 1 a menos e já pode virar. US$ 1\,20
-  (R$ 6\,65)\nFala: Turno 3\, Goblin Warchief. No turno 4 o Krenko sai mais
-  barato e já vira: dois goblins viram quatro.\n\nCena 4\, uns 7 s\nNa tel
- a: Turno 5: Thousand-Year Elixir. Desvira o Krenko: duas ativações no tu
- rno. US$ 16\,44 (R$ 91\,13)\nFala: Turno 5\, Thousand-Year Elixir. Ele des
- vira o Krenko\, que ativa duas vezes: de 4 para 16 goblins.\n\nCena 5\, un
- s 6 s\nNa tela: Turno 6: Impact Tremors. Cada goblin que entra tira 1 de c
- ada oponente. US$ 2\,38 (R$ 13\,19)\nFala: Turno 6\, Impact Tremors. Duas 
- ativações criam 48 goblins: 48 de dano em cada oponente.\n\nCena 6\, uns
-  9 s\nNa tela: A lista inteira. R$ 1.494\,40 na LigaMagic. Lista média do
-  EDHREC\, 100 cartas. O risco: um board wipe antes do turno 6\nFala: Na Li
- gaMagic\, a lista média do EDHREC sai por uns 1.500 reais. O perigo é um
-  board wipe antes da hora.\n\nCena 7\, uns 3 s\nNa tela: Todo dia no Insta
- gram. Que carta você colocaria nesse deck? @fontedemana\nFala: Que carta 
- você colocaria nesse deck?\n\n\nPasso a passo:\n1. Grave um áudio por ce
- na no Gravador do iPhone\, num lugar silencioso\, com o celular a um palmo
-  da boca.\n2. Nomeie os áudios cena_1\, cena_2\, até cena_7\, na ordem d
- o roteiro.\n3. Mande os áudios ao Claude no projeto MGT strategy (pode se
- r respondendo à mensagem desta tarefa) dizendo "áudios do TikTok de 2026
- -12-02".\n\nValores em reais pela cotação de 30 nov\, US$ 1 = R$ 5\,5501
-  (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pau
- ta/2026-12-02/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-02/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar a narração do TikTok de amanhã
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
- r
-DESCRIPTION:Post de debate do conteúdo original de hoje (Deck em 40 segund
- os) para puxar conversa.\n\nPost:\n48 de dano em cada oponente no turno 6\
- , sem atacar. É o Krenko\, Mob Boss com Goblin Warchief\, Thousand-Year E
- lixir e Impact Tremors\, e o comandante custa uns 14 reais.\n\nTem quem di
- ga que é o deck perfeito para quem está voltando ao Magic: barato\, dire
- to e divertido. Tem quem diga que ele fecha o jogo rápido demais para a m
- esa casual.\n\nNa sua mesa\, o Krenko é bem-vindo ou vira alvo no turno 4
- ?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2. Dica: Enquete co
- m as duas opções: bem-vindo ou alvo no turno 4\n3. Toque em Adicionar t
- ópico e escolha Magic the Gathering.\n4. Publique e responda quem comenta
- r na primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/20
- 26-12-02/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-02/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem atacar
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T134500Z
-DURATION:PT15M
-SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-02/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-02/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
- no turno 6 sem atacar
-DESCRIPTION:Carrossel original de 7 imagens (Deck em 40 segundos): Krenko\,
-  Mob Boss vence no turno 6 sem atacar. Feito para salvar e compartilhar.\n
- \nArquivos:\n- Imagem 1 de 7: https://fontedemana.com.br/pauta/2026-12-02/
- original/carrossel-01.jpg\n- Imagem 2 de 7: https://fontedemana.com.br/pau
- ta/2026-12-02/original/carrossel-02.jpg\n- Imagem 3 de 7: https://fontedem
- ana.com.br/pauta/2026-12-02/original/carrossel-03.jpg\n- Imagem 4 de 7: ht
- tps://fontedemana.com.br/pauta/2026-12-02/original/carrossel-04.jpg\n- Ima
- gem 5 de 7: https://fontedemana.com.br/pauta/2026-12-02/original/carrossel
- -05.jpg\n- Imagem 6 de 7: https://fontedemana.com.br/pauta/2026-12-02/orig
- inal/carrossel-06.jpg\n- Imagem 7 de 7: https://fontedemana.com.br/pauta/2
- 026-12-02/original/carrossel-07.jpg\n\nLegenda:\nDeck de Commander do Kren
- ko\, Mob Boss: 48 de dano em cada oponente no turno 6\, sem atacar. Que ca
- rta você colocaria nesse deck?\n\nBracket 2 ou 3. Lista média por R$ 1.4
- 94\,40 na LigaMagic.\nPasso 1: Goblin Warchief no turno 3\, e o Krenko vir
- a no turno 4.\nPasso 2: Thousand-Year Elixir no turno 5\, duas ativações
-  por turno.\nPasso 3: Impact Tremors no turno 6\, cada goblin que entra ti
- ra 1 de cada oponente.\n\nKrenko é o 5º comandante mais jogado do EDHREC
- \, com 45.516 decks. Cuidado com board wipe antes da hora.\n\nFontes: EDHR
- EC (página do Krenko e lista média) Scryfall (preços e texto das cartas
- ) e LigaMagic (preço da lista).\nTudo em fontedemana.com.br\n\n#krenko #c
- ommander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under t
- he Fan Content Policy. Not approved/endorsed by Wizards. Portions of the m
- aterials used are property of Wizards of the Coast. ©Wizards of the Coast
-  LLC.\n\nÁudio:\nEstilo: Energético de estratégia: eletrônico ou rock 
- instrumental\, com sensação de plano em andamento.\nRitmo: Rápido\, uns
-  110 a 125 BPM\nPonto: Entre mais forte quando o deck mostra como vence.\n
- Volume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicion
- ar música\, só aparece o que a conta profissional pode usar. Se a faixa 
- não aparecer\, use a aba Royalty free.\nBusque por: energetic\, instrumen
- tal rock\, motivational\n\nPasso a passo:\n1. No Instagram\, toque em + e 
- escolha Post.\n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque e
- m Adicionar música e escolha uma em alta que combine com o tema.\n4. Cole
-  a Legenda e publique.\n\nPauta completa: https://fontedemana.com.br/pauta
- /2026-12-02/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-02/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence no
-  turno 6 sem atacar
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Krenko
-  na mesa casual: com Bem-vindo e Alvo no turno 4.\n3. Publique.\n\nPauta c
- ompleta: https://fontedemana.com.br/pauta/2026-12-02/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-02/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Doctor Doom\, King of Latveria no Topdeck
-  do Dia e o sticker de link para a edição completa.\n\nArquivos:\n- Topd
- eck do Dia: https://fontedemana.com.br/kit/ed58/carrossel-03.jpg\n\nÁudio
- :\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo: Lento\, un
- s 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 1
- 0% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o que a conta
-  profissional pode usar. Se a faixa não aparecer\, use a aba Royalty free
- .\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baix
- e a imagem e poste no Story.\n2. Adicione o sticker de Link para fontedema
- na.com.br com o texto Edição completa\, embaixo do texto do Topdeck.\n3.
-  Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-02/
- #stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-12-02/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
- m atacar
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 02/tiktok/tiktok-narrado.mp4\n\nLegenda:\nDeck de Commander do Krenko\, Mo
- b Boss: 48 de dano em cada oponente no turno 6\, sem atacar. Que carta voc
- ê colocaria nesse deck?\n\nO plano em três passos: Goblin Warchief no tu
- rno 3\, Thousand-Year Elixir no 5 e Impact Tremors no 6. Krenko é o 5º c
- omandante mais jogado do EDHREC\, com mais de 45 mil decks. O plano cabe n
- o bracket 2 ou 3 e a lista média do EDHREC sai por R$ 1.494\,40 na LigaMa
- gic.\n\nReais pela cotação de 27 nov (Banco Central\, PTAX).\nMais em fo
- ntedemana.com.br\n\n#krenko #commander #mtg\n\nFonte de Mana is unofficial
-  Fan Content permitted under the Fan Content Policy. Not approved/endorsed
-  by Wizards. Portions of the materials used are property of Wizards of the
-  Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQue carta voc
- ê colocaria nesse deck? Purphoros\, Goblin Chieftain ou outra? Deck em 40
-  segundos: um comandante e o plano em três passos. Lista e fontes em font
- edemana.com.br\n\nÁudio:\nEstilo: Energético de estratégia: eletrônico
-  ou rock instrumental\, com sensação de plano em andamento.\nRitmo: Ráp
- ido\, uns 110 a 125 BPM\nPonto: Entre mais forte quando o deck mostra como
-  vence.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: E
- m Áudio\, aba Royalty free (Sound Collection). Música em alta impede imp
- ulsionar.\nBusque por: energetic\, instrumental rock\, motivational\n\nPas
- so a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Escolha o v
- ídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba vídeo 
- com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound Collect
- ion) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a voz. N
- ão use música em alta: Reel com música licenciada não pode ser impulsi
- onado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a Legen
- da e publique.\n6. Fixe o comentário e responda quem comentar na primeira
-  hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-02/#ree
- ls
-URL:https://fontedemana.com.br/pauta/2026-12-02/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 sem 
- atacar
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261202T210000Z
-DURATION:PT15M
-SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
-DESCRIPTION:Mostrar a IA do app dando nota ao Rosa Sedenta (Score deck\, 3 
- créditos): 71 de 100\, com os pontos fortes e fracos. A nota é do app\, 
- não da Fonte. Serve de prévia da peça de sábado (5/12)\, em que o Paul
- o diz se concorda. É publicidade (link de indicação com comissão): Pub
- li visível no primeiro story. Um por semana\, para não cansar quem segue
- .\n\nArquivos:\n- Gravação da nota do deck: https://fontedemana.com.br/e
- xtras/magicfinder/nota-do-deck.mp4\n\nLink de indicação:\nhttps://www.ma
- gicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nÁudio:\nEstilo: Ambie
- nte suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nP
- onto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem c
- obrir a voz.\nOnde: Sticker de Música\, só o que a conta profissional po
- de usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: l
- ofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a gravação d
- aqui e corte de 5 a 16 s: o toque em Score deck\, a nota 71/100 e os ponto
- s fortes e fracos.\n2. Story 1: o vídeo\, com Publi e o texto: A IA do Ma
- gicFinder deu 71 de 100 para o Rosa Sedenta. Nota por IA\, 3 créditos.\n3
- . Story 2: sticker de Enquete: 71 de 100 é justo? (Justo\, Merecia mais\,
-  Merecia menos) e o texto: Sábado eu conto se concordo.\n4. Não use o si
- stema de graduação do Paulo como se fosse do app: a nota é do MagicFind
- er.\n5. Escreva Publi no alto do primeiro story\, visível sem tocar em na
- da\, e ative o rótulo de parceria paga se o Instagram oferecer.\n6. No ú
- ltimo story\, sticker de Link com o link de indicação (copie abaixo) e o
-  texto Testar o MagicFinder.\n7. Se aparecer recurso de IA\, escreva na te
- la que gasta crédito\; scanner\, coleção e decks podem ser chamados de 
- grátis.\n8. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta
- /2026-12-02/#stories-parceria
-URL:https://fontedemana.com.br/pauta/2026-12-02/#stories-parceria
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Publi MagicFinder: nota do deck
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261206T022236Z
-DTSTART:20261203T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-02/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-02/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -366,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -407,7 +105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
@@ -432,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -459,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-feed@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
@@ -511,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -535,7 +233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -560,7 +258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-reels@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
@@ -607,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-comentarios@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -629,7 +327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -678,7 +376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -713,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -740,7 +438,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -767,7 +465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -812,7 +510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -836,7 +534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -861,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -905,7 +603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -927,7 +625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -969,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -1002,7 +700,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -1026,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1080,7 +778,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: A IA tirou o combo do meu deck\, e foi isso 
@@ -1107,7 +805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1134,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-feed@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: A IA tirou o combo do meu deck\,
@@ -1193,7 +891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1217,7 +915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1242,7 +940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-reels@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: A IA tirou o combo do meu deck\, e fo
@@ -1297,7 +995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-parceria@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: scanner em lote
@@ -1329,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-comentarios@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1351,7 +1049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Entrevista com a Nathanna Érica (collab)
@@ -1389,7 +1087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Entrevista com a Nathanna Érica
@@ -1422,7 +1120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Fui à CCXP atrás de Magic
@@ -1464,7 +1162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-gravacao@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261205T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1503,43 +1201,274 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-tiktok@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261206T143000Z
 DURATION:PT15M
-SUMMARY:11:30 TikTok: TikTok: Kiora quase quadruplicou com Nauctis
+SUMMARY:11:30 TikTok: Kiora quase quadruplicou com Nauctis
 DESCRIPTION:Bolsa de Mana do domingo: quanto a Kiora subiu\, por quê e o p
  reço de hoje para quem quer jogar. O mesmo vídeo e a mesma legenda vão 
- ao Reels das 19:00.\n\nArquivos:\n- Vídeo do TikTok (narrado): https://fo
- ntedemana.com.br/pauta/2026-12-06/tiktok/tiktok-narrado.mp4\n\nLegenda:\nC
- arta de Magic que quase quadruplicou em semanas: Kiora\, Sovereign of the 
- Deep\, comandante de Commander dos monstros marinhos. Você compra agora o
- u espera cair?\n\nNo TCGplayer\, a Kiora comum foi de US$ 2\,87 (R$ 16\,05
- ) para US$ 10\,99 (R$ 61\,45)\, com Nauctis\, a coleção do fundo do mar\
- , chegando. Hoje o Scryfall marca US$ 6\,48 (R$ 36\,23). No Brasil\, a Lig
- aMagic tem a comum de R$ 14\,90 a R$ 29\,99 e a foil de R$ 16 a R$ 50. No 
- Brasil\, na LigaMagic\, a comum sai de R$ 14\,90 a R$ 29\,99.\n\nFontes: M
- TG Rocks\, Wargamer\, Scryfall\, LigaMagic e EDHREC. Mais em fontedemana.c
- om.br\nReais pela cotação de 2 dez (Banco Central\, PTAX).\n\n#kiora #co
- mmander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under th
- e Fan Content Policy. Not approved/endorsed by Wizards. Portions of the ma
- terials used are property of Wizards of the Coast. ©Wizards of the Coast 
- LLC.\n\nComentário fixado:\nKiora subiu com Nauctis. Você compra agora p
- ara jogar ou espera o preço assentar? Bolsa de Mana: a carta de Commander
-  que mexeu de preço.\n\nPasso a passo:\n1. Poste com um som em alta da bi
- blioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz própria não pre
- cisa de rótulo de IA.\n3. Cole a legenda e fixe o comentário.\n\nValores
-  em reais pela cotação de 2 dez (Banco Central\, PTAX).\n\nPauta complet
- a: https://fontedemana.com.br/pauta/2026-12-06/#tiktok
+ ao Reels das 19:00.\n\nArquivos:\n- Vídeo do TikTok narrado: https://font
+ edemana.com.br/pauta/2026-12-06/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCar
+ ta de Magic que quase quadruplicou em semanas: Kiora\, Sovereign of the De
+ ep\, comandante de Commander dos monstros marinhos. Você compra agora ou 
+ espera cair?\n\nNo TCGplayer\, a Kiora comum foi de US$ 2\,87 (R$ 16\,05) 
+ para US$ 10\,99 (R$ 61\,45)\, com Nauctis\, a coleção do fundo do mar\, 
+ chegando. Hoje o Scryfall marca US$ 6\,48 (R$ 36\,23). No Brasil\, a LigaM
+ agic tem a comum de R$ 14\,90 a R$ 29\,99 e a foil de R$ 16 a R$ 50. No Br
+ asil\, na LigaMagic\, a comum sai de R$ 14\,90 a R$ 29\,99.\n\nFontes: MTG
+  Rocks\, Wargamer\, Scryfall\, LigaMagic e EDHREC. Mais em fontedemana.com
+ .br\nReais pela cotação de 2 dez (Banco Central\, PTAX).\n\n#kiora #comm
+ ander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the 
+ Fan Content Policy. Not approved/endorsed by Wizards. Portions of the mate
+ rials used are property of Wizards of the Coast. ©Wizards of the Coast LL
+ C.\n\nComentário fixado:\nKiora subiu com Nauctis. Você compra agora par
+ a jogar ou espera o preço assentar? Bolsa de Mana: a carta de Commander q
+ ue mexeu de preço.\n\nÁudio:\nEstilo: Mercado: batida contida e tensão 
+ leve\, clima de bolsa de valores.\nRitmo: Moderado\, uns 100 a 115 BPM\nPo
+ nto: Um acento quando o preço da carta aparece.\nVolume: Volume baixo\, u
+ ns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoa
+ l pode usar música em alta. Para impulsionar\, use a biblioteca de músic
+ a comercial.\nBusque por: business\, tension\, tech beat\n\nPasso a passo:
+ \n1. Poste com um som em alta da biblioteca do TikTok\, com volume entre 1
+ 5% e 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Cole a legen
+ da e fixe o comentário.\n\nValores em reais pela cotação de 2 dez (Banc
+ o Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/202
+ 6-12-06/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-06/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TikTok: TikTok: Kiora quase quadruplicou com Nauctis
+DESCRIPTION:TikTok: Kiora quase quadruplicou com Nauctis
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-threads-manha@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261206T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Kiora\, Sovereign of the Deep quase quadrupl
+ ica com Nauctis
+DESCRIPTION:Post de debate do conteúdo original de hoje (Bolsa de Mana) pa
+ ra puxar conversa.\n\nPost:\nA Kiora\, Sovereign of the Deep foi de US$ 2\
+ ,87 (R$ 16\,05) para US$ 10\,99 (R$ 61\,45) no TCGplayer em poucas semanas
+ \, por causa de Nauctis\, a coleção do fundo do mar. No Brasil\, a LigaM
+ agic tem a comum de R$ 14\,90 a R$ 29\,99.\n\nUns pagam o hype e jogam os 
+ monstros marinhos agora. Outros esperam a coleção sair e o preço assent
+ ar.\n\nNa sua mesa\, você já pagou caro numa carta que subiu de repente 
+ ou esperou baixar?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2.
+  Dica: Enquete com duas opções: Pago agora e jogo\, Espero baixar\n3. To
+ que em Adicionar tópico e escolha Magic the Gathering.\n4. Publique e res
+ ponda quem comentar na primeira hora.\n\nValores em reais pela cotação d
+ e 2 dez (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com
+ .br/pauta/2026-12-06/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-06/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Kiora\, Sovereign of the Deep quase quadruplic
+ a com Nauctis
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-threads-conversa@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261206T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-06/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-06/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-feed@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261206T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kiora\, Sovereign of the Deep 
+ quase quadruplica com…
+DESCRIPTION:Carrossel original de 6 imagens (Bolsa de Mana): Kiora\, Sovere
+ ign of the Deep quase quadruplica com Nauctis. Feito para salvar e compart
+ ilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedemana.com.br/pauta/202
+ 6-12-06/original/carrossel-01.jpg\n- Imagem 2 de 6: https://fontedemana.co
+ m.br/pauta/2026-12-06/original/carrossel-02.jpg\n- Imagem 3 de 6: https://
+ fontedemana.com.br/pauta/2026-12-06/original/carrossel-03.jpg\n- Imagem 4 
+ de 6: https://fontedemana.com.br/pauta/2026-12-06/original/carrossel-04.jp
+ g\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/2026-12-06/original/c
+ arrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.com.br/pauta/2026-12
+ -06/original/carrossel-06.jpg\n\nLegenda:\nCarta de Magic que quase quadru
+ plicou: Kiora\, Sovereign of the Deep\, a comandante de Commander dos mons
+ tros marinhos. Vale comprar agora para jogar?\n\nNo TCGplayer\, a Kiora co
+ mum foi de US$ 2\,87 (R$ 16\,05) para US$ 10\,99 (R$ 61\,45) em poucas sem
+ anas. No MTGGoldfish\, chegou a US$ 12\,10 (R$ 67\,65). O motivo é Naucti
+ s\, a coleção do fundo do mar\, que teve a primeira prévia em 13 de nov
+ embro.\n\nNa mesa: cada kraken\, leviatã\, polvo ou serpente que você co
+ njura da mão puxa uma mágica de graça do topo. Hoje o Scryfall marca US
+ $ 6\,48 (R$ 36\,23) na comum. No Brasil\, a LigaMagic tem a comum de R$ 14
+ \,90 a R$ 29\,99 e a foil de R$ 16 a R$ 50. No Brasil\, na LigaMagic\, a c
+ omum sai de R$ 14\,90 a R$ 29\,99. Para jogar\, a comum faz o mesmo que a 
+ halo foil.\n\nFontes: MTG Rocks\, Wargamer\, Scryfall\, LigaMagic e EDHREC
+ . Mais em fontedemana.com.br\nValores em reais pela cotação de 2 dez (Ba
+ nco Central\, PTAX).\n\nVocê compra agora ou espera o preço assentar?\n\
+ n#kiora #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitt
+ ed under the Fan Content Policy. Not approved/endorsed by Wizards. Portion
+ s of the materials used are property of Wizards of the Coast. ©Wizards of
+  the Coast LLC.\n\nÁudio:\nEstilo: Mercado: batida contida e tensão leve
+ \, clima de bolsa de valores.\nRitmo: Moderado\, uns 100 a 115 BPM\nPonto:
+  Um acento quando o preço da carta aparece.\nVolume: Volume baixo\, uns 1
+ 0% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, só aparece o q
+ ue a conta profissional pode usar. Se a faixa não aparecer\, use a aba Ro
+ yalty free.\nBusque por: business\, tension\, tech beat\n\nPasso a passo:\
+ n1. No Instagram\, toque em + e escolha Post.\n2. Selecione as 6 imagens n
+ a ordem\, da 1 à 6.\n3. Toque em Adicionar música e escolha uma em alta 
+ que combine com o tema.\n4. Cole a Legenda e publique.\n\nValores em reais
+  pela cotação de 2 dez (Banco Central\, PTAX).\n\nPauta completa: https:
+ //fontedemana.com.br/pauta/2026-12-06/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-06/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Bolsa de Mana: Kiora\, Sovereign of the Deep qu
+ ase quadruplica com…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261206T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Kiora 
+ quase quadruplicou. Você compra agora? com Compro e jogo já e Espero bai
+ xar.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/202
+ 6-12-06/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-06/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-stories-tarde@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261206T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Muad'Dib\, Prophet Foretold no Topdeck do
+  Dia e o sticker de link para a edição completa.\n\nArquivos:\n- Topdeck
+  do Dia: https://fontedemana.com.br/kit/ed62/carrossel-03.jpg\n\nÁudio:\n
+ Estilo: Ambiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 7
+ 0 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% 
+ a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o que a conta pr
+ ofissional pode usar. Se a faixa não aparecer\, use a aba Royalty free.\n
+ Busque por: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a
+  imagem e poste no Story.\n2. Adicione o sticker de Link para fontedemana.
+ com.br com o texto Edição completa\, embaixo do texto do Topdeck.\n3. Pu
+ blique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-06/#st
+ ories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-06/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-reels@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261206T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Kiora\, Sovereign of the Deep quase q
+ uadruplica com…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 06/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCarta de Magic que quase quadrup
+ licou em semanas: Kiora\, Sovereign of the Deep\, comandante de Commander 
+ dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer\
+ , a Kiora comum foi de US$ 2\,87 (R$ 16\,05) para US$ 10\,99 (R$ 61\,45)\,
+  com Nauctis\, a coleção do fundo do mar\, chegando. Hoje o Scryfall mar
+ ca US$ 6\,48 (R$ 36\,23). No Brasil\, a LigaMagic tem a comum de R$ 14\,90
+  a R$ 29\,99 e a foil de R$ 16 a R$ 50. No Brasil\, na LigaMagic\, a comum
+  sai de R$ 14\,90 a R$ 29\,99.\n\nFontes: MTG Rocks\, Wargamer\, Scryfall\
+ , LigaMagic e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 
+ 2 dez (Banco Central\, PTAX).\n\n#kiora #commander #mtg\n\nFonte de Mana i
+ s unofficial Fan Content permitted under the Fan Content Policy. Not appro
+ ved/endorsed by Wizards. Portions of the materials used are property of Wi
+ zards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nKi
+ ora subiu com Nauctis. Você compra agora para jogar ou espera o preço as
+ sentar? Bolsa de Mana: a carta de Commander que mexeu de preço.\n\nÁudio
+ :\nEstilo: Mercado: batida contida e tensão leve\, clima de bolsa de valo
+ res.\nRitmo: Moderado\, uns 100 a 115 BPM\nPonto: Um acento quando o preç
+ o da carta aparece.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a v
+ oz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música em alt
+ a impede impulsionar.\nBusque por: business\, tension\, tech beat\n\nPasso
+  a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Escolha o víd
+ eo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba vídeo com
+  marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound Collection
+ ) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a voz. Não 
+ use música em alta: Reel com música licenciada não pode ser impulsionad
+ o.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a Legenda e
+  publique.\n6. Fixe o comentário e responda quem comentar na primeira hor
+ a.\n\nValores em reais pela cotação de 2 dez (Banco Central\, PTAX).\n\n
+ Pauta completa: https://fontedemana.com.br/pauta/2026-12-06/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-06/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Kiora\, Sovereign of the Deep quase qua
+ druplica com…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-06-comentarios@fontedemana.com.br
+DTSTAMP:20261206T102203Z
+DTSTART:20261207T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-06/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-06/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-ccxp-threads@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261207T223000Z
 DURATION:PT15M
 SUMMARY:19:30 Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
@@ -1567,7 +1496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261206T022236Z
+DTSTAMP:20261206T102203Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
