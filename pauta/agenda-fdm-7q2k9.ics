@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
@@ -80,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
@@ -156,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -179,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -204,7 +204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
@@ -289,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -311,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -366,7 +366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -407,7 +407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
@@ -432,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -459,7 +459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-feed@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
@@ -511,7 +511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -535,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -560,7 +560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-reels@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
@@ -607,7 +607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-comentarios@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -629,7 +629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -678,7 +678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -713,7 +713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -740,7 +740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -767,7 +767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -812,7 +812,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -836,7 +836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -861,7 +861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -905,7 +905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -927,7 +927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -969,7 +969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -1002,7 +1002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -1026,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1080,7 +1080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: A IA tirou o combo do meu deck\, e foi isso 
@@ -1107,7 +1107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1134,7 +1134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-feed@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: A IA tirou o combo do meu deck\,
@@ -1193,7 +1193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1217,7 +1217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1242,7 +1242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-reels@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: A IA tirou o combo do meu deck\, e fo
@@ -1297,7 +1297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-parceria@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: scanner em lote
@@ -1329,7 +1329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-comentarios@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1351,7 +1351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Entrevista com a Nathanna Érica (collab)
@@ -1367,18 +1367,19 @@ DESCRIPTION:Peça extra revista em 5/12 com o Paulo: a entrevista entra no
  z 7 cartas da Special Guests de Lorwyn em papel recortado e contou que a W
  izards a chamou justamente por esse estilo. A favorita dela é a Wanderwin
  e Prophets ("eu adoro sereias"). Se pudesse fazer uma clássica\, escolher
- ia a Bitterblossom.\n\nMais no fontedemana.com.br\n\n#ccxp26 #mtg #command
- er\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Cont
- ent Policy. Not approved/endorsed by Wizards. Portions of the materials us
- ed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nCo
- mentário fixado:\nSe a Nathanna desenhasse uma clássica para você\, qua
- l seria? Ela escolheu a Bitterblossom. Mais em fontedemana.com.br\n\nPasso
-  a passo:\n1. Baixe o vídeo pelo link: a legenda e o título já estão n
- o vídeo.\n2. Antes de publicar: Marcar pessoas\, Convidar colaborador\, @
-  da Nathanna (ela topou a collab).\n3. O áudio é a conversa. Música só
-  se quiser\, da aba Royalty free e bem baixa.\n4. Localização: São Paul
- o Expo.\n5. Cole a legenda e fixe o comentário.\n\nPauta completa: https:
- //fontedemana.com.br/pauta/2026-12-06/#ccxp-reels
+ ia a Bitterblossom.\n\nArte e entrevista: @theartofnathannaerica\n\nMais n
+ o fontedemana.com.br\n\n#ccxp26 #mtg #commander\n\nFonte de Mana is unoffi
+ cial Fan Content permitted under the Fan Content Policy. Not approved/endo
+ rsed by Wizards. Portions of the materials used are property of Wizards of
+  the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nSe a Natha
+ nna desenhasse uma clássica para você\, qual seria? Ela escolheu a Bitte
+ rblossom. Mais em fontedemana.com.br\n\nPasso a passo:\n1. Baixe o vídeo 
+ pelo link: a legenda e o título já estão no vídeo.\n2. Antes de public
+ ar: Marcar pessoas\, Convidar colaborador\, @theartofnathannaerica (ela to
+ pou a collab).\n3. O áudio é a conversa. Música só se quiser\, da aba 
+ Royalty free e bem baixa.\n4. Localização: São Paulo Expo.\n5. Cole a l
+ egenda e fixe o comentário.\n\nPauta completa: https://fontedemana.com.br
+ /pauta/2026-12-06/#ccxp-reels
 URL:https://fontedemana.com.br/pauta/2026-12-06/#ccxp-reels
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1388,7 +1389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Entrevista com a Nathanna Érica
@@ -1401,16 +1402,17 @@ DESCRIPTION:O mesmo vídeo do Reels das 11:00. A Bolsa de Mana segue no hor
  l dela?\n\nEla fez 7 cartas da Special Guests de Lorwyn em papel recortado
   e contou que a Wizards a chamou justamente por esse estilo. A favorita de
  la é a Wanderwine Prophets ("eu adoro sereias"). Se pudesse fazer uma cl
- ássica\, escolheria a Bitterblossom.\n\nMais no fontedemana.com.br\n\n#cc
- xp26 #mtg #commander\n\nFonte de Mana is unofficial Fan Content permitted 
- under the Fan Content Policy. Not approved/endorsed by Wizards. Portions o
- f the materials used are property of Wizards of the Coast. ©Wizards of th
- e Coast LLC.\n\nComentário fixado:\nSe a Nathanna desenhasse uma clássic
- a para você\, qual seria? Ela escolheu a Bitterblossom. Mais em fontedema
- na.com.br\n\nPasso a passo:\n1. Mesmo vídeo\; se quiser\, um som em alta 
- baixinho\, entre 15% e 20%.\n2. Mencione o @ da Nathanna na legenda.\n3. C
- ole a legenda e fixe o comentário.\n\nPauta completa: https://fontedemana
- .com.br/pauta/2026-12-06/#ccxp-tiktok
+ ássica\, escolheria a Bitterblossom.\n\nArte e entrevista: @theartofnatha
+ nnaerica\n\nMais no fontedemana.com.br\n\n#ccxp26 #mtg #commander\n\nFonte
+  de Mana is unofficial Fan Content permitted under the Fan Content Policy.
+  Not approved/endorsed by Wizards. Portions of the materials used are prop
+ erty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário f
+ ixado:\nSe a Nathanna desenhasse uma clássica para você\, qual seria? El
+ a escolheu a Bitterblossom. Mais em fontedemana.com.br\n\nPasso a passo:\n
+ 1. Mesmo vídeo\; se quiser\, um som em alta baixinho\, entre 15% e 20%.\n
+ 2. O @theartofnathannaerica já está na legenda.\n3. Cole a legenda e fix
+ e o comentário.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-
+ 12-06/#ccxp-tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-06/#ccxp-tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1420,7 +1422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Fui à CCXP atrás de Magic
@@ -1442,16 +1444,17 @@ DESCRIPTION:Carrossel extra revisto em 5/12 com as fotos do Paulo (o resumo
  uests de Lorwyn em papel recortado\, autografou a minha Faerie Macabre e m
  ostrou os originais no painel. Teve mesa para aprender a jogar com Jumpsta
  rt de Marvel Super Heroes e um Doctor Doom gigante para virar carta. Hoje 
- é o último dia\, das 11h às 20h\, no São Paulo Expo.\n\nA entrevista c
- om ela está no Reels. Mais no fontedemana.com.br\n\n#ccxp26 #commander #m
- tg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Cont
- ent Policy. Not approved/endorsed by Wizards. Portions of the materials us
- ed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nCo
- mentário fixado:\nVocê levaria alguém que nunca jogou para aprender Mag
- ic na CCXP? Conta quem nos comentários. Mais em fontedemana.com.br\n\nPas
- so a passo:\n1. Marque a Nathanna nas telas 2\, 3 e 4 (ela topou).\n2. Loc
- alização: São Paulo Expo.\n3. Cole a legenda e fixe o comentário.\n\nP
- auta completa: https://fontedemana.com.br/pauta/2026-12-06/#ccxp-feed
+ é o último dia\, das 11h às 20h\, no São Paulo Expo.\n\nArte: @thearto
+ fnathannaerica. A entrevista com ela está no Reels. Mais no fontedemana.c
+ om.br\n\n#ccxp26 #commander #mtg\n\nFonte de Mana is unofficial Fan Conten
+ t permitted under the Fan Content Policy. Not approved/endorsed by Wizards
+ . Portions of the materials used are property of Wizards of the Coast. ©W
+ izards of the Coast LLC.\n\nComentário fixado:\nVocê levaria alguém que
+  nunca jogou para aprender Magic na CCXP? Conta quem nos comentários. Mai
+ s em fontedemana.com.br\n\nPasso a passo:\n1. Marque @theartofnathannaeric
+ a nas telas 2\, 3 e 4 (ela topou).\n2. Localização: São Paulo Expo.\n3.
+  Cole a legenda e fixe o comentário.\n\nPauta completa: https://fontedema
+ na.com.br/pauta/2026-12-06/#ccxp-feed
 URL:https://fontedemana.com.br/pauta/2026-12-06/#ccxp-feed
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1461,7 +1464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-gravacao@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261205T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1501,7 +1504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-tiktok@fontedemana.com.br
-DTSTAMP:20261206T011352Z
+DTSTAMP:20261206T012108Z
 DTSTART:20261206T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: TikTok: Kiora quase quadruplicou com Nauctis
@@ -1531,6 +1534,77 @@ URL:https://fontedemana.com.br/pauta/2026-12-06/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:TikTok: TikTok: Kiora quase quadruplicou com Nauctis
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-07-ccxp-threads@fontedemana.com.br
+DTSTAMP:20261206T012108Z
+DTSTART:20261207T223000Z
+DURATION:PT15M
+SUMMARY:19:30 Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
+DESCRIPTION:Extra pedido pelo Paulo em 5/12\, fechando a CCXP. É o post da
+  noite que a regra do Threads permite uma vez por semana\; o post do dia\,
+  que vem do kit\, continua no horário dele. Gancho com número na primeir
+ a linha e pergunta de experiência no fim.\n\nArquivos:\n- Imagem: tela 5 
+ do carrossel do processo: https://fontedemana.com.br/pauta/2026-12-09/pape
+ l/carrossel-05.jpg\n\nPost:\n7 cartas e uma pasta de 9 bolsos. A Nathanna 
+ Érica\, brasileira que desenhou cartas da Special Guests de Lorwyn em pap
+ el recortado\, disse no painel da Hasbro na CCXP26 que se arrepende de nã
+ o ter feito mais duas: "se eu tivesse nove\, daria para fechar a pasta".\n
+ \nVocê monta a pasta completa ou guarda carta solta?\n\nPasso a passo:\n1
+ . Poste com a imagem (a tela da Wanderwine Prophets).\n2. Tópico: Magic t
+ he Gathering (último dia do teste threads-topico).\n3. Marque @theartofna
+ thannaerica no post.\n4. Uns 10 minutos depois\, responda quem comentar.\n
+ \nPauta completa: https://fontedemana.com.br/pauta/2026-12-07/#ccxp-thread
+ s
+URL:https://fontedemana.com.br/pauta/2026-12-07/#ccxp-threads
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
+DTSTAMP:20261206T012108Z
+DTSTART:20261209T193000Z
+DURATION:PT15M
+SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
+ ic com papel
+DESCRIPTION:Carrossel extra pedido pelo Paulo em 5/12\, com fotos e falas d
+ o painel da Nathanna na CCXP26. Não depende do evento: se o dia ficar che
+ io (anúncio grande)\, pode ir para o próximo dia calmo. O carrossel do d
+ ia sai ao meio-dia\, como sempre.\n\nArquivos:\n- Tela 1 de 6: https://fon
+ tedemana.com.br/pauta/2026-12-09/papel/carrossel-01.jpg\n- Tela 2 de 6: ht
+ tps://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-02.jpg\n- Tela 3
+  de 6: https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-03.jpg\
+ n- Tela 4 de 6: https://fontedemana.com.br/pauta/2026-12-09/papel/carrosse
+ l-04.jpg\n- Tela 5 de 6: https://fontedemana.com.br/pauta/2026-12-09/papel
+ /carrossel-05.jpg\n- Tela 6 de 6: https://fontedemana.com.br/pauta/2026-12
+ -09/papel/carrossel-06.jpg\n\nLegenda:\nComo se faz uma carta de Magic com
+  papel recortado: a Nathanna Érica abriu o processo no painel da Hasbro n
+ a CCXP26. Qual carta clássica você queria ver nesse estilo?\n\nO convite
+  foi reinterpretar cartas clássicas no estilo de colagem dela\, para a vo
+ lta de Lorwyn\, e ela nem conhecia o jogo. O traço do sketch vai para o p
+ apel manteiga\, vira molde e é recortado em papel colorido: "parece um bo
+ nequinho de stop motion". No arquivo final\, ela marca o que vai ser foil.
+  Fez 7 cartas e queria 9\, para fechar a página da pasta.\n\nArte: @thear
+ tofnathannaerica. Fonte: painel no estande da Hasbro\, CCXP26. Mais no fon
+ tedemana.com.br\n\n#mtg #commander #ccxp26\n\nFonte de Mana is unofficial 
+ Fan Content permitted under the Fan Content Policy. Not approved/endorsed 
+ by Wizards. Portions of the materials used are property of Wizards of the 
+ Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQual carta clá
+ ssica você queria ver em papel recortado? A Nathanna escolheu a Bitterblo
+ ssom. Mais em fontedemana.com.br\n\nPasso a passo:\n1. Marque @theartofnat
+ hannaerica nas telas 2 a 5.\n2. Música em alta da biblioteca do Instagram
+ \, como nos outros carrosséis.\n3. Cole a legenda e fixe o comentário.\n
+ \nPauta completa: https://fontedemana.com.br/pauta/2026-12-09/#papel-feed
+URL:https://fontedemana.com.br/pauta/2026-12-09/#papel-feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Extra: carrossel Como se faz uma carta de Magic
+  com papel
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

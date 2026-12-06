@@ -1,0 +1,31 @@
+{
+  "data": "2026-12-07",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "ccxp-threads",
+      "hora": "19:30",
+      "rede": "Threads",
+      "titulo": "Extra: Threads 7 cartas e uma pasta de 9 bolsos",
+      "oQue": "Extra pedido pelo Paulo em 5/12, fechando a CCXP. É o post da noite que a regra do Threads permite uma vez por semana; o post do dia, que vem do kit, continua no horário dele. Gancho com número na primeira linha e pergunta de experiência no fim.",
+      "arquivos": [
+        {
+          "nome": "Imagem: tela 5 do carrossel do processo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-05.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "7 cartas e uma pasta de 9 bolsos. A Nathanna Érica, brasileira que desenhou cartas da Special Guests de Lorwyn em papel recortado, disse no painel da Hasbro na CCXP26 que se arrepende de não ter feito mais duas: \"se eu tivesse nove, daria para fechar a pasta\".\n\nVocê monta a pasta completa ou guarda carta solta?"
+        }
+      ],
+      "passos": [
+        "Poste com a imagem (a tela da Wanderwine Prophets).",
+        "Tópico: Magic the Gathering (último dia do teste threads-topico).",
+        "Marque @theartofnathannaerica no post.",
+        "Uns 10 minutos depois, responda quem comentar."
+      ]
+    }
+  ]
+}

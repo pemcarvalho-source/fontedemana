@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-09",
+  "tema": "Como a Nathanna Érica faz uma carta de Magic com papel recortado (painel da Hasbro na CCXP26)",
+  "fontes": [
+    {"nome": "Painel de Nathanna Érica no estande da Hasbro, CCXP26 (gravado pelo Paulo, 5 dez 2026)", "url": "https://fontedemana.com.br"},
+    {"nome": "Scryfall (cartas de Nathanna Érica)", "url": "https://scryfall.com/search?q=a%3A%22Nathanna+%C3%89rica%22"}
+  ],
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "CCXP26", "kicker": "Arte brasileira no Magic",
+             "titulo": "Como se faz uma carta de <b>Magic</b> com papel recortado",
+             "sub": "A Nathanna Érica abriu o processo no painel da Hasbro na CCXP26.",
+             "arte": "pauta/2026-12-09/papel/capa-originais.jpg", "credito": "Originais de Nathanna Érica"},
+    "cartoes": [
+      {"cor": "U", "titulo": "O convite", "cheia": true, "carta": "pauta/2026-12-09/papel/foto-painel.jpg",
+       "itens": [
+         {"cor": "U", "html": "Reinterpretar cartas clássicas no <b>estilo de colagem</b> dela, para a volta de Lorwyn"},
+         {"cor": "U", "html": "Ela nem conhecia o jogo: \"não sabia que tinha carta regular, foil, nada\""}
+       ],
+       "fonte": "Fonte: painel no estande da Hasbro, CCXP26, 5 dez 2026"},
+      {"cor": "G", "titulo": "Do sketch ao papel", "cheia": true, "carta": "pauta/2026-12-09/papel/foto-processo.jpg",
+       "itens": [
+         {"cor": "G", "html": "O traço do sketch vai para o <b>papel manteiga</b> e vira molde das peças de papel colorido"},
+         {"cor": "G", "html": "No fim, \"parece um bonequinho de <b>stop motion</b>\""}
+       ],
+       "fonte": "Fonte: painel no estande da Hasbro, CCXP26, 5 dez 2026"},
+      {"cor": "W", "titulo": "O que brilha no foil", "cheia": true, "carta": "pauta/2026-12-09/papel/foto-tela.jpg",
+       "itens": [
+         {"cor": "W", "html": "Ela manda o arquivo com a configuração do que vai ser <b>foil</b> e do que não vai"}
+       ],
+       "fonte": "Fonte: painel no estande da Hasbro, CCXP26, 5 dez 2026"},
+      {"cor": "B", "titulo": "Sete cartas, pasta de nove", "cheia": true, "carta": "pauta/2026-12-09/papel/foto-wanderwine.jpg",
+       "itens": [
+         {"cor": "B", "html": "\"Se eu tivesse nove, daria para <b>fechar a pasta</b>\": ela fez 7 e queria mais duas"},
+         {"cor": "B", "html": "A favorita é a <b>Wanderwine Prophets</b>, a da tela"}
+       ],
+       "fonte": "Fonte: painel e entrevista à Fonte de Mana, CCXP26"}
+    ],
+    "cta": {"pergunta": "Qual carta clássica você queria ver em <b>papel recortado</b>?",
+            "quando": "Arte de Nathanna Érica, @theartofnathannaerica",
+            "salvar": "Salva para mostrar a quem acha que toda carta é pintura digital"}
+  }
+}
