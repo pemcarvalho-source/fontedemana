@@ -87,33 +87,33 @@
         "itens": [
           {
             "cor": "A",
-            "html": "Comum: <b>US$ 6,48 (R$ 36,23)</b>"
+            "html": "No Brasil, comum: <b>R$ 14,90 a R$ 29,99</b> na LigaMagic"
           },
           {
             "cor": "A",
-            "html": "Arte estendida: <b>US$ 7,89 (R$ 44,11)</b>"
+            "html": "No Brasil, foil: <b>R$ 16 a R$ 50</b> na LigaMagic"
           },
           {
             "cor": "A",
-            "html": "Showcase: <b>US$ 10,74 (R$ 60,05)</b>. Halo foil: <b>US$ 57,15 (R$ 319,54)</b>"
+            "html": "Lá fora, comum: <b>US$ 6,48 (R$ 36,23)</b>. Halo foil: <b>US$ 57,15 (R$ 319,54)</b>"
           }
         ],
         "nota": {
           "rotulo": "Para jogar",
           "texto": "a comum faz na mesa exatamente o mesmo que a halo foil."
         },
-        "fonte": "Fonte: Scryfall, 5 dez 2026"
+        "fonte": "Fonte: LigaMagic e Scryfall, dez 2026"
       }
     ],
     "cta": {
-      "pergunta": "Kiora a US$ 6,48 (R$ 36,23): <b>compra agora ou espera cair?</b>",
+      "pergunta": "Kiora a partir de R$ 14,90: <b>compra agora ou espera cair?</b>",
       "quando": "Preços de 5 dez 2026, e eles estão mexendo rápido",
       "salvar": "Salve para conferir o preço antes de montar o deck do fundo do mar"
     }
   },
-  "legenda": "Carta de Magic que quase quadruplicou: Kiora, Sovereign of the Deep, a comandante de Commander dos monstros marinhos. Vale comprar agora para jogar?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45) em poucas semanas. No MTGGoldfish, chegou a US$ 12,10 (R$ 67,65). O motivo é Nauctis, a coleção do fundo do mar, que teve a primeira prévia em 13 de novembro.\n\nNa mesa: cada kraken, leviatã, polvo ou serpente que você conjura da mão puxa uma mágica de graça do topo. Hoje o Scryfall marca US$ 6,48 (R$ 36,23) na comum. Para jogar, a comum faz o mesmo que a halo foil.\n\nFontes: MTG Rocks, Wargamer, Scryfall e EDHREC. Mais em fontedemana.com.br\nValores em reais pela cotação de 2 dez (Banco Central, PTAX).\n\nVocê compra agora ou espera o preço assentar?\n\n#kiora #commander #mtg",
+  "legenda": "Carta de Magic que quase quadruplicou: Kiora, Sovereign of the Deep, a comandante de Commander dos monstros marinhos. Vale comprar agora para jogar?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45) em poucas semanas. No MTGGoldfish, chegou a US$ 12,10 (R$ 67,65). O motivo é Nauctis, a coleção do fundo do mar, que teve a primeira prévia em 13 de novembro.\n\nNa mesa: cada kraken, leviatã, polvo ou serpente que você conjura da mão puxa uma mágica de graça do topo. Hoje o Scryfall marca US$ 6,48 (R$ 36,23) na comum. No Brasil, a LigaMagic tem a comum de R$ 14,90 a R$ 29,99 e a foil de R$ 16 a R$ 50. No Brasil, na LigaMagic, a comum sai de R$ 14,90 a R$ 29,99. Para jogar, a comum faz o mesmo que a halo foil.\n\nFontes: MTG Rocks, Wargamer, Scryfall, LigaMagic e EDHREC. Mais em fontedemana.com.br\nValores em reais pela cotação de 2 dez (Banco Central, PTAX).\n\nVocê compra agora ou espera o preço assentar?\n\n#kiora #commander #mtg",
   "threads": {
-    "texto": "A Kiora, Sovereign of the Deep foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45) no TCGplayer em poucas semanas. O motivo é Nauctis, a coleção do fundo do mar, que nem saiu ainda.\n\nUns preferem pagar o hype e jogar o deck de monstros marinhos agora. Outros esperam a coleção sair e o preço assentar.\n\nNa sua mesa, você já pagou caro numa carta que subiu de repente ou esperou baixar?",
+    "texto": "A Kiora, Sovereign of the Deep foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45) no TCGplayer em poucas semanas, por causa de Nauctis, a coleção do fundo do mar. No Brasil, a LigaMagic tem a comum de R$ 14,90 a R$ 29,99.\n\nUns pagam o hype e jogam os monstros marinhos agora. Outros esperam a coleção sair e o preço assentar.\n\nNa sua mesa, você já pagou caro numa carta que subiu de repente ou esperou baixar?",
     "obs": "Enquete com duas opções: Pago agora e jogo, Espero baixar"
   },
   "enquete": {

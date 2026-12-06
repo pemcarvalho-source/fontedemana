@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-02-gravacao@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261201T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Krenko\, Mob Boss vence no turno 6 sem ataca
@@ -80,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-feed@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: Krenko\, Mob Boss vence 
@@ -156,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -179,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -204,7 +204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-reels@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Krenko\, Mob Boss vence no turno 6 se
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-stories-parceria@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: nota do deck
@@ -289,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-02-comentarios@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -311,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -366,7 +366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -407,7 +407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
@@ -432,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -459,7 +459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-feed@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
@@ -511,7 +511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -535,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -560,7 +560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-reels@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
@@ -607,7 +607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-comentarios@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -629,7 +629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -678,7 +678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -713,7 +713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -740,7 +740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -767,7 +767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -812,7 +812,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -836,7 +836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -861,7 +861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -905,7 +905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -927,7 +927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -969,7 +969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -1002,7 +1002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -1026,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1080,7 +1080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-manha@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: A IA tirou o combo do meu deck\, e foi isso 
@@ -1107,7 +1107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-conversa@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1134,7 +1134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-feed@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: A IA tirou o combo do meu deck\,
@@ -1193,7 +1193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1217,7 +1217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-tarde@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1242,7 +1242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-reels@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: A IA tirou o combo do meu deck\, e fo
@@ -1297,7 +1297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-parceria@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: scanner em lote
@@ -1329,7 +1329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-comentarios@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1351,7 +1351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Entrevista com a Nathanna Érica (collab)
@@ -1389,7 +1389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Entrevista com a Nathanna Érica
@@ -1422,7 +1422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Fui à CCXP atrás de Magic
@@ -1464,7 +1464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-gravacao@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261205T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1477,24 +1477,23 @@ DESCRIPTION:Bolsa de Mana: Kiora\, Sovereign of the Deep quase quadruplicou
  nas. E não foi ban.\n\nCena 2\, uns 7 s\nNa tela: O que ela faz: a carta 
  da Kiora\, US$ 6\,48 (R$ 36\,23)\, conjurou monstro marinho? Ganha outra m
  ágica grátis\nFala: Kiora joga com kraken\, leviatã\, polvo e serpente.
-  Cada um que sai da mão puxa uma mágica grátis do topo.\n\nCena 3\, uns
-  5 s\nNa tela: Nauctis\, a coleção do fundo do mar. A primeira prévia s
- aiu em 13 de novembro\nFala: O motivo é Nauctis\, a coleção do fundo do
-  mar. O preço pulou logo depois da prévia.\n\nCena 4\, uns 5 s\nNa tela:
-  Kiora hoje: comum US$ 6\,48 (R$ 36\,23)\, arte estendida US$ 7\,89 (R$ 44
- \,11)\, halo foil US$ 57\,15 (R$ 319\,54)\nFala: Hoje\, no Scryfall\, a co
- mum sai por uns 36 reais. A halo foil passa de 57 dólares.\n\nCena 5\, un
- s 4 s\nNa tela: Compra agora ou espera cair? Uns 7\,9 mil decks de Command
- er têm a Kiora no EDHREC\nFala: Quase 8 mil decks usam a Kiora. Compra ag
- ora ou espera assentar?\n\n\nPasso a passo:\n1. Grave um áudio por cena n
- o Gravador do iPhone\, num lugar silencioso\, com o celular a um palmo da 
- boca.\n2. Fale do jeito que diria na mesa\, sem pressa\, com meio segundo 
- de silêncio antes e depois.\n3. Nomeie os áudios cena_1\, cena_2\, cena_
- 3\, cena_4 e cena_5.\n4. Mande os áudios ao Claude no projeto MGT strateg
- y (pode ser respondendo à mensagem desta tarefa) dizendo "áudios do TikT
- ok de 2026-12-06".\n\nValores em reais pela cotação de 2 dez (Banco Cent
- ral\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-0
- 6/#gravacao
+  Cada um que sai da mão puxa uma mágica grátis.\n\nCena 3\, uns 5 s\nNa
+  tela: Nauctis\, a coleção do fundo do mar. A primeira prévia saiu em 1
+ 3 de novembro\nFala: O motivo é Nauctis\, a coleção do fundo do mar. O 
+ preço pulou logo depois da prévia.\n\nCena 4\, uns 5 s\nNa tela: Kiora n
+ o Brasil: comum R$ 14\,90 a R$ 29\,99 e foil R$ 16 a R$ 50 na LigaMagic\; 
+ Scryfall US$ 6\,48 (R$ 36\,23)\nFala: No Brasil\, a LigaMagic tem a comum 
+ de 15 a 30 reais.\n\nCena 5\, uns 4 s\nNa tela: Compra agora ou espera cai
+ r? Uns 7\,9 mil decks de Commander têm a Kiora no EDHREC\nFala: Quase 8 m
+ il decks usam a Kiora. Compra agora ou espera assentar?\n\n\nPasso a passo
+ :\n1. Grave um áudio por cena no Gravador do iPhone\, num lugar silencios
+ o\, com o celular a um palmo da boca.\n2. Fale do jeito que diria na mesa\
+ , sem pressa\, com meio segundo de silêncio antes e depois.\n3. Nomeie os
+  áudios cena_1\, cena_2\, cena_3\, cena_4 e cena_5.\n4. Mande os áudios 
+ ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta 
+ tarefa) dizendo "áudios do TikTok de 2026-12-06".\n\nValores em reais pel
+ a cotação de 2 dez (Banco Central\, PTAX).\n\nPauta completa: https://fo
+ ntedemana.com.br/pauta/2026-12-06/#gravacao
 URL:https://fontedemana.com.br/pauta/2026-12-06/#gravacao
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1504,7 +1503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-tiktok@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261206T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: TikTok: Kiora quase quadruplicou com Nauctis
@@ -1516,20 +1515,22 @@ DESCRIPTION:Bolsa de Mana do domingo: quanto a Kiora subiu\, por quê e o p
   comandante de Commander dos monstros marinhos. Você compra agora ou espe
  ra cair?\n\nNo TCGplayer\, a Kiora comum foi de US$ 2\,87 (R$ 16\,05) para
   US$ 10\,99 (R$ 61\,45)\, com Nauctis\, a coleção do fundo do mar\, cheg
- ando. Hoje o Scryfall marca US$ 6\,48 (R$ 36\,23).\n\nFontes: MTG Rocks\, 
- Wargamer\, Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cota
- ção de 2 dez (Banco Central\, PTAX).\n\n#kiora #commander #mtg\n\nFonte 
- de Mana is unofficial Fan Content permitted under the Fan Content Policy. 
- Not approved/endorsed by Wizards. Portions of the materials used are prope
- rty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fi
- xado:\nKiora subiu com Nauctis. Você compra agora para jogar ou espera o 
- preço assentar? Bolsa de Mana: a carta de Commander que mexeu de preço.\
- n\nPasso a passo:\n1. Poste com um som em alta da biblioteca do TikTok\, c
- om volume entre 15% e 20%.\n2. Voz própria não precisa de rótulo de IA.
- \n3. Cole a legenda e fixe o comentário.\n4. Se os áudios não chegarem\
- , poste o vídeo mudo com música em alta.\n\nValores em reais pela cotaç
- ão de 2 dez (Banco Central\, PTAX).\n\nPauta completa: https://fontedeman
- a.com.br/pauta/2026-12-06/#tiktok
+ ando. Hoje o Scryfall marca US$ 6\,48 (R$ 36\,23). No Brasil\, a LigaMagic
+  tem a comum de R$ 14\,90 a R$ 29\,99 e a foil de R$ 16 a R$ 50. No Brasil
+ \, na LigaMagic\, a comum sai de R$ 14\,90 a R$ 29\,99.\n\nFontes: MTG Roc
+ ks\, Wargamer\, Scryfall\, LigaMagic e EDHREC. Mais em fontedemana.com.br\
+ nReais pela cotação de 2 dez (Banco Central\, PTAX).\n\n#kiora #commande
+ r #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan 
+ Content Policy. Not approved/endorsed by Wizards. Portions of the material
+ s used are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n
+ \nComentário fixado:\nKiora subiu com Nauctis. Você compra agora para jo
+ gar ou espera o preço assentar? Bolsa de Mana: a carta de Commander que m
+ exeu de preço.\n\nPasso a passo:\n1. Poste com um som em alta da bibliote
+ ca do TikTok\, com volume entre 15% e 20%.\n2. Voz própria não precisa d
+ e rótulo de IA.\n3. Cole a legenda e fixe o comentário.\n4. Se os áudio
+ s não chegarem\, poste o vídeo mudo com música em alta.\n\nValores em r
+ eais pela cotação de 2 dez (Banco Central\, PTAX).\n\nPauta completa: ht
+ tps://fontedemana.com.br/pauta/2026-12-06/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-06/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1539,7 +1540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-ccxp-threads@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261207T223000Z
 DURATION:PT15M
 SUMMARY:19:30 Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
@@ -1567,7 +1568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261206T012746Z
+DTSTAMP:20261206T021315Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag

@@ -134,7 +134,7 @@
         {
           "cena": "Cena 2, uns 7 s",
           "tela": "O que ela faz: a carta da Kiora, US$ 6,48 (R$ 36,23), conjurou monstro marinho? Ganha outra mágica grátis",
-          "fala": "Kiora joga com kraken, leviatã, polvo e serpente. Cada um que sai da mão puxa uma mágica grátis do topo."
+          "fala": "Kiora joga com kraken, leviatã, polvo e serpente. Cada um que sai da mão puxa uma mágica grátis."
         },
         {
           "cena": "Cena 3, uns 5 s",
@@ -143,8 +143,8 @@
         },
         {
           "cena": "Cena 4, uns 5 s",
-          "tela": "Kiora hoje: comum US$ 6,48 (R$ 36,23), arte estendida US$ 7,89 (R$ 44,11), halo foil US$ 57,15 (R$ 319,54)",
-          "fala": "Hoje, no Scryfall, a comum sai por uns 36 reais. A halo foil passa de 57 dólares."
+          "tela": "Kiora no Brasil: comum R$ 14,90 a R$ 29,99 e foil R$ 16 a R$ 50 na LigaMagic; Scryfall US$ 6,48 (R$ 36,23)",
+          "fala": "No Brasil, a LigaMagic tem a comum de 15 a 30 reais."
         },
         {
           "cena": "Cena 5, uns 4 s",
@@ -174,7 +174,7 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Carta de Magic que quase quadruplicou em semanas: Kiora, Sovereign of the Deep, comandante de Commander dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45), com Nauctis, a coleção do fundo do mar, chegando. Hoje o Scryfall marca US$ 6,48 (R$ 36,23).\n\nFontes: MTG Rocks, Wargamer, Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 2 dez (Banco Central, PTAX).\n\n#kiora #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "Carta de Magic que quase quadruplicou em semanas: Kiora, Sovereign of the Deep, comandante de Commander dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45), com Nauctis, a coleção do fundo do mar, chegando. Hoje o Scryfall marca US$ 6,48 (R$ 36,23). No Brasil, a LigaMagic tem a comum de R$ 14,90 a R$ 29,99 e a foil de R$ 16 a R$ 50. No Brasil, na LigaMagic, a comum sai de R$ 14,90 a R$ 29,99.\n\nFontes: MTG Rocks, Wargamer, Scryfall, LigaMagic e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 2 dez (Banco Central, PTAX).\n\n#kiora #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         },
         {
           "rotulo": "Comentário fixado",

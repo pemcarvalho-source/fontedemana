@@ -7,7 +7,7 @@
  "carta": "pauta/2026-12-06/tiktok/carta.jpg",
  "credito": "Arte: Kiora, Sovereign of the Deep, Chris Rallis",
  "fx": "Reais pela cotação de 2 dez (Banco Central, PTAX)",
- "legenda": "Carta de Magic que quase quadruplicou em semanas: Kiora, Sovereign of the Deep, comandante de Commander dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45), com Nauctis, a coleção do fundo do mar, chegando. Hoje o Scryfall marca US$ 6,48 (R$ 36,23).\n\nFontes: MTG Rocks, Wargamer, Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 2 dez (Banco Central, PTAX).\n\n#kiora #commander #mtg",
+ "legenda": "Carta de Magic que quase quadruplicou em semanas: Kiora, Sovereign of the Deep, comandante de Commander dos monstros marinhos. Você compra agora ou espera cair?\n\nNo TCGplayer, a Kiora comum foi de US$ 2,87 (R$ 16,05) para US$ 10,99 (R$ 61,45), com Nauctis, a coleção do fundo do mar, chegando. Hoje o Scryfall marca US$ 6,48 (R$ 36,23). No Brasil, a LigaMagic tem a comum de R$ 14,90 a R$ 29,99 e a foil de R$ 16 a R$ 50. No Brasil, na LigaMagic, a comum sai de R$ 14,90 a R$ 29,99.\n\nFontes: MTG Rocks, Wargamer, Scryfall, LigaMagic e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 2 dez (Banco Central, PTAX).\n\n#kiora #commander #mtg",
  "comentario": "Kiora subiu com Nauctis. Você compra agora para jogar ou espera o preço assentar? Bolsa de Mana: a carta de Commander que mexeu de preço.",
  "cenas": [
   {
@@ -29,8 +29,8 @@
    "real": "(R$ 36,23)",
    "sub": "Conjurou monstro marinho? Ganha outra mágica grátis",
    "fonte": "Scryfall, 5 dez 2026",
-   "narracao": "Kiora joga com kraken, leviatã, polvo e serpente. Cada um que sai da mão puxa uma mágica grátis do topo.",
-   "segundos": 8
+   "narracao": "Kiora joga com kraken, leviatã, polvo e serpente. Cada um que sai da mão puxa uma mágica grátis.",
+   "segundos": 7.3
   },
   {
    "tipo": "texto",
@@ -46,27 +46,27 @@
    "tipo": "lista",
    "cor": "A",
    "chip": "No bolso",
-   "kicker": "Kiora hoje",
+   "kicker": "Kiora no Brasil",
    "linhas": [
     {
-     "nome": "Comum",
+     "nome": "Comum, LigaMagic",
+     "valor": "R$ 14,90",
+     "real": "a R$ 29,99"
+    },
+    {
+     "nome": "Foil, LigaMagic",
+     "valor": "R$ 16,00",
+     "real": "a R$ 50,00"
+    },
+    {
+     "nome": "Comum, Scryfall",
      "valor": "US$ 6,48",
      "real": "(R$ 36,23)"
-    },
-    {
-     "nome": "Arte estendida",
-     "valor": "US$ 7,89",
-     "real": "(R$ 44,11)"
-    },
-    {
-     "nome": "Halo foil",
-     "valor": "US$ 57,15",
-     "real": "(R$ 319,54)"
     }
    ],
-   "fonte": "Scryfall, 5 dez 2026",
-   "narracao": "Hoje, no Scryfall, a comum sai por uns 36 reais. A halo foil passa de 57 dólares.",
-   "segundos": 6.9
+   "fonte": "LigaMagic e Scryfall, dez 2026",
+   "narracao": "No Brasil, a LigaMagic tem a comum de 15 a 30 reais.",
+   "segundos": 5
   },
   {
    "tipo": "texto",
