@@ -54,6 +54,19 @@
     "fonte": "Foto: Fonte de Mana, 5 dez 2026"
    },
    {
+    "cor": "B",
+    "titulo": "O print autografado",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-print-faerie.jpg",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "Faerie Macabre em print <b>exclusivo da CCXP26</b>, com a minha carta autografada ao lado"
+     }
+    ],
+    "fonte": "Foto: Fonte de Mana"
+   },
+   {
     "cor": "G",
     "titulo": "Prints dos originais",
     "cheia": true,
@@ -65,6 +78,19 @@
      }
     ],
     "fonte": "Fonte: Scryfall e painel da Nathanna Érica no estande da Hasbro"
+   },
+   {
+    "cor": "W",
+    "titulo": "Levei para casa",
+    "cheia": true,
+    "carta": "pauta/2026-12-06/ccxp/foto-levei.jpg",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "Dois desenhos autografados dela: um <b>Goblin Chieftain</b> e um de <b>Animais Fantásticos</b>"
+     }
+    ],
+    "fonte": "Foto: Fonte de Mana"
    },
    {
     "cor": "R",
