@@ -178,6 +178,18 @@ As mãos do Paulo na mesa, filmadas de cima, com a carta física e os marcadores
 
 Uma mecânica em duas peças. **Lado B**: as 5 subestimadas, com poucos decks do tema no EDHREC (número e percentual na tela), preço baixo e um motivo claro para entrar. **Lado A**: as 5 mais jogadas do tema no EDHREC. A segunda peça lembra a primeira ("lembra das subestimadas?"). Começa com marcadores +1/+1 (filas do `plano.json`); depois fichas, sacrifício, landfall e proliferar, com aprovação do Paulo. "Subestimada" e "mais jogada" sempre com o número do EDHREC, nunca opinião solta, e o texto da carta conferido no Scryfall. Cartas de carrossel de referência não entram (regra de ouro).
 
+## Picsart no acabamento (pedido do Paulo em 6/12/2026)
+
+"Com o intuito de melhorar a qualidade artística (frames, imagens, edições, composição) dos conteúdos conectei o Picsart. Ele sempre deve ser usado para elaboração dos conteúdos." A identidade continua a mesma: cores, selo e tom da Fonte de Mana.
+- **Vídeo (Reels e TikTok):** a montagem final é uma cena da Picsart. As partes narradas pelo `tiktok.cjs` entram como clipes; títulos, selos, transições e legendas animadas vêm do catálogo da Picsart (`picsart_scene_capabilities`, `picsart_scene_templates`; categorias title_card, editorial, motion_graphics, typography). Antes de entregar: `picsart_scene_validate` e `picsart_scene_contact_sheet`.
+- **Carrossel:** a capa e as telas de destaque (como os selos do Termômetro) são compostas numa cena da Picsart com a arte da carta; as outras telas continuam no `carrossel.cjs`, para manter a identidade.
+- **Custo:** montar, validar, ver quadros e exportar (`picsart_scene_export`) são grátis. Geração por IA gasta crédito: só com o ok do Paulo, e nunca para imagem com produto da Wizards (Fan Content).
+- **Mídia:** a cena só aceita URL pública: arquivos já publicados em fontedemana.com.br/pauta/... e imagens do Scryfall (cards.scryfall.io).
+- **Arquivo final:** o proxy da sessão bloqueia baixar de gcdn e de upload.picsart.com. O vídeo final fica no Picsart Drive, numa pasta com a data, e o aviso da pauta diz o caminho (como na entrevista da CCXP de 6/12). Imagem em alta para o repositório: `picsart_scene_contact_sheet` de uma cena com crop, até 1000 px por bloco, emendados localmente.
+- **Transcrição:** a da Picsart erra os tempos em vídeo longo; transcreva em blocos de 20 s.
+- **Fonte de texto:** se uma fonte da marca não carregar na Picsart, avise; não troque por outra.
+- **Sem as ferramentas da Picsart na sessão** (tarefa agendada, por exemplo): monte como sempre e escreva "acabamento Picsart pendente" no aviso e na mensagem final. A conversa que juntar a narração faz o acabamento.
+
 ## Formatos dos pilares que já existiam
 
 - **Top 5**: uma carta por tela com imagem, decks no EDHREC e preço; número no título da capa; CTA com motivo para salvar.

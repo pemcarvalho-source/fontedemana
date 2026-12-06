@@ -1,5 +1,5 @@
 {
-  "versao": "2026-11-30 v5.15",
+  "versao": "2026-12-06 v5.16",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -402,6 +402,27 @@
       ],
       "sugestao": "Gancho: o valor total na tela (\"Meu fichário vale R$ X. Eu não fazia ideia.\" só se for verdade). Carrossel: o valor, as 5 mais caras com a carta cheia, como escanear em lote e o que é grátis.",
       "cuidado": "Publi na primeira linha. Nada de \"ganhei R$ X\": valor de mercado não é o que uma loja pagaria. Sem prints de endereço ou de dados pessoais."
+    },
+    {
+      "dia": "2026-12-10",
+      "pilar": "termometro",
+      "motivo": "Pedido do Paulo em 6/12/2026: notícia e rumor de coleção nova rendem discussão e devem virar conteúdo; o que não tiver duas fontes entra rotulado como rumor. Entra no lugar do Top 5 de quinta porque a semana já tem o Top 5 Lado A na segunda (7/12); a fila do Top 5 só anda uma semana.",
+      "tema": "Universes Beyond 2027: duas coleções ainda sem nome. Elden Ring, Dune, Warcraft: o que é fato e o que é boato",
+      "material": [
+        "Ponto de partida: lista do ComicBook.com de 4/12/2026 (\"10 New Universes Beyond Sets We Could See in Magic: The Gathering\", de Erik Hodges). É lista de desejos, sem vazamento: Final Fantasy (segunda coleção), Elden Ring/Dark Souls, Bloodborne, Castlevania, Warhammer Fantasy, The Elder Scrolls, Shonen Jump, Warcraft, DC Comics e Transformers. https://comicbook.com/gaming/list/mtg-magic-the-gathering-universes-beyond-sets-we-could-see/",
+        "FATO: 2027 tem três coleções Universes Beyond. Marvel: Darkhold Destiny sai em 9/4/2027, com história original da Marvel (Doutor Estranho e Thor contra Dormammu e Hela). As de 6/8 e 19/11/2027 ainda não têm nome. Fontes: https://magic.wizards.com/en/products/marvel/marvel-darkhold-destiny, https://wpn.wizards.com/en/news/marvel-darkhold-destiny-dates-and-details e https://mtginsider.com/mtg-universes-beyond-set-reveals/.",
+        "FATO: Mark Rosewater, no blog dele (novembro de 2026): \"We've shifted to revealing Universe Beyond sets a bit closer to their release. I promise we will tell you.\" Fontes: https://mtginsider.com/mtg-universes-beyond-set-reveals/ e https://mtgrocks.com/mtg-universes-beyond-reveal-schedule-shift/.",
+        "FATO: Chris Cocks, CEO da Hasbro, na teleconferência do 2º trimestre (julho de 2026): os parceiros de Universes Beyond de 2027 \"will be a bit more fantasy adjacent\", e serão três. Fontes: https://icv2.com/articles/news/view/62920/magic-the-gathering-marvel-super-heroes-passes-lord-rings e o MTG Salvation citando a StarCityGames.",
+        "FATO: Dune já chegou ao Magic como Secret Lair (My Arrakis, My Superdrop, à venda desde 30/11/2026). Fontes: https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop e ICv2.",
+        "FATO: Transformers já teve 15 cartas no Magic, na coleção que saiu com The Brothers' War em 18/11/2022. Fonte: Scryfall (set:bot).",
+        "RUMOR (pista fraca): Elden Ring. O artista Luke Serrano anunciou no Instagram que ilustrou cartas de Universes Beyond, com música da trilha de Elden Ring. Contra: ele usou a mesma gravação num post de 4/10 sobre outro trabalho, e a encomenda pode ser de Secret Lair. Fontes: https://mtginsider.com/mtg-elden-ring-universes-beyond-rumors/ e https://wisevoter.com/world/2026/12/03/artist-hints-elden-ring-magic-crossover (3/12/2026).",
+        "RUMOR (especulação): Dune como coleção completa em 2027, a partir do Secret Lair. Fonte: https://mtginsider.com/dune-mtg-universes-beyond-set/. Não há anúncio.",
+        "RUMOR (sem fonte): World of Warcraft. O MTG Rocks escreveu que o Rosewater \"teria insinuado\", sem link, e que não está confirmado. Não atribua essa frase ao Rosewater.",
+        "DESEJO (sem pista): o resto da lista do ComicBook. A Final Fantasy foi a coleção mais vendida da história do Magic (Hasbro), por isso aparece em toda lista.",
+        "Antes de montar (noite de 9/12), refaça a busca: se a Wizards anunciar uma das duas coleções, ela vira FATO na capa e o resto se ajusta."
+      ],
+      "sugestao": "Carrossel de 7 telas, cada uma com um selo: FATO (anúncio da Wizards ou duas fontes), RUMOR (tem pista, sem confirmação) ou DESEJO (sem pista). Telas: 1 capa \"Elden Ring no Magic? Fato ou boato\"; 2 FATO, o calendário de 2027; 3 FATO, por que ainda não sabemos (Rosewater e Hasbro); 4 RUMOR, Elden Ring, com a pista e o contra-argumento; 5 RUMOR, Dune; 6 DESEJO, a lista do ComicBook (Transformers já teve 15 cartas); 7 CTA \"Qual universo você quer em agosto?\" e \"Salva: quando a Wizards anunciar, a gente volta aqui\". Vídeo: cena 1 rosto \"Elden Ring no Magic? É fato ou boato?\"; uma cena por item com o selo entrando (FATO verde, RUMOR amarelo, DESEJO cinza); fecho com a pergunta. Stories: enquete \"Qual universo você quer em 2027?\" com Elden Ring, Dune, Warcraft e Outro.",
+      "cuidado": "Nenhuma imagem de Elden Ring, Dune, Warcraft ou de outra marca que não seja carta de Magic: use arte de carta do Scryfall (o Dune do Secret Lair, os Transformers de 2022, as cartas da Marvel) e texto. Rumor nunca vira fato no título, na capa nem no gancho. Não diga que o Rosewater falou de Warcraft. Acabamento na Picsart (tools/conteudo/FORMATOS.md, seção Picsart)."
     },
     {
       "dia": "2026-11-25",
