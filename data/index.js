@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Muad'Dib, Prophet Foretold",
   "Vraska, Soul of Stone",
   "Teval, the Balanced Scale",
   "Mr. House, President and CEO",
@@ -60,6 +61,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 62,
+   "date": "2026-12-06",
+   "dateLabel": "Domingo, 6 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "U"
+  },
   {
    "n": 61,
    "date": "2026-12-05",
@@ -269,13 +277,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Sexta, 6 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "G"
-  },
-  {
-   "n": 31,
-   "date": "2026-11-05",
-   "dateLabel": "Quinta, 5 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "U"
   }
  ]
 };
