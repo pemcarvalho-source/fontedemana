@@ -1,7 +1,7 @@
 {
  "data": "2026-12-07",
  "pilar": "top5",
- "tema": "Top 5 #10: as 5 cartas de marcador +1/+1 mais jogadas no Commander (Lado A)",
+ "tema": "Top 5 #10: as cartas de marcador +1/+1 mais jogadas no Commander (Lado A)",
  "item": "Marcadores +1/+1, Lado A: as 5 mais jogadas do tema no EDHREC (lembra o Lado B da semana anterior)",
  "arte": "pauta/2026-12-07/tiktok/arte.jpg",
  "carta": "pauta/2026-12-07/tiktok/carta.jpg",
@@ -14,9 +14,9 @@
    "tipo": "rosto",
    "cor": "G",
    "chip": "Top 5 #10",
-   "kicker": "Marcadores +1/+1, Lado A",
-   "titulo": "As 5 mais jogadas do tema",
-   "sub": "Lembra das subestimadas? Agora as que estão em centenas de milhares de decks.",
+   "kicker": "Top 5 de Commander, pelo EDHREC",
+   "titulo": "As cartas de marcador +1/+1 mais jogadas",
+   "sub": "Lembra das subestimadas? Agora as 5 cartas de marcador que mais aparecem nos decks.",
    "narracao": "Lembra das subestimadas? Agora as 5 mais jogadas.",
    "gravar": "Olhando para a câmera, com um dado na mão como marcador +1/+1. Na palavra \"jogadas\", vira o dado para a câmera.",
    "segundos": 3.6,
@@ -32,7 +32,8 @@
    "sub": "Cada marcador vira 1 de dano onde você quiser",
    "fonte": "EDHREC e LigaMagic, dez 2026",
    "narracao": "Número 5: Walking Ballista. Cada marcador vira um tiro de 1 de dano.",
-   "segundos": 5.4
+   "segundos": 5.4,
+   "arte": "pauta/2026-12-07/tiktok/arte-1.jpg"
   },
   {
    "tipo": "carta",
@@ -44,7 +45,8 @@
    "sub": "Todo marcador +1/+1 nas suas criaturas vem em dobro",
    "fonte": "EDHREC e LigaMagic, dez 2026",
    "narracao": "Número 4: Branching Evolution. Todo marcador entra em dobro.",
-   "segundos": 3.9
+   "segundos": 3.9,
+   "arte": "pauta/2026-12-07/tiktok/arte-2.jpg"
   },
   {
    "tipo": "carta",
@@ -56,7 +58,8 @@
    "sub": "Guarda os marcadores de quem sai e passa adiante",
    "fonte": "EDHREC e LigaMagic, dez 2026",
    "narracao": "Número 3: The Ozolith. A criatura morre, mas os marcadores ficam.",
-   "segundos": 4.7
+   "segundos": 4.7,
+   "arte": "pauta/2026-12-07/tiktok/arte-3.jpg"
   },
   {
    "tipo": "carta",
@@ -68,7 +71,8 @@
    "sub": "1 carta por criatura com marcador, e todas indestrutíveis",
    "fonte": "EDHREC e LigaMagic, dez 2026",
    "narracao": "Número 2: Inspiring Call. Compra cartas e escapa do board wipe.",
-   "segundos": 4.7
+   "segundos": 4.7,
+   "arte": "pauta/2026-12-07/tiktok/arte-4.jpg"
   },
   {
    "tipo": "carta",
@@ -80,7 +84,8 @@
    "sub": "Dobra os marcadores e as fichas que você cria",
    "fonte": "EDHREC e LigaMagic, dez 2026",
    "narracao": "E a número 1: Doubling Season, em quase 500 mil decks.",
-   "segundos": 4.7
+   "segundos": 4.7,
+   "arte": "pauta/2026-12-07/tiktok/arte-5.jpg"
   }
  ],
  "rostoGravado": true

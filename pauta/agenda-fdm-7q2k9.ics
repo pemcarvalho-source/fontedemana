@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-03-gravacao@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261202T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-tiktok@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 Lado B: marcadores +1/+1 que quase ninguém jog
@@ -105,7 +105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Top 5 Lado B: 5 cartas de marcador +1/+1 que
@@ -130,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -157,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-feed@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 Lado B: 5 cartas de marcador +1/+1 que 
@@ -209,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -233,7 +233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -258,7 +258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-reels@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 Lado B: 5 cartas de marcador +1
@@ -305,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-03-comentarios@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -327,7 +327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -376,7 +376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -411,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -438,7 +438,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -465,7 +465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -510,7 +510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -534,7 +534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -559,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -603,7 +603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -625,7 +625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -667,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -700,7 +700,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -724,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -778,7 +778,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: A IA tirou o combo do meu deck\, e foi isso 
@@ -805,7 +805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -832,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-feed@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: A IA tirou o combo do meu deck\,
@@ -891,7 +891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -915,7 +915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -940,7 +940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-reels@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: A IA tirou o combo do meu deck\, e fo
@@ -995,7 +995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-parceria@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: scanner em lote
@@ -1027,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-comentarios@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1049,7 +1049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Entrevista com a Nathanna Érica (collab)
@@ -1087,7 +1087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Entrevista com a Nathanna Érica
@@ -1120,7 +1120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Fui à CCXP atrás de Magic
@@ -1167,7 +1167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-gravacao@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261205T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1206,7 +1206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-tiktok@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Kiora quase quadruplicou com Nauctis
@@ -1248,7 +1248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Kiora\, Sovereign of the Deep quase quadrupl
@@ -1276,7 +1276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1303,7 +1303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-feed@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kiora\, Sovereign of the Deep 
@@ -1355,7 +1355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1379,7 +1379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1404,7 +1404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-reels@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Kiora\, Sovereign of the Deep quase q
@@ -1451,7 +1451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-comentarios@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261207T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1473,7 +1473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-ccxp-threads@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261207T223000Z
 DURATION:PT15M
 SUMMARY:19:30 Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
@@ -1501,7 +1501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-gravacao@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261206T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1510,41 +1510,41 @@ DESCRIPTION:Top 5 #10\, Lado A dos marcadores +1/+1: as 5 cartas de marcado
  om um dado na mão\; as outras cenas são cartas geradas\, com a sua voz p
  or baixo.\n\nArquivos:\n- Vídeo mudo (para conferir o ritmo): https://fon
  tedemana.com.br/pauta/2026-12-07/tiktok/tiktok-mudo.mp4\n\nRoteiro de grav
- ação:\nCena 1\, rosto\, uns 4 s\nNa tela: Marcadores +1/+1\, Lado A: As 
- 5 mais jogadas do tema\nComo gravar: Rosto: Olhando para a câmera\, com u
- m dado na mão como marcador +1/+1. Na palavra "jogadas"\, vira o dado par
- a a câmera.\nFala: Lembra das subestimadas? Agora as 5 mais jogadas.\n\nC
- ena 2\, só a voz\, uns 5 s\nNa tela: #5 Walking Ballista: 298.040 decks n
- o EDHREC\, Cada marcador vira 1 de dano onde você quiser\, R$ 47\,72\nCom
- o gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: Número 5: Wal
- king Ballista. Cada marcador vira um tiro de 1 de dano.\n\nCena 3\, só a 
- voz\, uns 5 s\nNa tela: #4 Branching Evolution: 332.182 decks no EDHREC\, 
- Todo marcador +1/+1 nas suas criaturas vem em dobro\, R$ 48\,71\nComo grav
- ar: Só a voz: pode gravar em vídeo ou áudio\nFala: Número 4: Branching
-  Evolution. Todo marcador entra em dobro.\n\nCena 4\, só a voz\, uns 5 s\
- nNa tela: #3 The Ozolith: 365.568 decks no EDHREC\, Guarda os marcadores d
- e quem sai e passa adiante\, R$ 194\,54\nComo gravar: Só a voz: pode grav
- ar em vídeo ou áudio\nFala: Número 3: The Ozolith. A criatura morre\, m
- as os marcadores ficam.\n\nCena 5\, só a voz\, uns 5 s\nNa tela: #2 Inspi
- ring Call: 410.651 decks no EDHREC\, 1 carta por criatura com marcador\, e
-  todas indestrutíveis\, R$ 3\,45\nComo gravar: Só a voz: pode gravar em 
- vídeo ou áudio\nFala: Número 2: Inspiring Call. Compra cartas e escapa 
- do board wipe.\n\nCena 6\, só a voz\, uns 4 s\nNa tela: #1 Doubling Seaso
- n: 498.214 decks no EDHREC\, Dobra os marcadores e as fichas que você cri
- a\, R$ 137\,69\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nF
- ala: E a número 1: Doubling Season\, em quase 500 mil decks.\n\n\nPasso a
-  passo:\n1. Celular na vertical\, câmera da frente\, na altura dos olhos\
- , a um braço de distância.\n2. Rosto na metade de cima da tela: o títul
- o entra embaixo dele\, na altura do peito.\n3. Luz de frente (de frente pa
- ra a janela) e fundo arrumado\; a estante de cartas é ótima.\n4. Desligu
- e o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) para as cores não lava
- rem.\n5. Um vídeo por cena\, falando para a câmera\, com meio segundo de
-  silêncio antes e depois\; nomeie cena_1\, cena_2... e mande todos juntos
- .\n6. Nas cenas sem rosto\, só a voz conta: pode gravar em vídeo ou só 
- o áudio.\n7. Mande os 6 vídeos ou áudios ao Claude no projeto MGT strat
- egy (pode ser respondendo à mensagem desta tarefa) dizendo "vídeos do Ti
- kTok de 2026-12-07".\n\nPauta completa: https://fontedemana.com.br/pauta/2
- 026-12-07/#gravacao
+ ação:\nCena 1\, rosto\, uns 4 s\nNa tela: Top 5 de Commander\, pelo EDHR
+ EC: As cartas de marcador +1/+1 mais jogadas\nComo gravar: Rosto: Olhando 
+ para a câmera\, com um dado na mão como marcador +1/+1. Na palavra "joga
+ das"\, vira o dado para a câmera.\nFala: Lembra das subestimadas? Agora a
+ s 5 mais jogadas.\n\nCena 2\, só a voz\, uns 5 s\nNa tela: #5 Walking Bal
+ lista: 298.040 decks no EDHREC\, Cada marcador vira 1 de dano onde você q
+ uiser\, R$ 47\,72\nComo gravar: Só a voz: pode gravar em vídeo ou áudio
+ \nFala: Número 5: Walking Ballista. Cada marcador vira um tiro de 1 de da
+ no.\n\nCena 3\, só a voz\, uns 5 s\nNa tela: #4 Branching Evolution: 332.
+ 182 decks no EDHREC\, Todo marcador +1/+1 nas suas criaturas vem em dobro\
+ , R$ 48\,71\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala
+ : Número 4: Branching Evolution. Todo marcador entra em dobro.\n\nCena 4\
+ , só a voz\, uns 5 s\nNa tela: #3 The Ozolith: 365.568 decks no EDHREC\, 
+ Guarda os marcadores de quem sai e passa adiante\, R$ 194\,54\nComo gravar
+ : Só a voz: pode gravar em vídeo ou áudio\nFala: Número 3: The Ozolith
+ . A criatura morre\, mas os marcadores ficam.\n\nCena 5\, só a voz\, uns 
+ 5 s\nNa tela: #2 Inspiring Call: 410.651 decks no EDHREC\, 1 carta por cri
+ atura com marcador\, e todas indestrutíveis\, R$ 3\,45\nComo gravar: Só 
+ a voz: pode gravar em vídeo ou áudio\nFala: Número 2: Inspiring Call. C
+ ompra cartas e escapa do board wipe.\n\nCena 6\, só a voz\, uns 4 s\nNa t
+ ela: #1 Doubling Season: 498.214 decks no EDHREC\, Dobra os marcadores e a
+ s fichas que você cria\, R$ 137\,69\nComo gravar: Só a voz: pode gravar 
+ em vídeo ou áudio\nFala: E a número 1: Doubling Season\, em quase 500 m
+ il decks.\n\n\nPasso a passo:\n1. Celular na vertical\, câmera da frente\
+ , na altura dos olhos\, a um braço de distância.\n2. Rosto na metade de 
+ cima da tela: o título entra embaixo dele\, na altura do peito.\n3. Luz d
+ e frente (de frente para a janela) e fundo arrumado\; a estante de cartas 
+ é ótima.\n4. Desligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) p
+ ara as cores não lavarem.\n5. Um vídeo por cena\, falando para a câmera
+ \, com meio segundo de silêncio antes e depois\; nomeie cena_1\, cena_2..
+ . e mande todos juntos.\n6. Nas cenas sem rosto\, só a voz conta: pode gr
+ avar em vídeo ou só o áudio.\n7. Mande os 6 vídeos ou áudios ao Claud
+ e no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) 
+ dizendo "vídeos do TikTok de 2026-12-07".\n\nPauta completa: https://font
+ edemana.com.br/pauta/2026-12-07/#gravacao
 URL:https://fontedemana.com.br/pauta/2026-12-07/#gravacao
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1554,7 +1554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-tiktok@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261207T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: TikTok: Top 5 #10\, marcadores +1/+1 Lado A
@@ -1586,7 +1586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
@@ -1629,7 +1629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261207T011507Z
+DTSTAMP:20261207T012747Z
 DTSTART:20261212T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Instagram Stories: Stories: começou a LigaFest e a Nathanna 
