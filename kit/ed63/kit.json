@@ -1,0 +1,104 @@
+{
+ "n": 63,
+ "data": "7 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "G",
+   "titulo": "Segunda calma, Thassa's Oracle no Topdeck",
+   "sub": "Nada novo no Commander hoje. Falta <b>uma semana</b> para a atualização de <b>14 de dezembro</b>, e a carta do dia vence o jogo com o grimório vazio.",
+   "credito": "Arte: Pause for Reflection, Alayna Danner"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nos próximos dias",
+    "itens": [
+     {"cor": "A", "html": "<b>9 dez</b>: nova janela de 24 horas para comprar o Zeta Set."},
+     {"cor": "W", "html": "<b>11 a 17 dez</b>: segunda rodada da Festa de Commander de Star Trek."},
+     {"cor": "B", "html": "<b>14 dez</b>: atualização do Commander, com ban, desban, Game Changers e brackets."},
+     {"cor": "A", "html": "<b>16 dez</b>: Secret Lair <i>Doomsdrop</i>, do Doctor Doom. Cartas e preço ainda não saíram."}
+    ],
+    "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Thassa's Oracle",
+   "habilidades": [
+    {"rotulo": "Olhada no topo", "texto": "Ao entrar, olha cards do topo igual à sua devoção ao azul e arruma a compra."},
+    {"rotulo": "Vitória", "texto": "Se a devoção for maior ou igual ao grimório, você vence na hora."},
+    {"rotulo": "Grimório vazio", "texto": "Sem cards no grimório, basta ela entrar, mesmo com devoção zero."}
+   ],
+   "extra": "Em <b>194.086 decks</b> no EDHREC, 7% dos possíveis, e em <b>96 combos</b> na Commander Spellbook. US$ 20,40 no Scryfall.",
+   "credito": "Ilustração de Jesper Ejsing"
+  },
+  "ban": {
+   "numero": "7",
+   "unidade": "DIAS",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num dia só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {"cor": "A", "data": "9 dez", "texto": "Nova janela do Zeta Set"},
+   {"cor": "W", "data": "11 dez", "texto": "Sol Ring nas lojas dos EUA e Japão"},
+   {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Segunda calma, Thassa's Oracle no Topdeck",
+   "pilulas": ["Sem fato novo", "Vitória em 2 manas", "Commander em 14 dez"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nos próximos dias",
+   "itens": [
+    "9 dez: nova janela de 24 horas do Zeta Set.",
+    "14 dez: atualização do Commander, com ban e Game Changers.",
+    "16 dez: Secret Lair do Doctor Doom, cartas ainda não reveladas."
+   ],
+   "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Thassa's Oracle</b> vence o jogo com o grimório vazio.",
+    "Com Demonic Consultation, o combo cabe num turno só.",
+    "Matar ela em resposta não impede a vitória."
+   ]
+  },
+  "cena4": {
+   "texto": "Falta uma semana para a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic que vence o jogo e a agenda da semana: segunda calma, sem fato novo confirmado.\n\nNa quarta, 9 de dezembro, abre mais uma janela de 24 horas para comprar o Zeta Set. De 11 a 17 de dezembro tem a segunda rodada da Festa de Commander de Star Trek. Em 14 de dezembro sai a atualização do Commander, num dia só dela, com ban, desban, Game Changers e brackets. E em 16 de dezembro chega o Secret Lair do Doctor Doom, ainda sem cartas reveladas.\n\nNo Topdeck do Dia, Thassa's Oracle. Ao entrar, ela olha cards do topo igual à sua devoção ao azul e, se esse número for maior ou igual ao tamanho do grimório, você vence. Com o grimório vazio, basta ela entrar. Está em 194.086 decks no EDHREC e em 96 combos na Commander Spellbook, e sai a US$ 20,40 no Scryfall.\n\nPega no pulo: matar a Oráculo em resposta não salva a mesa. Só anular a habilidade ou devolver cards ao grimório.\n\nVocê joga contra Thassa's Oracle na sua mesa ou ela só aparece no cEDH?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Pause for Reflection, Alayna Danner. Topdeck: Thassa's Oracle, Jesper Ejsing.\n\n#thassasoracle #commander #mtg",
+  "legendaVideo": "Commander e Magic numa segunda calma: falta uma semana para a atualização do Commander de 14 de dezembro.\n\nNo Topdeck, Thassa's Oracle, a carta de duas manas que vence o jogo com o grimório vazio. Está em 194.086 decks no EDHREC e em 96 combos.\n\nQual carta você acha que muda de lugar em 14 de dezembro?\n\nTudo em fontedemana.com.br\n\n#thassasoracle #commander #mtg",
+  "threadsPost": "Segunda calma no Commander, sem fato novo confirmado. Falta uma semana para a atualização de 14 de dezembro. No Topdeck, Thassa's Oracle: duas manas, vence o jogo se a devoção ao azul for maior ou igual ao grimório. Com o grimório vazio, basta entrar. Está em 194.086 decks no EDHREC e em 96 combos. Na sua mesa ela aparece ou é coisa de cEDH? fontedemana.com.br",
+  "threadsFio": [
+   "Segunda calma no Commander, sem fato novo confirmado. A atualização do Commander segue marcada para 14 de dezembro, daqui a uma semana, com ban, desban, Game Changers e brackets na mesa.",
+   "Antes disso, na quarta, 9 de dezembro, abre mais uma janela de 24 horas para o Zeta Set. De 11 a 17 de dezembro tem a segunda rodada da Festa de Commander de Star Trek. E em 16 de dezembro chega o Secret Lair do Doctor Doom.",
+   "No Topdeck do Dia, Thassa's Oracle. Ao entrar, ela olha cards do topo igual à sua devoção ao azul. Se esse número for maior ou igual ao tamanho do grimório, você vence. Com o grimório vazio, basta ela entrar.",
+   "Pega no pulo: matar a Oráculo em resposta ao gatilho não salva ninguém. A habilidade já está na pilha. Para parar, só anulando a habilidade, como Stifle faz, ou pondo cards de volta no grimório.",
+   "Ela está em 194.086 decks no EDHREC, 7% dos possíveis, e em 96 combos na Commander Spellbook, como Demonic Consultation e Tainted Pact. Sai a US$ 20,40 no Scryfall. Edição completa em fontedemana.com.br"
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Thassa's Oracle está em 194.086 decks de Commander e vence o jogo por duas manas. Na sua mesa, alguém já ganhou com ela?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Segunda sem fato novo sobre Commander; a atualização de 14 dez e o Doomsdrop já estavam na agenda.",
+  "storyPergunta": "Já perdeu uma partida para a Thassa's Oracle?",
+  "enquete": {
+   "pergunta": "Thassa's Oracle na sua mesa?",
+   "opcoes": ["Jogo com ela", "Já perdi pra ela", "Nunca vi"]
+  }
+ }
+}
