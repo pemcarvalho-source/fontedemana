@@ -1,6 +1,8 @@
 {
   "data": "2026-12-07",
   "fx": "Valores em reais pela cotação de 2 dez, US$ 1 = R$ 5,5912 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "ccxp-threads",
@@ -92,11 +94,11 @@
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "TikTok: Top 5 #10, marcadores +1/+1 Lado A",
+      "titulo": "Top 5 #10, marcadores +1/+1 Lado A",
       "oQue": "Vídeo do Top 5 com as 5 cartas de marcador +1/+1 mais jogadas no EDHREC, lembrando o Lado B de 3/12. A mesma legenda e o mesmo vídeo vão para o Reels das 19:00.",
       "arquivos": [
         {
-          "nome": "Vídeo narrado",
+          "nome": "Vídeo do TikTok narrado",
           "url": "https://fontedemana.com.br/pauta/2026-12-07/tiktok/tiktok-narrado.mp4"
         }
       ],
@@ -114,6 +116,213 @@
         "Poste com um som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
         "Voz própria não precisa de rótulo de IA.",
         "Fixe o comentário."
+      ],
+      "audio": {
+        "estilo": "Animado de ranking: eletrônico ou funk instrumental com batida marcada.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Um acento na entrada de cada posição.",
+        "busca": [
+          "upbeat",
+          "countdown",
+          "energetic beat"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "12:30",
+      "rede": "Threads",
+      "titulo": "Debate: Toda mesa tem um #4: o que pede pra ler a carta de novo",
+      "oQue": "Post de debate do conteúdo original de hoje (Toda mesa tem um) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Pedir pra ler a carta de novo não é chatice. É regra.\n\nNas regras de torneio da Wizards, todo jogador pode pedir o texto oficial de uma carta que consegue descrever. Mesmo assim tem mesa que bufa quando alguém pede pela terceira vez, e tem quem jogue com a Possibility Storm só pra ver todo mundo relendo.\n\nNa sua mesa, quem pede pra ler mais: quem está começando ou quem joga há anos?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete: quem está começando ou quem joga há anos",
+        "Toque em Adicionar tópico e escolha Magic the Gathering.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "12:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Toda mesa tem um #4: o que pede pra ler a carta de novo",
+      "origem": "original:2026-12-07",
+      "oQue": "Carrossel original de 5 imagens (Toda mesa tem um): Toda mesa tem um #4: o que pede pra ler a carta de novo. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 5",
+          "url": "https://fontedemana.com.br/pauta/2026-12-07/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 5",
+          "url": "https://fontedemana.com.br/pauta/2026-12-07/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 5",
+          "url": "https://fontedemana.com.br/pauta/2026-12-07/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 5",
+          "url": "https://fontedemana.com.br/pauta/2026-12-07/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 5",
+          "url": "https://fontedemana.com.br/pauta/2026-12-07/original/carrossel-05.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander: toda mesa tem um jogador que pede pra ler a carta de novo. Quem é na sua?\n\nToda mesa tem um #4. Ele lê, relê e pergunta o que a carta faz com a criatura dele. E a carta favorita dele é a Possibility Storm, que transforma cada mágica em outra carta para ler.\n\nA boa notícia: ele está certo. Pelas regras de torneio da Wizards (seção 3.6), todo jogador tem direito de ver o texto oficial de uma carta que consegue descrever. Na mesa casual, a dica é simples: carta nova, leia em voz alta na primeira vez.\n\nNa sua mesa, quem pede pra ler de novo: você, sempre a mesma pessoa ou todo mundo?\n\nFontes: Scryfall (texto e preço), Magic Tournament Rules e o blog de regras dos juízes de Magic. Valores em reais pela cotação de 2 dez (Banco Central, PTAX).\nfontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 5 imagens na ordem, da 1 à 5.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Animado de ranking: eletrônico ou funk instrumental com batida marcada.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Um acento na entrada de cada posição.",
+        "busca": [
+          "upbeat",
+          "countdown",
+          "energetic beat"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Na sua mesa, quem pede pra ler a carta de novo? com Eu mesmo, Sempre a mesma pessoa e Todo mundo.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Thassa's Oracle no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed63/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Top 5 #10: as cartas de marcador +1/+1 mais jogadas…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-07/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander de marcadores +1/+1: qual carta de marcador não sai do seu deck?\n\nLembra das 5 subestimadas do Lado B? Agora o Lado A, as mais jogadas, contadas pelo número de decks no EDHREC.\n\n5. Walking Ballista, 298.040 decks, R$ 47,72\n4. Branching Evolution, 332.182 decks, R$ 48,71\n3. The Ozolith, 365.568 decks, R$ 194,54\n2. Inspiring Call, 410.651 decks, R$ 3,45\n1. Doubling Season, 498.214 decks, R$ 137,69\n\nFaltou alguma? Qual seria a sua número 1?\n\nFontes: EDHREC (decks), Scryfall (texto) e LigaMagic (preço médio, dez 2026).\nTodo dia tem mais em fontedemana.com.br\n\n#doublingseason #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Faltou alguma? Qual seria a sua número 1: Doubling Season, Inspiring Call, The Ozolith ou outra que você joga? Toda quinta tem Top 5 aqui, e o Lado B dos marcadores saiu em 3/12. fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Animado de ranking: eletrônico ou funk instrumental com batida marcada.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Um acento na entrada de cada posição.",
+        "busca": [
+          "upbeat",
+          "countdown",
+          "energetic beat"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]
