@@ -1,0 +1,60 @@
+{
+  "data": "2026-12-13",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "ligafest-reels",
+      "hora": "11:00",
+      "rede": "Reels",
+      "titulo": "Extra: Reels com a Nathanna na LigaFest (collab), #3 da série",
+      "oQue": "Peça extra; o Debate do dia continua. O vídeo é montado com as gravações de sábado e o link entra aqui quando ficar pronto. Poste assim que estiver pronto, enquanto o evento está acontecendo. A legenda é ajustada às respostas dela.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Reencontrei a Nathanna Érica na LigaFest: goblin ou fada, qual deu mais trabalho para recortar? Ela responde no vídeo.\n\nÉ o #3 da série As cartas da Nathanna, que teve o Chefe Goblin na terça e a Fada Macabra na sexta. Hoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita.\n\nArte e entrevista: @theartofnathannaerica\n\nMais no fontedemana.com.br\n\n#ligafest #mtg #commander\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Que carta você levaria para a Nathanna autografar? Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Convide @theartofnathannaerica como colaboradora.",
+        "Localização: Centro de Convenções Frei Caneca.",
+        "Cole a legenda e fixe o comentário."
+      ]
+    },
+    {
+      "id": "ligafest-tiktok",
+      "hora": "13:30",
+      "rede": "TikTok",
+      "titulo": "Extra: TikTok com a Nathanna na LigaFest",
+      "oQue": "O mesmo vídeo do Reels, com a mesma legenda.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Reencontrei a Nathanna Érica na LigaFest: goblin ou fada, qual deu mais trabalho para recortar? Ela responde no vídeo.\n\nÉ o #3 da série As cartas da Nathanna, que teve o Chefe Goblin na terça e a Fada Macabra na sexta. Hoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita.\n\nArte e entrevista: @theartofnathannaerica\n\nMais no fontedemana.com.br\n\n#ligafest #mtg #commander\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Que carta você levaria para a Nathanna autografar? Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Poste com o áudio original.",
+        "Cole a legenda e fixe o comentário."
+      ]
+    },
+    {
+      "id": "ligafest-enviar-cartas",
+      "hora": "21:45",
+      "rede": "Gravação",
+      "titulo": "Mandar as fotos das cartas assinadas para o carrossel de segunda",
+      "oQue": "Mande na conversa com o Claude a foto de cada carta assinada (Splinter Twin, Konstrari Charm, Hellkite Courser e o que mais conseguir) e as fotos dos artistas assinando, se eles toparam. O carrossel sai na segunda às 16:30.",
+      "passos": [
+        "Uma foto por carta, na vertical e em fundo liso.",
+        "Diga quais artistas toparam ser marcados e o @ de cada um."
+      ]
+    }
+  ]
+}

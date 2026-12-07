@@ -23,6 +23,63 @@
         "Story 2: a foto da sua Fada Macabra autografada (pauta/2026-12-06/ccxp/capa-faerie.jpg) e a caixa de perguntas com o texto.",
         "Marque @theartofnathannaerica no story 2."
       ]
+    },
+    {
+      "id": "ligafest-gravar",
+      "hora": "09:00",
+      "rede": "Gravação",
+      "titulo": "LigaFest: o que gravar com a Nathanna e as fotos das cartas",
+      "oQue": "Você vai nos dois dias, meio período. De preferência grave a Nathanna no sábado, para o vídeo sair no domingo, último dia do evento. As perguntas não repetem a CCXP (Bitterblossom, Wanderwine, o convite, o processo e o foil já saíram). As fotos das cartas assinadas viram o carrossel de segunda.",
+      "roteiro": [
+        {
+          "cena": "Cena 1, você, uns 3 s",
+          "tela": "Você na frente da mesa dela, com o cartaz da LigaFest atrás se der",
+          "fala": "Vim na LigaFest reencontrar a Nathanna."
+        },
+        {
+          "cena": "Cena 2, pergunta 1",
+          "tela": "Você e ela; se der, o print do Chefe Goblin e a sua Fada Macabra na mesa",
+          "fala": "Goblin ou fada: qual deu mais trabalho para recortar? E quanto tempo leva uma carta?"
+        },
+        {
+          "cena": "Cena 3, pergunta 2",
+          "tela": "Ela respondendo",
+          "fala": "Na CCXP você contou que nem conhecia o jogo. E agora, já jogou uma partida?"
+        },
+        {
+          "cena": "Cena 4, pergunta 3",
+          "tela": "Ela autografando, se ela topar",
+          "fala": "Uma dica para quem traz carta para você autografar."
+        },
+        {
+          "cena": "Cena 5, opcional",
+          "tela": "Ela lendo no seu celular dois ou três comentários de seguidores",
+          "fala": "Pediram estas cartas em papel recortado. Qual você faria?"
+        },
+        {
+          "cena": "Cena 6, você, uns 4 s",
+          "tela": "Você para a câmera",
+          "fala": "Que carta você levaria para ela autografar? Comenta."
+        }
+      ],
+      "passos": [
+        "Celular na vertical e Vídeo HDR desligado. Um vídeo por pergunta, num canto mais silencioso; segure o celular perto de quem fala.",
+        "Peça autorização para gravar e confirme a collab de novo (@theartofnathannaerica).",
+        "Fotos para segunda: cada carta assinada sozinha, na vertical e em fundo liso, e, se o artista topar, ele assinando. Splinter Twin: leve a da Special Guests, que é arte da Marina Banker.",
+        "Hellkite Courser com o Caio Monteiro e Konstrari Charm com a Matheus Graef, se der tempo nos dois dias.",
+        "Nada de rosto de desconhecido em close, de criança ou de jogador de torneio."
+      ]
+    },
+    {
+      "id": "ligafest-enviar",
+      "hora": "22:00",
+      "rede": "Gravação",
+      "titulo": "Mandar as gravações da Nathanna para o vídeo de domingo",
+      "oQue": "Mande na conversa com o Claude os vídeos das cenas 1 a 6, o que mudou nas respostas e se ela confirmou a collab. O vídeo sai a partir disso, com acabamento na Picsart, para postar no domingo.",
+      "passos": [
+        "Mande os vídeos juntos, numa mensagem só.",
+        "Se gravou no domingo, mande no domingo de manhã: o vídeo sai à tarde."
+      ]
     }
   ]
 }
