@@ -6,8 +6,8 @@
  "arte": "pauta/2026-12-08/tiktok/arte.jpg",
  "carta": "pauta/2026-12-08/tiktok/carta.jpg",
  "credito": "Arte: Goblin Chieftain, Nathanna Erica",
- "fx": "Reais pela cotação de 4 dez, US$ 1 = R$ 5,6934 (Banco Central, PTAX)",
- "legenda": "Carta de Magic de 2009 que ainda está em mais de 66 mil decks de Commander: o Goblin Chieftain (Chefe Goblin). Você joga de goblins? Com qual comandante?\n\nAs cartas da Nathanna #1. Ele nasceu no Magic 2010, com arte de Sam Wood, e em janeiro de 2026 ganhou a versão de papel recortado da @theartofnathannaerica, ilustradora de São Paulo, na Special Guests.\n\nO que faz: ímpeto e +1/+1 para todos os seus outros goblins. Com Krenko, Mob Boss e Skirk Prospector vira combo de goblins infinitos com ímpeto.\n\nA versão da Nathanna sai por US$ 5,20 (R$ 29,61) no Scryfall, valor de mercado e não de venda. Reais pela cotação de 4 dez (Banco Central, PTAX).\n\nFontes: Scryfall, EDHREC e Commander Spellbook. Mais em fontedemana.com.br\n\n#goblins #commander #mtg",
+ "fx": null,
+ "legenda": "Carta de Magic de 2009 que ainda está em mais de 66 mil decks de Commander: o Goblin Chieftain (Chefe Goblin). Você joga de goblins? Com qual comandante?\n\nAs cartas da Nathanna #1. Ele nasceu no Magic 2010, com arte de Sam Wood, e em janeiro de 2026 ganhou a versão de papel recortado da @theartofnathannaerica, ilustradora de São Paulo, na Special Guests.\n\nO que faz: ímpeto e +1/+1 para todos os seus outros goblins. Com Krenko, Mob Boss e Skirk Prospector vira combo de goblins infinitos com ímpeto.\n\nNo Brasil, o preço médio na LigaMagic é R$ 41,75 (dez 2026), valor de mercado e não de venda.\n\nFontes: Scryfall, EDHREC, Commander Spellbook e LigaMagic. Mais em fontedemana.com.br\n\n#goblins #commander #mtg",
  "comentario": "Você joga de goblins? Krenko, Zada, Grub ou outro comandante? Na sexta tem a #2 das cartas da Nathanna.",
  "cenas": [
   {
@@ -36,9 +36,8 @@
    "kicker": "Nathanna Érica, Special Guests 2026",
    "carta": "pauta/2026-12-08/tiktok/carta-2.jpg",
    "sub": "Papel recortado, feito em São Paulo",
-   "valor": "US$ 5,20",
-   "real": "(R$ 29,61)",
-   "fonte": "Scryfall, 7 dez 2026",
+   "valor": "R$ 41,75",
+   "fonte": "Preço médio na LigaMagic, dez 2026",
    "narracao": "Em 2026, virou papel recortado da Nathanna Érica, de São Paulo.",
    "segundos": 4.7
   },
@@ -82,5 +81,6 @@
    "narracao": "E você, joga de goblins?",
    "segundos": 2.5
   }
- ]
+ ],
+ "rostoGravado": false
 }

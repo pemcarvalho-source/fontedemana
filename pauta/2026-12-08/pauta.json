@@ -1,6 +1,6 @@
 {
   "data": "2026-12-08",
-  "fx": "Valores em reais pela cotação de 4 dez, US$ 1 = R$ 5,6934 (Banco Central, PTAX).",
+  "fx": null,
   "avisos": [
     {
       "id": "gravacao",
@@ -28,7 +28,7 @@
         },
         {
           "cena": "Cena 3, uns 5 s",
-          "tela": "Nathanna Érica, Special Guests 2026. Papel recortado, feito em São Paulo. US$ 5,20 (R$ 29,61)",
+          "tela": "Nathanna Érica, Special Guests 2026. Papel recortado, feito em São Paulo. Preço médio na LigaMagic: R$ 41,75",
           "fala": "Em 2026, virou papel recortado da Nathanna Érica, de São Paulo."
         },
         {
@@ -67,14 +67,14 @@
       "oQue": "História de uma carta #4, As cartas da Nathanna #1. Mesmo vídeo e mesma legenda vão para o Reels das 19:00.",
       "arquivos": [
         {
-          "nome": "Vídeo do TikTok",
-          "url": "https://fontedemana.com.br/pauta/2026-12-08/tiktok/tiktok-mudo.mp4"
+          "nome": "Vídeo narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-08/tiktok/tiktok-narrado.mp4"
         }
       ],
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Carta de Magic de 2009 que ainda está em mais de 66 mil decks de Commander: o Goblin Chieftain (Chefe Goblin). Você joga de goblins? Com qual comandante?\n\nAs cartas da Nathanna #1. Ele nasceu no Magic 2010, com arte de Sam Wood, e em janeiro de 2026 ganhou a versão de papel recortado da @theartofnathannaerica, ilustradora de São Paulo, na Special Guests.\n\nO que faz: ímpeto e +1/+1 para todos os seus outros goblins. Com Krenko, Mob Boss e Skirk Prospector vira combo de goblins infinitos com ímpeto.\n\nA versão da Nathanna sai por US$ 5,20 (R$ 29,61) no Scryfall, valor de mercado e não de venda. Reais pela cotação de 4 dez (Banco Central, PTAX).\n\nFontes: Scryfall, EDHREC e Commander Spellbook. Mais em fontedemana.com.br\n\n#goblins #commander #mtg"
+          "texto": "Carta de Magic de 2009 que ainda está em mais de 66 mil decks de Commander: o Goblin Chieftain (Chefe Goblin). Você joga de goblins? Com qual comandante?\n\nAs cartas da Nathanna #1. Ele nasceu no Magic 2010, com arte de Sam Wood, e em janeiro de 2026 ganhou a versão de papel recortado da @theartofnathannaerica, ilustradora de São Paulo, na Special Guests.\n\nO que faz: ímpeto e +1/+1 para todos os seus outros goblins. Com Krenko, Mob Boss e Skirk Prospector vira combo de goblins infinitos com ímpeto.\n\nNo Brasil, o preço médio na LigaMagic é R$ 41,75 (dez 2026), valor de mercado e não de venda.\n\nFontes: Scryfall, EDHREC, Commander Spellbook e LigaMagic. Mais em fontedemana.com.br\n\n#goblins #commander #mtg"
         },
         {
           "rotulo": "Comentário fixado",
@@ -84,8 +84,7 @@
       "passos": [
         "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
         "A voz é sua: não precisa de rótulo de IA.",
-        "Fixe o comentário logo depois de postar.",
-        "Se os áudios não chegarem a tempo, poste o vídeo mudo com uma música em alta."
+        "Fixe o comentário logo depois de postar."
       ]
     }
   ]
