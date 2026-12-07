@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-24",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "natal-stories",
+      "hora": "13:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories de Natal: vai ter Magic na ceia?",
+      "oQue": "Semana de Natal (pedido do Paulo em 7/12): um Stories de engajamento por dia, de 21 a 25/12, ligado ao conteúdo do dia.",
+      "textos": [
+        {
+          "rotulo": "Enquete",
+          "texto": "Véspera de Natal: vai ter Magic com a família?"
+        }
+      ],
+      "passos": [
+        "Sticker de Enquete com Vai ter e Só depois da ceia."
+      ]
+    }
+  ]
+}

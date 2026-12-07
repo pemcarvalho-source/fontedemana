@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-21",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "natal-stories",
+      "hora": "13:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories de Natal: a carta de Natal que não vale no Commander",
+      "oQue": "Semana de Natal (pedido do Paulo em 7/12): um Stories de engajamento por dia, de 21 a 25/12, ligado ao conteúdo do dia.",
+      "textos": [
+        {
+          "rotulo": "Quiz",
+          "texto": "A Wizards dá uma carta de Natal todo ano desde 2006. Ela vale no Commander?"
+        }
+      ],
+      "passos": [
+        "Sticker de Quiz com as opções Vale e Não vale; a certa é Não vale.",
+        "Fundo: a capa do carrossel do dia ou a arte de uma carta de Natal do Scryfall."
+      ]
+    }
+  ]
+}

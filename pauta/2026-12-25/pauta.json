@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-25",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "natal-stories",
+      "hora": "13:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories de Natal: a carta que você ganhou",
+      "oQue": "Semana de Natal (pedido do Paulo em 7/12): um Stories de engajamento por dia, de 21 a 25/12, ligado ao conteúdo do dia.",
+      "textos": [
+        {
+          "rotulo": "Caixa de perguntas",
+          "texto": "Que carta você ganhou (ou queria ganhar) de Natal?"
+        }
+      ],
+      "passos": [
+        "Sticker de Caixa de perguntas com o texto.",
+        "No dia 26, reposte as melhores respostas."
+      ]
+    }
+  ]
+}

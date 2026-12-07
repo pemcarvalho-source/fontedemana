@@ -60,7 +60,7 @@ function linhasDatas(d, pilarId, curto) {
     const ex = (x.exemplos || []).length ? ' Cartas conferidas no Scryfall: ' + x.exemplos.join(', ') + '.' : '';
     if (curto) { L.push(`Data comemorativa: ${x.nome} (${janela}${x.dia ? ', o dia é ' + curta(x.dia) : ''}). ${x.tema}${ex} Se houver carta boa do tema e ainda não usada, prefira-a no Topdeck.`); continue; }
     const ang = (x.angulos || {})[pilarId] || (x.angulos || {}).geral || '';
-    L.push(`Data comemorativa: ${x.nome} (${janela}${x.dia ? ', o dia é ' + curta(x.dia) : ''})${x.ehHoje ? '. ESTA DATA É O DIA: TikTok, carrossel e Threads são do tema' : '. Use o tema no pilar do dia quando couber; pelo menos uma peça da janela usa o tema'}.`);
+    L.push(`Data comemorativa: ${x.nome} (${janela}${x.dia ? ', o dia é ' + curta(x.dia) : ''})${x.ehHoje ? '. ESTA DATA É O DIA: TikTok, carrossel e Threads são do tema' : (x.todos ? '. TODOS OS DIAS DA JANELA usam o tema no pilar do dia (pedido do Paulo)' : '. Use o tema no pilar do dia quando couber; pelo menos uma peça da janela usa o tema')}.`);
     L.push('  Tema: ' + x.tema);
     if (ang) L.push('  No pilar do dia: ' + ang);
     if ((x.buscas || []).length) L.push('  Buscas no Scryfall (acrescente f:commander e order=edhrec): ' + x.buscas.join(' | '));
