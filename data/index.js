@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Thassa's Oracle",
   "Muad'Dib, Prophet Foretold",
   "Vraska, Soul of Stone",
   "Teval, the Balanced Scale",
@@ -61,6 +62,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 63,
+   "date": "2026-12-07",
+   "dateLabel": "Segunda-feira, 7 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "G"
+  },
   {
    "n": 62,
    "date": "2026-12-06",
@@ -270,13 +278,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Sábado, 7 de novembro de 2026",
    "head": "Weekly Winners: Gandalf, White Rider sobe 38% com a Denzilore Fatehold",
    "biome": "A"
-  },
-  {
-   "n": 32,
-   "date": "2026-11-06",
-   "dateLabel": "Sexta, 6 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "G"
   }
  ]
 };
