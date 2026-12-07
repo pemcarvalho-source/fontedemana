@@ -19,7 +19,8 @@
    "sub": "Lembra das subestimadas? Agora as que estão em centenas de milhares de decks.",
    "narracao": "Lembra das subestimadas? Agora as 5 mais jogadas.",
    "gravar": "Olhando para a câmera, com um dado na mão como marcador +1/+1. Na palavra \"jogadas\", vira o dado para a câmera.",
-   "segundos": 3.6
+   "segundos": 3.6,
+   "caixa": "cima"
   },
   {
    "tipo": "carta",
@@ -81,5 +82,6 @@
    "narracao": "E a número 1: Doubling Season, em quase 500 mil decks.",
    "segundos": 4.7
   }
- ]
+ ],
+ "rostoGravado": true
 }
