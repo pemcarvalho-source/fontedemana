@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-04-gravacao@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261203T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -58,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-tiktok@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o Chama o Juiz #10 no TikTok
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #10: Krosan Grip no seu combo. 
@@ -120,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -147,7 +147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #10: Krosan Grip no seu combo. D
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -216,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -241,7 +241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-reels@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #10: Krosan Grip no seu 
@@ -285,7 +285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-04-comentarios@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -307,7 +307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
@@ -349,7 +349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T143000Z
 DURATION:PT15M
 SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
@@ -382,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
@@ -406,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261204T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -460,7 +460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: A IA tirou o combo do meu deck\, e foi isso 
@@ -487,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -514,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: A IA tirou o combo do meu deck\,
@@ -573,7 +573,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -597,7 +597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -622,7 +622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-reels@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: A IA tirou o combo do meu deck\, e fo
@@ -677,7 +677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-stories-parceria@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: scanner em lote
@@ -709,7 +709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-05-comentarios@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -731,7 +731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Entrevista com a Nathanna Érica (collab)
@@ -769,7 +769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Entrevista com a Nathanna Érica
@@ -802,7 +802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Fui à CCXP atrás de Magic
@@ -849,7 +849,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-gravacao@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261205T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -888,7 +888,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-tiktok@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Kiora quase quadruplicou com Nauctis
@@ -930,7 +930,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Kiora\, Sovereign of the Deep quase quadrupl
@@ -958,7 +958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -985,7 +985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kiora\, Sovereign of the Deep 
@@ -1037,7 +1037,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1061,7 +1061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1086,7 +1086,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-reels@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Kiora\, Sovereign of the Deep quase q
@@ -1133,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-comentarios@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1155,7 +1155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-ccxp-threads@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T223000Z
 DURATION:PT15M
 SUMMARY:19:30 Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
@@ -1183,7 +1183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-gravacao@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261206T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1236,7 +1236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-tiktok@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #10\, marcadores +1/+1 Lado A
@@ -1274,7 +1274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-threads-manha@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Toda mesa tem um #4: o que pede pra ler a ca
@@ -1301,7 +1301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-threads-conversa@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1328,7 +1328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #4: o que pede pra ler a car
@@ -1375,7 +1375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1399,7 +1399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-stories-tarde@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1423,7 +1423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-reels@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #10: as cartas de marcador +1/+
@@ -1470,7 +1470,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-comentarios@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261208T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1492,37 +1492,42 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-gravacao@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261207T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
 DESCRIPTION:História de uma carta #4\, As cartas da Nathanna #1: o Goblin 
- Chieftain\, de 2009 ao papel recortado da Nathanna Érica. São 5 cenas cu
- rtas\, uns 29 segundos no total. Grave um áudio por cena\, lendo a fala d
- e cada uma.\n\nArquivos:\n- Vídeo mudo para conferir as telas: https://fo
- ntedemana.com.br/pauta/2026-12-08/tiktok/tiktok-mudo.mp4\n\nRoteiro de gra
- vação:\nCena 1\, uns 5 s\nNa tela: Um goblin de 2009 em 66 mil decks de 
- Commander. E agora com arte de papel recortado feita em São Paulo\nFala: 
- Esse goblin é de 2009 e está em mais de 66 mil decks de Commander.\n\nCe
- na 2\, uns 6 s\nNa tela: O original\, Magic 2010\, arte de Sam Wood. Ímpe
- to e +1/+1 para todos os seus outros goblins\nFala: Nasceu no Magic 2010. 
- Todos os seus outros goblins ganham ímpeto e ficam maiores.\n\nCena 3\, u
- ns 6 s\nNa tela: Nathanna Érica\, Special Guests 2026. Papel recortado\, 
- feito em São Paulo. US$ 5\,20 (R$ 29\,61)\nFala: Em 2026 ganhou papel rec
- ortado da Nathanna Érica\, de São Paulo. Sai por uns 30 reais.\n\nCena 4
- \, uns 6 s\nNa tela: Combo com o Krenko: goblins sem fim\, todos com ímpe
- to\, com Krenko\, Goblin Chieftain e Skirk Prospector\nFala: Com Krenko e 
- Skirk Prospector\, o Krenko volta com ímpeto e os goblins não param.\n\n
- Cena 5\, uns 4 s\nNa tela: Você joga de goblins? Com qual comandante? Kre
- nko\, Zada ou Grub?\nFala: E você\, joga de goblins? Krenko\, Zada ou Gru
- b?\n\n\nPasso a passo:\n1. Assista ao vídeo mudo uma vez para pegar o rit
- mo das telas.\n2. Grave um áudio por cena no Gravador do iPhone\, num lug
- ar silencioso\, com o celular a um palmo da boca.\n3. Nomeie os áudios ce
- na_1\, cena_2\, cena_3\, cena_4 e cena_5.\n4. Mande os áudios ao Claude n
- o projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) diz
- endo "áudios do TikTok de 2026-12-08".\n\nValores em reais pela cotação
-  de 4 dez\, US$ 1 = R$ 5\,6934 (Banco Central\, PTAX).\n\nPauta completa: 
- https://fontedemana.com.br/pauta/2026-12-08/#gravacao
+ Chieftain\, de 2009 ao papel recortado da Nathanna Érica. São 7 cenas cu
+ rtas\, uns 30 segundos no total\; as cenas 4 a 6 mostram o combo com o Kre
+ nko jogado na mesa. Grave um áudio por cena\, lendo a fala de cada uma.\n
+ \nArquivos:\n- Vídeo mudo para conferir as telas: https://fontedemana.com
+ .br/pauta/2026-12-08/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCen
+ a 1\, uns 4 s\nNa tela: Um goblin de 2009 em 66 mil decks de Commander. E 
+ agora com arte de papel recortado feita em São Paulo\nFala: Esse goblin 
+ é de 2009 e está em 66 mil decks.\n\nCena 2\, uns 5 s\nNa tela: O origin
+ al\, Magic 2010\, arte de Sam Wood. Ímpeto e +1/+1 para todos os seus out
+ ros goblins\nFala: No Magic 2010\, ele já dava ímpeto e força aos outro
+ s goblins.\n\nCena 3\, uns 5 s\nNa tela: Nathanna Érica\, Special Guests 
+ 2026. Papel recortado\, feito em São Paulo. US$ 5\,20 (R$ 29\,61)\nFala: 
+ Em 2026\, virou papel recortado da Nathanna Érica\, de São Paulo.\n\nCen
+ a 4\, uns 4 s\nNa tela: Combo 1 de 3\, monte a mesa: Krenko\, Goblin Chief
+ tain\, Skirk Prospector e 6 fichas de goblin\nFala: Na mesa: Krenko\, Chef
+ e Goblin\, Skirk Prospector e seis goblins.\n\nCena 5\, uns 5 s\nNa tela: 
+ Combo 2 de 3: o Krenko vira e entram mais 9 goblins\, todos com ímpeto\nF
+ ala: O Krenko vira e cria um goblin para cada goblin seu.\n\nCena 6\, uns 
+ 4 s\nNa tela: Combo 3 de 3: goblins vão para o Skirk e viram mana\, o Kre
+ nko volta da zona de comando com ímpeto e vira de novo\, +13\nFala: Sacri
+ fique goblins por mana e o Krenko volta com ímpeto.\n\nCena 7\, uns 3 s\n
+ Na tela: Você joga de goblins? Com qual comandante? Krenko\, Zada ou Grub
+ ?\nFala: E você\, joga de goblins?\n\n\nPasso a passo:\n1. Assista ao ví
+ deo mudo uma vez para pegar o ritmo das telas.\n2. Grave um áudio por cen
+ a no Gravador do iPhone\, num lugar silencioso\, com o celular a um palmo 
+ da boca.\n3. Nomeie os áudios cena_1\, cena_2\, cena_3\, cena_4\, cena_5\
+ , cena_6 e cena_7.\n4. Mande os áudios ao Claude no projeto MGT strategy 
+ (pode ser respondendo à mensagem desta tarefa) dizendo "áudios do TikTok
+  de 2026-12-08".\n\nValores em reais pela cotação de 4 dez\, US$ 1 = R$ 
+ 5\,6934 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com
+ .br/pauta/2026-12-08/#gravacao
 URL:https://fontedemana.com.br/pauta/2026-12-08/#gravacao
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1532,7 +1537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-tiktok@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261208T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: TikTok: a história do Goblin Chieftain
@@ -1567,7 +1572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
@@ -1610,7 +1615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261212T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Instagram Stories: Stories: começou a LigaFest e a Nathanna 
@@ -1637,7 +1642,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-gravar@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261212T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: LigaFest: o que gravar com a Nathanna e as fotos 
@@ -1679,7 +1684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-enviar@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261213T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da Nathanna para o vídeo d
@@ -1700,7 +1705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels com a Nathanna na LigaFest (collab)\, #3 
@@ -1733,7 +1738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok com a Nathanna na LigaFest
@@ -1760,7 +1765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -1782,7 +1787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-ligafest-feed@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261214T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel 4 cartas\, 4 ilustradores da
@@ -1805,7 +1810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1827,7 +1832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1848,7 +1853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1868,7 +1873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1886,7 +1891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261207T220107Z
+DTSTAMP:20261207T231334Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou

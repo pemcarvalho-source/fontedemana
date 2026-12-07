@@ -17,8 +17,8 @@
    "kicker": "As cartas da Nathanna #1",
    "titulo": "Um goblin de 2009 em 66 mil decks de Commander",
    "sub": "E agora com arte de papel recortado feita em São Paulo",
-   "narracao": "Esse goblin é de 2009 e está em mais de 66 mil decks de Commander.",
-   "segundos": 6.2
+   "narracao": "Esse goblin é de 2009 e está em 66 mil decks.",
+   "segundos": 4.7
   },
   {
    "tipo": "carta",
@@ -27,8 +27,8 @@
    "carta": "pauta/2026-12-08/tiktok/carta-1.jpg",
    "titulo": "O original",
    "sub": "Ímpeto e +1/+1 para todos os seus outros goblins",
-   "narracao": "Nasceu no Magic 2010. Todos os seus outros goblins ganham ímpeto e ficam maiores.",
-   "segundos": 5.8
+   "narracao": "No Magic 2010, ele já dava ímpeto e força aos outros goblins.",
+   "segundos": 5
   },
   {
    "tipo": "carta",
@@ -39,37 +39,38 @@
    "valor": "US$ 5,20",
    "real": "(R$ 29,61)",
    "fonte": "Scryfall, 7 dez 2026",
-   "narracao": "Em 2026 ganhou papel recortado da Nathanna Érica, de São Paulo. Sai por uns 30 reais.",
-   "segundos": 6.5
+   "narracao": "Em 2026, virou papel recortado da Nathanna Érica, de São Paulo.",
+   "segundos": 4.7
   },
   {
-   "tipo": "combo",
+   "tipo": "clipe",
    "cor": "R",
+   "chip": "Combo 1 de 3",
    "kicker": "Combo com o Krenko",
-   "titulo": "Goblins sem fim, todos com ímpeto",
-   "cartas": [
-    "pauta/2026-12-08/tiktok/carta-3.jpg",
-    "pauta/2026-12-08/tiktok/carta-1.jpg",
-    "pauta/2026-12-08/tiktok/carta-4.jpg"
-   ],
-   "passos": [
-    {
-     "txt": "Krenko vira e cria goblins"
-    },
-    {
-     "txt": "Sacrifique goblins no Skirk Prospector para mana"
-    },
-    {
-     "txt": "Krenko volta da zona de comando, com ímpeto"
-    },
-    {
-     "txt": "Vira de novo e repete"
-    }
-   ],
-   "rodape": "Precisa de 6 goblins na mesa e mana do imposto",
-   "fonte": "Commander Spellbook, dez 2026",
-   "narracao": "Com Krenko e Skirk Prospector, o Krenko volta com ímpeto e os goblins não param.",
-   "segundos": 6.2
+   "titulo": "Monte a mesa",
+   "video": "pauta/2026-12-08/tiktok/combo-1.mp4",
+   "narracao": "Na mesa: Krenko, Chefe Goblin, Skirk Prospector e seis goblins.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "clipe",
+   "cor": "R",
+   "chip": "Combo 2 de 3",
+   "kicker": "Combo com o Krenko",
+   "titulo": "Krenko vira e dobra os goblins",
+   "video": "pauta/2026-12-08/tiktok/combo-2.mp4",
+   "narracao": "O Krenko vira e cria um goblin para cada goblin seu.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "clipe",
+   "cor": "R",
+   "chip": "Combo 3 de 3",
+   "kicker": "Combo com o Krenko",
+   "titulo": "Goblin vira mana e o Krenko volta",
+   "video": "pauta/2026-12-08/tiktok/combo-3.mp4",
+   "narracao": "Sacrifique goblins por mana e o Krenko volta com ímpeto.",
+   "segundos": 4.3
   },
   {
    "tipo": "texto",
@@ -78,8 +79,8 @@
    "titulo": "Você joga de goblins? Com qual comandante?",
    "sub": "Krenko, Zada ou Grub?",
    "rodape": "Na sexta tem a #2 das cartas da Nathanna",
-   "narracao": "E você, joga de goblins? Krenko, Zada ou Grub?",
-   "segundos": 3.9
+   "narracao": "E você, joga de goblins?",
+   "segundos": 2.5
   }
  ]
 }
