@@ -1,0 +1,85 @@
+{
+ "data": "2026-12-08",
+ "pilar": "historia",
+ "tema": "História de uma carta #4: Goblin Chieftain, de 2009 ao papel da Nathanna Érica",
+ "item": null,
+ "arte": "pauta/2026-12-08/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-08/tiktok/carta.jpg",
+ "credito": "Arte: Goblin Chieftain, Nathanna Erica",
+ "fx": "Reais pela cotação de 4 dez, US$ 1 = R$ 5,6934 (Banco Central, PTAX)",
+ "legenda": "Carta de Magic de 2009 que ainda está em mais de 66 mil decks de Commander: o Goblin Chieftain (Chefe Goblin). Você joga de goblins? Com qual comandante?\n\nAs cartas da Nathanna #1. Ele nasceu no Magic 2010, com arte de Sam Wood, e em janeiro de 2026 ganhou a versão de papel recortado da @theartofnathannaerica, ilustradora de São Paulo, na Special Guests.\n\nO que faz: ímpeto e +1/+1 para todos os seus outros goblins. Com Krenko, Mob Boss e Skirk Prospector vira combo de goblins infinitos com ímpeto.\n\nA versão da Nathanna sai por US$ 5,20 (R$ 29,61) no Scryfall, valor de mercado e não de venda. Reais pela cotação de 4 dez (Banco Central, PTAX).\n\nFontes: Scryfall, EDHREC e Commander Spellbook. Mais em fontedemana.com.br\n\n#goblins #commander #mtg",
+ "comentario": "Você joga de goblins? Krenko, Zada, Grub ou outro comandante? Na sexta tem a #2 das cartas da Nathanna.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "R",
+   "chip": "História #4",
+   "kicker": "As cartas da Nathanna #1",
+   "titulo": "Um goblin de 2009 em 66 mil decks de Commander",
+   "sub": "E agora com arte de papel recortado feita em São Paulo",
+   "narracao": "Esse goblin é de 2009 e está em mais de 66 mil decks de Commander.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "kicker": "Magic 2010, arte de Sam Wood",
+   "carta": "pauta/2026-12-08/tiktok/carta-1.jpg",
+   "titulo": "O original",
+   "sub": "Ímpeto e +1/+1 para todos os seus outros goblins",
+   "narracao": "Nasceu no Magic 2010. Todos os seus outros goblins ganham ímpeto e ficam maiores.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "kicker": "Nathanna Érica, Special Guests 2026",
+   "carta": "pauta/2026-12-08/tiktok/carta-2.jpg",
+   "sub": "Papel recortado, feito em São Paulo",
+   "valor": "US$ 5,20",
+   "real": "(R$ 29,61)",
+   "fonte": "Scryfall, 7 dez 2026",
+   "narracao": "Em 2026 ganhou papel recortado da Nathanna Érica, de São Paulo. Sai por uns 30 reais.",
+   "segundos": 6.5
+  },
+  {
+   "tipo": "combo",
+   "cor": "R",
+   "kicker": "Combo com o Krenko",
+   "titulo": "Goblins sem fim, todos com ímpeto",
+   "cartas": [
+    "pauta/2026-12-08/tiktok/carta-3.jpg",
+    "pauta/2026-12-08/tiktok/carta-1.jpg",
+    "pauta/2026-12-08/tiktok/carta-4.jpg"
+   ],
+   "passos": [
+    {
+     "txt": "Krenko vira e cria goblins"
+    },
+    {
+     "txt": "Sacrifique goblins no Skirk Prospector para mana"
+    },
+    {
+     "txt": "Krenko volta da zona de comando, com ímpeto"
+    },
+    {
+     "txt": "Vira de novo e repete"
+    }
+   ],
+   "rodape": "Precisa de 6 goblins na mesa e mana do imposto",
+   "fonte": "Commander Spellbook, dez 2026",
+   "narracao": "Com Krenko e Skirk Prospector, o Krenko volta com ímpeto e os goblins não param.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "E na sua mesa?",
+   "titulo": "Você joga de goblins? Com qual comandante?",
+   "sub": "Krenko, Zada ou Grub?",
+   "rodape": "Na sexta tem a #2 das cartas da Nathanna",
+   "narracao": "E você, joga de goblins? Krenko, Zada ou Grub?",
+   "segundos": 3.9
+  }
+ ]
+}

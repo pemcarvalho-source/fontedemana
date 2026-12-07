@@ -1,0 +1,31 @@
+{
+  "data": "2026-12-08",
+  "pilar": "historia",
+  "item": null,
+  "tema": "História de uma carta #4: Goblin Chieftain, de 2009 ao papel da Nathanna Érica",
+  "cartas": ["Goblin Chieftain", "Krenko, Mob Boss", "Skirk Prospector"],
+  "fx": "Valores em reais pela cotação de 4 dez, US$ 1 = R$ 5,6934 (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "R", "chip": "História #4", "kicker": "As cartas da Nathanna #1", "titulo": "O goblin de <b>2009</b> que está em <b>66 mil</b> decks", "sub": "Goblin Chieftain, do Magic 2010 ao <b>papel recortado</b> da Nathanna Érica, ilustradora de São Paulo.", "arte": "pauta/2026-12-08/tiktok/arte.jpg", "credito": "Arte: Goblin Chieftain, Nathanna Erica"},
+    "cartoes": [
+      {"cor": "R", "titulo": "Nasceu no Magic 2010", "carta": "pauta/2026-12-08/original/carta-1.jpg",
+       "itens": [{"cor": "R", "html": "Rara do <b>Magic 2010</b>, de julho de 2009, com arte de <b>Sam Wood</b>."}, {"cor": "R", "html": "Tem ímpeto, e os seus <b>outros goblins</b> ganham +1/+1 e ímpeto também."}],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "W", "titulo": "Agora em papel recortado", "carta": "pauta/2026-12-08/original/carta-2.jpg",
+       "itens": [{"cor": "W", "html": "Special Guests de <b>janeiro de 2026</b>, nº 135, arte da <b>Nathanna Érica</b>."}, {"cor": "A", "html": "Sai a <b>US$ 5,20 (R$ 29,61)</b>, e a foil a <b>US$ 6,94 (R$ 39,51)</b>."}],
+       "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX). Valor de mercado, não de venda.",
+       "fonte": "Fonte: Scryfall, 7 dez 2026"},
+      {"cor": "R", "titulo": "Por que ainda joga",
+       "itens": [{"cor": "R", "html": "Está em <b>66.585 decks</b> no EDHREC, com Krenko, Zada e Grub no topo."}, {"cor": "R", "html": "Os goblins que entram atacam <b>no mesmo turno</b>, sem esperar o board wipe."}, {"cor": "A", "html": "A cara é a foil do Magic 2010: <b>US$ 26,95 (R$ 153,44)</b>."}],
+       "nota": {"rotulo": "Dez impressões", "texto": "do Magic 2010 a dois Secret Lair e à Special Guests."},
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"},
+      {"cor": "R", "titulo": "O combo com o Krenko", "carta": "pauta/2026-12-08/original/carta-4.jpg",
+       "itens": [{"cor": "R", "html": "<b>Krenko</b> vira, você sacrifica goblins no <b>Skirk Prospector</b> e ele volta com ímpeto."}, {"cor": "R", "html": "Precisa de 6 goblins e da mana do imposto. Está em <b>32.388 decks</b>."}],
+       "fonte": "Fonte: Commander Spellbook e EDHREC, dez 2026"}
+    ],
+    "cta": {"pergunta": "Você joga de goblins? <b>Com qual comandante?</b>", "quando": "Na sexta tem a #2 das cartas da Nathanna", "salvar": "Salve para quando montar o seu deck de goblins"}
+  },
+  "legenda": "Carta de Magic de 2009 em mais de 66 mil decks de Commander: a história do Goblin Chieftain (Chefe Goblin). Você joga de goblins? Com qual comandante?\n\nAs cartas da Nathanna #1. Ele nasceu no Magic 2010, com arte de Sam Wood, passou por dez impressões e em janeiro de 2026 ganhou a versão de papel recortado da @theartofnathannaerica, ilustradora de São Paulo, na Special Guests.\n\nNa mesa: ímpeto e +1/+1 para todos os seus outros goblins. Os tokens do Krenko atacam no mesmo turno em que entram. Com Krenko, Mob Boss e Skirk Prospector vira combo de goblins sem fim, todos com ímpeto.\n\nA versão da Nathanna sai por US$ 5,20 (R$ 29,61), valor de mercado e não de venda. Valores em reais pela cotação de 4 dez (Banco Central, PTAX).\n\nFontes: Scryfall, EDHREC e Commander Spellbook. Mais em fontedemana.com.br\n\nNa sexta tem a #2 das cartas da Nathanna.\n\n#goblins #commander #mtg",
+  "threads": {"texto": "Uma carta de 2009 que está em 66 mil decks no EDHREC e sai por US$ 5,20 (R$ 29,61). O Goblin Chieftain dá ímpeto a todos os seus goblins, e em 2026 ganhou arte de papel recortado da Nathanna Érica, de São Paulo. Na sua mesa, deck de goblins é o mais divertido de ver crescer ou o que todo mundo precisa derrubar antes do turno 5?", "obs": "Enquete: divertido de ver ou ameaça a derrubar cedo"},
+  "enquete": {"pergunta": "Você joga de goblins?", "opcoes": ["Sim, com o Krenko", "Sim, outro comandante", "Ainda não"]}
+}
