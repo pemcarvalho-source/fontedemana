@@ -1,0 +1,153 @@
+{
+ "n": 64,
+ "data": "8 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "R",
+   "titulo": "The Command Zone tira Jimmy Wong do podcast",
+   "sub": "Cofundador e apresentador há <b>mais de 12 anos</b> sai na hora, depois de comentários nas redes. O canal não disse como fica o <b>Game Knights</b>.",
+   "credito": "Arte: Council's Judgment, Kev Walker"
+  },
+  "cartoes": [
+   {
+    "cor": "R",
+    "titulo": "Jimmy Wong fora do Command Zone",
+    "itens": [
+     {
+      "cor": "R",
+      "html": "Nota de <b>7 dez</b>: Wong não tem mais nenhum envolvimento com a empresa, com efeito imediato."
+     },
+     {
+      "cor": "R",
+      "html": "O canal disse que os comentários dele nas redes não refletem seus valores e que revolta não justifica retórica racista."
+     },
+     {
+      "cor": "U",
+      "html": "Os vídeos saíram no fim de semana, depois da morte de um cozinheiro atacado no metrô de Nova York."
+     }
+    ],
+    "nota": {
+     "rotulo": "Na sua mesa",
+     "texto": "Wong ainda não respondeu em público, e o canal não disse como fica o Game Knights."
+    },
+    "fonte": "Fontes: MTG Insider e MTG Rocks"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Narset, Enlightened Master",
+   "habilidades": [
+    {
+     "rotulo": "Primeiro golpe e resistência",
+     "texto": "Bate antes no combate e não pode ser alvo de remoção. Board wipe ainda pega."
+    },
+    {
+     "rotulo": "Ataque que conjura",
+     "texto": "Ao atacar, exila 4 cards do topo e você conjura de graça o que não é criatura."
+    },
+    {
+     "rotulo": "O que se perde",
+     "texto": "Terreno e criatura exilados ficam por lá. Por isso o deck tem poucas criaturas."
+    }
+   ],
+   "extra": "<b>46,7%</b> de vitória ajustada em 2026, a maior do estudo do Playgroup.gg. Em <b>6.280 decks</b> no EDHREC, a US$ 0,41 (R$ 2,33) no Scryfall. Reais: PTAX de 4 dez",
+   "credito": "Ilustração de Magali Villeneuve"
+  },
+  "ban": {
+   "numero": "6",
+   "unidade": "DIAS",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num dia só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {
+    "cor": "A",
+    "data": "9 dez",
+    "texto": "Nova janela do Zeta Set"
+   },
+   {
+    "cor": "W",
+    "data": "11 dez",
+    "texto": "Sol Ring nas lojas dos EUA e Japão"
+   },
+   {
+    "cor": "B",
+    "data": "14 dez",
+    "texto": "Atualização do Commander"
+   },
+   {
+    "cor": "A",
+    "data": "16 dez",
+    "texto": "Secret Lair do Doctor Doom"
+   },
+   {
+    "cor": "A",
+    "data": "18 dez",
+    "texto": "Duna sem foil nas lojas WPN"
+   }
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "The Command Zone tira Jimmy Wong do podcast",
+   "pilulas": [
+    "Mais de 12 anos",
+    "Saída imediata",
+    "Game Knights sem plano"
+   ]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nos próximos dias",
+   "itens": [
+    "9 dez: nova janela de 24 horas do Zeta Set.",
+    "14 dez: atualização do Commander, com ban e Game Changers.",
+    "16 dez: Secret Lair do Doctor Doom, cartas ainda não reveladas."
+   ],
+   "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Narset</b> ataca e conjura de graça o que exilar do topo.",
+    "Maior taxa de vitória de 2026 no Playgroup.gg: 46,7%.",
+    "No ataque, só instantânea sai. O resto, na fase principal."
+   ]
+  },
+  "cena4": {
+   "texto": "Faltam seis dias para a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander sem Jimmy Wong no The Command Zone: o maior podcast do formato anunciou a saída do cofundador.\n\nNa segunda, 7 de dezembro, o canal publicou que Wong não tem mais nenhum envolvimento com a empresa, com efeito imediato. Ele estava no programa havia mais de 12 anos e era rosto fixo do Game Knights. A nota diz que os comentários recentes dele nas redes sociais não refletem os princípios do canal e que a revolta com um crime não justifica retórica racista. Os vídeos foram postados no fim de semana, depois da morte de Liang Jie Cai, cozinheiro atacado no metrô de Nova York. Até as matérias saírem, Wong não tinha respondido em público, e o canal não disse como fica o Game Knights.\n\nNo Topdeck do Dia, Narset, Enlightened Master. Toda vez que ataca, exila os 4 cards do topo e você conjura de graça os que não são criatura. Teve a maior taxa de vitória ajustada de 2026 no estudo do Playgroup.gg, 46,7%, e sai a US$ 0,41 (R$ 2,33) no Scryfall.\n\nPega no pulo: no ataque, só instantânea e lampejo saem na hora. Feitiço e permanente esperam a segunda fase principal.\n\nO que você espera dos próximos episódios do Game Knights?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Council's Judgment, Kev Walker. Topdeck: Narset, Enlightened Master, Magali Villeneuve.\n\nValores em reais pela cotação de 4 dez (Banco Central, PTAX).\n\n#thecommandzone #commander #mtg",
+  "legendaVideo": "Commander: o The Command Zone anunciou a saída de Jimmy Wong, cofundador e apresentador há mais de 12 anos, depois de comentários dele nas redes sociais.\n\nNo Topdeck, Narset, Enlightened Master, a comandante com a maior taxa de vitória de 2026 no estudo do Playgroup.gg.\n\nVocê acompanha o Game Knights? O que espera dos próximos episódios?\n\nTudo em fontedemana.com.br\n\n#thecommandzone #commander #mtg",
+  "threadsPost": "O The Command Zone anunciou na segunda, 7 de dezembro, que Jimmy Wong, cofundador e apresentador há mais de 12 anos, não tem mais envolvimento com a empresa, com efeito imediato. O canal citou comentários recentes dele nas redes e disse que revolta não justifica retórica racista. Ainda não há plano para o Game Knights. Você acompanha o programa? fontedemana.com.br",
+  "threadsFio": [
+   "O The Command Zone, maior podcast de Commander, anunciou na segunda, 7 de dezembro, que Jimmy Wong não tem mais nenhum envolvimento com a empresa, com efeito imediato. Ele estava no programa havia mais de 12 anos.",
+   "A nota cita comentários recentes de Wong nas redes, em vídeos do fim de semana depois da morte de Liang Jie Cai, cozinheiro atacado no metrô de Nova York. O canal disse que a revolta com o crime não justifica retórica racista.",
+   "Josh Lee Kwai e Rachel Weeks compartilharam a nota. Wong não tinha respondido em público até as matérias saírem, e o canal não disse como fica o Game Knights.",
+   "No Topdeck do Dia, Narset, Enlightened Master. Ao atacar, exila 4 cards do topo e você conjura de graça o que não é criatura. Teve 46,7% de vitória ajustada em 2026 no estudo do Playgroup.gg, a maior da lista.",
+   "Faltam seis dias para a atualização do Commander de 14 de dezembro. Narset sai a US$ 0,41 (R$ 2,33) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 4 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "O Game Knights perdeu um apresentador fixo depois de mais de 12 anos. Você acompanha a série? O que mudaria nela?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Polêmica de criador, não anúncio oficial que muda a mesa; a atualização de 14 dez já estava na agenda.",
+  "storyPergunta": "Você assiste o Game Knights?",
+  "enquete": {
+   "pergunta": "Narset, Enlightened Master na sua mesa?",
+   "opcoes": [
+    "Jogo com ela",
+    "Já perdi pra ela",
+    "Nunca vi"
+   ]
+  }
+ }
+}
