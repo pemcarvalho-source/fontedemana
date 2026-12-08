@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Narset, Enlightened Master",
   "Thassa's Oracle",
   "Muad'Dib, Prophet Foretold",
   "Vraska, Soul of Stone",
@@ -62,6 +63,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 64,
+   "date": "2026-12-08",
+   "dateLabel": "Terça-feira, 8 de dezembro de 2026",
+   "head": "The Command Zone tira Jimmy Wong, cofundador do podcast, depois de comentários nas redes",
+   "biome": "R"
+  },
   {
    "n": 63,
    "date": "2026-12-07",
@@ -271,13 +279,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Domingo, 8 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "U"
-  },
-  {
-   "n": 33,
-   "date": "2026-11-07",
-   "dateLabel": "Sábado, 7 de novembro de 2026",
-   "head": "Weekly Winners: Gandalf, White Rider sobe 38% com a Denzilore Fatehold",
-   "biome": "A"
   }
  ]
 };
