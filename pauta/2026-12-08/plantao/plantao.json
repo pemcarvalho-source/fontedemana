@@ -1,0 +1,109 @@
+{
+  "data": "2026-12-08",
+  "evento": "avulso",
+  "tipo": "evento",
+  "tema": "Star Wars no Magic: o teaser oficial #MTGxStarWars, coleção em 2027",
+  "fonte": {
+    "nome": "Kotaku (post oficial do Magic no Bluesky)",
+    "url": "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213"
+  },
+  "cartas": [],
+  "fx": null,
+  "carrossel": {
+    "capa": {
+      "cor": "M",
+      "chip": "Plantão",
+      "kicker": "Teaser de hoje, 8/12",
+      "titulo": "Star Wars no Magic é <b>oficial</b>",
+      "sub": "O perfil oficial do Magic soltou o teaser às 14h, com <b>#MTGxStarWars</b>. A coleção chega em 2027.",
+      "arte": "pauta/2026-12-08/plantao/arte.jpg",
+      "credito": "Arte: Susur Secundi, Void Altar, de Adam Paquette"
+    },
+    "cartoes": [
+      {
+        "cor": "G",
+        "titulo": "O que saiu",
+        "itens": [
+          {
+            "cor": "G",
+            "html": "Às 14h, o Magic postou no Bluesky: <b>\"Gathering to a galaxy far, far away…\"</b>"
+          },
+          {
+            "cor": "G",
+            "html": "Com a hashtag <b>#MTGxStarWars</b>. A coleção chega em <b>2027</b>"
+          }
+        ],
+        "fonte": "Fonte: Magic no Bluesky, via Kotaku e EDHREC, 8 dez"
+      },
+      {
+        "cor": "U",
+        "titulo": "O que ainda não se sabe",
+        "itens": [
+          {
+            "cor": "U",
+            "html": "A <b>data</b> de lançamento e o nome da coleção"
+          },
+          {
+            "cor": "U",
+            "html": "Se vem <b>precon de Commander</b> e Collector Booster"
+          },
+          {
+            "cor": "U",
+            "html": "Cartas e mecânicas: <b>nenhuma</b> foi mostrada"
+          }
+        ],
+        "fonte": "Fonte: Kotaku, 8 dez"
+      },
+      {
+        "cor": "R",
+        "titulo": "Palpite, não confirmado",
+        "itens": [
+          {
+            "cor": "R",
+            "html": "2027 tem dois espaços de Universes Beyond sem nome: <b>6/8</b> e <b>19/11</b>"
+          },
+          {
+            "cor": "R",
+            "html": "O de 9/4 já é Marvel: Darkhold Destiny"
+          },
+          {
+            "cor": "R",
+            "html": "Star Wars faz <b>50 anos</b> em 2027: o filme é de 1977"
+          }
+        ],
+        "fonte": "Fontes: Wizards e Kotaku; o palpite é da Fonte de Mana"
+      },
+      {
+        "cor": "W",
+        "titulo": "Próximo capítulo",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "<b>14/12</b>: atualização de banidas só do Commander, com os brackets"
+          },
+          {
+            "cor": "W",
+            "html": "<b>15/12</b>: live da Wizards com as datas de 2027"
+          }
+        ],
+        "fonte": "Fonte: Gavin Verhey (Wizards), via MTG Insider"
+      }
+    ],
+    "cta": {
+      "pergunta": "Se vier precon, quem você quer de comandante: <b>Vader</b> ou <b>Yoda</b>?",
+      "quando": "Amanhã às 6h, a edição completa",
+      "salvar": "Salva para conferir os palpites quando sair a data"
+    }
+  },
+  "legenda": "Star Wars no Magic: teaser oficial. O perfil do Magic soltou hoje, às 14h, o \"Gathering to a galaxy far, far away…\", e a coleção chega em 2027.\n\nAinda não tem data, nome, produto nem carta. Palpite nosso, não confirmado: os espaços de Universes Beyond sem nome em 2027 são 6/8 e 19/11 (o de 9/4 é Marvel: Darkhold Destiny), e Star Wars faz 50 anos em 2027.\n\nNa segunda (14/12) sai a atualização de banidas do Commander, e na terça (15/12) tem a live da Wizards com as datas de 2027.\n\nSe vier precon de Commander, quem você quer de comandante: Vader ou Yoda?\n\nAmanhã às 6h, a edição completa em fontedemana.com.br\n\n#MTGxStarWars #commander #mtg",
+  "threads": {
+    "texto": "Star Wars vai chegar ao Magic. Às 14h de hoje o perfil oficial do Magic postou o teaser \"Gathering to a galaxy far, far away…\" com #MTGxStarWars. A coleção sai em 2027. Ainda não tem data, produto nem carta.\nPalpite nosso: os espaços de Universes Beyond sem nome em 2027 são agosto e novembro, então deve ser um dos dois.\nSe vier precon de Commander, quem você quer de comandante: Vader ou Yoda?\nAmanhã às 6h, a edição completa em fontedemana.com.br"
+  },
+  "enquete": {
+    "pergunta": "Star Wars no Magic: compra ou passa?",
+    "opcoes": [
+      "Compra",
+      "Passa"
+    ]
+  }
+}
