@@ -1,0 +1,90 @@
+{
+ "data": "2026-12-09",
+ "pilar": "combo",
+ "tema": "Combo da semana #2: Heliod, Sun-Crowned e Walking Ballista, dano infinito",
+ "item": null,
+ "arte": "pauta/2026-12-09/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-09/tiktok/carta.jpg",
+ "credito": "Arte: Heliod, Sun-Crowned, Lius Lasahido",
+ "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX)",
+ "legenda": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na mesa casual, combo pode ou é falta de educação?\n\nCom a Ballista ganhando vínculo com a vida, cada ponto de dano vira 1 de vida, e o Heliod devolve o marcador. Dano infinito, só no branco. O combo aparece em uns 55 mil decks no EDHREC.\n\nFontes: Commander Spellbook, EDHREC e Scryfall. Reais pela cotação de 4 dez (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#heliod #commander #mtg",
+ "comentario": "Combo na mesa casual: pode, ou é falta de educação? De um lado, quem diz que vale tudo dentro das regras. Do outro, quem acha que combinar antes é o mínimo. Combo da semana, aqui na Fonte de Mana.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "W",
+   "chip": "Combo da semana #2",
+   "kicker": "Duas cartas, nove manas",
+   "titulo": "Duas cartas brancas e a mesa inteira morre",
+   "sub": "Heliod e Walking Ballista, em uns 55 mil decks no EDHREC",
+   "narracao": "Duas cartas brancas, nove manas, e os três oponentes saem do jogo.",
+   "segundos": 5
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "chip": "Peça 1",
+   "kicker": "O deus que dá marcador",
+   "carta": "pauta/2026-12-09/tiktok/carta-1.jpg",
+   "valor": "US$ 21,51",
+   "real": "(R$ 122,47)",
+   "sub": "Ganhou vida? Põe um marcador +1/+1 numa criatura sua",
+   "fonte": "Scryfall, dez 2026",
+   "narracao": "Ganhou vida? O Heliod põe um marcador +1/+1 numa criatura sua.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "chip": "Peça 2",
+   "kicker": "A balista que atira",
+   "carta": "pauta/2026-12-09/tiktok/carta-2.jpg",
+   "valor": "US$ 6,82",
+   "real": "(R$ 38,83)",
+   "sub": "Tira um marcador dela e dá 1 de dano em qualquer alvo",
+   "fonte": "Scryfall, dez 2026",
+   "narracao": "A Ballista tira um marcador dela e dá 1 de dano em qualquer alvo.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "clipe",
+   "cor": "W",
+   "chip": "Combo 1 de 3",
+   "kicker": "O que precisa",
+   "titulo": "Monte a mesa",
+   "video": "pauta/2026-12-09/tiktok/combo-1.mp4",
+   "narracao": "As duas na mesa, a Ballista com dois marcadores e duas manas sobrando.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "clipe",
+   "cor": "W",
+   "chip": "Combo 2 de 3",
+   "kicker": "Uma vez só",
+   "titulo": "Heliod dá vínculo com a vida",
+   "video": "pauta/2026-12-09/tiktok/combo-2.mp4",
+   "narracao": "Paga duas no Heliod e a Ballista ganha vínculo com a vida.",
+   "segundos": 5
+  },
+  {
+   "tipo": "clipe",
+   "cor": "W",
+   "chip": "Combo 3 de 3",
+   "kicker": "E repete",
+   "titulo": "Dano, vida e o marcador volta",
+   "video": "pauta/2026-12-09/tiktok/combo-3.mp4",
+   "narracao": "Cada tiro dá 1 de dano, 1 de vida, e o marcador volta. Sem fim.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "Como parar",
+   "titulo": "Remoção na Ballista, em resposta",
+   "sub": "O Heliod é indestrutível: só exílio ou voltar para a mão",
+   "rodape": "Combo na mesa casual: pode ou é falta de educação?",
+   "narracao": "Para parar, mate a Ballista em resposta. O Heliod é indestrutível: só exílio.",
+   "segundos": 5.4
+  }
+ ]
+}

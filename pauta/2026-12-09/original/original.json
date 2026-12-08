@@ -1,0 +1,127 @@
+{
+  "data": "2026-12-09",
+  "pilar": "combo",
+  "item": null,
+  "tema": "Combo da semana #2: Heliod, Sun-Crowned e Walking Ballista, dano infinito",
+  "cartas": [
+    "Heliod, Sun-Crowned",
+    "Walking Ballista",
+    "Sulfuric Vortex"
+  ],
+  "fx": "Valores em reais pela cotação de 4 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {
+      "cor": "W",
+      "chip": "Combo da semana #2",
+      "kicker": "Duas cartas, só no branco",
+      "titulo": "Duas cartas e a <b>mesa inteira</b> morre",
+      "sub": "Heliod e Walking Ballista: o passo a passo, o que precisa na mesa e como parar. Em uns <b>55 mil decks</b> no EDHREC.",
+      "arte": "pauta/2026-12-09/tiktok/arte.jpg",
+      "credito": "Arte: Heliod, Sun-Crowned, Lius Lasahido"
+    },
+    "cartoes": [
+      {
+        "cor": "W",
+        "titulo": "Peça 1: o deus que dá marcador",
+        "carta": "pauta/2026-12-09/original/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "Toda vez que você <b>ganha vida</b>, põe um marcador +1/+1 numa criatura sua."
+          },
+          {
+            "cor": "A",
+            "html": "<b>US$ 21,51 (R$ 122,47)</b>. E é indestrutível: board wipe não tira ele."
+          }
+        ],
+        "fonte": "Fonte: Scryfall, dez 2026",
+        "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX)."
+      },
+      {
+        "cor": "W",
+        "titulo": "Peça 2: a balista que atira",
+        "carta": "pauta/2026-12-09/original/carta-2.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "Tira um marcador dela e dá <b>1 de dano</b> em qualquer alvo, quantas vezes quiser."
+          },
+          {
+            "cor": "A",
+            "html": "<b>US$ 6,82 (R$ 38,83)</b>. Custa X duas vezes: com 2 marcadores, 4 manas."
+          }
+        ],
+        "fonte": "Fonte: Scryfall, dez 2026",
+        "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX)."
+      },
+      {
+        "cor": "W",
+        "titulo": "O passo a passo",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "<b>1.</b> As duas na mesa, a Ballista com pelo menos <b>2 marcadores</b>."
+          },
+          {
+            "cor": "W",
+            "html": "<b>2.</b> Paga 1 e um branco no Heliod: a Ballista ganha <b>vínculo com a vida</b> até o fim do turno."
+          },
+          {
+            "cor": "W",
+            "html": "<b>3.</b> Tira um marcador: 1 de dano. O vínculo te dá 1 de vida."
+          },
+          {
+            "cor": "W",
+            "html": "<b>4.</b> Ganhou vida, o Heliod devolve o marcador. Repete até a mesa zerar."
+          }
+        ],
+        "nota": {
+          "rotulo": "Por que 2 marcadores",
+          "texto": "com 1 só, a Ballista morre antes do Heliod devolver o marcador, e o laço para."
+        },
+        "fonte": "Fonte: Commander Spellbook e EDHREC, dez 2026"
+      },
+      {
+        "cor": "U",
+        "titulo": "Como parar o combo",
+        "itens": [
+          {
+            "cor": "U",
+            "html": "Remoção instantânea na <b>Ballista</b> com o vínculo ainda na pilha."
+          },
+          {
+            "cor": "U",
+            "html": "O Heliod é <b>indestrutível</b>: só exílio ou voltar para a mão tiram ele."
+          },
+          {
+            "cor": "R",
+            "html": "Efeito que impede ganhar vida, como o <b>Sulfuric Vortex</b>, desliga o laço."
+          }
+        ],
+        "nota": {
+          "rotulo": "A tensão",
+          "texto": "nove manas no total e nenhum ataque: a mesa só vê quando já acabou."
+        },
+        "fonte": "Fonte: Scryfall (texto e rulings), dez 2026"
+      }
+    ],
+    "cta": {
+      "pergunta": "Combo na mesa casual: <b>pode</b> ou é <b>falta de educação</b>?",
+      "quando": "Toda semana B, na quarta, tem um combo novo",
+      "salvar": "Salve para lembrar dos 2 marcadores na hora de montar"
+    }
+  },
+  "legenda": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na sua mesa casual, combo pode ou é falta de educação?\n\nO passo a passo: a Ballista com pelo menos 2 marcadores, 2 manas no Heliod para dar vínculo com a vida, e cada ponto de dano vira 1 de vida. O Heliod devolve o marcador e o laço não acaba. Dano infinito, só no branco, em uns 55 mil decks no EDHREC.\n\nPara parar: remoção na Ballista em resposta, exílio no Heliod (ele é indestrutível) ou um efeito que impede ganhar vida.\n\nFontes: Commander Spellbook, EDHREC e Scryfall. Mais em fontedemana.com.br\n\n#heliod #commander #mtg",
+  "threads": {
+    "texto": "Duas cartas brancas, US$ 28,33 (R$ 161,30) somadas, e a mesa inteira morre sem um ataque. Heliod, Sun-Crowned com Walking Ballista está em uns 55 mil decks no EDHREC.\n\nUns dizem que combo dentro das regras é jogo limpo e quem não tem remoção que se prepare. Outros acham que na mesa casual isso se combina antes, no Rule 0.\n\nNa sua mesa, combo infinito pode ou é falta de educação?\n\nReais pela cotação de 4 dez (Banco Central, PTAX).",
+    "obs": "Se virar enquete: Pode, faz parte / Só se avisar antes / Na casual, não"
+  },
+  "enquete": {
+    "pergunta": "Combo infinito na mesa casual?",
+    "opcoes": [
+      "Pode, faz parte",
+      "Só avisando antes",
+      "Na casual, não"
+    ]
+  }
+}
