@@ -1,0 +1,37 @@
+{
+  "data": "2026-12-10",
+  "pilar": "termometro",
+  "item": null,
+  "tema": "Star Wars no Magic: o que era boato, o que é real e o que é palpite em 2027",
+  "cartas": ["Sothera, the Supervoid"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Termômetro", "kicker": "Star Wars no Magic", "titulo": "O que era <b>boato</b> e o que é <b>real</b>", "sub": "A linha do tempo, da piada do Vader genérico ao anúncio oficial. E o que ainda é <b>palpite</b> em 2027.", "arte": "pauta/2026-12-10/tiktok/arte.jpg", "credito": "Arte: Sothera, the Supervoid, Dominik Mayer"},
+    "cartoes": [
+      {"cor": "G", "titulo": "2025: o Vader de verdade",
+       "itens": [{"cor": "G", "html": "Ethan Fleischer, designer de <b>Edge of Eternities</b>, brincou: pra que um Vader genérico se dá pra fazer o de verdade?"}, {"cor": "G", "html": "Era a explicação de por que a coleção espacial não copiava Star Wars."}],
+       "nota": {"rotulo": "FATO", "texto": "ele disse isso, mas era piada, não anúncio."},
+       "fonte": "Fonte: Inverse, ago 2025"},
+      {"cor": "U", "titulo": "Dez 2025: qual a cor do Vader?",
+       "itens": [{"cor": "U", "html": "Mark Rosewater respondeu no blog: depende da época, mas o Vader mais icônico é <b>preto e vermelho</b>."}, {"cor": "U", "html": "A pergunta já era sobre uma carta que ainda não existia."}],
+       "nota": {"rotulo": "FATO", "texto": "a resposta existe, a carta ainda não."},
+       "fonte": "Fonte: Popverse, dez 2025"},
+      {"cor": "R", "titulo": "Os alarmes falsos",
+       "itens": [{"cor": "R", "html": "Em 2025, um site cravou coleção de Star Wars em <b>2026</b>, com booster e carta. Não veio."}, {"cor": "R", "html": "Abril de 2026: cartas de <b>Secrets of Strixhaven</b> com o selo de Star Wars Unlimited. Erro de fábrica, não teaser."}],
+       "nota": {"rotulo": "FAKE", "texto": "nenhum dos dois era anúncio da Wizards."},
+       "fonte": "Fonte: Draftsim e The Cardboard Chronicles"},
+      {"cor": "G", "titulo": "8 dez 2026: agora é oficial",
+       "itens": [{"cor": "G", "html": "Parceria de <b>vários anos</b> entre Wizards e Lucasfilm, pelo Universes Beyond."}, {"cor": "G", "html": "Começa em <b>2027</b>, no papel e no MTG Arena. O curta do anúncio usou cartas de verdade, arrumadas à mão."}, {"cor": "G", "html": "Mais detalhes prometidos para o começo de 2027."}],
+       "nota": {"rotulo": "FATO", "texto": "é só isso por enquanto. Data, nome, precons e cartas ainda não saíram."},
+       "fonte": "Fonte: Hasbro e Engadget, 8 dez 2026"},
+      {"cor": "M", "titulo": "2027: o que ainda é palpite",
+       "itens": [{"cor": "M", "html": "Sobram duas vagas de Universes Beyond: <b>6 de agosto</b> e <b>19 de novembro</b>. A de abril é da Marvel."}, {"cor": "M", "html": "Star Wars faz <b>50 anos</b> em 2027: o primeiro filme é de 1977."}, {"cor": "M", "html": "Elden Ring segue rumor de pista fraca. Duna, por enquanto, só o Secret Lair."}],
+       "nota": {"rotulo": "PALPITE", "texto": "a Wizards não disse qual vaga é de Star Wars."},
+       "fonte": "Fonte: MTG Insider, Star City Games e Draftsim"}
+    ],
+    "cta": {"pergunta": "Star Wars chega em <b>agosto</b> ou em <b>novembro</b>?", "quando": "Dia 15 a Wizards faz a live sobre 2027", "salvar": "Salva para conferir o seu palpite quando a data sair"}
+  },
+  "legenda": "Star Wars no Magic: o que era boato e o que é real? A linha do tempo da coleção de Star Wars, da piada do Vader genérico em 2025 ao anúncio oficial de 8 de dezembro, com selo de fato, fake e palpite em cada marco.\n\nO que é fato: parceria de vários anos entre Wizards e Lucasfilm, a partir de 2027, no papel e no MTG Arena. O que ainda é palpite: o mês, o nome, os precons de Commander e as cartas.\n\nFontes: Hasbro, Engadget, Inverse, Popverse, Draftsim, MTG Insider. Notícia de Magic todo dia em fontedemana.com.br\n\nSeu palpite: Star Wars chega em agosto ou em novembro de 2027?\n\n#starwars #commander #mtg",
+  "threads": {"texto": "Star Wars no Magic é oficial, mas a Wizards ainda não disse o mês.\n\nSobram duas vagas de Universes Beyond em 2027: 6 de agosto e 19 de novembro. Agosto pega o meio do ano dos 50 anos de Star Wars. Novembro vira presente de fim de ano e dá mais tempo pros precons de Commander.\n\nAté sair a data, é palpite. Na sua aposta, a galáxia chega à mesa em agosto ou em novembro?", "obs": "Enquete com duas opções: agosto ou novembro"},
+  "enquete": {"pergunta": "Star Wars chega ao Magic em agosto ou novembro?", "opcoes": ["Agosto de 2027", "Novembro de 2027"]}
+}
