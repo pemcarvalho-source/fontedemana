@@ -241,8 +241,29 @@
       "hora": "18:00",
       "rede": "Instagram Stories",
       "titulo": "Publi MagicFinder: alerta de preço",
-      "oQue": "Mostrar como criar um alerta de preço para uma carta que você quer comprar para o Corte Carmesim. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
-      "arquivos": [],
+      "oQue": "Publi do MagicFinder em 4 stories, já editados a partir da sua gravação: a carta (Gríma Wormtongue) aparece na tela, cada passo ganha destaque e o último story lista os recursos do alerta (queda ou alta em %, preço-alvo, lembrete regular com o Re-arm, aviso por e-mail, Telegram ou Discord e o que é do Pro). Publicidade com link de indicação: Publi visível em todos.",
+      "arquivos": [
+        {
+          "nome": "Story 1 de 4: onde fica e como avisa",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-1.mp4"
+        },
+        {
+          "nome": "Story 2 de 4: escolha a carta",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-2.mp4"
+        },
+        {
+          "nome": "Story 3 de 4: quando avisar",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-3.mp4"
+        },
+        {
+          "nome": "Story 4 de 4: alerta criado e recursos",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-4.mp4"
+        },
+        {
+          "nome": "Vídeo completo editado (46 s)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/video-completo.mp4"
+        }
+      ],
       "textos": [
         {
           "rotulo": "Link de indicação",
@@ -250,11 +271,9 @@
         }
       ],
       "passos": [
-        "Grave a tela criando um alerta de preço-alvo para uma carta que ainda falta no Corte Carmesim.",
-        "Story 1: o vídeo, com Publi e a frase: o plano grátis tem 4 alertas, o Planeswalker tem 20.",
-        "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
-        "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
-        "Se aparecer recurso de IA, escreva na tela que gasta crédito; scanner, coleção e decks podem ser chamados de grátis.",
+        "Poste os 4 stories em ordem. O Publi já está escrito no alto de cada um; ative também o rótulo de parceria paga se o Instagram oferecer.",
+        "No story 4, ponha o sticker de Link no espaço marcado embaixo, com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
+        "Música baixa, sem cobrir a tela: a explicação está escrita.",
         "Publique."
       ],
       "audio": {
