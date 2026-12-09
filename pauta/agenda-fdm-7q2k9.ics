@@ -8,432 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-05-ccxp-gravar@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T120000Z
-DURATION:PT15M
-SUMMARY:09:00 Gravação: CCXP: o que gravar hoje para o Reels extra de dom
- ingo
-DESCRIPTION:Extra aprovado em 3/12: o Reels de domingo sai do que você gra
- var na CCXP\, e a Bolsa de Mana continua. Vídeos curtos na vertical\, cen
- a por cena. Nas cenas 1 e 5 você fala para a câmera\; nas outras\, só i
- magem\, e a voz pode ser gravada em casa. Se algo do roteiro não acontece
- r no estande\, grave o que tiver e me conte.\n\nRoteiro de gravação:\nCe
- na 1\, rosto\, uns 3 s\nNa tela: Você na entrada\, com o letreiro da CCXP
-  atrás\nFala: Vim na CCXP procurar Magic. Achei três coisas.\n\nCena 2\,
-  só imagem\nNa tela: Estande da Hasbro aberto e a mesa de introdução de
-  longe: mãos e cartas\, sem rosto\nFala: Um: no estande da Hasbro\, quem 
- nunca jogou aprende com instrutor e sai com um deck.\n\nCena 3\, só image
- m\nNa tela: Os artistas desenhando ou autografando (só com autorização)
-  ou o painel com o nome deles\nFala: Dois: Lucas Werneck e Nathanna Érica
- \, brasileiros que desenham cartas de Magic\, autografando no estande.\n\n
- Cena 4\, só imagem\nNa tela: A placa do Palco Magic\nFala: Três: o Palco
-  Magic. Que não tem nada de Magic: é de RPG.\n\nCena 5\, rosto\, uns 4 s
- \nNa tela: Você no corredor\, de novo para a câmera\nFala: Você levaria
-  alguém que nunca jogou para aprender aqui?\n\n\nPasso a passo:\n1. Celul
- ar na vertical e Vídeo HDR desligado (Ajustes\, Câmera\, Gravar Vídeo).
-  Um vídeo por cena\, de 5 a 10 s.\n2. Cenas 1 e 5: fale para a câmera\, 
- com meio segundo de silêncio antes e depois. Cenas 2 a 4: só imagem\; a 
- voz vai em casa\, um áudio por cena.\n3. Fotos para o carrossel de doming
- o: o estande da Hasbro e\, se os artistas toparem\, você com eles ou o au
- tógrafo. Pergunte o @ dos dois.\n4. Confira no estande: a introdução d
- á mesmo um deck? Os dois artistas estão lá? O que não bater sai do tex
- to antes de postar.\n5. Nada de rosto de desconhecido em close\, de crian
- ça ou de crachá legível. Artista só com autorização.\n\nPauta comple
- ta: https://fontedemana.com.br/pauta/2026-12-05/#ccxp-gravar
-URL:https://fontedemana.com.br/pauta/2026-12-05/#ccxp-gravar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: CCXP: o que gravar hoje para o Reels extra de domin
- go
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-ccxp-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T143000Z
-DURATION:PT15M
-SUMMARY:11:30 Instagram Stories: Stories ao vivo da CCXP: card game no maio
- r evento geek do Brasil
-DESCRIPTION:De 5 a 6 stories ao longo da visita\, nesta ordem. Localizaçã
- o no primeiro\, #CCXP26 no último. Só o que você viu de fato: se a intr
- odução com deck não estiver rolando\, pule o story 2\; se os artistas n
- ão estiverem\, pule o 4.\n\nStory 1 (entrada):\nHoje é dia de CCXP. Vim 
- atrás de Magic.\n\nStory 2 (estande da Hasbro):\nNo estande da Hasbro\, q
- uem nunca jogou aprende Magic com instrutor e sai com um deck.\n\nStory 3 
- (enquete):\nComo você aprendeu Magic?\n\nStory 4 (artistas):\nLucas Werne
- ck e Nathanna Érica\, brasileiros que desenham cartas de Magic\, estão a
- utografando aqui.\n\nStory 5 (Palco Magic):\nTem Palco Magic na CCXP. Mas 
- é de RPG.\n\nStory 6 (fecho):\nAmanhã tem o resumo no feed.\n\nPasso a p
- asso:\n1. Story 1: vídeo curto da entrada\, o texto e o sticker de Locali
- zação (São Paulo Expo ou CCXP).\n2. Story 2: a mesa de introdução de 
- longe\, com o texto.\n3. Story 3: sticker de Enquete com a pergunta e as o
- pções Sozinho e Alguém me ensinou.\n4. Story 4: foto do estande ou do a
- utógrafo. Marque os artistas só se eles toparem.\n5. Story 5: foto da pl
- aca do Palco Magic. Story 6: o texto e o sticker de hashtag #CCXP26.\n6. N
- ada de rosto de desconhecido em close nem de criança.\n\nPauta completa: 
- https://fontedemana.com.br/pauta/2026-12-05/#ccxp-stories
-URL:https://fontedemana.com.br/pauta/2026-12-05/#ccxp-stories
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Stories ao vivo da CCXP: card game no maior 
- evento geek do Brasil
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-ccxp-enviar@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261206T010000Z
-DURATION:PT15M
-SUMMARY:22:00 Gravação: Mandar as gravações da CCXP para montar o Reels
-  de domingo
-DESCRIPTION:Mande na conversa com o Claude os vídeos das cenas 1 a 5 (nome
- ados cena_1 a cena_5)\, a voz das cenas 2 a 4\, as fotos e o que mudou no 
- estande. O Reels extra de domingo sai disso. Se não der para gravar a voz
-  da Bolsa de Mana hoje\, o vídeo dela sai mudo com música\, como já vem
-  pronto.\n\nPasso a passo:\n1. Mande vídeos\, áudios e fotos juntos\, nu
- ma mensagem só.\n2. Diga o @ dos artistas\, se conseguiu\, e se eles topa
- ram ser marcados.\n3. Diga o que não bateu com o roteiro (deck da introdu
- ção\, artistas\, Palco Magic).\n\nPauta completa: https://fontedemana.co
- m.br/pauta/2026-12-05/#ccxp-enviar
-URL:https://fontedemana.com.br/pauta/2026-12-05/#ccxp-enviar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Mandar as gravações da CCXP para montar o Reels d
- e domingo
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-gravacao@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261204T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
-DESCRIPTION:Vídeo do Reels de sábado (o Radar DC500 não vai mais para o 
- TikTok\, mas o arquivo é o mesmo): a publi do MagicFinder com o Rosa Sede
- nta\, com o que você aprendeu: o filtro errado tirou o combo\, a IA suger
- iu cartas boas e vale ter olho crítico em cada troca. Você aparece nas c
- enas 1 e 6\; nas outras\, só a voz por cima da gravação do app e das ca
- rtas. Deixe à mão o deck e a Exquisite Blood.\n\nArquivos:\n- Vídeo mud
- o para conferir o tempo: https://fontedemana.com.br/pauta/2026-12-05/tikto
- k/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, rosto\, uns 5 s\nNa 
- tela: Você na câmera\, com o título: A IA tirou meu combo. Foi isso que
-  aprendi\nComo gravar: Rosto: O deck Rosa Sedenta na mão\, olhando para a
-  câmera\, tom de quem vai contar uma lição\nFala: A IA tirou o combo do
-  meu deck. Foi isso que aprendi.\n\nCena 2\, só a voz\, uns 5 s\nNa tela:
-  Gravação do app (nota-do-deck.mp4): Nota do app\, 3 créditos\, 71 de 1
- 00 para o Rosa Sedenta\nComo gravar: Só a voz: pode gravar em vídeo ou 
- áudio\nFala: A nota: 71 de 100. Crítica certeira: três planos num deck 
- só.\n\nCena 3\, só a voz\, uns 6 s\nNa tela: Gravação do app (melhorar
- -configuracao.mp4): O filtro que eu marquei\, Filtro errado tira peça imp
- ortante\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: Es
- colher o filtro errado pode levar a IA a tirar peças importantes do deck.
- \n\nCena 4\, só a voz\, uns 5 s\nNa tela: Carta Exquisite Blood: Com o Vi
- to\, cada vida ganha vira dreno sem fim\nComo gravar: Só a voz: pode grav
- ar em vídeo ou áudio\nFala: Por isso saiu a Exquisite Blood\, meu combo 
- com o Vito.\n\nCena 5\, só a voz\, uns 5 s\nNa tela: Carta Vein Ripper: C
- ada criatura que morre tira 2\, e 4 com o Vito\nComo gravar: Só a voz: po
- de gravar em vídeo ou áudio\nFala: Apesar do filtro\, a IA sugeriu carta
- s boas\, como o Vein Ripper.\n\nCena 6\, rosto\, uns 6 s\nNa tela: Você n
- a câmera\, com o título: Ajuda de verdade\, com olho crítico\nComo grav
- ar: Rosto: Mostra o celular com o app aberto e depois o deck na mão\, olh
- ando para a câmera\nFala: A IA do MagicFinder ajuda de verdade\, mas tenh
- a olho crítico em cada troca.\n\n\nPasso a passo:\n1. Celular na vertical
- \, câmera da frente\, na altura dos olhos\, a um braço de distância.\n2
- . Rosto na metade de cima da tela: o título entra embaixo dele\, na altur
- a do peito.\n3. Luz de frente (de frente para a janela) e fundo arrumado\;
-  a estante de cartas é ótima.\n4. Desligue o Vídeo HDR (Ajustes\, Câme
- ra\, Gravar Vídeo) para as cores não lavarem.\n5. Um vídeo por cena\, f
- alando para a câmera\, com meio segundo de silêncio antes e depois\; nom
- eie cena_1\, cena_2... e mande todos juntos.\n6. Nas cenas sem rosto\, só
-  a voz conta: pode gravar em vídeo ou só o áudio.\n7. Mande os vídeos 
- ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta 
- tarefa) dizendo: vídeos do TikTok de 2026-12-05.\n\nPauta completa: https
- ://fontedemana.com.br/pauta/2026-12-05/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-05/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar o vídeo de amanhã (você aparece)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-threads-manha@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T153000Z
-DURATION:PT15M
-SUMMARY:12:30 Threads: Debate: A IA tirou o combo do meu deck\, e foi isso 
- que aprendi
-DESCRIPTION:Post de debate do conteúdo original de hoje (Radar DC500) para
-  puxar conversa.\n\nPost:\n#publi A IA tirou o combo do meu deck de Vampir
- os\, e foi isso que aprendi: o filtro errado tira peça importante.\n\nNo 
- MagicFinder\, pedi a melhoria com o filtro Tribal\, que pede 30 Vampiros. 
- A Exquisite Blood não é Vampiro e saiu. Mesmo assim\, a IA sugeriu carta
- s boas\, e as 2 trocas dela entraram no deck.\n\nUns aceitam a lista que a
-  IA devolve. Outros leem troca por troca antes de mexer no deck. Na sua me
- sa\, quando usa IA\, você confere cada troca?\n\nPasso a passo:\n1. Abra 
- o Threads e cole o Post.\n2. Dica: Enquete opcional: Aceito tudo\, Leio um
- a por uma\, Nem uso IA\n3. Toque em Adicionar tópico e escolha Magic the 
- Gathering.\n4. Publique e responda quem comentar na primeira hora.\n\nPaut
- a completa: https://fontedemana.com.br/pauta/2026-12-05/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-05/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: A IA tirou o combo do meu deck\, e foi isso qu
- e aprendi
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-threads-conversa@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T154500Z
-DURATION:PT15M
-SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-05/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-05/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Radar DC500: A IA tirou o combo do meu deck\,
-  e foi isso que aprendi
-DESCRIPTION:Carrossel original de 7 imagens (Radar DC500): A IA tirou o com
- bo do meu deck\, e foi isso que aprendi. Feito para salvar e compartilhar.
- \n\nArquivos:\n- Imagem 1 de 7: https://fontedemana.com.br/pauta/2026-12-0
- 5/original/carrossel-01.jpg\n- Imagem 2 de 7: https://fontedemana.com.br/p
- auta/2026-12-05/original/carrossel-02.jpg\n- Imagem 3 de 7: https://fonted
- emana.com.br/pauta/2026-12-05/original/carrossel-03.jpg\n- Imagem 4 de 7: 
- https://fontedemana.com.br/pauta/2026-12-05/original/carrossel-04.jpg\n- I
- magem 5 de 7: https://fontedemana.com.br/pauta/2026-12-05/original/carross
- el-05.jpg\n- Imagem 6 de 7: https://fontedemana.com.br/pauta/2026-12-05/or
- iginal/carrossel-06.jpg\n- Imagem 7 de 7: https://fontedemana.com.br/pauta
- /2026-12-05/original/carrossel-07.jpg\n\nLegenda:\nPubli com o MagicFinder
- . Deck de Commander no DC500: a IA tirou o meu combo\, e foi isso que apre
- ndi. Você confere cada troca que a IA sugere?\n\nA nota do deck por IA (3
-  créditos) deu 71 de 100 para o Rosa Sedenta\, meu deck do Vito no Duel C
- ommander 500. A crítica foi certeira: três planos dividindo o mesmo deck
- . A nota é do app\, não da Fonte.\n\nNa melhoria (35 créditos)\, marque
- i Tribal de Vampiros. Esse filtro pede 30 criaturas da tribo\, e o app tro
- cou 13 cartas para cumprir o filtro e o orçamento\, entre elas a Exquisit
- e Blood e o Sanguine Bond\, que fazem o laço infinito com o Vito. O app m
- ostra isso separado do que a IA sugeriu.\n\nA IA sugeriu 2 trocas e as dua
- s entraram: Vein Ripper e Wayfarer's Bauble (esta num lugar que escolhi). 
- Do filtro\, aproveitei o Bloodghast e deixei o Kalitas de fora\, porque el
- e exila em vez de deixar morrer e desliga os drenos.\n\nO que aprendi: esc
- olher o filtro errado pode levar a IA a tirar peças importantes do deck. 
- Escolha o filtro pensando no combo (se ele tem peça fora da tribo\, peça
-  a melhoria sem o Tribal). A IA do MagicFinder ajuda de verdade\, mas vale
-  ter olho crítico em cada troca.\n\nNo MagicFinder\, escanear a coleção
-  e montar decks é grátis. Toda função de IA gasta crédito.\nTestar o 
- MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88
- T\n\nFontes: Commander Spellbook (combo) e Scryfall (cartas). Mais em font
- edemana.com.br\n\n#duelcommander #commander #mtg\n\nFonte de Mana is unoff
- icial Fan Content permitted under the Fan Content Policy. Not approved/end
- orsed by Wizards. Portions of the materials used are property of Wizards o
- f the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo: Competitivo: 
- eletrônico ou rock instrumental com pegada de torneio.\nRitmo: Rápido\, 
- uns 115 a 130 BPM\nPonto: Suba na hora de mostrar a ideia de lista.\nVolum
- e: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar m
- úsica\, só aparece o que a conta profissional pode usar. Se a faixa não
-  aparecer\, use a aba Royalty free.\nBusque por: competitive\, electronic\
- , driving\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Post.\
- n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque em Adicionar m
- úsica e escolha uma em alta que combine com o tema.\n4. Cole a Legenda e 
- publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-05/#
- feed
-URL:https://fontedemana.com.br/pauta/2026-12-05/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Radar DC500: A IA tirou o combo do meu deck\, e
-  foi isso que aprendi
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Você 
- confere cada troca que a IA sugere? com Aceito tudo\, Leio uma por uma e N
- em uso IA.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/pau
- ta/2026-12-05/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-05/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-stories-tarde@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Vraska\, Soul of Stone no Topdeck do Dia 
- e o sticker de link para a edição completa.\n\nArquivos:\n- Topdeck do D
- ia: https://fontedemana.com.br/kit/ed61/carrossel-03.jpg\n\nÁudio:\nEstil
- o: Ambiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 9
- 0 BPM\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%
- \, sem cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profiss
- ional pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusqu
- e por: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imag
- em e poste no Story.\n2. Adicione o sticker de Link para fontedemana.com.b
- r com o texto Edição completa\, embaixo do texto do Topdeck.\n3. Publiqu
- e.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-05/#stories
- -tarde
-URL:https://fontedemana.com.br/pauta/2026-12-05/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-reels@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261206T000000Z
-DURATION:PT15M
-SUMMARY:21:00 Reels: Vídeo original: A IA tirou o combo do meu deck\, e fo
- i isso que aprendi
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 05/tiktok/tiktok-narrado.mp4\n\nLegenda:\nPubli com o MagicFinder. Deck de
-  Commander: a IA tirou o combo do meu deck de DC500\, e foi isso que apren
- di. Você confere cada troca que a IA sugere?\n\nA nota do deck por IA (3 
- créditos) deu 71 de 100 para o Rosa Sedenta\, meu deck do Vito. A crític
- a foi certeira: três planos dividindo o mesmo deck.\n\nNa melhoria (35 cr
- éditos)\, marquei o arquétipo Tribal de Vampiros. Esse filtro pede 30 cr
- iaturas da tribo\, então o app trocou o que não era Vampiro\, inclusive 
- a Exquisite Blood e o Sanguine Bond\, que fazem o combo com o Vito. O app 
- mostra separado o que a IA sugeriu e o que o filtro mudou.\n\nAs duas troc
- as da própria IA entraram: Vein Ripper e Wayfarer's Bauble. Do filtro\, a
- proveitei o Bloodghast.\n\nO que aprendi: escolher o filtro errado pode le
- var a IA a tirar peças importantes. Mesmo assim\, ela sugeriu cartas boas
- . A IA do MagicFinder ajuda de verdade\, mas vale ter olho crítico em cad
- a troca.\n\nNo MagicFinder\, escanear a coleção e montar decks é gráti
- s. Toda função de IA gasta crédito.\nTestar o MagicFinder: https://www.
- magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nCombo conferido no C
- ommander Spellbook\, cartas no Scryfall. Mais em fontedemana.com.br\n\n#du
- elcommander #commander #mtg\n\nFonte de Mana is unofficial Fan Content per
- mitted under the Fan Content Policy. Not approved/endorsed by Wizards. Por
- tions of the materials used are property of Wizards of the Coast. ©Wizard
- s of the Coast LLC.\n\nComentário fixado:\nPubli. Você confere cada troc
- a que a IA sugere? Aceito tudo\, Leio uma por uma\, ou Nem uso IA. Testar 
- o MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX
- 88T Toda semana tem Radar DC500.\n\nÁudio:\nEstilo: Competitivo: eletrôn
- ico ou rock instrumental com pegada de torneio.\nRitmo: Rápido\, uns 115 
- a 130 BPM\nPonto: Suba na hora de mostrar a ideia de lista.\nVolume: Volum
- e baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty
-  free (Sound Collection). Música em alta impede impulsionar.\nBusque por:
-  competitive\, electronic\, driving\n\nPasso a passo:\n1. No Instagram\, t
- oque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o sal
- vo do TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áudio
- \, abra a aba Royalty free (Sound Collection) e ponha uma música com volu
- me baixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel com 
- música licenciada não pode ser impulsionado.\n4. Na capa\, use o primeir
- o quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentá
- rio e responda quem comentar na primeira hora.\n\nPauta completa: https://
- fontedemana.com.br/pauta/2026-12-05/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-05/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: A IA tirou o combo do meu deck\, e foi 
- isso que aprendi
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-stories-parceria@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261205T210000Z
-DURATION:PT15M
-SUMMARY:18:00 Instagram Stories: Publi MagicFinder: scanner em lote
-DESCRIPTION:Mostrar o scanner em lote\, que é grátis e sem limite de cart
- as\, catalogando cartas do fichário. É publicidade (link de indicação 
- com comissão): Publi visível no primeiro story. Um por semana\, para nã
- o cansar quem segue.\n\nLink de indicação:\nhttps://www.magicfinder.app/
- planos?cupom=CCHVX88T&ref=CCHVX88T\n\nÁudio:\nEstilo: Ambiente suave e cu
- rto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPonto: Constant
- e\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\n
- Onde: Sticker de Música\, só o que a conta profissional pode usar. Se a 
- faixa não aparecer\, use a aba Royalty free.\nBusque por: lofi calm\, sof
- t ambient\, chill\n\nPasso a passo:\n1. Grave a tela do celular escaneando
-  umas 10 cartas do fichário em lote\, no modo Lote.\n2. Story 1: o vídeo
- \, com o texto Publi e quantas cartas entraram (o número que aparecer no 
- app).\n3. Escreva Publi no alto do primeiro story\, visível sem tocar em 
- nada\, e ative o rótulo de parceria paga se o Instagram oferecer.\n4. No 
- último story\, sticker de Link com o link de indicação (copie abaixo) e
-  o texto Testar o MagicFinder.\n5. Se aparecer recurso de IA\, escreva na 
- tela que gasta crédito\; scanner\, coleção e decks podem ser chamados d
- e grátis.\n6. Publique.\n\nPauta completa: https://fontedemana.com.br/pau
- ta/2026-12-05/#stories-parceria
-URL:https://fontedemana.com.br/pauta/2026-12-05/#stories-parceria
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Publi MagicFinder: scanner em lote
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-05-comentarios@fontedemana.com.br
-DTSTAMP:20261209T001925Z
-DTSTART:20261206T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-05/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-05/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-reels@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels Entrevista com a Nathanna Érica (collab)
@@ -471,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok Entrevista com a Nathanna Érica
@@ -504,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-ccxp-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Fui à CCXP atrás de Magic
@@ -551,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-gravacao@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261205T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -590,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Kiora quase quadruplicou com Nauctis
@@ -632,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-threads-manha@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Kiora\, Sovereign of the Deep quase quadrupl
@@ -660,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-threads-conversa@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -687,7 +263,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kiora\, Sovereign of the Deep 
@@ -739,7 +315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -763,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-stories-tarde@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -788,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-reels@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Kiora\, Sovereign of the Deep quase q
@@ -835,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-06-comentarios@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -857,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-ccxp-threads@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T223000Z
 DURATION:PT15M
 SUMMARY:19:30 Threads: Extra: Threads 7 cartas e uma pasta de 9 bolsos
@@ -885,7 +461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-gravacao@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261206T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -938,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #10\, marcadores +1/+1 Lado A
@@ -976,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-threads-manha@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Toda mesa tem um #4: o que pede pra ler a ca
@@ -1003,7 +579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-threads-conversa@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1030,7 +606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #4: o que pede pra ler a car
@@ -1077,7 +653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1101,7 +677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-stories-tarde@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1125,7 +701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-reels@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #10: as cartas de marcador +1/+
@@ -1172,7 +748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-07-comentarios@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1194,7 +770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-threads-manha@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: História de uma carta #4: Goblin Chieftain\
@@ -1220,7 +796,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-threads-conversa@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1247,7 +823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a história do Goblin Chieftain
@@ -1285,7 +861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: História de uma carta #4: Goblin Chieftain\,
@@ -1335,7 +911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1359,7 +935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-threads@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T174500Z
 DURATION:PT15M
 SUMMARY:14:45 Threads: Plantão: Star Wars no Magic: o teaser oficial #MTGx
@@ -1391,7 +967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T175000Z
 DURATION:PT15M
 SUMMARY:14:50 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -1411,7 +987,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-stories-tarde@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1436,7 +1012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T200000Z
 DURATION:PT15M
 SUMMARY:17:00 Instagram feed: Plantão no feed: Star Wars no Magic: o tease
@@ -1477,7 +1053,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T200500Z
 DURATION:PT15M
 SUMMARY:17:05 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -1516,7 +1092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-reels@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #4: Goblin Chi
@@ -1564,7 +1140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-gravacao@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261207T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1608,7 +1184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-comentarios@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261209T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1630,7 +1206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
@@ -1673,7 +1249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-gravacao@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261208T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1718,7 +1294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261209T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o combo Heliod e Walking Ballista
@@ -1735,8 +1311,14 @@ DESCRIPTION:Combo da semana #2. Mesmo vídeo e mesma legenda vão para o Re
  \n\n#heliod #commander #mtg\n\nComentário fixado:\nCombo na mesa casual: 
  pode\, ou é falta de educação? De um lado\, quem diz que vale tudo dent
  ro das regras. Do outro\, quem acha que combinar antes é o mínimo. Combo
-  da semana\, aqui na Fonte de Mana.\n\nPasso a passo:\n1. Poste com um som
-  em alta da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. A voz 
+  da semana\, aqui na Fonte de Mana.\n\nÁudio:\nEstilo: Tensão que cresce
+ : trilha de trailer com batida marcada.\nRitmo: Moderado a rápido\, uns 1
+ 00 a 120 BPM\nPonto: Cresça a cada carta da sequência e deixe o pico no 
+ dano final do combo.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a 
+ voz.\nOnde: Biblioteca do TikTok: conta pessoal pode usar música em alta.
+  Para impulsionar\, use a biblioteca de música comercial.\nBusque por: ci
+ nematic tension\, trailer\, build up\n\nPasso a passo:\n1. Poste com um so
+ m em alta da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. A voz 
  é sua: não precisa de rótulo de IA.\n3. Fixe o comentário logo depois 
  de postar.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-09/
  #tiktok
@@ -1748,8 +1330,259 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-09-threads-manha@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T153000Z
+DURATION:PT15M
+SUMMARY:12:30 Threads: Debate: Combo da semana #2: Heliod\, Sun-Crowned e W
+ alking Ballista…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Combo da semana) 
+ para puxar conversa.\n\nPost:\nDuas cartas brancas\, R$ 123\,35 somadas na
+  LigaMagic\, e a mesa inteira morre sem um ataque. Heliod\, Sun-Crowned co
+ m Walking Ballista está em uns 55 mil decks no EDHREC.\n\nUns dizem que c
+ ombo dentro das regras é jogo limpo e quem não tem remoção que se prep
+ are. Outros acham que na mesa casual isso se combina antes\, no Rule 0.\n\
+ nNa sua mesa\, combo infinito pode ou é falta de educação?\n\nPasso a p
+ asso:\n1. Abra o Threads e cole o Post.\n2. Dica: Se virar enquete: Pode\,
+  faz parte / Só se avisar antes / Na casual\, não\n3. Toque em Adicionar
+  tópico e escolha MTG.\n4. Publique e responda quem comentar na primeira 
+ hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-09/#thre
+ ads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-09/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Combo da semana #2: Heliod\, Sun-Crowned e Wal
+ king Ballista…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-threads-conversa@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T154500Z
+DURATION:PT15M
+SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-09/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-09/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-feed@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Combo da semana #2: Heliod\, Sun-Crowned e Wa
+ lking Ballista\, dano…
+DESCRIPTION:Carrossel original de 6 imagens (Combo da semana): Combo da sem
+ ana #2: Heliod\, Sun-Crowned e Walking Ballista\, dano infinito. Feito par
+ a salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedeman
+ a.com.br/pauta/2026-12-09/original/carrossel-01.jpg\n- Imagem 2 de 6: http
+ s://fontedemana.com.br/pauta/2026-12-09/original/carrossel-02.jpg\n- Image
+ m 3 de 6: https://fontedemana.com.br/pauta/2026-12-09/original/carrossel-0
+ 3.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2026-12-09/origin
+ al/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/202
+ 6-12-09/original/carrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.co
+ m.br/pauta/2026-12-09/original/carrossel-06.jpg\n\nLegenda:\nCombo de Comm
+ ander com duas cartas de Magic: Heliod\, Sun-Crowned e Walking Ballista. N
+ a sua mesa casual\, combo pode ou é falta de educação?\n\nO passo a pas
+ so: a Ballista com pelo menos 2 marcadores\, 2 manas no Heliod para dar v
+ ínculo com a vida\, e cada ponto de dano vira 1 de vida. O Heliod devolve
+  o marcador e o laço não acaba. Dano infinito\, só no branco\, em uns 5
+ 5 mil decks no EDHREC.\n\nPara parar: remoção na Ballista em resposta\, 
+ exílio no Heliod (ele é indestrutível) ou um efeito que impede ganhar v
+ ida.\n\nNo Brasil\, as duas saem por uns R$ 123 somando o preço médio na
+  LigaMagic (dez 2026).\n\nFontes: Commander Spellbook\, EDHREC\, Scryfall 
+ e LigaMagic. Mais em fontedemana.com.br\n\n#heliod #commander #mtg\n\nFont
+ e de Mana is unofficial Fan Content permitted under the Fan Content Policy
+ . Not approved/endorsed by Wizards. Portions of the materials used are pro
+ perty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEst
+ ilo: Tensão que cresce: trilha de trailer com batida marcada.\nRitmo: Mod
+ erado a rápido\, uns 100 a 120 BPM\nPonto: Cresça a cada carta da sequê
+ ncia e deixe o pico no dano final do combo.\nVolume: Volume baixo\, uns 10
+ % a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, só aparece o qu
+ e a conta profissional pode usar. Se a faixa não aparecer\, use a aba Roy
+ alty free.\nBusque por: cinematic tension\, trailer\, build up\n\nPasso a 
+ passo:\n1. No Instagram\, toque em + e escolha Post.\n2. Selecione as 6 im
+ agens na ordem\, da 1 à 6.\n3. Toque em Adicionar música e escolha uma e
+ m alta que combine com o tema.\n4. Cole a Legenda e publique.\n\nPauta com
+ pleta: https://fontedemana.com.br/pauta/2026-12-09/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-09/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Combo da semana #2: Heliod\, Sun-Crowned e Walk
+ ing Ballista\, dano…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Combo 
+ infinito na mesa casual? com Pode\, faz parte\, Só avisando antes e Na ca
+ sual\, não.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/p
+ auta/2026-12-09/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-09/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-stories-tarde@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Lin Sivvi\, Defiant Hero no Topdeck do Di
+ a e o sticker de link para a edição completa.\n\nArquivos:\n- Topdeck do
+  Dia: https://fontedemana.com.br/kit/ed65/carrossel-03.jpg\n\nÁudio:\nEst
+ ilo: Ambiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a
+  90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 2
+ 0%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profi
+ ssional pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBus
+ que por: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a im
+ agem e poste no Story.\n2. Adicione o sticker de Link para fontedemana.com
+ .br com o texto Edição completa\, embaixo do texto do Topdeck.\n3. Publi
+ que.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-09/#stori
+ es-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-09/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-reels@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Combo da semana #2: Heliod\, Sun-Crow
+ ned e Walking…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 09/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCombo de Commander com duas cart
+ as de Magic: Heliod\, Sun-Crowned e Walking Ballista. Na mesa casual\, com
+ bo pode ou é falta de educação?\n\nCom a Ballista ganhando vínculo com
+  a vida\, cada ponto de dano vira 1 de vida\, e o Heliod devolve o marcado
+ r. Dano infinito\, só no branco. O combo aparece em uns 55 mil decks no E
+ DHREC.\n\nNo Brasil\, o preço médio na LigaMagic é R$ 75\,63 o Heliod e
+  R$ 47\,72 a Ballista (dez 2026).\n\nFontes: Commander Spellbook\, EDHREC\
+ , Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#heliod #commander #
+ mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Con
+ tent Policy. Not approved/endorsed by Wizards. Portions of the materials u
+ sed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nC
+ omentário fixado:\nCombo na mesa casual: pode\, ou é falta de educação
+ ? De um lado\, quem diz que vale tudo dentro das regras. Do outro\, quem a
+ cha que combinar antes é o mínimo. Combo da semana\, aqui na Fonte de Ma
+ na.\n\nÁudio:\nEstilo: Tensão que cresce: trilha de trailer com batida m
+ arcada.\nRitmo: Moderado a rápido\, uns 100 a 120 BPM\nPonto: Cresça a c
+ ada carta da sequência e deixe o pico no dano final do combo.\nVolume: Vo
+ lume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Roya
+ lty free (Sound Collection). Música em alta impede impulsionar.\nBusque p
+ or: cinematic tension\, trailer\, build up\n\nPasso a passo:\n1. No Instag
+ ram\, toque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunc
+ a o salvo do TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em
+  Áudio\, abra a aba Royalty free (Sound Collection) e ponha uma música c
+ om volume baixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Re
+ el com música licenciada não pode ser impulsionado.\n4. Na capa\, use o 
+ primeiro quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o c
+ omentário e responda quem comentar na primeira hora.\n\nPauta completa: h
+ ttps://fontedemana.com.br/pauta/2026-12-09/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-09/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Combo da semana #2: Heliod\, Sun-Crowne
+ d e Walking…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-stories-parceria@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261209T210000Z
+DURATION:PT15M
+SUMMARY:18:00 Instagram Stories: Publi MagicFinder: alerta de preço
+DESCRIPTION:Mostrar como criar um alerta de preço para uma carta que você
+  quer comprar para o Corte Carmesim. É publicidade (link de indicação c
+ om comissão): Publi visível no primeiro story. Um por semana\, para não
+  cansar quem segue.\n\nLink de indicação:\nhttps://www.magicfinder.app/p
+ lanos?cupom=CCHVX88T&ref=CCHVX88T\n\nÁudio:\nEstilo: Ambiente suave e cur
+ to\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPonto: Constante
+ \, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nO
+ nde: Sticker de Música\, só o que a conta profissional pode usar. Se a f
+ aixa não aparecer\, use a aba Royalty free.\nBusque por: lofi calm\, soft
+  ambient\, chill\n\nPasso a passo:\n1. Grave a tela criando um alerta de p
+ reço-alvo para uma carta que ainda falta no Corte Carmesim.\n2. Story 1: 
+ o vídeo\, com Publi e a frase: o plano grátis tem 4 alertas\, o Planeswa
+ lker tem 20.\n3. Escreva Publi no alto do primeiro story\, visível sem to
+ car em nada\, e ative o rótulo de parceria paga se o Instagram oferecer.\
+ n4. No último story\, sticker de Link com o link de indicação (copie ab
+ aixo) e o texto Testar o MagicFinder.\n5. Se aparecer recurso de IA\, escr
+ eva na tela que gasta crédito\; scanner\, coleção e decks podem ser cha
+ mados de grátis.\n6. Publique.\n\nPauta completa: https://fontedemana.com
+ .br/pauta/2026-12-09/#stories-parceria
+URL:https://fontedemana.com.br/pauta/2026-12-09/#stories-parceria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Publi MagicFinder: alerta de preço
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-09-comentarios@fontedemana.com.br
+DTSTAMP:20261209T102054Z
+DTSTART:20261210T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-09/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-09/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261212T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Instagram Stories: Stories: começou a LigaFest e a Nathanna 
@@ -1776,7 +1609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-gravar@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261212T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: LigaFest: o que gravar com a Nathanna e as fotos 
@@ -1818,7 +1651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-enviar@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261213T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da Nathanna para o vídeo d
@@ -1839,7 +1672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels com a Nathanna na LigaFest (collab)\, #3 
@@ -1872,7 +1705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok com a Nathanna na LigaFest
@@ -1899,7 +1732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -1921,7 +1754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-ligafest-feed@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261214T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel 4 cartas\, 4 ilustradores da
@@ -1944,7 +1777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1966,7 +1799,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1987,7 +1820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -2007,7 +1840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -2025,7 +1858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261209T001925Z
+DTSTAMP:20261209T102054Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
