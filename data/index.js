@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Lin Sivvi, Defiant Hero",
   "Narset, Enlightened Master",
   "Thassa's Oracle",
   "Muad'Dib, Prophet Foretold",
@@ -63,6 +64,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 65,
+   "date": "2026-12-09",
+   "dateLabel": "Quarta-feira, 9 de dezembro de 2026",
+   "head": "Star Wars chega ao Magic em 2027, numa parceria de vários anos com a Lucasfilm",
+   "biome": "G"
+  },
   {
    "n": 64,
    "date": "2026-12-08",
@@ -272,13 +280,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Segunda, 9 de novembro de 2026",
    "head": "Secret Lairs de Star Trek abrem venda hoje, com Thrasios e Kambal em Lower Decks",
    "biome": "A"
-  },
-  {
-   "n": 34,
-   "date": "2026-11-08",
-   "dateLabel": "Domingo, 8 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "U"
   }
  ]
 };
