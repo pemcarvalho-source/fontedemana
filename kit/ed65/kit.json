@@ -1,0 +1,153 @@
+{
+ "n": 65,
+ "data": "9 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "G",
+   "titulo": "Star Wars chega ao Magic em 2027",
+   "sub": "Parceria de <b>vários anos</b> com a Lucasfilm, no papel e no <b>MTG Arena</b>. Cartas, produtos e datas ainda não saíram.",
+   "credito": "Arte: Dawnsire, Sunstar Dreadnought, Jaime Jones"
+  },
+  "cartoes": [
+   {
+    "cor": "G",
+    "titulo": "Star Wars no Magic",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "Anúncio de <b>8 dez</b>: Star Wars entra pelo Universes Beyond a partir de <b>2027</b>."
+     },
+     {
+      "cor": "G",
+      "html": "A parceria é de vários anos, e o anúncio fala em coleções, no plural, sem dizer quantas."
+     },
+     {
+      "cor": "U",
+      "html": "Nome, data, cartas e mecânicas ainda não saíram. Como funciona no jogo fica para 2027."
+     }
+    ],
+    "nota": {
+     "rotulo": "Na sua mesa",
+     "texto": "por enquanto nada muda no seu deck: não há precon de Commander confirmado nem carta revelada."
+    },
+    "fonte": "Fontes: Wizards, Engadget e Jedi News"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Lin Sivvi, Defiant Hero",
+   "habilidades": [
+    {
+     "rotulo": "Busca que cresce",
+     "texto": "Pague X e vire: um permanente Rebelde de valor até X vai direto para o campo."
+    },
+    {
+     "rotulo": "Tropa que volta",
+     "texto": "Por 3, um Rebelde do cemitério volta ao fundo do grimório para nova busca."
+    },
+    {
+     "rotulo": "Corrente de buscas",
+     "texto": "Rebeldes antigos buscam outros Rebeldes, e o deck monta a mesa sozinho."
+    }
+   ],
+   "extra": "Rebeldes no Magic desde <b>1999</b>. Em <b>826 decks</b> de comandante no EDHREC, a US$ 2,15 (R$ 12,19) no Scryfall. Reais: PTAX de 7 dez",
+   "credito": "Ilustração de rk post"
+  },
+  "ban": {
+   "numero": "5",
+   "unidade": "DIAS",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num dia só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {
+    "cor": "A",
+    "data": "9 dez",
+    "texto": "Nova janela do Zeta Set"
+   },
+   {
+    "cor": "W",
+    "data": "11 dez",
+    "texto": "Sol Ring nas lojas dos EUA e Japão"
+   },
+   {
+    "cor": "B",
+    "data": "14 dez",
+    "texto": "Atualização do Commander"
+   },
+   {
+    "cor": "A",
+    "data": "16 dez",
+    "texto": "Secret Lair do Doctor Doom"
+   },
+   {
+    "cor": "A",
+    "data": "18 dez",
+    "texto": "Duna sem foil nas lojas WPN"
+   }
+  ],
+  "sussurro": "Rumor: a primeira coleção de Star Wars ocupa a vaga de 6 de agosto ou a de 19 de novembro de 2027? A Wizards não confirmou nenhuma das duas."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Star Wars chega ao Magic em 2027",
+   "pilulas": [
+    "Parceria de vários anos",
+    "Papel e MTG Arena",
+    "Cartas ainda em segredo"
+   ]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nos próximos dias",
+   "itens": [
+    "9 dez: nova janela de 24 horas do Zeta Set.",
+    "14 dez: atualização do Commander, com ban e Game Changers.",
+    "16 dez: Secret Lair do Doctor Doom, cartas ainda não reveladas."
+   ],
+   "fonte": "Fontes: Wizards, WPN e MTG Insider"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Lin Sivvi</b> lidera os Rebeldes do Magic desde 1999.",
+    "Paga X, vira e põe um Rebelde de até X direto no campo.",
+    "Pega no pulo: a busca vira a carta, então espera um turno."
+   ]
+  },
+  "cena4": {
+   "texto": "Faltam cinco dias para a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": "Rumor: Star Wars em agosto ou novembro de 2027? Nada confirmado."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Star Wars no Magic: a Wizards e a Lucasfilm confirmaram a parceria a partir de 2027.\n\nNa terça, 8 de dezembro, saiu o anúncio: Star Wars entra no Magic pelo Universes Beyond, numa parceria de vários anos, nas cartas de papel e no MTG Arena. Aaron Forsythe, vice-presidente de design do Magic, fala em coleções, no plural, sem dizer quantas. O curta do anúncio foi feito com cartas de verdade, posicionadas e iluminadas à mão, no clima da trilogia original. Nome, data, cartas, mecânicas e produtos ainda não saíram, e por enquanto não há precon de Commander confirmado.\n\nNo Topdeck do Dia, Lin Sivvi, Defiant Hero. Os Rebeldes existem no Magic desde 1999, e ela é a líder deles no Commander: paga X, vira e coloca um permanente Rebelde de valor até X direto no campo. Está em 826 decks de comandante no EDHREC e sai a US$ 2,15 (R$ 12,19) no Scryfall.\n\nPega no pulo: a busca usa o símbolo de virar, então a Lin só busca a partir do turno seguinte ao que entrou.\n\nQual personagem de Star Wars você quer ver de comandante?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Dawnsire, Sunstar Dreadnought, Jaime Jones. Topdeck: Lin Sivvi, Defiant Hero, rk post.\n\nValores em reais pela cotação de 7 dez (Banco Central, PTAX).\n\n#starwars #commander #mtg",
+  "legendaVideo": "Star Wars chega ao Magic em 2027, numa parceria de vários anos com a Lucasfilm, no papel e no MTG Arena. Cartas e datas ainda não saíram.\n\nNo Topdeck, Lin Sivvi, a líder dos Rebeldes do Magic desde 1999, a US$ 2,15 (R$ 12,19) no Scryfall.\n\nVocê montaria um deck de Star Wars no Commander ou fica no Magic de sempre?\n\nEdição completa em fontedemana.com.br\n\nValores em reais pela cotação de 7 dez (Banco Central, PTAX).\n\n#starwars #commander #mtg",
+  "threadsPost": "Star Wars chega ao Magic em 2027. A Wizards e a Lucasfilm anunciaram ontem uma parceria de vários anos, nas cartas de papel e no MTG Arena, e falam em coleções, no plural. Nome, data, cartas e produtos ainda não saíram, e não há precon de Commander confirmado.\n\nQual personagem você quer ver de comandante?\n\nfontedemana.com.br",
+  "threadsFio": [
+   "Star Wars chega ao Magic em 2027. O anúncio saiu ontem, 8 de dezembro, numa parceria de vários anos entre a Wizards e a Lucasfilm.",
+   "Vale para as cartas de papel e para o MTG Arena. O anúncio fala em coleções, no plural, sem dizer quantas, e casa com os 50 anos de Star Wars.",
+   "Nome, data, cartas, mecânicas e produtos ainda não saíram. Precon de Commander também não foi confirmado.",
+   "No Topdeck, Lin Sivvi, Defiant Hero: os Rebeldes existem no Magic desde 1999, e ela busca a tropa direto do grimório. US$ 2,15 (R$ 12,19) no Scryfall.",
+   "Edição completa, com a agenda até a atualização do Commander de 14 de dezembro: fontedemana.com.br\n\nValores em reais pela cotação de 7 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Star Wars no Commander",
+    "texto": "Star Wars no Magic em 2027 divide a mesa: tem quem já sonha com o comandante e tem quem cansou de Universes Beyond.\n\nNa sua mesa, Star Wars vai virar deck ou vai ficar no fichário?",
+    "obs": "Pode virar enquete: vira deck, fica no fichário, nem vou comprar."
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Star Wars já foi ao feed no plantão de ontem e não é anúncio de Commander; sem cartas nem precon.",
+  "storyPergunta": "Qual personagem de Star Wars você quer de comandante?",
+  "enquete": {
+   "pergunta": "Star Wars no Magic em 2027, você vai jogar?",
+   "opcoes": [
+    "Vira deck",
+    "Fica no fichário",
+    "Nem vou comprar"
+   ]
+  }
+ }
+}
