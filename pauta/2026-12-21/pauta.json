@@ -18,6 +18,46 @@
         "Sticker de Quiz com as opções Vale e Não vale; a certa é Não vale.",
         "Fundo: a capa do carrossel do dia ou a arte de uma carta de Natal do Scryfall."
       ]
+    },
+    {
+      "id": "natal-booster-gravar",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a abertura do Collector Booster de Marvel Super Heroes",
+      "oQue": "O Reels extra de Natal (25/12, às 10h) é a abertura do Collector Booster de Marvel Super Heroes que você comprou na CCXP. Grave hoje; se não der, amanhã (22/12). O vídeo é editado na Picsart, e o preço de cada carta é conferido no dia da edição.",
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 3 s",
+          "tela": "Você com o booster fechado na mão",
+          "fala": "Guardei este booster da CCXP para abrir no Natal."
+        },
+        {
+          "cena": "Cena 2, só imagem",
+          "tela": "Close nas mãos abrindo o pacote, na mesa",
+          "fala": ""
+        },
+        {
+          "cena": "Cena 3, só imagem",
+          "tela": "Carta por carta, de frente para a câmera, uns 2 s cada; grave todas, o corte escolhe",
+          "fala": ""
+        },
+        {
+          "cena": "Cena 4, só imagem",
+          "tela": "A melhor carta perto da câmera, parada uns 3 s; se for foil, incline para pegar o brilho",
+          "fala": ""
+        },
+        {
+          "cena": "Cena 5, rosto, uns 3 s",
+          "tela": "Você com a melhor carta",
+          "fala": "Qual dessas você tirava do pacote?"
+        }
+      ],
+      "passos": [
+        "Celular na vertical e Vídeo HDR desligado. Luz de frente e mesa limpa.",
+        "Grave a abertura num vídeo só, sem cortar; as cenas 1 e 5 podem ser vídeos separados.",
+        "Depois, uma foto de todas as 15 cartas espalhadas na mesa.",
+        "Mande tudo na conversa com o Claude até a noite de 22/12."
+      ]
     }
   ]
 }

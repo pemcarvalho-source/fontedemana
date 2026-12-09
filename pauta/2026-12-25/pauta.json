@@ -3,6 +3,48 @@
   "fx": null,
   "avisos": [
     {
+      "id": "natal-booster-reels",
+      "hora": "10:00",
+      "rede": "Reels",
+      "titulo": "Extra de Natal: abrindo o Collector Booster de Marvel Super Heroes",
+      "oQue": "Peça extra; o Top 5 de Natal e o Stories do dia continuam. O vídeo sai das gravações de 21 ou 22/12, com acabamento na Picsart, e o link entra aqui. A legenda é ajustada às cartas que saírem.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Abri meu presente de Natal de Magic: um Collector Booster de Marvel Super Heroes que eu guardei desde a CCXP. Qual dessas você tirava do pacote?\n\nAs cartas e o valor de cada uma vão no vídeo, com o preço conferido na semana do Natal. Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#mtg #marvel #commander\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Qual carta desse booster você tirava do pacote? E qual você ganhou de Natal? Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Cole a legenda e fixe o comentário.",
+        "Use o áudio da edição (sem música por cima da sua fala)."
+      ]
+    },
+    {
+      "id": "natal-booster-tiktok",
+      "hora": "12:00",
+      "rede": "TikTok",
+      "titulo": "Extra de Natal: abrindo o Collector Booster no TikTok",
+      "oQue": "O mesmo vídeo do Reels das 10h, com a mesma legenda.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Abri meu presente de Natal de Magic: um Collector Booster de Marvel Super Heroes que eu guardei desde a CCXP. Qual dessas você tirava do pacote?\n\nAs cartas e o valor de cada uma vão no vídeo, com o preço conferido na semana do Natal. Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#mtg #marvel #commander\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Qual carta desse booster você tirava do pacote? E qual você ganhou de Natal? Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Poste com o áudio original.",
+        "Cole a legenda e fixe o comentário."
+      ]
+    },
+    {
       "id": "natal-stories",
       "hora": "13:00",
       "rede": "Instagram Stories",
