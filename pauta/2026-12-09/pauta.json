@@ -241,23 +241,27 @@
       "hora": "18:00",
       "rede": "Instagram Stories",
       "titulo": "Publi MagicFinder: alerta de preço",
-      "oQue": "Publi do MagicFinder em 4 stories, já editados a partir da sua gravação: a carta (Gríma Wormtongue) aparece na tela, cada passo ganha destaque e o último story lista os recursos do alerta (queda ou alta em %, preço-alvo, lembrete regular com o Re-arm, aviso por e-mail, Telegram ou Discord e o que é do Pro). Publicidade com link de indicação: Publi visível em todos.",
+      "oQue": "Publi do MagicFinder em 5 stories, já editados a partir da sua gravação: a carta (Gríma Wormtongue) aparece na tela, cada passo ganha destaque e o story 5 lista os recursos do alerta (queda ou alta em %, preço-alvo, lembrete regular com o Re-arm, aviso por e-mail, Telegram ou Discord e o que é do Pro). Publicidade com link de indicação: Publi visível em todos.",
       "arquivos": [
         {
-          "nome": "Story 1 de 4: onde fica e como avisa",
+          "nome": "Story 1 de 5: onde fica e como avisa",
           "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-1.mp4"
         },
         {
-          "nome": "Story 2 de 4: escolha a carta",
+          "nome": "Story 2 de 5: escolha a carta",
           "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-2.mp4"
         },
         {
-          "nome": "Story 3 de 4: quando avisar",
+          "nome": "Story 3 de 5: quando avisar",
           "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-3.mp4"
         },
         {
-          "nome": "Story 4 de 4: alerta criado e recursos",
+          "nome": "Story 4 de 5: alerta criado",
           "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-4.mp4"
+        },
+        {
+          "nome": "Story 5 de 5: recursos e link",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/magicfinder/story-5.mp4"
         },
         {
           "nome": "Vídeo completo editado (46 s)",
@@ -271,8 +275,8 @@
         }
       ],
       "passos": [
-        "Poste os 4 stories em ordem. O Publi já está escrito no alto de cada um; ative também o rótulo de parceria paga se o Instagram oferecer.",
-        "No story 4, ponha o sticker de Link no espaço marcado embaixo, com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
+        "Poste os 5 stories em ordem. O Publi já está escrito no alto de cada um; ative também o rótulo de parceria paga se o Instagram oferecer.",
+        "No story 5 (só nele), ponha o sticker de Link no espaço marcado embaixo, com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
         "Música baixa, sem cobrir a tela: a explicação está escrita.",
         "Publique."
       ],
