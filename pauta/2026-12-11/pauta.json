@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-11",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "1k-reels",
+      "hora": "12:00",
+      "rede": "Reels",
+      "titulo": "Extra: 1.000 seguidores, vocês escolhem o meu próximo deck",
+      "oQue": "Peça extra; a História da Fada Macabra segue às 19h. O vídeo sai das gravações de quarta à noite, e o link entra aqui quando ficar pronto.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo deck de Commander. Insetos, goblins ou humanos?\n\nObrigado a cada um que joga Commander com a gente. A votação vai até domingo (13/12). Depois, a gente escolhe junto o comandante da tribo que vencer, e a montagem vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Vota aqui com uma palavra: insetos, goblins ou humanos? A tribo que ganhar até domingo vira o meu próximo deck."
+        }
+      ],
+      "passos": [
+        "Cole a legenda e fixe o comentário.",
+        "Responda os primeiros votos na primeira hora."
+      ]
+    },
+    {
+      "id": "1k-stories",
+      "hora": "12:30",
+      "rede": "Instagram Stories",
+      "titulo": "Stories: enquete do próximo deck",
+      "oQue": "Reforça a votação do Reels das 12h.",
+      "textos": [
+        {
+          "rotulo": "Enquete",
+          "texto": "Meu próximo deck de Commander: qual tribo?"
+        }
+      ],
+      "passos": [
+        "Sticker de Enquete com Insetos, Goblins e Humanos.",
+        "Fundo: um trecho do Reels ou a capa dele."
+      ]
+    },
+    {
+      "id": "1k-tiktok",
+      "hora": "13:30",
+      "rede": "TikTok",
+      "titulo": "Extra: 1.000 seguidores no TikTok",
+      "oQue": "O mesmo vídeo do Reels das 12h, com a mesma legenda.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo deck de Commander. Insetos, goblins ou humanos?\n\nObrigado a cada um que joga Commander com a gente. A votação vai até domingo (13/12). Depois, a gente escolhe junto o comandante da tribo que vencer, e a montagem vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Vota aqui com uma palavra: insetos, goblins ou humanos? A tribo que ganhar até domingo vira o meu próximo deck."
+        }
+      ],
+      "passos": [
+        "Poste com o áudio original.",
+        "Cole a legenda e fixe o comentário."
+      ]
+    }
+  ]
+}

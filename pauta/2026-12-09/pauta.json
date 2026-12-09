@@ -5,111 +5,6 @@
   "feed": "original",
   "avisos": [
     {
-      "id": "papel-feed",
-      "hora": "16:30",
-      "rede": "Instagram feed",
-      "titulo": "Extra: carrossel Como se faz uma carta de Magic com papel",
-      "oQue": "Carrossel extra pedido pelo Paulo em 5/12, com fotos e falas do painel da Nathanna na CCXP26. Não depende do evento: se o dia ficar cheio (anúncio grande), pode ir para o próximo dia calmo. O carrossel do dia sai ao meio-dia, como sempre.",
-      "arquivos": [
-        {
-          "nome": "Tela 1 de 6",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-01.jpg"
-        },
-        {
-          "nome": "Tela 2 de 6",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-02.jpg"
-        },
-        {
-          "nome": "Tela 3 de 6",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-03.jpg"
-        },
-        {
-          "nome": "Tela 4 de 6",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-04.jpg"
-        },
-        {
-          "nome": "Tela 5 de 6",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-05.jpg"
-        },
-        {
-          "nome": "Tela 6 de 6",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-06.jpg"
-        }
-      ],
-      "textos": [
-        {
-          "rotulo": "Legenda",
-          "texto": "Como se faz uma carta de Magic com papel recortado: a Nathanna Érica abriu o processo no painel da Hasbro na CCXP26. Qual carta clássica você queria ver nesse estilo?\n\nO convite foi reinterpretar cartas clássicas no estilo de colagem dela, para a volta de Lorwyn, e ela nem conhecia o jogo. O traço do sketch vai para o papel manteiga, vira molde e é recortado em papel colorido: \"parece um bonequinho de stop motion\". Fez 7 cartas e queria 9, para fechar a página da pasta.\n\nArte: @theartofnathannaerica. Fonte: painel no estande da Hasbro, CCXP26. Mais no fontedemana.com.br\n\n#mtg #commander #ccxp26\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
-        },
-        {
-          "rotulo": "Comentário fixado",
-          "texto": "Qual carta clássica você queria ver em papel recortado? A Nathanna escolheu a Bitterblossom. Mais em fontedemana.com.br"
-        }
-      ],
-      "passos": [
-        "Marque @theartofnathannaerica nas telas 2 a 5.",
-        "Música em alta da biblioteca do Instagram, como nos outros carrosséis.",
-        "Cole a legenda e fixe o comentário."
-      ]
-    },
-    {
-      "id": "gravacao",
-      "dia": "2026-12-08",
-      "hora": "19:15",
-      "rede": "Gravação",
-      "titulo": "Gravar a narração do TikTok de amanhã",
-      "oQue": "Combo da semana #2: Heliod, Sun-Crowned e Walking Ballista, dano infinito só no branco. São 7 cenas curtas, uns 38 segundos no total; as cenas 4 a 6 mostram o combo jogado na mesa. Grave um áudio por cena, lendo a fala de cada uma.",
-      "arquivos": [
-        {
-          "nome": "Vídeo mudo para conferir as telas",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/tiktok/tiktok-mudo.mp4"
-        }
-      ],
-      "roteiro": [
-        {
-          "cena": "Cena 1, uns 4 s",
-          "tela": "Duas cartas brancas e a mesa inteira morre. Heliod e Walking Ballista, em uns 55 mil decks no EDHREC",
-          "fala": "Duas cartas brancas, nove manas, e os três oponentes saem do jogo."
-        },
-        {
-          "cena": "Cena 2, uns 4 s",
-          "tela": "Peça 1, Heliod: ganhou vida? Põe um marcador +1/+1 numa criatura sua. R$ 75,63 na LigaMagic",
-          "fala": "Ganhou vida? O Heliod põe um marcador +1/+1 numa criatura sua."
-        },
-        {
-          "cena": "Cena 3, uns 4 s",
-          "tela": "Peça 2, Walking Ballista: tira um marcador dela e dá 1 de dano em qualquer alvo. R$ 47,72 na LigaMagic",
-          "fala": "A Ballista tira um marcador dela e dá 1 de dano em qualquer alvo."
-        },
-        {
-          "cena": "Cena 4, uns 5 s",
-          "tela": "Combo 1 de 3, monte a mesa: Heliod e Ballista com 2 marcadores, 2 manas abertas",
-          "fala": "As duas na mesa, a Ballista com dois marcadores e duas manas sobrando."
-        },
-        {
-          "cena": "Cena 5, uns 4 s",
-          "tela": "Combo 2 de 3: paga 1 e um branco no Heliod e a Ballista ganha vínculo com a vida",
-          "fala": "Paga duas no Heliod e a Ballista ganha vínculo com a vida."
-        },
-        {
-          "cena": "Cena 6, uns 4 s",
-          "tela": "Combo 3 de 3: dano, vida e o marcador volta, até 120 de dano na mesa",
-          "fala": "Cada tiro dá 1 de dano, 1 de vida, e o marcador volta. Sem fim."
-        },
-        {
-          "cena": "Cena 7, uns 5 s",
-          "tela": "Como parar: remoção na Ballista em resposta; o Heliod é indestrutível. Combo na mesa casual: pode ou é falta de educação?",
-          "fala": "Para parar, mate a Ballista em resposta. O Heliod é indestrutível: só exílio."
-        }
-      ],
-      "passos": [
-        "Assista ao vídeo mudo uma vez para pegar o ritmo das telas.",
-        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
-        "Nomeie os áudios cena_1, cena_2, cena_3, cena_4, cena_5, cena_6 e cena_7.",
-        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-09\"."
-      ]
-    },
-    {
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
@@ -148,38 +43,6 @@
         "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
         "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
       }
-    },
-    {
-      "id": "threads-manha",
-      "hora": "12:30",
-      "rede": "Threads",
-      "titulo": "Debate: Combo da semana #2: Heliod, Sun-Crowned e Walking Ballista…",
-      "oQue": "Post de debate do conteúdo original de hoje (Combo da semana) para puxar conversa.",
-      "textos": [
-        {
-          "rotulo": "Post",
-          "texto": "Duas cartas brancas, R$ 123,35 somadas na LigaMagic, e a mesa inteira morre sem um ataque. Heliod, Sun-Crowned com Walking Ballista está em uns 55 mil decks no EDHREC.\n\nUns dizem que combo dentro das regras é jogo limpo e quem não tem remoção que se prepare. Outros acham que na mesa casual isso se combina antes, no Rule 0.\n\nNa sua mesa, combo infinito pode ou é falta de educação?"
-        }
-      ],
-      "passos": [
-        "Abra o Threads e cole o Post.",
-        "Dica: Se virar enquete: Pode, faz parte / Só se avisar antes / Na casual, não",
-        "Toque em Adicionar tópico e escolha MTG.",
-        "Publique e responda quem comentar na primeira hora."
-      ]
-    },
-    {
-      "id": "threads-conversa",
-      "hora": "12:45",
-      "rede": "Threads",
-      "titulo": "Responder posts de Magic e Commander de outras contas",
-      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
-      "passos": [
-        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
-        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
-        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
-        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
-      ]
     },
     {
       "id": "feed",
@@ -264,6 +127,38 @@
       }
     },
     {
+      "id": "threads-manha",
+      "hora": "12:30",
+      "rede": "Threads",
+      "titulo": "Debate: Combo da semana #2: Heliod, Sun-Crowned e Walking Ballista…",
+      "oQue": "Post de debate do conteúdo original de hoje (Combo da semana) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Duas cartas brancas, R$ 123,35 somadas na LigaMagic, e a mesa inteira morre sem um ataque. Heliod, Sun-Crowned com Walking Ballista está em uns 55 mil decks no EDHREC.\n\nUns dizem que combo dentro das regras é jogo limpo e quem não tem remoção que se prepare. Outros acham que na mesa casual isso se combina antes, no Rule 0.\n\nNa sua mesa, combo infinito pode ou é falta de educação?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Se virar enquete: Pode, faz parte / Só se avisar antes / Na casual, não",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "12:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
       "id": "stories-tarde",
       "hora": "15:00",
       "rede": "Instagram Stories",
@@ -278,6 +173,88 @@
       "passos": [
         "Baixe a imagem e poste no Story.",
         "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "papel-feed",
+      "hora": "16:30",
+      "rede": "Instagram feed",
+      "titulo": "Extra: carrossel Como se faz uma carta de Magic com papel",
+      "oQue": "Carrossel extra pedido pelo Paulo em 5/12, com fotos e falas do painel da Nathanna na CCXP26. Não depende do evento: se o dia ficar cheio (anúncio grande), pode ir para o próximo dia calmo. O carrossel do dia sai ao meio-dia, como sempre.",
+      "arquivos": [
+        {
+          "nome": "Tela 1 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-01.jpg"
+        },
+        {
+          "nome": "Tela 2 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-02.jpg"
+        },
+        {
+          "nome": "Tela 3 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-03.jpg"
+        },
+        {
+          "nome": "Tela 4 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-04.jpg"
+        },
+        {
+          "nome": "Tela 5 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-05.jpg"
+        },
+        {
+          "nome": "Tela 6 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/papel/carrossel-06.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Como se faz uma carta de Magic com papel recortado: a Nathanna Érica abriu o processo no painel da Hasbro na CCXP26. Qual carta clássica você queria ver nesse estilo?\n\nO convite foi reinterpretar cartas clássicas no estilo de colagem dela, para a volta de Lorwyn, e ela nem conhecia o jogo. O traço do sketch vai para o papel manteiga, vira molde e é recortado em papel colorido: \"parece um bonequinho de stop motion\". Fez 7 cartas e queria 9, para fechar a página da pasta.\n\nArte: @theartofnathannaerica. Fonte: painel no estande da Hasbro, CCXP26. Mais no fontedemana.com.br\n\n#mtg #commander #ccxp26\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Qual carta clássica você queria ver em papel recortado? A Nathanna escolheu a Bitterblossom. Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Marque @theartofnathannaerica nas telas 2 a 5.",
+        "Música em alta da biblioteca do Instagram, como nos outros carrosséis.",
+        "Cole a legenda e fixe o comentário."
+      ]
+    },
+    {
+      "id": "stories-parceria",
+      "hora": "18:00",
+      "rede": "Instagram Stories",
+      "titulo": "Publi MagicFinder: alerta de preço",
+      "oQue": "Mostrar como criar um alerta de preço para uma carta que você quer comprar para o Corte Carmesim. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
+      "arquivos": [],
+      "textos": [
+        {
+          "rotulo": "Link de indicação",
+          "texto": "https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T"
+        }
+      ],
+      "passos": [
+        "Grave a tela criando um alerta de preço-alvo para uma carta que ainda falta no Corte Carmesim.",
+        "Story 1: o vídeo, com Publi e a frase: o plano grátis tem 4 alertas, o Planeswalker tem 20.",
+        "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
+        "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
+        "Se aparecer recurso de IA, escreva na tela que gasta crédito; scanner, coleção e decks podem ser chamados de grátis.",
         "Publique."
       ],
       "audio": {
@@ -337,38 +314,89 @@
       }
     },
     {
-      "id": "stories-parceria",
-      "hora": "18:00",
-      "rede": "Instagram Stories",
-      "titulo": "Publi MagicFinder: alerta de preço",
-      "oQue": "Mostrar como criar um alerta de preço para uma carta que você quer comprar para o Corte Carmesim. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
-      "arquivos": [],
-      "textos": [
+      "id": "gravacao",
+      "dia": "2026-12-08",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "Combo da semana #2: Heliod, Sun-Crowned e Walking Ballista, dano infinito só no branco. São 7 cenas curtas, uns 38 segundos no total; as cenas 4 a 6 mostram o combo jogado na mesa. Grave um áudio por cena, lendo a fala de cada uma.",
+      "arquivos": [
         {
-          "rotulo": "Link de indicação",
-          "texto": "https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T"
+          "nome": "Vídeo mudo para conferir as telas",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 4 s",
+          "tela": "Duas cartas brancas e a mesa inteira morre. Heliod e Walking Ballista, em uns 55 mil decks no EDHREC",
+          "fala": "Duas cartas brancas, nove manas, e os três oponentes saem do jogo."
+        },
+        {
+          "cena": "Cena 2, uns 4 s",
+          "tela": "Peça 1, Heliod: ganhou vida? Põe um marcador +1/+1 numa criatura sua. R$ 75,63 na LigaMagic",
+          "fala": "Ganhou vida? O Heliod põe um marcador +1/+1 numa criatura sua."
+        },
+        {
+          "cena": "Cena 3, uns 4 s",
+          "tela": "Peça 2, Walking Ballista: tira um marcador dela e dá 1 de dano em qualquer alvo. R$ 47,72 na LigaMagic",
+          "fala": "A Ballista tira um marcador dela e dá 1 de dano em qualquer alvo."
+        },
+        {
+          "cena": "Cena 4, uns 5 s",
+          "tela": "Combo 1 de 3, monte a mesa: Heliod e Ballista com 2 marcadores, 2 manas abertas",
+          "fala": "As duas na mesa, a Ballista com dois marcadores e duas manas sobrando."
+        },
+        {
+          "cena": "Cena 5, uns 4 s",
+          "tela": "Combo 2 de 3: paga 1 e um branco no Heliod e a Ballista ganha vínculo com a vida",
+          "fala": "Paga duas no Heliod e a Ballista ganha vínculo com a vida."
+        },
+        {
+          "cena": "Cena 6, uns 4 s",
+          "tela": "Combo 3 de 3: dano, vida e o marcador volta, até 120 de dano na mesa",
+          "fala": "Cada tiro dá 1 de dano, 1 de vida, e o marcador volta. Sem fim."
+        },
+        {
+          "cena": "Cena 7, uns 5 s",
+          "tela": "Como parar: remoção na Ballista em resposta; o Heliod é indestrutível. Combo na mesa casual: pode ou é falta de educação?",
+          "fala": "Para parar, mate a Ballista em resposta. O Heliod é indestrutível: só exílio."
         }
       ],
       "passos": [
-        "Grave a tela criando um alerta de preço-alvo para uma carta que ainda falta no Corte Carmesim.",
-        "Story 1: o vídeo, com Publi e a frase: o plano grátis tem 4 alertas, o Planeswalker tem 20.",
-        "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
-        "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
-        "Se aparecer recurso de IA, escreva na tela que gasta crédito; scanner, coleção e decks podem ser chamados de grátis.",
-        "Publique."
+        "Assista ao vídeo mudo uma vez para pegar o ritmo das telas.",
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Nomeie os áudios cena_1, cena_2, cena_3, cena_4, cena_5, cena_6 e cena_7.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-09\"."
+      ]
+    },
+    {
+      "id": "1k-gravar",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o Reels dos 1.000: vocês escolhem o meu próximo deck",
+      "oQue": "Reels extra de sexta (11/12, às 12h), aprovado em 9/12. São três falas, todas com rosto. A votação é por tribo (insetos, goblins ou humanos); o comandante sai depois, dentro da tribo vencedora.",
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto",
+          "tela": "Você para a câmera; se quiser, a tela de 1K do Instagram no celular",
+          "fala": "Chegamos a mil seguidores. Obrigado de verdade."
+        },
+        {
+          "cena": "Cena 2, rosto",
+          "tela": "Você para a câmera",
+          "fala": "Agora vocês escolhem o meu próximo deck: insetos, goblins ou humanos?"
+        },
+        {
+          "cena": "Cena 3, rosto",
+          "tela": "Você para a câmera",
+          "fala": "Vota nos comentários. Depois a gente escolhe o comandante junto."
+        }
       ],
-      "audio": {
-        "estilo": "Ambiente suave e curto, sem batida marcada.",
-        "ritmo": "Lento, uns 70 a 90 BPM",
-        "ponto": "Constante, sem picos.",
-        "busca": [
-          "lofi calm",
-          "soft ambient",
-          "chill"
-        ],
-        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
-        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
-      }
+      "passos": [
+        "Celular na vertical e Vídeo HDR desligado. Um vídeo por cena, com meio segundo de silêncio antes e depois.",
+        "Mande os três vídeos na conversa com o Claude; a edição sai com acabamento na Picsart e com uma carta de cada tribo na tela."
+      ]
     },
     {
       "id": "comentarios",
