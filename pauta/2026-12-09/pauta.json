@@ -394,7 +394,7 @@
       "hora": "19:15",
       "rede": "Gravação",
       "titulo": "Gravar o Reels dos 1.000: vocês escolhem o meu próximo deck",
-      "oQue": "Reels extra de sexta (11/12, às 12h), aprovado em 9/12. São três falas, todas com rosto. A votação é por tribo (insetos, goblins ou humanos); o comandante sai depois, dentro da tribo vencedora.",
+      "oQue": "Reels extra de sexta (11/12, às 12h), aprovado em 9/12. São três falas, todas com rosto. A votação é só o tipo do comandante (inseto, goblin ou humano); o deck não é tribal, e o comandante e a mecânica do deck a gente decide depois.",
       "roteiro": [
         {
           "cena": "Cena 1, rosto",
@@ -404,17 +404,17 @@
         {
           "cena": "Cena 2, rosto",
           "tela": "Você para a câmera",
-          "fala": "Agora vocês escolhem o meu próximo deck: insetos, goblins ou humanos?"
+          "fala": "Agora vocês escolhem o meu próximo comandante: inseto, goblin ou humano?"
         },
         {
           "cena": "Cena 3, rosto",
           "tela": "Você para a câmera",
-          "fala": "Vota nos comentários. Depois a gente escolhe o comandante junto."
+          "fala": "Vota nos comentários. O comandante e a mecânica do deck a gente decide junto depois."
         }
       ],
       "passos": [
         "Celular na vertical e Vídeo HDR desligado. Um vídeo por cena, com meio segundo de silêncio antes e depois.",
-        "Mande os três vídeos na conversa com o Claude; a edição sai com acabamento na Picsart e com uma carta de cada tribo na tela."
+        "Mande os três vídeos na conversa com o Claude; a edição sai com acabamento na Picsart e com um comandante de cada tipo na tela, só como exemplo."
       ]
     },
     {

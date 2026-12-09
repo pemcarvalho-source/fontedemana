@@ -6,16 +6,16 @@
       "id": "1k-reels",
       "hora": "12:00",
       "rede": "Reels",
-      "titulo": "Extra: 1.000 seguidores, vocês escolhem o meu próximo deck",
+      "titulo": "Extra: 1.000 seguidores, vocês escolhem o meu próximo comandante",
       "oQue": "Peça extra; a História da Fada Macabra segue às 19h. O vídeo sai das gravações de quarta à noite, e o link entra aqui quando ficar pronto.",
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo deck de Commander. Insetos, goblins ou humanos?\n\nObrigado a cada um que joga Commander com a gente. A votação vai até domingo (13/12). Depois, a gente escolhe junto o comandante da tribo que vencer, e a montagem vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo comandante. Inseto, goblin ou humano?\n\nObrigado a cada um que joga Commander com a gente. A votação vai até domingo (13/12) e escolhe só o tipo do comandante: o deck não é tribal. Depois, a gente decide junto qual comandante e qual mecânica, e a montagem vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         },
         {
           "rotulo": "Comentário fixado",
-          "texto": "Vota aqui com uma palavra: insetos, goblins ou humanos? A tribo que ganhar até domingo vira o meu próximo deck."
+          "texto": "Vota aqui com uma palavra: inseto, goblin ou humano? O tipo que ganhar até domingo vira o meu próximo comandante."
         }
       ],
       "passos": [
@@ -32,11 +32,11 @@
       "textos": [
         {
           "rotulo": "Enquete",
-          "texto": "Meu próximo deck de Commander: qual tribo?"
+          "texto": "Meu próximo comandante: de que tipo?"
         }
       ],
       "passos": [
-        "Sticker de Enquete com Insetos, Goblins e Humanos.",
+        "Sticker de Enquete com Inseto, Goblin e Humano.",
         "Fundo: um trecho do Reels ou a capa dele."
       ]
     },
@@ -49,11 +49,11 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo deck de Commander. Insetos, goblins ou humanos?\n\nObrigado a cada um que joga Commander com a gente. A votação vai até domingo (13/12). Depois, a gente escolhe junto o comandante da tribo que vencer, e a montagem vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo comandante. Inseto, goblin ou humano?\n\nObrigado a cada um que joga Commander com a gente. A votação vai até domingo (13/12) e escolhe só o tipo do comandante: o deck não é tribal. Depois, a gente decide junto qual comandante e qual mecânica, e a montagem vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         },
         {
           "rotulo": "Comentário fixado",
-          "texto": "Vota aqui com uma palavra: insetos, goblins ou humanos? A tribo que ganhar até domingo vira o meu próximo deck."
+          "texto": "Vota aqui com uma palavra: inseto, goblin ou humano? O tipo que ganhar até domingo vira o meu próximo comandante."
         }
       ],
       "passos": [
