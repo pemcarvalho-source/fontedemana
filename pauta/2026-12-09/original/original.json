@@ -8,7 +8,7 @@
     "Walking Ballista",
     "Sulfuric Vortex"
   ],
-  "fx": "Valores em reais pela cotação de 4 dez (Banco Central, PTAX).",
+  "fx": null,
   "carrossel": {
     "capa": {
       "cor": "W",
@@ -31,11 +31,10 @@
           },
           {
             "cor": "A",
-            "html": "<b>US$ 21,51 (R$ 122,47)</b>. E é indestrutível: board wipe não tira ele."
+            "html": "<b>R$ 75,63</b> de preço médio na LigaMagic. E é indestrutível: board wipe não tira ele."
           }
         ],
-        "fonte": "Fonte: Scryfall, dez 2026",
-        "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX)."
+        "fonte": "Fonte: Scryfall e LigaMagic, dez 2026"
       },
       {
         "cor": "W",
@@ -48,11 +47,10 @@
           },
           {
             "cor": "A",
-            "html": "<b>US$ 6,82 (R$ 38,83)</b>. Custa X duas vezes: com 2 marcadores, 4 manas."
+            "html": "<b>R$ 47,72</b> de preço médio na LigaMagic. Custa X duas vezes: com 2 marcadores, 4 manas."
           }
         ],
-        "fonte": "Fonte: Scryfall, dez 2026",
-        "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX)."
+        "fonte": "Fonte: Scryfall e LigaMagic, dez 2026"
       },
       {
         "cor": "W",
@@ -111,9 +109,9 @@
       "salvar": "Salve para lembrar dos 2 marcadores na hora de montar"
     }
   },
-  "legenda": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na sua mesa casual, combo pode ou é falta de educação?\n\nO passo a passo: a Ballista com pelo menos 2 marcadores, 2 manas no Heliod para dar vínculo com a vida, e cada ponto de dano vira 1 de vida. O Heliod devolve o marcador e o laço não acaba. Dano infinito, só no branco, em uns 55 mil decks no EDHREC.\n\nPara parar: remoção na Ballista em resposta, exílio no Heliod (ele é indestrutível) ou um efeito que impede ganhar vida.\n\nFontes: Commander Spellbook, EDHREC e Scryfall. Mais em fontedemana.com.br\n\n#heliod #commander #mtg",
+  "legenda": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na sua mesa casual, combo pode ou é falta de educação?\n\nO passo a passo: a Ballista com pelo menos 2 marcadores, 2 manas no Heliod para dar vínculo com a vida, e cada ponto de dano vira 1 de vida. O Heliod devolve o marcador e o laço não acaba. Dano infinito, só no branco, em uns 55 mil decks no EDHREC.\n\nPara parar: remoção na Ballista em resposta, exílio no Heliod (ele é indestrutível) ou um efeito que impede ganhar vida.\n\nNo Brasil, as duas saem por uns R$ 123 somando o preço médio na LigaMagic (dez 2026).\n\nFontes: Commander Spellbook, EDHREC, Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#heliod #commander #mtg",
   "threads": {
-    "texto": "Duas cartas brancas, US$ 28,33 (R$ 161,30) somadas, e a mesa inteira morre sem um ataque. Heliod, Sun-Crowned com Walking Ballista está em uns 55 mil decks no EDHREC.\n\nUns dizem que combo dentro das regras é jogo limpo e quem não tem remoção que se prepare. Outros acham que na mesa casual isso se combina antes, no Rule 0.\n\nNa sua mesa, combo infinito pode ou é falta de educação?\n\nReais pela cotação de 4 dez (Banco Central, PTAX).",
+    "texto": "Duas cartas brancas, R$ 123,35 somadas na LigaMagic, e a mesa inteira morre sem um ataque. Heliod, Sun-Crowned com Walking Ballista está em uns 55 mil decks no EDHREC.\n\nUns dizem que combo dentro das regras é jogo limpo e quem não tem remoção que se prepare. Outros acham que na mesa casual isso se combina antes, no Rule 0.\n\nNa sua mesa, combo infinito pode ou é falta de educação?",
     "obs": "Se virar enquete: Pode, faz parte / Só se avisar antes / Na casual, não"
   },
   "enquete": {

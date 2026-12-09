@@ -1,6 +1,6 @@
 {
   "data": "2026-12-09",
-  "fx": "Valores em reais pela cotação de 4 dez (Banco Central, PTAX).",
+  "fx": null,
   "avisos": [
     {
       "id": "papel-feed",
@@ -71,12 +71,12 @@
         },
         {
           "cena": "Cena 2, uns 4 s",
-          "tela": "Peça 1, Heliod: ganhou vida? Põe um marcador +1/+1 numa criatura sua. US$ 21,51 (R$ 122,47)",
+          "tela": "Peça 1, Heliod: ganhou vida? Põe um marcador +1/+1 numa criatura sua. R$ 75,63 na LigaMagic",
           "fala": "Ganhou vida? O Heliod põe um marcador +1/+1 numa criatura sua."
         },
         {
           "cena": "Cena 3, uns 4 s",
-          "tela": "Peça 2, Walking Ballista: tira um marcador dela e dá 1 de dano em qualquer alvo. US$ 6,82 (R$ 38,83)",
+          "tela": "Peça 2, Walking Ballista: tira um marcador dela e dá 1 de dano em qualquer alvo. R$ 47,72 na LigaMagic",
           "fala": "A Ballista tira um marcador dela e dá 1 de dano em qualquer alvo."
         },
         {
@@ -115,14 +115,14 @@
       "oQue": "Combo da semana #2. Mesmo vídeo e mesma legenda vão para o Reels das 19:00.",
       "arquivos": [
         {
-          "nome": "Vídeo do TikTok (mudo até chegar a narração)",
-          "url": "https://fontedemana.com.br/pauta/2026-12-09/tiktok/tiktok-mudo.mp4"
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-09/tiktok/tiktok-narrado.mp4"
         }
       ],
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na mesa casual, combo pode ou é falta de educação?\n\nCom a Ballista ganhando vínculo com a vida, cada ponto de dano vira 1 de vida, e o Heliod devolve o marcador. Dano infinito, só no branco. O combo aparece em uns 55 mil decks no EDHREC.\n\nFontes: Commander Spellbook, EDHREC e Scryfall. Reais pela cotação de 4 dez (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#heliod #commander #mtg"
+          "texto": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na mesa casual, combo pode ou é falta de educação?\n\nCom a Ballista ganhando vínculo com a vida, cada ponto de dano vira 1 de vida, e o Heliod devolve o marcador. Dano infinito, só no branco. O combo aparece em uns 55 mil decks no EDHREC.\n\nNo Brasil, o preço médio na LigaMagic é R$ 75,63 o Heliod e R$ 47,72 a Ballista (dez 2026).\n\nFontes: Commander Spellbook, EDHREC, Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#heliod #commander #mtg"
         },
         {
           "rotulo": "Comentário fixado",
@@ -132,8 +132,7 @@
       "passos": [
         "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
         "A voz é sua: não precisa de rótulo de IA.",
-        "Fixe o comentário logo depois de postar.",
-        "Se os áudios não chegarem, poste o vídeo mudo com uma música em alta."
+        "Fixe o comentário logo depois de postar."
       ]
     }
   ]

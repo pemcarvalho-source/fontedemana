@@ -6,8 +6,8 @@
  "arte": "pauta/2026-12-09/tiktok/arte.jpg",
  "carta": "pauta/2026-12-09/tiktok/carta.jpg",
  "credito": "Arte: Heliod, Sun-Crowned, Lius Lasahido",
- "fx": "Reais pela cotação de 4 dez (Banco Central, PTAX)",
- "legenda": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na mesa casual, combo pode ou é falta de educação?\n\nCom a Ballista ganhando vínculo com a vida, cada ponto de dano vira 1 de vida, e o Heliod devolve o marcador. Dano infinito, só no branco. O combo aparece em uns 55 mil decks no EDHREC.\n\nFontes: Commander Spellbook, EDHREC e Scryfall. Reais pela cotação de 4 dez (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#heliod #commander #mtg",
+ "fx": null,
+ "legenda": "Combo de Commander com duas cartas de Magic: Heliod, Sun-Crowned e Walking Ballista. Na mesa casual, combo pode ou é falta de educação?\n\nCom a Ballista ganhando vínculo com a vida, cada ponto de dano vira 1 de vida, e o Heliod devolve o marcador. Dano infinito, só no branco. O combo aparece em uns 55 mil decks no EDHREC.\n\nNo Brasil, o preço médio na LigaMagic é R$ 75,63 o Heliod e R$ 47,72 a Ballista (dez 2026).\n\nFontes: Commander Spellbook, EDHREC, Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#heliod #commander #mtg",
  "comentario": "Combo na mesa casual: pode, ou é falta de educação? De um lado, quem diz que vale tudo dentro das regras. Do outro, quem acha que combinar antes é o mínimo. Combo da semana, aqui na Fonte de Mana.",
  "cenas": [
   {
@@ -26,10 +26,9 @@
    "chip": "Peça 1",
    "kicker": "O deus que dá marcador",
    "carta": "pauta/2026-12-09/tiktok/carta-1.jpg",
-   "valor": "US$ 21,51",
-   "real": "(R$ 122,47)",
+   "valor": "R$ 75,63",
    "sub": "Ganhou vida? Põe um marcador +1/+1 numa criatura sua",
-   "fonte": "Scryfall, dez 2026",
+   "fonte": "Preço médio LigaMagic, dez 2026",
    "narracao": "Ganhou vida? O Heliod põe um marcador +1/+1 numa criatura sua.",
    "segundos": 4.7
   },
@@ -39,10 +38,9 @@
    "chip": "Peça 2",
    "kicker": "A balista que atira",
    "carta": "pauta/2026-12-09/tiktok/carta-2.jpg",
-   "valor": "US$ 6,82",
-   "real": "(R$ 38,83)",
+   "valor": "R$ 47,72",
    "sub": "Tira um marcador dela e dá 1 de dano em qualquer alvo",
-   "fonte": "Scryfall, dez 2026",
+   "fonte": "Preço médio LigaMagic, dez 2026",
    "narracao": "A Ballista tira um marcador dela e dá 1 de dano em qualquer alvo.",
    "segundos": 5.8
   },
@@ -86,5 +84,6 @@
    "narracao": "Para parar, mate a Ballista em resposta. O Heliod é indestrutível: só exílio.",
    "segundos": 5.4
   }
- ]
+ ],
+ "rostoGravado": false
 }
