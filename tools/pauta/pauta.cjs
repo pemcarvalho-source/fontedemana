@@ -48,6 +48,17 @@ function validate(p) {
       (a.audio.busca || []).forEach((t, j) => len(t, 30, `${n}.audio.busca[${j}]`));
     }
   });
+  /* isca de engajamento nos textos que vão ao ar (legenda, comentário fixado, fala): padrões em plano.json > isca, a partir de isca.pautaDesde */
+  try {
+    const isca = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/conteudo/plano.json'), 'utf8')).isca || {};
+    if (isca.pautaDesde && DATA >= isca.pautaDesde) {
+      const res = (isca.padroes || []).map(x => new RegExp(x, 'im'));
+      (p.avisos || []).forEach(a => {
+        const alvos = (a.textos || []).map(t => t.texto).concat((a.roteiro || []).map(r => r.fala));
+        alvos.forEach(t => res.forEach(re => { const m = String(t || '').match(re); if (m) E.push(`${a.id}: isca de engajamento ("${m[0].trim()}"). Troque por pergunta aberta, sem pedir voto ou comentário (tools/conteudo/FORMATOS.md)`); }));
+      });
+    }
+  } catch (e) { E.push('plano.json ilegível para conferir isca: ' + e.message); }
   const texto = JSON.stringify(p, (k, v) => ['url'].includes(k) ? undefined : v);
   SEPS.forEach(s => req(!texto.includes(s), 'separador proibido no texto: "' + s + '"'));
   if (p.fx) {
