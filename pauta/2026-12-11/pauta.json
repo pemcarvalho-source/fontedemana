@@ -7,7 +7,7 @@
       "hora": "12:00",
       "rede": "Reels",
       "titulo": "Extra: 1.000 seguidores, vocês escolhem o meu próximo comandante",
-      "oQue": "Peça extra; a História da Fada Macabra segue às 19h. O vídeo sai das gravações de quarta à noite, e o link entra aqui quando ficar pronto.",
+      "oQue": "Peça extra; a História da Fada Macabra segue às 19h. O vídeo está pronto, montado na Picsart com as três gravações de quarta: o print dos 1.000 de fundo na cena 1, um comandante de exemplo de cada tipo na cena 2 e legenda na tela.",
       "textos": [
         {
           "rotulo": "Legenda",
@@ -19,8 +19,20 @@
         }
       ],
       "passos": [
+        "Poste o vídeo com o áudio original e escolha a capa no primeiro quadro (o print dos 1.000).",
+        "Música, se quiser: aba Royalty free, volume baixo, sem cobrir a voz.",
         "Cole a legenda e fixe o comentário.",
         "Responda os primeiros votos na primeira hora."
+      ],
+      "arquivos": [
+        {
+          "nome": "Reels dos 1.000 (27 s)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/1k/reels-1000.mp4"
+        },
+        {
+          "nome": "Capa do Reels",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/1k/capa-1000.jpg"
+        }
       ]
     },
     {
@@ -38,6 +50,12 @@
       "passos": [
         "Sticker de Enquete com Inseto, Goblin e Humano.",
         "Fundo: um trecho do Reels ou a capa dele."
+      ],
+      "arquivos": [
+        {
+          "nome": "Capa do Reels",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/1k/capa-1000.jpg"
+        }
       ]
     },
     {
@@ -59,6 +77,12 @@
       "passos": [
         "Poste com o áudio original.",
         "Cole a legenda e fixe o comentário."
+      ],
+      "arquivos": [
+        {
+          "nome": "Reels dos 1.000 (27 s)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/1k/reels-1000.mp4"
+        }
       ]
     }
   ]
