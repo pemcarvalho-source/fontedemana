@@ -6,7 +6,7 @@
   "cartas": ["Sothera, the Supervoid"],
   "fx": null,
   "carrossel": {
-    "capa": {"cor": "G", "chip": "Termômetro", "kicker": "Star Wars no Magic", "titulo": "O que era <b>boato</b> e o que é <b>real</b>", "sub": "A linha do tempo, da piada do Vader genérico ao anúncio oficial. E o que ainda é <b>palpite</b> em 2027.", "arte": "pauta/2026-12-10/tiktok/arte.jpg", "credito": "Arte: Sothera, the Supervoid, Dominik Mayer"},
+    "capa": {"cor": "G", "chip": "Termômetro", "kicker": "Star Wars no Magic", "titulo": "O que era <b>boato</b> e o que é <b>real</b>", "sub": "A linha do tempo, da piada do Vader genérico ao anúncio oficial. E o que ainda é <b>palpite</b> em 2027.", "arte": "pauta/2026-12-10/original/capa-arte.jpg", "credito": "Imagem: filme do anúncio Magic x Star Wars, via StarWars.com"},
     "cartoes": [
       {"cor": "G", "titulo": "2025: o Vader de verdade",
        "itens": [{"cor": "G", "html": "Ethan Fleischer, designer de <b>Edge of Eternities</b>, brincou: pra que um Vader genérico se dá pra fazer o de verdade?"}, {"cor": "G", "html": "Era a explicação de por que a coleção espacial não copiava Star Wars."}],
