@@ -8,7 +8,7 @@
     "Animate Dead",
     "Living Death"
   ],
-  "fx": "Valores em reais pela cotação de 8 dez (Banco Central, PTAX).",
+  "fx": null,
   "carrossel": {
     "capa": {
       "cor": "B",
@@ -85,15 +85,14 @@
           },
           {
             "cor": "A",
-            "html": "Arte da Nathanna: <b>R$ 197</b> de preço médio na LigaMagic."
+            "html": "Preço médio na LigaMagic: arte da Nathanna <b>R$ 197</b>, Mystery Booster 2 <b>R$ 65</b>."
           },
           {
             "cor": "A",
-            "html": "Foil de Shadowmoor: <b>US$ 93,03 (R$ 537,02)</b>. Valor de mercado, não de venda."
+            "html": "Foil de Shadowmoor (2008): <b>R$ 368</b>. Valor de mercado, não de venda."
           }
         ],
-        "fx": "Valores em reais pela cotação de 8 dez (Banco Central, PTAX).",
-        "fonte": "Fonte: EDHREC, LigaMagic e Scryfall, 10 dez 2026"
+        "fonte": "Fonte: EDHREC e LigaMagic, 10 dez 2026"
       }
     ],
     "cta": {
@@ -102,7 +101,7 @@
       "salvar": "Guarde para lembrar da resposta à reanimação"
     }
   },
-  "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna. Eu levei a minha cópia para a Nathanna Érica (@theartofnathannaerica) autografar. Ela fez a arte de papel recortado da Special Guests e é presença especial na LigaFest neste fim de semana, 12 e 13/12, no Centro de Convenções Frei Caneca, em São Paulo, com entrada gratuita.\n\nNo carrossel: o que a fada faz, a história desde Shadowmoor (2008), como usar contra reanimação e quanto ela vale.\n\nFontes: Scryfall (rulings e preços em dólar, 10 dez 2026), LigaMagic (preço médio da versão da Nathanna, R$ 197, 10 dez 2026), EDHREC (5.590 decks), Regras Abrangentes 608.2b, Band (LigaFest). Valores em reais pela cotação de 8 dez (Banco Central, PTAX). Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
+  "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna. Eu levei a minha cópia para a Nathanna Érica (@theartofnathannaerica) autografar. Ela fez a arte de papel recortado da Special Guests e é presença especial na LigaFest neste fim de semana, 12 e 13/12, no Centro de Convenções Frei Caneca, em São Paulo, com entrada gratuita.\n\nNo carrossel: o que a fada faz, a história desde Shadowmoor (2008), como usar contra reanimação e quanto ela vale.\n\nFontes: Scryfall (rulings), LigaMagic (preço médio, 10 dez 2026: Nathanna R$ 197, foil de Shadowmoor R$ 368, Mystery Booster 2 R$ 65), EDHREC (5.590 decks), Regras Abrangentes 608.2b, Band (LigaFest). Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
   "threads": {
     "texto": "Uma carta de 3 manas que ninguém conjura está em 5.590 decks de Commander.\n\nA Faerie Macabre se descarta da mão e exila duas cartas de cemitério, sem gastar mana. Levei a minha para a Nathanna Érica autografar, e ela está na LigaFest no sábado e domingo.\n\nTem quem diga que cemitério hate de graça é obrigatório. Tem quem prefira deixar o cemitério rolar e usar o espaço em outra carta.\n\nNa sua mesa, a Fada Macabra entra ou fica no fichário?",
     "obs": "Enquete: Entra no deck, Fica no fichário"

@@ -6,8 +6,8 @@
  "arte": "pauta/2026-12-11/tiktok/arte.jpg",
  "carta": "pauta/2026-12-11/tiktok/carta.jpg",
  "credito": "Arte: Faerie Macabre, Nathanna Erica (Special Guests)",
- "fx": "Reais pela cotação de 8 dez (Banco Central, PTAX)",
- "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços em dólar), LigaMagic (preço médio da versão da Nathanna, R$ 197, 10 dez 2026), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
+ "fx": null,
+ "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings), LigaMagic (preço médio, 10 dez 2026: Nathanna R$ 197, foil de Shadowmoor R$ 368, Mystery Booster 2 R$ 65), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda.\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
  "comentario": "Você joga a Fada Macabra? Em qual comandante? História de uma carta, a série que conta o passado das cartas que marcaram o Commander.",
  "cenas": [
   {
@@ -63,21 +63,21 @@
     {
      "nome": "Arte da Nathanna",
      "valor": "R$ 197,00",
-     "real": "(LigaMagic)"
+     "real": "(média)"
     },
     {
      "nome": "Foil de Shadowmoor",
-     "valor": "US$ 93,03",
-     "real": "(R$ 537,02)"
+     "valor": "R$ 368,00",
+     "real": "(média)"
     },
     {
      "nome": "Mystery Booster 2",
-     "valor": "US$ 4,52",
-     "real": "(R$ 26,09)"
+     "valor": "R$ 65,00",
+     "real": "(média)"
     }
    ],
-   "fonte": "LigaMagic e Scryfall, 10 dez 2026",
-   "narracao": "A da Nathanna sai a 197 reais. A foil de 2008 passa dos 500.",
+   "fonte": "LigaMagic, preço médio, dez 2026",
+   "narracao": "A da Nathanna sai a 197 reais. A foil de 2008 passa dos 300.",
    "segundos": 5.8
   },
   {
@@ -92,5 +92,6 @@
    "rodape": "Centro de Convenções Frei Caneca, São Paulo",
    "segundos": 5.8
   }
- ]
+ ],
+ "rostoGravado": false
 }
