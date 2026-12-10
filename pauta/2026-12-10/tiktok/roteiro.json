@@ -15,12 +15,12 @@
    "cor": "G",
    "chip": "Termômetro",
    "kicker": "Star Wars no Magic",
-   "titulo": "Boato ou real?",
-   "sub": "O que era boato, o que é fato e o que ainda é palpite",
-   "narracao": "Star Wars no Magic: o que era boato e o que é real?",
-   "gravar": "Olha para a câmera com cara de dúvida, segurando uma carta ou um booster de Edge of Eternities",
-   "segundos": 5.4,
-   "caixa": "cima"
+   "titulo": "Teve até carta vazada?",
+   "sub": "O que era boato, o que é fato e o que ainda é rumor",
+   "narracao": "Star Wars no Magic: teve até carta vazada. Boato ou real?",
+   "gravar": "Olha para a câmera com cara de desconfiado, segurando uma carta, e levanta a sobrancelha no \"boato ou real?\"",
+   "caixa": "cima",
+   "segundos": 4.7
   },
   {
    "tipo": "texto",
@@ -31,9 +31,9 @@
    "sub": "O designer de Edge of Eternities brincou: melhor fazer o Vader de verdade",
    "narracao": "Em 2025, o designer de Edge of Eternities brincou que melhor era o Vader de verdade.",
    "rodape": "Ethan Fleischer, em entrevista à Inverse",
-   "segundos": 6.5,
    "arte": "pauta/2026-12-10/tiktok/arte-2.jpg",
-   "credito": "Arte: Dawnsire, Sunstar Dreadnought, Jaime Jones (Edge of Eternities)"
+   "credito": "Arte: Dawnsire, Sunstar Dreadnought, Jaime Jones (Edge of Eternities)",
+   "segundos": 6.5
   },
   {
    "tipo": "texto",
@@ -43,9 +43,9 @@
    "titulo": "Os alarmes falsos",
    "sub": "Site cravou coleção em 2026 e nada. Selo de Star Wars em Strixhaven foi erro de fábrica",
    "narracao": "Alarme falso: site cravou coleção em 2026, e o selo em Strixhaven era erro de fábrica.",
-   "segundos": 6.5,
    "arte": "pauta/2026-12-10/tiktok/arte-3.jpg",
-   "credito": "Foto: @tronisbad no X, via Draftsim (Secrets of Strixhaven)"
+   "credito": "Foto: @tronisbad no X, via Draftsim (Secrets of Strixhaven)",
+   "segundos": 6.5
   },
   {
    "tipo": "texto",
@@ -56,9 +56,22 @@
    "sub": "Parceria de vários anos com a Lucasfilm, a partir de 2027, no papel e no Arena",
    "narracao": "Agora é oficial: vários anos com a Lucasfilm, a partir de 2027, no papel e no Arena.",
    "rodape": "Anúncio da Hasbro e da Wizards, 8 dez 2026",
-   "segundos": 6.9,
    "arte": "pauta/2026-12-10/tiktok/arte-4.jpg",
-   "credito": "Imagem: anúncio oficial Magic x Star Wars (Wizards e Lucasfilm)"
+   "credito": "Imagem: anúncio oficial Magic x Star Wars (Wizards e Lucasfilm)",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "chip": "RUMOR",
+   "kicker": "Pesquisa de 2024?",
+   "titulo": "E as cartas vazadas?",
+   "sub": "Slides que seriam de uma pesquisa: Han Solo, Chewbacca e terrenos vistos de um TIE, sem nome nem regra",
+   "rodape": "Só um post no Reddit. A Wizards nunca confirmou",
+   "narracao": "E o tal vazamento? Slides de pesquisa com Han Solo e Chewbacca. Ninguém confirmou: é rumor.",
+   "arte": "pauta/2026-12-10/tiktok/arte-5.jpg",
+   "credito": "Print: vídeo de Wahfulz MTG (slides postados no Reddit)",
+   "segundos": 6.5
   },
   {
    "tipo": "rosto",
@@ -69,8 +82,8 @@
    "sub": "A Wizards promete os detalhes no começo de 2027",
    "narracao": "O mês ainda é palpite. Seu chute é agosto ou novembro?",
    "gravar": "Fala para a câmera, dá de ombros na palavra palpite e mostra dois dedos, um para agosto e outro para novembro",
-   "segundos": 4.7,
-   "caixa": "cima"
+   "caixa": "cima",
+   "segundos": 4.7
   }
  ],
  "rostoGravado": true
