@@ -107,7 +107,7 @@
         {
           "cena": "Cena 2, uns 5 s",
           "tela": "O que ela faz: Direto da mão. Descarte e exile até 2 cartas de cemitérios",
-          "fala": "Da mão, a qualquer hora: descarte e exile até duas cartas de cemitérios."
+          "fala": "Da mão, a qualquer hora: descarte e exile duas cartas de cemitérios."
         },
         {
           "cena": "Cena 3, uns 5 s",
@@ -121,13 +121,13 @@
         },
         {
           "cena": "Cena 5, uns 5 s",
-          "tela": "Quanto vale: Arte da Nathanna US$ 8,87 (R$ 51,20), Foil de Shadowmoor US$ 93,03 (R$ 537,02), Mystery Booster 2 US$ 4,52 (R$ 26,09)",
-          "fala": "A da Nathanna sai a uns 51 reais. A foil de 2008 passa dos 500."
+          "tela": "Quanto vale: Arte da Nathanna R$ 197,00 (LigaMagic), Foil de Shadowmoor US$ 93,03 (R$ 537,02), Mystery Booster 2 US$ 4,52 (R$ 26,09)",
+          "fala": "A da Nathanna sai a 197 reais. A foil de 2008 passa dos 500."
         },
         {
           "cena": "Cena 6, uns 5 s",
-          "tela": "LigaFest, 12 e 13/12: A minha veio autografada. A Nathanna é presença especial na LigaFest",
-          "fala": "A minha veio autografada. Ela está na LigaFest. Que carta você levaria?"
+          "tela": "LigaFest, 12 e 13/12: Levei a minha para ela autografar. A Nathanna é presença especial na LigaFest",
+          "fala": "Levei a minha para ela autografar. Ela está na LigaFest. Que carta você levaria?"
         }
       ],
       "passos": [
@@ -141,7 +141,7 @@
       "hora": "11:30",
       "rede": "TikTok",
       "titulo": "História de uma carta #5: Faerie Macabre",
-      "oQue": "A fada que apaga o cemitério sem gastar mana, com a cópia autografada pela Nathanna Érica, na véspera da LigaFest.",
+      "oQue": "A fada que apaga o cemitério sem gastar mana, com a cópia que você levou para a Nathanna Érica autografar, na véspera da LigaFest.",
       "arquivos": [
         {
           "nome": "Vídeo",
@@ -151,7 +151,7 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços em dólar), LigaMagic (preço médio da versão da Nathanna, R$ 197, 10 dez 2026), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         },
         {
           "rotulo": "Comentário fixado",

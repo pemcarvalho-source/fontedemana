@@ -7,7 +7,7 @@
  "carta": "pauta/2026-12-11/tiktok/carta.jpg",
  "credito": "Arte: Faerie Macabre, Nathanna Erica (Special Guests)",
  "fx": "Reais pela cotação de 8 dez (Banco Central, PTAX)",
- "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
+ "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços em dólar), LigaMagic (preço médio da versão da Nathanna, R$ 197, 10 dez 2026), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
  "comentario": "Você joga a Fada Macabra? Em qual comandante? História de uma carta, a série que conta o passado das cartas que marcaram o Commander.",
  "cenas": [
   {
@@ -28,8 +28,8 @@
    "titulo": "Direto da mão",
    "sub": "Descarte e exile até 2 cartas de cemitérios",
    "fonte": "Scryfall, ruling oficial",
-   "narracao": "Da mão, a qualquer hora: descarte e exile até duas cartas de cemitérios.",
-   "segundos": 5.4
+   "narracao": "Da mão, a qualquer hora: descarte e exile duas cartas de cemitérios.",
+   "segundos": 5
   },
   {
    "tipo": "texto",
@@ -62,8 +62,8 @@
    "linhas": [
     {
      "nome": "Arte da Nathanna",
-     "valor": "US$ 8,87",
-     "real": "(R$ 51,20)"
+     "valor": "R$ 197,00",
+     "real": "(LigaMagic)"
     },
     {
      "nome": "Foil de Shadowmoor",
@@ -76,21 +76,21 @@
      "real": "(R$ 26,09)"
     }
    ],
-   "fonte": "Scryfall, 10 dez 2026, valor de mercado",
-   "narracao": "A da Nathanna sai a uns 51 reais. A foil de 2008 passa dos 500.",
-   "segundos": 6.2
+   "fonte": "LigaMagic e Scryfall, 10 dez 2026",
+   "narracao": "A da Nathanna sai a 197 reais. A foil de 2008 passa dos 500.",
+   "segundos": 5.8
   },
   {
    "tipo": "texto",
    "cor": "M",
    "kicker": "LigaFest, 12 e 13/12",
-   "titulo": "A minha veio autografada",
+   "titulo": "Levei a minha para ela autografar",
    "sub": "A Nathanna é presença especial na LigaFest",
-   "narracao": "A minha veio autografada. Ela está na LigaFest. Que carta você levaria?",
+   "narracao": "Levei a minha para ela autografar. Ela está na LigaFest. Que carta você levaria?",
    "arte": "pauta/2026-12-11/tiktok/arte-6.jpg",
    "credito": "Foto: Fonte de Mana",
    "rodape": "Centro de Convenções Frei Caneca, São Paulo",
-   "segundos": 5
+   "segundos": 5.8
   }
  ]
 }
