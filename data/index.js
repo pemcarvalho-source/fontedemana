@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Sauron, the Dark Lord",
   "Lin Sivvi, Defiant Hero",
   "Narset, Enlightened Master",
   "Thassa's Oracle",
@@ -64,6 +65,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 66,
+   "date": "2026-12-10",
+   "dateLabel": "Quinta-feira, 10 de dezembro de 2026",
+   "head": "Lin Sivvi, a líder dos Rebeldes, sobe 42% em um dia depois do anúncio de Star Wars",
+   "biome": "A"
+  },
   {
    "n": 65,
    "date": "2026-12-09",
@@ -272,13 +280,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-11-10",
    "dateLabel": "Terça, 10 de novembro de 2026",
    "head": "Sexto Secret Lair de Star Trek é dos Borg, com K'rrik e Gix em Assimilation",
-   "biome": "A"
-  },
-  {
-   "n": 35,
-   "date": "2026-11-09",
-   "dateLabel": "Segunda, 9 de novembro de 2026",
-   "head": "Secret Lairs de Star Trek abrem venda hoje, com Thrasios e Kambal em Lower Decks",
    "biome": "A"
   }
  ]
