@@ -1,6 +1,6 @@
 {
   "data": "2026-12-11",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 8 dez (Banco Central, PTAX).",
   "avisos": [
     {
       "id": "1k-reels",
@@ -83,6 +83,86 @@
           "nome": "Reels dos 1.000 (27 s)",
           "url": "https://fontedemana.com.br/pauta/2026-12-11/1k/reels-1000.mp4"
         }
+      ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-10",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "História de uma carta #5, a Faerie Macabre (Fada Macabra), #2 da série As cartas da Nathanna. Seis cenas curtas, uns 30 s de fala no total. Leia cada fala como está na tela.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 4 s",
+          "tela": "História de uma carta #5: Ela apaga o cemitério sem gastar mana. Faerie Macabre, a Fada Macabra",
+          "fala": "Esta fada apaga o cemitério do adversário sem gastar mana."
+        },
+        {
+          "cena": "Cena 2, uns 5 s",
+          "tela": "O que ela faz: Direto da mão. Descarte e exile até 2 cartas de cemitérios",
+          "fala": "Da mão, a qualquer hora: descarte e exile até duas cartas de cemitérios."
+        },
+        {
+          "cena": "Cena 3, uns 5 s",
+          "tela": "Contra reanimação: Exile o alvo em resposta. Sem alvo, a mágica não resolve",
+          "fala": "Vão reanimar algo? Exile em resposta. Sem alvo, a mágica não resolve."
+        },
+        {
+          "cena": "Cena 4, uns 4 s",
+          "tela": "Shadowmoor, 2008: Nasceu comum, com arte de rk post. Hoje está em 5.590 decks no EDHREC",
+          "fala": "Nasceu comum em 2008. Hoje está em mais de 5 mil decks."
+        },
+        {
+          "cena": "Cena 5, uns 5 s",
+          "tela": "Quanto vale: Arte da Nathanna US$ 8,87 (R$ 51,20), Foil de Shadowmoor US$ 93,03 (R$ 537,02), Mystery Booster 2 US$ 4,52 (R$ 26,09)",
+          "fala": "A da Nathanna sai a uns 51 reais. A foil de 2008 passa dos 500."
+        },
+        {
+          "cena": "Cena 6, uns 5 s",
+          "tela": "LigaFest, 12 e 13/12: A minha veio autografada. A Nathanna é presença especial na LigaFest",
+          "fala": "A minha veio autografada. Ela está na LigaFest. Que carta você levaria?"
+        }
+      ],
+      "passos": [
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Nomeie os áudios cena_1, cena_2 até cena_6.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-11\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "História de uma carta #5: Faerie Macabre",
+      "oQue": "A fada que apaga o cemitério sem gastar mana, com a cópia autografada pela Nathanna Érica, na véspera da LigaFest.",
+      "arquivos": [
+        {
+          "nome": "Vídeo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você joga a Fada Macabra? Em qual comandante? História de uma carta, a série que conta o passado das cartas que marcaram o Commander."
+        }
+      ],
+      "passos": [
+        "Poste com um som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Marque @theartofnathannaerica e fixe o comentário.",
+        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
       ]
     }
   ]

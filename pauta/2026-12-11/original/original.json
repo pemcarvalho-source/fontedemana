@@ -1,0 +1,118 @@
+{
+  "data": "2026-12-11",
+  "pilar": "historia",
+  "item": null,
+  "tema": "História de uma carta #5: Faerie Macabre, a fada que limpa o cemitério sem mana",
+  "cartas": [
+    "Faerie Macabre",
+    "Animate Dead",
+    "Living Death"
+  ],
+  "fx": "Valores em reais pela cotação de 8 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {
+      "cor": "B",
+      "chip": "Nathanna #2",
+      "kicker": "História de uma carta #5",
+      "titulo": "A fada que apaga o cemitério <b>sem gastar mana</b>",
+      "sub": "Faerie Macabre, a Fada Macabra. A minha veio <b>autografada</b> pela Nathanna Érica.",
+      "arte": "pauta/2026-12-11/original/capa-faerie.jpg",
+      "credito": "Foto: Fonte de Mana"
+    },
+    "cartoes": [
+      {
+        "cor": "B",
+        "titulo": "O que ela faz",
+        "carta": "pauta/2026-12-11/original/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "B",
+            "html": "Da mão, quando daria para jogar uma instantânea, você <b>descarta a fada</b>."
+          },
+          {
+            "cor": "B",
+            "html": "Ela exila <b>até 2 cartas</b> de qualquer cemitério. Custo em mana: <b>zero</b>."
+          }
+        ],
+        "fonte": "Fonte: Scryfall (ruling oficial), dez 2026"
+      },
+      {
+        "cor": "G",
+        "titulo": "Shadowmoor, 2008",
+        "carta": "pauta/2026-12-11/original/carta-2.jpg",
+        "itens": [
+          {
+            "cor": "G",
+            "html": "Nasceu <b>comum</b>, com arte de rk post."
+          },
+          {
+            "cor": "G",
+            "html": "Voltou em Modern Masters, dois Duel Decks, Mystery Booster 2 e na Special Guests da Nathanna."
+          }
+        ],
+        "fonte": "Fonte: Scryfall, dez 2026"
+      },
+      {
+        "cor": "U",
+        "titulo": "Como usar na mesa",
+        "itens": [
+          {
+            "cor": "U",
+            "html": "Vão reanimar uma criatura? <b>Exile ela em resposta.</b> Sem alvo, a mágica não resolve."
+          },
+          {
+            "cor": "U",
+            "html": "Living Death não tem alvo: exile antes dele resolver o que você menos quer ver voltar."
+          },
+          {
+            "cor": "U",
+            "html": "Funciona no turno de qualquer um, até com você sem mana nenhuma."
+          }
+        ],
+        "nota": {
+          "rotulo": "A regra",
+          "texto": "se todos os alvos somem, a mágica ou habilidade não resolve (608.2b)."
+        },
+        "fonte": "Fonte: Regras Abrangentes 608.2b e Scryfall"
+      },
+      {
+        "cor": "A",
+        "titulo": "Quem joga e quanto vale",
+        "itens": [
+          {
+            "cor": "A",
+            "html": "<b>5.590 decks</b> no EDHREC, com Ketramose e Maralen no topo."
+          },
+          {
+            "cor": "A",
+            "html": "Arte da Nathanna: <b>US$ 8,87 (R$ 51,20)</b>."
+          },
+          {
+            "cor": "A",
+            "html": "Foil de Shadowmoor: <b>US$ 93,03 (R$ 537,02)</b>. Valor de mercado, não de venda."
+          }
+        ],
+        "fx": "Valores em reais pela cotação de 8 dez (Banco Central, PTAX).",
+        "fonte": "Fonte: EDHREC e Scryfall, 10 dez 2026"
+      }
+    ],
+    "cta": {
+      "pergunta": "A Nathanna está na LigaFest. <b>Que carta você levaria?</b>",
+      "quando": "12 e 13/12, Centro de Convenções Frei Caneca",
+      "salvar": "Guarde para lembrar da resposta à reanimação"
+    }
+  },
+  "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna. A minha cópia veio autografada pela Nathanna Érica (@theartofnathannaerica), que fez a arte de papel recortado da Special Guests. Ela é presença especial na LigaFest neste fim de semana, 12 e 13/12, no Centro de Convenções Frei Caneca, em São Paulo, com entrada gratuita.\n\nNo carrossel: o que a fada faz, a história desde Shadowmoor (2008), como usar contra reanimação e quanto ela vale.\n\nFontes: Scryfall (rulings e preços, 10 dez 2026), EDHREC (5.590 decks), Regras Abrangentes 608.2b, Band (LigaFest). Valores em reais pela cotação de 8 dez (Banco Central, PTAX). Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
+  "threads": {
+    "texto": "Uma carta de 3 manas que ninguém conjura está em 5.590 decks de Commander.\n\nA Faerie Macabre se descarta da mão e exila duas cartas de cemitério, sem gastar mana. A minha veio autografada pela Nathanna Érica, que está na LigaFest no fim de semana.\n\nTem quem diga que cemitério hate de graça é obrigatório em todo deck. Tem quem prefira deixar o cemitério rolar e usar o espaço em outra carta.\n\nNa sua mesa, a Fada Macabra entra ou fica no fichário?",
+    "obs": "Enquete: Entra no deck, Fica no fichário"
+  },
+  "enquete": {
+    "pergunta": "Fada Macabra no seu deck?",
+    "opcoes": [
+      "Já jogo",
+      "Vai entrar",
+      "Fica no fichário"
+    ]
+  }
+}

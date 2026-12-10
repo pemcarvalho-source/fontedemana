@@ -1,0 +1,96 @@
+{
+ "data": "2026-12-11",
+ "pilar": "historia",
+ "tema": "História de uma carta #5: Faerie Macabre, a fada que limpa o cemitério sem mana",
+ "item": null,
+ "arte": "pauta/2026-12-11/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-11/tiktok/carta.jpg",
+ "credito": "Arte: Faerie Macabre, Nathanna Erica (Special Guests)",
+ "fx": "Reais pela cotação de 8 dez (Banco Central, PTAX)",
+ "legenda": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings e preços), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda. Reais pela cotação de 8 dez (Banco Central, PTAX).\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg",
+ "comentario": "Você joga a Fada Macabra? Em qual comandante? História de uma carta, a série que conta o passado das cartas que marcaram o Commander.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "B",
+   "chip": "Nathanna #2",
+   "kicker": "História de uma carta #5",
+   "titulo": "Ela apaga o cemitério sem gastar mana",
+   "sub": "Faerie Macabre, a Fada Macabra",
+   "narracao": "Esta fada apaga o cemitério do adversário sem gastar mana.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "B",
+   "kicker": "O que ela faz",
+   "carta": "pauta/2026-12-11/tiktok/carta-1.jpg",
+   "titulo": "Direto da mão",
+   "sub": "Descarte e exile até 2 cartas de cemitérios",
+   "fonte": "Scryfall, ruling oficial",
+   "narracao": "Da mão, a qualquer hora: descarte e exile até duas cartas de cemitérios.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "Contra reanimação",
+   "titulo": "Exile o alvo em resposta",
+   "sub": "Sem alvo, a mágica não resolve",
+   "rodape": "Regras Abrangentes, 608.2b",
+   "narracao": "Vão reanimar algo? Exile em resposta. Sem alvo, a mágica não resolve.",
+   "arte": "pauta/2026-12-11/tiktok/arte-3.jpg",
+   "credito": "Arte: Animate Dead, Bastien L. Deharme (Eternal Masters)",
+   "segundos": 5
+  },
+  {
+   "tipo": "texto",
+   "cor": "G",
+   "kicker": "Shadowmoor, 2008",
+   "titulo": "Nasceu comum, com arte de rk post",
+   "sub": "Hoje está em 5.590 decks no EDHREC",
+   "narracao": "Nasceu comum em 2008. Hoje está em mais de 5 mil decks.",
+   "arte": "pauta/2026-12-11/tiktok/arte-4.jpg",
+   "credito": "Arte: Faerie Macabre, rk post (Shadowmoor)",
+   "segundos": 5
+  },
+  {
+   "tipo": "lista",
+   "cor": "A",
+   "chip": "No bolso",
+   "kicker": "Quanto vale",
+   "linhas": [
+    {
+     "nome": "Arte da Nathanna",
+     "valor": "US$ 8,87",
+     "real": "(R$ 51,20)"
+    },
+    {
+     "nome": "Foil de Shadowmoor",
+     "valor": "US$ 93,03",
+     "real": "(R$ 537,02)"
+    },
+    {
+     "nome": "Mystery Booster 2",
+     "valor": "US$ 4,52",
+     "real": "(R$ 26,09)"
+    }
+   ],
+   "fonte": "Scryfall, 10 dez 2026, valor de mercado",
+   "narracao": "A da Nathanna sai a uns 51 reais. A foil de 2008 passa dos 500.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "LigaFest, 12 e 13/12",
+   "titulo": "A minha veio autografada",
+   "sub": "A Nathanna é presença especial na LigaFest",
+   "narracao": "A minha veio autografada. Ela está na LigaFest. Que carta você levaria?",
+   "arte": "pauta/2026-12-11/tiktok/arte-6.jpg",
+   "credito": "Foto: Fonte de Mana",
+   "rodape": "Centro de Convenções Frei Caneca, São Paulo",
+   "segundos": 5
+  }
+ ]
+}
