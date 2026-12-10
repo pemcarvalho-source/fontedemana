@@ -12,6 +12,7 @@
    arquivo dessa cena for um vídeo (o Paulo falando para a câmera), ele entra no lugar do quadro, com o título por cima
    (cena-N-rosto.png). Na narração, cada arquivo pode ser áudio ou vídeo; das cenas sem rosto, só a voz é usada.
    Cena "carta": uma carta grande na tela, com o preço logo abaixo (Top 5, Deck, listas de cartas: uma carta por cena).
+   Cena com "arte" e "credito" próprios (desde 10/12/2026): o fundo da cena casa com o fato narrado; sem eles, vale o r.arte.
    Cena "clipe": um trecho de vídeo já gravado pelo Paulo (ex.: extras/lote/lote-01-bolha.mp4) no fundo, com o título por cima
    como na cena rosto; a voz vem do áudio da narração, como nas cenas geradas. No vídeo mudo, o trecho entra sem som.
    Formato do roteiro.json em tools/pauta/LEIA.md. */
@@ -145,6 +146,8 @@ function validate(r) {
     (PLANO.isca.padroes || []).forEach(x => { const m = tx.match(new RegExp(x, 'im')); if (m) E.push(`isca de engajamento: "${tx.slice(m.index, m.index + m[0].length + 25).replace(/^[.!?:\s]+/, '').split('\n')[0]}". Troque por uma pergunta aberta ("Qual é a certa?", "Qual entra no seu deck?"), sem pedir comentário, marcação ou envio`); });
   }
   if (r.arte) req(exists(path.join(ROOT, r.arte)), 'arte não encontrada: ' + r.arte);
+  /* fundo próprio por cena (desde 10/12/2026, pedido do Paulo): "arte" e "credito" na cena casam o fundo com o fato narrado */
+  (r.cenas || []).forEach((c, i) => { if (c.arte) req(exists(path.join(ROOT, c.arte)), `cena ${i + 1}: arte não encontrada: ${c.arte}`); len(c.credito, 90, `cena ${i + 1}: credito`, true); });
   if (r.carta) req(exists(path.join(ROOT, r.carta)), 'carta não encontrada: ' + r.carta);
   const texto = JSON.stringify(r);
   SEPS.forEach(s => req(!texto.includes(s), 'separador proibido: "' + s + '"'));
@@ -199,11 +202,12 @@ function pageHTML(r, c, i, conta, passo) {
     .split('{{LANDS}}').join(furl(path.join(ROOT, 'lands')));
   const cor = c.cor || 'A';
   const land = 'WUBRG'.includes(cor) ? cor : 'A';
-  const bg = r.arte ? furl(path.join(ROOT, r.arte)) : furl(path.join(ROOT, 'lands', land + '.jpg'));
+  const bg = (c.arte || r.arte) ? furl(path.join(ROOT, c.arte || r.arte)) : furl(path.join(ROOT, 'lands', land + '.jpg'));
   const card = r.carta ? furl(path.join(ROOT, r.carta)) : '';
   const pip = k => k === 'M' ? '<span class="pip p-M" style="--s:40px"><i class="wd wW"></i><i class="wd wU"></i><i class="wd wB"></i><i class="wd wR"></i><i class="wd wG"></i></span>' : `<span class="pip p-${k}" style="--s:40px"></span>`;
   const extra = `
 .canvas{width:1080px;height:1920px}
+${c.arte ? '.art::after{background:linear-gradient(180deg,rgba(15,15,19,.55) 0%,rgba(15,15,19,0) 22%,rgba(15,15,19,0) 76%,#0F0F13 100%)!important}' : ''}
 .art{position:absolute;left:0;right:0;top:0;height:var(--ah,1080px);background:url(${bg}) 50% 100%/auto 116% no-repeat;background-color:#0F0F13}
 .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,19,.55) 0%,rgba(15,15,19,0) 22%,rgba(15,15,19,.15) 60%,#0F0F13 100%)}
 .top{position:absolute;top:300px;left:120px;right:120px;display:flex;justify-content:space-between;align-items:center}
@@ -262,7 +266,8 @@ h1{font-family:CZ;font-weight:700;font-size:80px;line-height:1.05;margin-top:22p
   const top = `<div class="top"><div class="brand">Fonte <span class="de">de</span> Mana</div>${c.chip ? '<span class="chip">' + esc(c.chip) + '</span>' : ''}</div>`;
   const fx = r.fx && JSON.stringify(c).includes('R$') ? `<div class="fxn"${h(nb)}>${esc(r.fx)}</div>` : '';
   const fonte = c.fonte ? `<div class="srcl"${h(nb)}>${esc(c.fonte)}</div>` : '';
-  const cred = r.credito && i === 0 ? `<div class="cred" style="top:930px">${esc(r.credito)}</div>` : '';
+  const credTop = c.tipo === 'quiz' ? 672 : c.tipo === 'resposta' ? 552 : (c.tipo === 'gancho' || (c.tipo === 'rosto' && i === 0)) ? 930 : 772;
+  const cred = c.credito ? `<div class="cred" style="top:${credTop}px">${esc(c.credito)}</div>` : (r.credito && i === 0 ? `<div class="cred" style="top:930px">${esc(r.credito)}</div>` : '');
   let inner, ah = 1080;
   if (c.tipo === 'lista') {
     ah = 730;
@@ -317,7 +322,10 @@ function overlayHTML(r, c) {
     .split('{{FONTS}}').join(furl(path.join(ROOT, 'tools/kit/fonts')))
     .split('{{LANDS}}').join(furl(path.join(ROOT, 'lands')));
   /* "caixa": "cima" numa cena rosto (desde 9/11/2026): para quando o rosto ficou na metade de baixo do vídeo gravado */
-  const baixo = c.tipo === 'rosto' && c.caixa !== 'cima' && c.caixa !== 'topo';
+  /* Desde 10/12/2026 (pedido do Paulo: a caixa na altura do peito ficou na cara dele), a cena rosto põe a caixa no alto, acima
+     da cabeça, como "cima"; "caixa": "baixo" volta para a altura do peito. Antes dessa data, o padrão continua embaixo. */
+  const CIMA_DESDE = '2026-12-10';
+  const baixo = c.tipo === 'rosto' && (c.caixa === 'baixo' || (!c.caixa && DATA < CIMA_DESDE));
   /* "caixa": "topo" (desde 9/11/2026): marca e caixa mais para cima, para o título ficar acima da cabeça quando o rosto está alto */
   const alto = c.caixa === 'topo';
   const cor = c.cor || 'A';
