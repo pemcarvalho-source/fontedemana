@@ -1,0 +1,157 @@
+{
+ "n": 66,
+ "data": "10 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "A",
+   "titulo": "Lin Sivvi sobe 42% com Star Wars",
+   "sub": "A líder dos Rebeldes foi de <b>US$ 2,15</b> para <b>US$ 3,05</b> no Scryfall em um dia, logo depois do anúncio de Star Wars no Magic.",
+   "credito": "Arte: Lin Sivvi, Defiant Hero, rk post"
+  },
+  "cartoes": [
+   {
+    "cor": "A",
+    "titulo": "Rebelde em alta",
+    "linhas": [
+     {
+      "nome": "Lin Sivvi (Nemesis)",
+      "valor": "+42%",
+      "sub": "US$ 3,05 (R$ 17,61)",
+      "porque": "subiu de US$ 2,15 entre 9 e 10 dez, no Scryfall"
+     },
+     {
+      "nome": "Lin Sivvi (Secret Lair)",
+      "valor": "US$ 3,56",
+      "sub": "R$ 20,55 no Scryfall",
+      "porque": "o Draftsim falou em US$ 19,99 no MTGStocks"
+     }
+    ],
+    "nota": {
+     "rotulo": "No seu bolso",
+     "texto": "a alta é por expectativa: a Wizards ainda não mostrou nenhuma carta de Star Wars."
+    },
+    "fonte": "Fontes: Scryfall e Draftsim. Reais: PTAX de 8 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Sauron, the Dark Lord",
+   "habilidades": [
+    {
+     "rotulo": "Orcs de graça",
+     "texto": "Cada mágica de um oponente põe um marcador no seu Exército de Orcs."
+    },
+    {
+     "rotulo": "Mão nova",
+     "texto": "Quando o Anel tenta você, pode descartar a mão e comprar quatro."
+    },
+    {
+     "rotulo": "Salvaguarda cara",
+     "texto": "Para mirar nele, o oponente sacrifica um artefato ou criatura lendária."
+    }
+   ],
+   "extra": "Estreante no top 5 da semana do EDHREC, com <b>1.490 decks</b>. A US$ 13,15 (R$ 75,91) no Scryfall. Reais: PTAX de 8 dez",
+   "credito": "Ilustração de Kieran Yanner"
+  },
+  "ban": {
+   "numero": "4",
+   "unidade": "DIAS",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num dia só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {
+    "cor": "W",
+    "data": "11 dez",
+    "texto": "Sol Ring nas lojas dos EUA e Japão"
+   },
+   {
+    "cor": "B",
+    "data": "14 dez",
+    "texto": "Atualização do Commander"
+   },
+   {
+    "cor": "A",
+    "data": "16 dez",
+    "texto": "Secret Lair do Doctor Doom"
+   },
+   {
+    "cor": "A",
+    "data": "18 dez",
+    "texto": "Duna sem foil nas lojas WPN"
+   },
+   {
+    "cor": "A",
+    "data": "23 dez",
+    "texto": "Warhammer e Fallout saem do MTGO"
+   }
+  ],
+  "sussurro": "Rumor: um artista de capas de metal anunciou trabalho com a Wizards, e a galera aposta num Secret Lair. Nada confirmado."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Lin Sivvi sobe 42% com Star Wars",
+   "pilulas": [
+    "Líder dos Rebeldes",
+    "De US$ 2,15 a US$ 3,05",
+    "Nenhuma carta revelada"
+   ]
+  },
+  "cena2": {
+   "rotulo": "No bolso",
+   "cor": "A",
+   "titulo": "Lin Sivvi em um dia",
+   "linhas": [
+    {
+     "nome": "Nemesis",
+     "numero": 42,
+     "prefixo": "+",
+     "sufixo": "%",
+     "sub": "US$ 3,05 (R$ 17,61)"
+    }
+   ],
+   "fonte": "Fonte: Scryfall. Reais: PTAX de 8 dez"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Sauron, the Dark Lord</b> estreou no top 5 da semana no EDHREC.",
+    "Cada mágica dos oponentes engorda o seu Exército de Orcs.",
+    "Pega no pulo: board wipe não mira, a salvaguarda não salva."
+   ]
+  },
+  "cena4": {
+   "texto": "Faltam quatro dias para a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": "Rumor: Secret Lair de artista de metal? Nada confirmado."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Carta de Magic em alta com Star Wars: Lin Sivvi, a líder dos Rebeldes no Commander, subiu 42% em um dia.\n\nDepois do anúncio de Star Wars no Magic, a galera foi atrás da Lin Sivvi, Defiant Hero, de Nemesis, de 2000. No Scryfall, a versão comum passou de US$ 2,15 (R$ 12,41) para US$ 3,05 (R$ 17,61) entre 9 e 10 de dezembro. O Draftsim falou em alta de 1.269% na versão do Secret Lair no MTGStocks, mas no Scryfall ela está em US$ 3,56 (R$ 20,55) hoje. A alta é por expectativa: a Wizards ainda não mostrou nenhuma carta de Star Wars.\n\nNo Topdeck do Dia, Sauron, the Dark Lord, o estreante do top 5 de comandantes da semana no EDHREC, com 1.490 decks. Cada mágica que um oponente conjura engorda o seu Exército de Orcs. Sai a US$ 13,15 (R$ 75,91) no Scryfall.\n\nPega no pulo: a salvaguarda do Sauron só pesa quando alguém mira nele. Board wipe não mira e leva ele junto.\n\nVocê vende a sua Lin Sivvi agora ou segura até as cartas de Star Wars aparecerem?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Lin Sivvi, Defiant Hero, rk post. Topdeck: Sauron, the Dark Lord, Kieran Yanner.\n\nValores em reais pela cotação de 8 dez (Banco Central, PTAX).\n\n#starwars #commander #mtg",
+  "legendaVideo": "Lin Sivvi, a líder dos Rebeldes no Commander, subiu 42% em um dia no Scryfall depois do anúncio de Star Wars no Magic: de US$ 2,15 (R$ 12,41) para US$ 3,05 (R$ 17,61).\n\nNo Topdeck, Sauron, the Dark Lord, estreante no top 5 da semana do EDHREC.\n\nVocê vende a sua Lin Sivvi agora ou segura até as cartas de Star Wars aparecerem?\n\nEdição completa em fontedemana.com.br\n\nValores em reais pela cotação de 8 dez (Banco Central, PTAX).\n\n#starwars #commander #mtg",
+  "threadsPost": "Lin Sivvi subiu 42% em um dia. A líder dos Rebeldes no Commander foi de US$ 2,15 (R$ 12,41) para US$ 3,05 (R$ 17,61) no Scryfall depois do anúncio de Star Wars no Magic. Nenhuma carta de Star Wars foi mostrada ainda.\n\nVende agora ou segura?\n\nfontedemana.com.br\n\nValores em reais pela cotação de 8 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Lin Sivvi subiu 42% em um dia. A líder dos Rebeldes no Commander, de Nemesis, foi de US$ 2,15 (R$ 12,41) para US$ 3,05 (R$ 17,61) no Scryfall.",
+   "O motivo é o anúncio de Star Wars no Magic, de 8 de dezembro. O Draftsim contou umas 146 cópias vendidas logo depois.",
+   "Na versão do Secret Lair, o Draftsim falou em alta de 1.269% no MTGStocks. No Scryfall, hoje, ela está em US$ 3,56 (R$ 20,55). A Wizards ainda não mostrou nenhuma carta de Star Wars.",
+   "No Topdeck, Sauron, the Dark Lord, o estreante do top 5 de comandantes da semana no EDHREC, com 1.490 decks. Cada mágica dos oponentes engorda o seu Exército de Orcs.",
+   "Edição completa, com a contagem para a atualização do Commander de 14 de dezembro: fontedemana.com.br\n\nValores em reais pela cotação de 8 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Lin Sivvi: vende ou segura?",
+    "texto": "Lin Sivvi subiu 42% em um dia só com o anúncio de Star Wars, sem nenhuma carta revelada.\n\nQuando uma carta sobe por expectativa, você costuma vender na alta ou segurar?",
+    "obs": "Pode virar enquete: vendo na alta, seguro, nem tenho."
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Variação de preço de carta, desdobramento do anúncio de Star Wars de 8 dez, que já foi ao feed no plantão.",
+  "storyPergunta": "Você tem Lin Sivvi no fichário?",
+  "enquete": {
+   "pergunta": "Lin Sivvi subiu 42% com Star Wars. E agora?",
+   "opcoes": [
+    "Vendo na alta",
+    "Seguro",
+    "Nem tenho"
+   ]
+  }
+ }
+}
