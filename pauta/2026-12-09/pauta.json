@@ -426,6 +426,28 @@
       ]
     },
     {
+      "id": "1k-stories-hoje",
+      "hora": "21:10",
+      "rede": "Instagram Stories",
+      "titulo": "Stories: chegamos a 1.000 seguidores",
+      "oQue": "Dois stories para comemorar hoje. O Reels dos 1.000 sai na sexta às 12h.",
+      "textos": [
+        {
+          "rotulo": "Story 1",
+          "texto": "Chegamos a 1.000. Obrigado a cada um que joga Commander com a gente."
+        },
+        {
+          "rotulo": "Story 2 (enquete)",
+          "texto": "O que vocês querem ver mais?"
+        }
+      ],
+      "passos": [
+        "Story 1: o print da tela de 1K do Instagram, com o texto.",
+        "Story 2: sticker de Enquete com Decks e combos e Notícias e regras.",
+        "Na sexta, o Reels pede o voto do tipo do próximo comandante: não antecipe aqui."
+      ]
+    },
+    {
       "id": "comentarios",
       "hora": "21:30",
       "rede": "Comentários",
