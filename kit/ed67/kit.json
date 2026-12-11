@@ -1,0 +1,104 @@
+{
+ "n": 67,
+ "data": "11 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "titulo": "Sexta calma, Koma no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. Faltam <b>três dias</b> para a atualização de <b>14 de dezembro</b>, e a carta do dia solta quatro Serpentes a cada golpe.",
+   "credito": "Arte: Quiet Contemplation, Magali Villeneuve"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nos próximos dias",
+    "itens": [
+     {"cor": "W", "html": "<b>11 a 17 dez</b>: segunda rodada da Festa de Commander de Star Trek."},
+     {"cor": "B", "html": "<b>14 dez</b>: atualização do Commander, com ban, desban, Game Changers e brackets."},
+     {"cor": "A", "html": "<b>16 dez</b>: Secret Lair <i>Doomsdrop</i>, do Doctor Doom. Cartas e preço ainda não saíram."},
+     {"cor": "A", "html": "<b>18 dez</b>: Secret Lair de Duna sem foil nas lojas WPN."}
+    ],
+    "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Koma, World-Eater",
+   "habilidades": [
+    {"rotulo": "Não pode ser anulada", "texto": "Ninguém responde com Counterspell. O Koma chega na mesa de qualquer jeito."},
+    {"rotulo": "Salvaguarda 4", "texto": "Mirar o Koma custa quatro manas a mais, ou a mágica é anulada."},
+    {"rotulo": "Quatro Serpentes", "texto": "Cada dano de combate num jogador cria quatro Serpentes azuis 3/3."}
+   ],
+   "extra": "Em <b>77.198 decks</b> no EDHREC, 3,2% dos possíveis. US$ 1,08 (R$ 6,14) no Scryfall. Reais: PTAX de 9 dez",
+   "credito": "Ilustração de Mark Zug"
+  },
+  "ban": {
+   "numero": "3",
+   "unidade": "DIAS",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num dia só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {"cor": "W", "data": "11 a 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"},
+   {"cor": "A", "data": "23 dez", "texto": "Últimos dias de precons no MTGO"}
+  ],
+  "sussurro": "Rumor: vazaram 11 cartas do precon Sultai de Nauctis, com Sol Ring, Koma e Hullbreaker Horror de reimpressão. A Wizards não confirmou."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Sexta calma, Koma no Topdeck",
+   "pilulas": ["Sem fato novo", "Vazamento de Nauctis", "Commander em 14 dez"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nos próximos dias",
+   "itens": [
+    "11 a 17 dez: segunda rodada da Festa de Commander de Star Trek.",
+    "14 dez: atualização do Commander, com ban e Game Changers.",
+    "16 dez: Secret Lair do Doctor Doom, cartas ainda não reveladas."
+   ],
+   "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Koma, World-Eater</b> não pode ser anulada e tem salvaguarda 4.",
+    "Cada golpe num jogador vira quatro Serpentes 3/3.",
+    "Board wipe sem mirar leva o Koma junto."
+   ]
+  },
+  "cena4": {
+   "texto": "Faltam três dias para a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": "Vazaram cartas do precon Sultai de Nauctis. A Wizards não confirmou."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic que não pode ser anulada e a agenda da semana: sexta calma, sem fato novo confirmado.\n\nDe 11 a 17 de dezembro tem a segunda rodada da Festa de Commander de Star Trek. Em 14 de dezembro sai a atualização do Commander, num dia só dela, com ban, desban, Game Changers e brackets. Em 16 de dezembro chega o Secret Lair do Doctor Doom, ainda sem cartas reveladas, e em 18 de dezembro o Secret Lair de Duna sem foil chega às lojas WPN.\n\nNo Topdeck do Dia, Koma, World-Eater. Sete manas, 8/12, atropelar e salvaguarda 4. Ninguém anula a conjuração, e cada vez que ele causa dano de combate a um jogador você cria quatro Serpentes azuis 3/3. Está em 77.198 decks no EDHREC e sai a US$ 1,08 (R$ 6,14) no Scryfall.\n\nNos Sussurros: vazaram 11 cartas do Terrors of the Abyss, o precon Sultai de Nauctis, e o Koma aparece entre as reimpressões. A Wizards não confirmou nada.\n\nPega no pulo: a salvaguarda só pesa quando alguém mira o Koma. Board wipe que não mira leva ele junto.\n\nVocê colocaria o Koma de comandante ou nas 99 de um deck de Serpentes?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Quiet Contemplation, Magali Villeneuve. Topdeck: Koma, World-Eater, Mark Zug.\n\nValores em reais pela cotação de 9 dez (Banco Central, PTAX).\n\n#koma #commander #mtg",
+  "legendaVideo": "Commander e Magic numa sexta calma: faltam três dias para a atualização do Commander de 14 de dezembro.\n\nNo Topdeck, Koma, World-Eater, a Serpente de sete manas que não pode ser anulada e cria quatro Serpentes 3/3 a cada golpe. Está em 77.198 decks no EDHREC.\n\nQue carta você acha que muda de lugar em 14 de dezembro?\n\nTudo em fontedemana.com.br\n\n#koma #commander #mtg",
+  "threadsPost": "Sexta calma no Commander, sem fato novo confirmado. Faltam três dias para a atualização de 14 de dezembro. No Topdeck, Koma, World-Eater: sete manas, 8/12, não pode ser anulada e cria quatro Serpentes 3/3 a cada golpe num jogador. Está em 77.198 decks no EDHREC e sai a US$ 1,08 (R$ 6,14). Comandante ou nas 99? fontedemana.com.br\n\nValores em reais pela cotação de 9 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Sexta calma no Commander, sem fato novo confirmado. A atualização do Commander segue marcada para 14 de dezembro, daqui a três dias, com ban, desban, Game Changers e brackets na mesa.",
+   "Antes e depois disso: de 11 a 17 de dezembro tem a segunda rodada da Festa de Commander de Star Trek. Em 16 de dezembro chega o Secret Lair do Doctor Doom, e em 18 de dezembro o de Duna sem foil vai para as lojas WPN.",
+   "Nos Sussurros: vazaram 11 cartas do Terrors of the Abyss, o precon Sultai de Nauctis, com Sol Ring, Koma, World-Eater e Hullbreaker Horror de reimpressão. A Wizards não mostrou nenhuma delas, e os próprios sites avisam que pode haver erro.",
+   "No Topdeck do Dia, Koma, World-Eater. Sete manas, 8/12, atropelar e salvaguarda 4. Ninguém anula a conjuração, e cada dano de combate num jogador cria quatro Serpentes azuis 3/3.",
+   "Pega no pulo: a salvaguarda só pesa quando alguém mira o Koma. Board wipe que não mira leva ele junto. Ele está em 77.198 decks no EDHREC e sai a US$ 1,08 (R$ 6,14) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 9 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Koma, World-Eater custa US$ 1,08 e não pode ser anulada. Na sua mesa, um bicho de sete manas ainda vence o jogo?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Sexta sem fato novo confirmado de Commander; o vazamento de Nauctis é rumor e o dia 14 já estava na agenda.",
+  "storyPergunta": "Qual o maior bicho do seu deck de Commander?",
+  "enquete": {
+   "pergunta": "Koma, World-Eater no seu deck?",
+   "opcoes": ["De comandante", "Nas 99", "Não jogaria"]
+  }
+ }
+}
