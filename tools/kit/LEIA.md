@@ -12,7 +12,7 @@ A pauta da manhã (`tools/pauta/manha.cjs`) pega os textos e arquivos do kit e m
 
     node tools/kit/gerar.cjs <raiz do repositório> N
 
-Confere tamanhos, cores, tags e separadores, e mede se algum texto passa da borda das imagens ou da área segura do vídeo. Se aparecer `ERROS:`, encurte o texto apontado e rode de novo. O vídeo leva uns 2 minutos. Opções: `--sem-video` (só carrossel e páginas) e `--pagina` (só refaz as páginas). O script acha sozinho o Chromium, o Playwright e o ffmpeg.
+Confere tamanhos, cores, tags e separadores, e mede se algum texto passa da borda das imagens ou da área segura do vídeo. Depois de gerar, apaga imagens e vídeo dos kits com mais de 7 edições (ficam o `kit.json` e a página com os textos), para o site não passar de 1 GB no GitHub Pages; a linha `Limpeza:` mostra quanto saiu. Isso mexe só em `kit/` e entra no mesmo `git add kit`. Se aparecer `ERROS:`, encurte o texto apontado e rode de novo. O vídeo leva uns 2 minutos. Opções: `--sem-video` (só carrossel e páginas) e `--pagina` (só refaz as páginas). O script acha sozinho o Chromium, o Playwright e o ffmpeg.
 
 ## Regras de conteúdo
 

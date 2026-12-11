@@ -569,19 +569,39 @@ function perfilSection(next) {
   const figs = pf.imagens.map(im => `<figure><img src="perfil/${im.arquivo}" alt="${esc(im.nome)}" style="aspect-ratio:${im.proporcao}"><figcaption>${esc(im.nome)} <a class="dl" href="perfil/${im.arquivo}" download>Baixar</a></figcaption></figure>`).join('');
   return `<section class="col"><h2>Perfil do Instagram</h2><div class="grid">${figs}</div>${txBlock(next(), 'Bio do Instagram', pf.bio)}</section>`;
 }
+function editionPage(n) {
+  const next = makeCounter();
+  const body = `<h1>Kit de Redes, edição ${n}</h1>\n<p class="how">${HOW}</p>\n<p><a href="../">Ver o kit mais recente e o perfil do Instagram</a></p>\n${editionSection(n, '', next)}`;
+  fs.writeFileSync(path.join(KIT, 'ed' + n, 'index.html'), pageShell(`Kit de Redes, edição ${n}, Fonte de Mana`, body));
+}
 function writePages() {
   const eds = editionsAvailable();
-  for (const n of eds.includes(N) ? [N] : []) {
-    const next = makeCounter();
-    const body = `<h1>Kit de Redes, edição ${n}</h1>\n<p class="how">${HOW}</p>\n<p><a href="../">Ver o kit mais recente e o perfil do Instagram</a></p>\n${editionSection(n, '', next)}`;
-    fs.writeFileSync(path.join(KIT, 'ed' + n, 'index.html'), pageShell(`Kit de Redes, edição ${n}, Fonte de Mana`, body));
-  }
+  for (const n of eds.includes(N) ? [N] : []) editionPage(n);
   const latest = eds[0];
   const next = makeCounter();
   const prev = eds.slice(1).map(n => `<a href="ed${n}/">Edição ${n}</a>`).join('');
   const body = `<h1>Kit de Redes</h1>\n<p class="how">${HOW}</p>\n${editionSection(latest, `ed${latest}/`, next)}\n${perfilSection(next)}\n${prev ? `<section class="col"><h2>Kits anteriores</h2><div class="prev">${prev}</div></section>` : ''}`;
   fs.writeFileSync(path.join(KIT, 'index.html'), pageShell('Kit de Redes, Fonte de Mana', body));
   console.log(`Páginas: kit/ed${N}/index.html e kit/index.html (mais recente: edição ${latest})`);
+}
+
+/* ---------- limpeza: mídia dos kits antigos ----------
+   O GitHub Pages aceita site de até 1 GB e cancela o deploy que passa de 10 minutos. Em 11/12/2026 o site chegou a
+   0,95 GB (620 MB só em kit/, quase tudo vídeo) e o deploy da edição 67 estourou o tempo. Por isso, como a pauta já faz
+   com as pastas dela, o kit guarda imagens e vídeo só das últimas GUARDA_KITS edições. Nas mais antigas ficam o kit.json
+   e a página com os textos; .jpg, .png e .mp4 saem do site (continuam no histórico do git). Não roda com --pagina. */
+const GUARDA_KITS = 8;
+function limparKitsAntigos() {
+  let apagados = 0, bytes = 0;
+  for (const n of editionsAvailable().filter(x => x <= N - GUARDA_KITS)) {
+    const d = path.join(KIT, 'ed' + n);
+    const midia = fs.readdirSync(d).filter(f => /\.(jpg|png|mp4)$/i.test(f));
+    if (!midia.length) continue;
+    midia.forEach(f => { const p = path.join(d, f); bytes += fs.statSync(p).size; fs.unlinkSync(p); });
+    apagados += midia.length;
+    try { editionPage(n); } catch (e) { console.log(`Aviso: não refiz a página do kit ${n} depois da limpeza (${e.message})`); }
+  }
+  if (apagados) console.log(`Limpeza: ${apagados} arquivos de mídia de kits com mais de ${GUARDA_KITS - 1} edições apagados (${Math.round(bytes / 1e6)} MB).`);
 }
 
 /* ---------- principal ---------- */
@@ -597,5 +617,6 @@ function fail(lista) { console.log('ERROS:\n' + lista.map(e => '  ' + e).join('\
     if (probs.length) fail(probs);
   }
   writePages();
+  if (!ONLY_PAGE) limparKitsAntigos();
   console.log(`OK, kit da edição ${N} pronto.`);
 })().catch(e => { console.error('ERRO: ' + (e && e.stack || e)); process.exit(1); });
