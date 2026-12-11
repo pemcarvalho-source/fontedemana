@@ -1,0 +1,47 @@
+{
+ "data": "2026-12-12",
+ "pilar": "vitrine",
+ "item": null,
+ "tema": "Escaneei o fichário inteiro no MagicFinder: quanto ele vale?",
+ "cartas": ["Bag of Holding"],
+ "fx": null,
+ "carrossel": {
+  "capa": {"cor": "G", "chip": "Publi", "kicker": "Vitrine de acessórios", "titulo": "Quanto vale o seu <b>fichário</b>?", "sub": "Escaneei o meu inteiro no MagicFinder. O que é <b>grátis</b>, o que gasta crédito e o cuidado antes de vender.", "arte": "pauta/2026-12-12/tiktok/arte.jpg", "credito": "Arte: Bag of Holding, Dmitry Burmak"},
+  "cartoes": [
+   {"cor": "A", "titulo": "Como escanear",
+    "itens": [
+     {"cor": "A", "html": "Aponte a câmera para a carta e o app reconhece na hora."},
+     {"cor": "A", "html": "Dá para ir <b>uma a uma</b> ou <b>em lote</b>, página por página do fichário."},
+     {"cor": "A", "html": "Cada carta fica salva com <b>edição, idioma, quantidade e foil</b>."}
+    ],
+    "nota": {"rotulo": "Dica", "texto": "confira a edição de cada carta antes de salvar: o preço muda muito entre impressões."},
+    "fonte": "Fonte: magicfinder.app, dez 2026"},
+   {"cor": "G", "titulo": "O que é grátis",
+    "itens": [
+     {"cor": "G", "html": "Escanear e catalogar a <b>coleção inteira</b>, sem limite de cartas."},
+     {"cor": "G", "html": "Decks ilimitados, busca e comparação de preços."},
+     {"cor": "B", "html": "A IA do app gasta <b>créditos</b> em qualquer plano: 2 para dizer por que uma carta está no deck, 35 para montar um."}
+    ],
+    "fonte": "Fonte: magicfinder.app, nov 2026"},
+   {"cor": "B", "titulo": "Mercado não é venda",
+    "itens": [
+     {"cor": "B", "html": "O total do app é <b>valor de mercado</b>: quanto as cartas custam para comprar."},
+     {"cor": "B", "html": "Na hora de vender, a loja paga <b>bem menos</b> que o preço de vitrine."},
+     {"cor": "B", "html": "Estado da carta conta: uma carta jogada vale menos que uma nova."}
+    ],
+    "nota": {"rotulo": "Resumo", "texto": "o número do app serve para saber o que você tem, não para prometer quanto vai receber."},
+    "fonte": "Fonte: Fonte de Mana"},
+   {"cor": "M", "titulo": "Por que catalogar",
+    "itens": [
+     {"cor": "M", "html": "Montar deck sabendo o que <b>já tem</b> no fichário, sem comprar repetido."},
+     {"cor": "M", "html": "Achar aquela carta antiga que <b>subiu de preço</b> e estava esquecida."},
+     {"cor": "M", "html": "Ter a lista pronta se precisar de seguro, troca ou venda."}
+    ],
+    "fonte": "Fonte: Fonte de Mana"}
+  ],
+  "cta": {"pergunta": "Você sabe quanto vale o seu fichário <b>ou vive de memória</b>?", "quando": "Na Vitrine de acessórios da Fonte de Mana", "salvar": "Guarde para catalogar o fichário no fim de semana"}
+ },
+ "legenda": "Publi com o MagicFinder. Fichário de Magic: você sabe quanto vale a sua coleção de cartas de Commander?\n\nEscaneei o meu fichário inteiro. A câmera reconhece a carta, uma a uma ou em lote, e salva edição, idioma, quantidade e foil. Escanear e catalogar a coleção inteira é grátis, sem limite de cartas. A IA do app é que gasta crédito, em qualquer plano.\n\nO total que aparece é valor de mercado. Na venda, a loja paga menos.\n\nFonte: magicfinder.app (nov e dez 2026).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\nVocê cataloga o fichário ou vive de memória?\n\n#fichario #commander #mtg",
+ "threads": {"texto": "Fichário de Magic sem catálogo é dinheiro esquecido.\n\nTem gente que sabe cada carta que tem, com edição e foil, e monta deck sem comprar repetido. Tem gente que prefere folhear o fichário na hora, e diz que achar carta esquecida é metade da graça.\n\nE ainda tem quem só descobre o que tem quando um amigo pergunta por uma carta.\n\nNa sua coleção, você cataloga tudo ou vive de memória?", "obs": "Enquete: Catalogo tudo, Vivo de memória"},
+ "enquete": {"pergunta": "Você sabe quanto vale o seu fichário?", "opcoes": ["Sei, catalogo tudo", "Faço ideia", "Nem imagino"]}
+}
