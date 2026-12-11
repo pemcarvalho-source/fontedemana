@@ -1,6 +1,8 @@
 {
   "data": "2026-12-11",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 9 dez, US$ 1 = R$ 5,6853 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "1k-reels",
@@ -144,14 +146,14 @@
       "oQue": "A fada que apaga o cemitério sem gastar mana, com a cópia que você levou para a Nathanna Érica autografar, na véspera da LigaFest.",
       "arquivos": [
         {
-          "nome": "Vídeo narrado",
+          "nome": "Vídeo do TikTok narrado",
           "url": "https://fontedemana.com.br/pauta/2026-12-11/tiktok/tiktok-narrado.mp4"
         }
       ],
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings), LigaMagic (preço médio, 10 dez 2026: Nathanna R$ 197, foil de Shadowmoor R$ 368, Mystery Booster 2 R$ 65), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda.\n\nMais no fontedemana.com.br\n\n#faeriemacabre #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings), LigaMagic (preço médio, 10 dez 2026: Nathanna R$ 197, foil de Shadowmoor R$ 368, Mystery Booster 2 R$ 65), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda.\n\nMais no fontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         },
         {
           "rotulo": "Comentário fixado",
@@ -162,6 +164,217 @@
         "Poste com um som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
         "Voz própria não precisa de rótulo de IA.",
         "Marque @theartofnathannaerica e fixe o comentário."
+      ],
+      "audio": {
+        "estilo": "Documental curioso: piano e cordas suaves, clima de descoberta.",
+        "ritmo": "Lento a moderado, uns 70 a 90 BPM",
+        "ponto": "Deixe a música crescer de leve quando a carta aparece e feche junto com a pergunta final.",
+        "busca": [
+          "documentary",
+          "curious piano",
+          "storytelling"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "12:30",
+      "rede": "Threads",
+      "titulo": "Debate: História de uma carta #5: Faerie Macabre, a fada que limpa o…",
+      "oQue": "Post de debate do conteúdo original de hoje (História de uma carta) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Uma carta de 3 manas que ninguém conjura está em 5.590 decks de Commander.\n\nA Faerie Macabre se descarta da mão e exila duas cartas de cemitério, sem gastar mana. Levei a minha para a Nathanna Érica autografar, e ela está na LigaFest no sábado e domingo.\n\nTem quem diga que cemitério hate de graça é obrigatório. Tem quem prefira deixar o cemitério rolar e usar o espaço em outra carta.\n\nNa sua mesa, a Fada Macabra entra ou fica no fichário?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete: Entra no deck, Fica no fichário",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "12:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "História de uma carta #5: Faerie Macabre, a fada que limpa o…",
+      "origem": "original:2026-12-11",
+      "oQue": "Carrossel original de 6 imagens (História de uma carta): História de uma carta #5: Faerie Macabre, a fada que limpa o cemitério sem mana. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-06.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna. Eu levei a minha cópia para a Nathanna Érica (@theartofnathannaerica) autografar. Ela fez a arte de papel recortado da Special Guests e é presença especial na LigaFest neste fim de semana, 12 e 13/12, no Centro de Convenções Frei Caneca, em São Paulo, com entrada gratuita.\n\nNo carrossel: o que a fada faz, a história desde Shadowmoor (2008), como usar contra reanimação e quanto ela vale.\n\nFontes: Scryfall (rulings), LigaMagic (preço médio, 10 dez 2026: Nathanna R$ 197, foil de Shadowmoor R$ 368, Mystery Booster 2 R$ 65), EDHREC (5.590 decks), Regras Abrangentes 608.2b, Band (LigaFest). Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 6 imagens na ordem, da 1 à 6.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Documental curioso: piano e cordas suaves, clima de descoberta.",
+        "ritmo": "Lento a moderado, uns 70 a 90 BPM",
+        "ponto": "Deixe a música crescer de leve quando a carta aparece e feche junto com a pergunta final.",
+        "busca": [
+          "documentary",
+          "curious piano",
+          "storytelling"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Fada Macabra no seu deck? com Já jogo, Vai entrar e Fica no fichário.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Koma, World-Eater no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed67/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: História de uma carta #5: Faerie Macabre, a fada que…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-11/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série As cartas da Nathanna, com a arte de papel recortado da Nathanna Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cópia para ela autografar. Ela é presença especial na LigaFest, neste fim de semana (12 e 13/12), em São Paulo.\n\nFontes: Scryfall (rulings), LigaMagic (preço médio, 10 dez 2026: Nathanna R$ 197, foil de Shadowmoor R$ 368, Mystery Booster 2 R$ 65), EDHREC (5.590 decks), Regras Abrangentes 608.2b. Valor de mercado, não de venda.\n\nMais no fontedemana.com.br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você joga a Fada Macabra? Em qual comandante? História de uma carta, a série que conta o passado das cartas que marcaram o Commander."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Documental curioso: piano e cordas suaves, clima de descoberta.",
+        "ritmo": "Lento a moderado, uns 70 a 90 BPM",
+        "ponto": "Deixe a música crescer de leve quando a carta aparece e feche junto com a pergunta final.",
+        "busca": [
+          "documentary",
+          "curious piano",
+          "storytelling"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]
