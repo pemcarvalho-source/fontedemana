@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Koma, World-Eater",
   "Sauron, the Dark Lord",
   "Lin Sivvi, Defiant Hero",
   "Narset, Enlightened Master",
@@ -65,6 +66,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 67,
+   "date": "2026-12-11",
+   "dateLabel": "Sexta-feira, 11 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "U"
+  },
   {
    "n": 66,
    "date": "2026-12-10",
@@ -274,13 +282,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Quarta, 11 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "U"
-  },
-  {
-   "n": 36,
-   "date": "2026-11-10",
-   "dateLabel": "Terça, 10 de novembro de 2026",
-   "head": "Sexto Secret Lair de Star Trek é dos Borg, com K'rrik e Gix em Assimilation",
-   "biome": "A"
   }
  ]
 };
