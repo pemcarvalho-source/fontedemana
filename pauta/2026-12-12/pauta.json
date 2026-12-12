@@ -98,13 +98,13 @@
     {
      "cena": "Cena 1, você no canto, uns 4 s",
      "tela": "Descobri no MagicFinder: Quanto valem suas cartas? O celular mostra (tela do app ao fundo, você num círculo no canto de baixo)",
-     "fala": "Descobri como ver quanto valem minhas cartas pelo celular.",
+     "fala": "Hoje eu descobri como ver quanto valem as minhas cartas pelo celular.",
      "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
     },
     {
      "cena": "Cena 2, só a voz, uns 4 s",
      "tela": "Como escaneia: Aponta, reconhece e salva (sua gravação de tela)",
-     "fala": "Aponta a câmera: ele reconhece a carta e salva.",
+     "fala": "Você aponta a câmera, ele reconhece a carta e salva.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
@@ -116,7 +116,7 @@
     {
      "cena": "Cena 4, você no canto, uns 8 s",
      "tela": "O padrão é a mais barata: Mas dá para editar edição, preço e foil (tela do app ao fundo, você num círculo no canto de baixo)",
-     "fala": "O padrão é cotar a mais barata. Mas dá para editar edição, preço e foil ou comum. Saiba usar os recursos.",
+     "fala": "O padrão do app é cotar pela mais barata, mas não se preocupe: você consegue editar a condição da carta, a edição em que ela foi impressa e também se é foil ou comum. E isso ajusta o valor da sua carta. Por isso é importante saber os recursos que a plataforma oferece para você.",
      "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
     }
    ],
@@ -137,29 +137,28 @@
    "hora": "11:30",
    "rede": "TikTok",
    "titulo": "Vitrine: o valor do app tem pegadinha (publi MagicFinder)",
-   "oQue": "Suas cartas escaneadas no MagicFinder: o valor pela impressão mais barata e como editar edição, preço e foil para o preço ficar certo. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
+   "oQue": "Você descobriu como ver quanto valem suas cartas pelo celular: o scan, o detalhe da impressão mais barata e como editar condição, edição e foil para o valor ficar certo. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
    "arquivos": [
     {
-     "nome": "Vídeo do TikTok (mudo)",
-     "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-mudo.mp4"
+     "nome": "Vídeo do TikTok narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-narrado.mp4"
     }
    ],
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. Só tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a edição, o preço e se a carta é foil ou comum. Por isso vale saber usar os recursos que ele tem. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+     "texto": "Publi com o MagicFinder. Descobri como ver quanto valem minhas cartas de Magic pelo celular: você sabe quanto vale a sua coleção de Commander?\n\nAponto a câmera, o app reconhece a carta e salva. Escanear é grátis. Minhas 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38.\n\nSó tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. Mas dá para editar a condição, a edição e se a carta é foil ou comum, e isso ajusta o valor. Por isso vale conhecer os recursos do app. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
     },
     {
      "rotulo": "Comentário fixado",
-     "texto": "Você confere edição e idioma das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
+     "texto": "Você confere a condição, a edição e o foil das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
     }
    ],
    "passos": [
     "Ative o conteúdo de marca (parceria paga) antes de postar.",
     "Poste com um som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
     "Voz própria não precisa de rótulo de IA.",
-    "Marque @magicfinderapp e fixe o comentário com o link.",
-    "Se o vídeo narrado não ficar pronto, poste o vídeo mudo com música em alta."
+    "Marque @magicfinderapp e fixe o comentário com o link."
    ]
   }
  ]
