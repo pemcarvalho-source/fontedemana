@@ -7,7 +7,7 @@
  "carta": "pauta/2026-12-12/tiktok/carta.jpg",
  "credito": "Arte: Bag of Holding, Dmitry Burmak",
  "fx": "Reais pela cotação de 9 dez (Banco Central, PTAX)",
- "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a edição, o preço e se a carta é foil ou comum. Por isso vale saber usar os recursos que ele tem. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. Só tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a edição, o preço e se a carta é foil ou comum. Por isso vale saber usar os recursos que ele tem. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
  "comentario": "Você confere edição e idioma das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana.",
  "cenas": [
   {
@@ -40,14 +40,14 @@
   {
    "tipo": "texto",
    "cor": "R",
-   "kicker": "A pegadinha",
+   "kicker": "Um detalhe que merece atenção",
    "titulo": "Mesma carta, preço bem diferente",
    "sub": "Lightning Bolt: US$ 0,64 (R$ 3,64)",
    "rodape": "Na Alpha, de 1993: US$ 630 (R$ 3.581,74). Scryfall, dez 2026",
-   "narracao": "A pegadinha: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
+   "narracao": "Só tem um detalhe que merece atenção: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
    "arte": "pauta/2026-12-12/tiktok/arte-3.jpg",
    "credito": "Arte: Lightning Bolt, Christopher Rush (Alpha)",
-   "segundos": 5.8
+   "segundos": 7.6
   },
   {
    "tipo": "clipe",

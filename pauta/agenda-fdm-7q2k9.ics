@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-08-threads-manha@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: História de uma carta #4: Goblin Chieftain\
@@ -35,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-threads-conversa@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -62,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a história do Goblin Chieftain
@@ -100,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: História de uma carta #4: Goblin Chieftain\,
@@ -150,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -174,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-threads@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T174500Z
 DURATION:PT15M
 SUMMARY:14:45 Threads: Plantão: Star Wars no Magic: o teaser oficial #MTGx
@@ -206,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T175000Z
 DURATION:PT15M
 SUMMARY:14:50 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -226,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-stories-tarde@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -251,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T200000Z
 DURATION:PT15M
 SUMMARY:17:00 Instagram feed: Plantão no feed: Star Wars no Magic: o tease
@@ -292,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T200500Z
 DURATION:PT15M
 SUMMARY:17:05 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -331,7 +331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #4: Goblin Chi
@@ -379,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-gravacao@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261207T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -423,7 +423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-08-comentarios@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -445,7 +445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o combo Heliod e Walking Ballista
@@ -482,7 +482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Combo da semana #2: Heliod\, Sun-Crowned e Wa
@@ -530,7 +530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -554,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-threads-manha@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Combo da semana #2: Heliod\, Sun-Crowned e W
@@ -581,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-threads-conversa@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -608,7 +608,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-stories-tarde@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -633,7 +633,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
@@ -676,7 +676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-stories-parceria@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: alerta de preço
@@ -718,7 +718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Combo da semana #2: Heliod\, Sun-Crow
@@ -764,7 +764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-gravacao@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261208T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -809,7 +809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-1k-gravar@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o Reels dos 1.000: vocês escolhem o meu p
@@ -840,7 +840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-1k-stories-hoje@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T001000Z
 DURATION:PT15M
 SUMMARY:21:10 Instagram Stories: Stories: chegamos a 1.000 seguidores
@@ -861,7 +861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-comentarios@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -883,7 +883,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-gravacao@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261209T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -932,7 +932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: Star Wars no Magic\, boato ou real
@@ -968,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-threads-manha@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Star Wars no Magic: o que era boato\, o que 
@@ -994,7 +994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-threads-conversa@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1021,7 +1021,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Termômetro: Star Wars no Magic: o que era bo
@@ -1068,7 +1068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1092,7 +1092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-stories-tarde@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1117,7 +1117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Star Wars no Magic: o que era boato\,
@@ -1160,7 +1160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-comentarios@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1182,7 +1182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-1k-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Reels: Extra: 1.000 seguidores\, vocês escolhem o meu próxi
@@ -1218,7 +1218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-1k-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Instagram Stories: Stories: enquete do próximo deck
@@ -1237,7 +1237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-1k-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: 1.000 seguidores no TikTok
@@ -1265,7 +1265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-gravacao@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261210T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -1304,7 +1304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: História de uma carta #5: Faerie Macabre
@@ -1346,7 +1346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-threads-manha@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: História de uma carta #5: Faerie Macabre\, 
@@ -1373,7 +1373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-threads-conversa@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1400,7 +1400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: História de uma carta #5: Faerie Macabre\, a
@@ -1451,7 +1451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1475,7 +1475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-stories-tarde@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1500,7 +1500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #5: Faerie Mac
@@ -1548,7 +1548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-comentarios@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261212T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1570,7 +1570,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261212T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Instagram Stories: Stories: começou a LigaFest e a Nathanna 
@@ -1597,7 +1597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-gravar@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261212T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Gravação: LigaFest: o que gravar com a Nathanna e as fotos 
@@ -1639,7 +1639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-enviar@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261213T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da Nathanna para o vídeo d
@@ -1660,51 +1660,51 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-gravacao@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261211T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
 DESCRIPTION:Vitrine com publi do MagicFinder: o valor do app\, US$ 17\,30 (
- R$ 98\,36) por 38 cartas\, a pegadinha da impressão mais barata e como ed
- itar edição\, preço e foil para o valor ficar certo. Quatro cenas\, uns
-  23 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baix
- o\, com a tela do app ao fundo.\n\nArquivos:\n- Vídeo mudo: https://fonte
- demana.com.br/pauta/2026-12-12/tiktok/tiktok-mudo.mp4\n\nRoteiro de grava
- ção:\nCena 1\, você no canto\, uns 4 s\nNa tela: Descobri no MagicFinde
- r: Quanto valem suas cartas? O celular mostra (tela do app ao fundo\, voc
- ê num círculo no canto de baixo)\nComo gravar: Rosto no canto: grave em 
- vídeo\, olhando para a câmera\, sem o celular na mão\; a tela do app en
- tra atrás de você na montagem\nFala: Descobri como ver quanto valem minh
- as cartas pelo celular.\n\nCena 2\, só a voz\, uns 4 s\nNa tela: Como esc
- aneia: Aponta\, reconhece e salva (sua gravação de tela)\nComo gravar: S
- ó a voz: pode gravar em vídeo ou áudio\nFala: Aponta a câmera: ele rec
- onhece a carta e salva.\n\nCena 3\, só a voz\, uns 6 s\nNa tela: A pegadi
- nha: Mesma carta\, preço bem diferente. Lightning Bolt: US$ 0\,64 (R$ 3\,
- 64)\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: A pega
- dinha: um Bolt vai de 64 centavos a 630 dólares\, conforme a impressão.\
- n\nCena 4\, você no canto\, uns 8 s\nNa tela: O padrão é a mais barata:
-  Mas dá para editar edição\, preço e foil (tela do app ao fundo\, voc
- ê num círculo no canto de baixo)\nComo gravar: Rosto no canto: grave em 
- vídeo\, olhando para a câmera\, sem o celular na mão\; a tela do app en
- tra atrás de você na montagem\nFala: O padrão é cotar a mais barata. M
- as dá para editar edição\, preço e foil ou comum. Saiba usar os recurs
- os.\n\n\nPasso a passo:\n1. Celular na vertical\, câmera da frente\, na a
- ltura dos olhos\, a um braço de distância.\n2. Rosto no meio da tela\, c
- om um palmo de espaço acima da cabeça: o título entra no alto\, acima d
- ela.\n3. Luz de frente (de frente para a janela) e fundo arrumado\; a esta
- nte de cartas é ótima.\n4. Desligue o Vídeo HDR (Ajustes\, Câmera\, Gr
- avar Vídeo) para as cores não lavarem.\n5. Um vídeo por cena\, falando 
- para a câmera\, com meio segundo de silêncio antes e depois\; nomeie cen
- a_1\, cena_2... e mande todos juntos.\n6. Nas cenas sem rosto\, só a voz 
- conta: pode gravar em vídeo ou só o áudio.\n7. Cenas 1 e 4: você vira 
- um círculo no canto de baixo\, com a tela do app ao fundo. Grave sem o ce
- lular na mão\, rosto no centro e perto\, com fundo simples atrás.\n8. A 
- gravação de tela já entrou nas cenas 1\, 2 e 4 (valores e botões desta
- cados): não precisa escanear de novo.\n9. Mande os vídeos ao Claude no p
- rojeto MGT strategy (pode ser respondendo a esta conversa) dizendo "vídeo
- s do TikTok de 2026-12-12".\n\nValores em reais pela cotação de 9 dez (B
- anco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/
- 2026-12-12/#gravacao
+ R$ 98\,36) por 38 cartas\, o detalhe da impressão mais barata e como edit
+ ar edição\, preço e foil para o valor ficar certo. Quatro cenas\, uns 2
+ 4 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo\
+ , com a tela do app ao fundo.\n\nArquivos:\n- Vídeo mudo: https://fontede
+ mana.com.br/pauta/2026-12-12/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravaç
+ ão:\nCena 1\, você no canto\, uns 4 s\nNa tela: Descobri no MagicFinder:
+  Quanto valem suas cartas? O celular mostra (tela do app ao fundo\, você 
+ num círculo no canto de baixo)\nComo gravar: Rosto no canto: grave em ví
+ deo\, olhando para a câmera\, sem o celular na mão\; a tela do app entra
+  atrás de você na montagem\nFala: Descobri como ver quanto valem minhas 
+ cartas pelo celular.\n\nCena 2\, só a voz\, uns 4 s\nNa tela: Como escane
+ ia: Aponta\, reconhece e salva (sua gravação de tela)\nComo gravar: Só 
+ a voz: pode gravar em vídeo ou áudio\nFala: Aponta a câmera: ele reconh
+ ece a carta e salva.\n\nCena 3\, só a voz\, uns 8 s\nNa tela: Um detalhe 
+ que merece atenção: Mesma carta\, preço bem diferente. Lightning Bolt: 
+ US$ 0\,64 (R$ 3\,64)\nComo gravar: Só a voz: pode gravar em vídeo ou áu
+ dio\nFala: Só tem um detalhe que merece atenção: um Bolt vai de 64 cent
+ avos a 630 dólares\, conforme a impressão.\n\nCena 4\, você no canto\, 
+ uns 8 s\nNa tela: O padrão é a mais barata: Mas dá para editar edição
+ \, preço e foil (tela do app ao fundo\, você num círculo no canto de ba
+ ixo)\nComo gravar: Rosto no canto: grave em vídeo\, olhando para a câmer
+ a\, sem o celular na mão\; a tela do app entra atrás de você na montage
+ m\nFala: O padrão é cotar a mais barata. Mas dá para editar edição\, 
+ preço e foil ou comum. Saiba usar os recursos.\n\n\nPasso a passo:\n1. Ce
+ lular na vertical\, câmera da frente\, na altura dos olhos\, a um braço 
+ de distância.\n2. Rosto no meio da tela\, com um palmo de espaço acima d
+ a cabeça: o título entra no alto\, acima dela.\n3. Luz de frente (de fre
+ nte para a janela) e fundo arrumado\; a estante de cartas é ótima.\n4. D
+ esligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) para as cores nã
+ o lavarem.\n5. Um vídeo por cena\, falando para a câmera\, com meio segu
+ ndo de silêncio antes e depois\; nomeie cena_1\, cena_2... e mande todos 
+ juntos.\n6. Nas cenas sem rosto\, só a voz conta: pode gravar em vídeo o
+ u só o áudio.\n7. Cenas 1 e 4: você vira um círculo no canto de baixo\
+ , com a tela do app ao fundo. Grave sem o celular na mão\, rosto no centr
+ o e perto\, com fundo simples atrás.\n8. A gravação de tela já entrou 
+ nas cenas 1\, 2 e 4 (valores e botões destacados): não precisa escanear 
+ de novo.\n9. Mande os vídeos ao Claude no projeto MGT strategy (pode ser 
+ respondendo a esta conversa) dizendo "vídeos do TikTok de 2026-12-12".\n\
+ nValores em reais pela cotação de 9 dez (Banco Central\, PTAX).\n\nPauta
+  completa: https://fontedemana.com.br/pauta/2026-12-12/#gravacao
 URL:https://fontedemana.com.br/pauta/2026-12-12/#gravacao
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1714,7 +1714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261212T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Vitrine: o valor do app tem pegadinha (publi MagicFin
@@ -1726,29 +1726,29 @@ DESCRIPTION:Suas cartas escaneadas no MagicFinder: o valor pela impressão
  ta/2026-12-12/tiktok/tiktok-mudo.mp4\n\nLegenda:\nPubli com o MagicFinder.
   Escaneei minhas cartas de Magic no app: você confere a edição de cada 
  carta da sua coleção?\n\n38 cartas deram US$ 17\,30 (R$ 98\,36)\; o pró
- prio app converte para R$ 99\,38. A pegadinha: o padrão é cotar a impres
- são mais barata de cada carta\, com preço do TCGplayer. Um Lightning Bol
- t vai de US$ 0\,64 (R$ 3\,64) a US$ 630 (R$ 3.581\,74) na Alpha\, pelo Scr
- yfall.\n\nA solução está no próprio app: dá para editar a edição\, 
- o preço e se a carta é foil ou comum. Por isso vale saber usar os recurs
- os que ele tem. Escanear é grátis\, e o total é valor de mercado (na ve
- nda\, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central\
- , PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=
- CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #
- mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Con
- tent Policy. Not approved/endorsed by Wizards. Portions of the materials u
- sed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nC
- omentário fixado:\nVocê confere edição e idioma das suas cartas ou dei
- xa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinde
- r.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis)
- . Vitrine de acessórios da Fonte de Mana.\n\nPasso a passo:\n1. Ative o c
- onteúdo de marca (parceria paga) antes de postar.\n2. Poste com um som em
-  alta da biblioteca do TikTok\, volume entre 15% e 20%.\n3. Voz própria n
- ão precisa de rótulo de IA.\n4. Marque @magicfinderapp e fixe o comentá
- rio com o link.\n5. Se o vídeo narrado não ficar pronto\, poste o vídeo
-  mudo com música em alta.\n\nValores em reais pela cotação de 9 dez (Ba
- nco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2
- 026-12-12/#tiktok
+ prio app converte para R$ 99\,38. Só tem um detalhe que merece atenção:
+  o padrão é cotar a impressão mais barata de cada carta\, com preço do
+  TCGplayer. Um Lightning Bolt vai de US$ 0\,64 (R$ 3\,64) a US$ 630 (R$ 3.
+ 581\,74) na Alpha\, pelo Scryfall.\n\nA solução está no próprio app: d
+ á para editar a edição\, o preço e se a carta é foil ou comum. Por is
+ so vale saber usar os recursos que ele tem. Escanear é grátis\, e o tota
+ l é valor de mercado (na venda\, a loja paga menos).\n\nReais pela cotaç
+ ão de 9 dez (Banco Central\, PTAX).\nPlanos do MagicFinder: https://www.m
+ agicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com
+ .br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content
+  permitted under the Fan Content Policy. Not approved/endorsed by Wizards.
+  Portions of the materials used are property of Wizards of the Coast. ©Wi
+ zards of the Coast LLC.\n\nComentário fixado:\nVocê confere edição e i
+ dioma das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFind
+ er é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (esca
+ near a coleção é grátis). Vitrine de acessórios da Fonte de Mana.\n\n
+ Passo a passo:\n1. Ative o conteúdo de marca (parceria paga) antes de pos
+ tar.\n2. Poste com um som em alta da biblioteca do TikTok\, volume entre 1
+ 5% e 20%.\n3. Voz própria não precisa de rótulo de IA.\n4. Marque @magi
+ cfinderapp e fixe o comentário com o link.\n5. Se o vídeo narrado não f
+ icar pronto\, poste o vídeo mudo com música em alta.\n\nValores em reais
+  pela cotação de 9 dez (Banco Central\, PTAX).\n\nPauta completa: https:
+ //fontedemana.com.br/pauta/2026-12-12/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-12/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1759,7 +1759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels com a Nathanna na LigaFest (collab)\, #3 
@@ -1792,7 +1792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok com a Nathanna na LigaFest
@@ -1819,7 +1819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -1841,7 +1841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-ligafest-feed@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261214T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel 4 cartas\, 4 ilustradores da
@@ -1864,7 +1864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1886,7 +1886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1922,7 +1922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1943,7 +1943,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1963,7 +1963,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1981,7 +1981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -2012,7 +2012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -2038,7 +2038,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261212T013330Z
+DTSTAMP:20261212T013749Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou

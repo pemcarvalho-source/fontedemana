@@ -87,7 +87,7 @@
    "hora": "19:15",
    "rede": "Gravação",
    "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Vitrine com publi do MagicFinder: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, a pegadinha da impressão mais barata e como editar edição, preço e foil para o valor ficar certo. Quatro cenas, uns 23 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo, com a tela do app ao fundo.",
+   "oQue": "Vitrine com publi do MagicFinder: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, o detalhe da impressão mais barata e como editar edição, preço e foil para o valor ficar certo. Quatro cenas, uns 24 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo, com a tela do app ao fundo.",
    "arquivos": [
     {
      "nome": "Vídeo mudo",
@@ -108,9 +108,9 @@
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 3, só a voz, uns 6 s",
-     "tela": "A pegadinha: Mesma carta, preço bem diferente. Lightning Bolt: US$ 0,64 (R$ 3,64)",
-     "fala": "A pegadinha: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
+     "cena": "Cena 3, só a voz, uns 8 s",
+     "tela": "Um detalhe que merece atenção: Mesma carta, preço bem diferente. Lightning Bolt: US$ 0,64 (R$ 3,64)",
+     "fala": "Só tem um detalhe que merece atenção: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
@@ -147,7 +147,7 @@
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a edição, o preço e se a carta é foil ou comum. Por isso vale saber usar os recursos que ele tem. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+     "texto": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. Só tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a edição, o preço e se a carta é foil ou comum. Por isso vale saber usar os recursos que ele tem. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
     },
     {
      "rotulo": "Comentário fixado",
