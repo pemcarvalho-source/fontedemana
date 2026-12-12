@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Blasphemous Act",
   "Koma, World-Eater",
   "Sauron, the Dark Lord",
   "Lin Sivvi, Defiant Hero",
@@ -66,6 +67,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 68,
+   "date": "2026-12-12",
+   "dateLabel": "Sábado, 12 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "U"
+  },
   {
    "n": 67,
    "date": "2026-12-11",
@@ -273,13 +281,6 @@ window.MANA_POOL_INDEX = {
    "n": 38,
    "date": "2026-11-12",
    "dateLabel": "Quinta, 12 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "U"
-  },
-  {
-   "n": 37,
-   "date": "2026-11-11",
-   "dateLabel": "Quarta, 11 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "U"
   }
