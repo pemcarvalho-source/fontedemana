@@ -15,7 +15,7 @@
    "chip": "Publi",
    "kicker": "Vitrine de acessórios",
    "titulo": "Escaneei minhas cartas: o valor tem <b>pegadinha</b>",
-   "sub": "38 cartas no MagicFinder deram <b>US$ 17,30 (R$ 98,36)</b>. Como escaneia, onde errou e o cuidado antes de vender.",
+   "sub": "38 cartas no MagicFinder deram <b>US$ 17,30 (R$ 98,36)</b>. A pegadinha do valor, como acertar e onde ele errou.",
    "arte": "pauta/2026-12-12/tiktok/arte.jpg",
    "credito": "Arte: Bag of Holding, Dmitry Burmak"
   },
@@ -29,19 +29,15 @@
       "html": "Aponte a câmera: ele reconhece a carta em segundos e <b>salva sozinho</b>."
      },
      {
-      "cor": "A",
-      "html": "São 4 modos de escanear (Single, Detail, Batch e Value), todos marcados como <b>grátis</b>."
+      "cor": "G",
+      "html": "Escanear e catalogar a coleção inteira é <b>grátis</b>, sem limite, nos 4 modos (Single, Detail, Batch e Value)."
      },
      {
       "cor": "B",
-      "html": "Analisar o estado da carta é à parte e custa <b>10 créditos</b>."
+      "html": "A IA do app gasta créditos: <b>10</b> para analisar o estado, 35 para montar um deck."
      }
     ],
-    "nota": {
-     "rotulo": "Dica",
-     "texto": "confira a edição antes de salvar: o app pede para confirmar."
-    },
-    "fonte": "Fonte: gravação de tela do app, 11 dez 2026"
+    "fonte": "Fonte: gravação de tela do app (11 dez 2026) e magicfinder.app"
    },
    {
     "cor": "R",
@@ -50,7 +46,7 @@
     "itens": [
      {
       "cor": "R",
-      "html": "O total usa a <b>impressão mais barata</b> de cada carta, com preço do TCGplayer. O próprio app avisa."
+      "html": "O total soma a <b>impressão mais barata</b> de cada carta, com preço do TCGplayer. O próprio app avisa."
      },
      {
       "cor": "R",
@@ -61,17 +57,40 @@
     "fonte": "Fonte: MagicFinder e Scryfall, dez 2026"
    },
    {
+    "cor": "G",
+    "titulo": "Como acertar o valor",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "Toque em <b>Confirm edition</b> e escolha a impressão que você tem: o preço passa a ser o dela."
+     },
+     {
+      "cor": "G",
+      "html": "Marque <b>Foil</b> e o <b>idioma</b> certo. Tudo isso muda o preço."
+     },
+     {
+      "cor": "G",
+      "html": "Escolha o <b>estado</b> na lista (NM, jogada). A análise automática do estado é que custa créditos."
+     }
+    ],
+    "nota": {
+     "rotulo": "Resumo",
+     "texto": "o app soma o que você cadastra. Quanto mais certo o cadastro, mais certo o total."
+    },
+    "fonte": "Fonte: gravação de tela do app, 11 dez 2026"
+   },
+   {
     "cor": "B",
     "titulo": "Onde ele errou",
     "carta": "pauta/2026-12-12/original/carta-2.jpg",
     "itens": [
      {
       "cor": "B",
-      "html": "O <b>Véu do Verão</b>, em português, não foi reconhecido."
+      "html": "O <b>Véu do Verão</b>, em português, virou uma Floresta da 7ª edição, com 88% de confiança."
      },
      {
       "cor": "B",
-      "html": "O app sugeriu uma Floresta da 7ª edição, com 88% de confiança. Não toque em Add sem conferir."
+      "html": "Leitura automática erra em qualquer app. Use <b>Retry</b> ou adicione a carta pelo nome antes de salvar."
      }
     ],
     "fonte": "Fonte: gravação de tela do app, 11 dez 2026"
@@ -98,44 +117,25 @@
      "texto": "o número do app serve para saber o que você tem, não para prometer quanto vai receber."
     },
     "fonte": "Fonte: Fonte de Mana"
-   },
-   {
-    "cor": "G",
-    "titulo": "O que é grátis",
-    "itens": [
-     {
-      "cor": "G",
-      "html": "Escanear e catalogar a <b>coleção inteira</b>, sem limite de cartas."
-     },
-     {
-      "cor": "G",
-      "html": "Decks ilimitados, busca e comparação de preços."
-     },
-     {
-      "cor": "B",
-      "html": "A IA do app gasta <b>créditos</b> em qualquer plano: 2 para dizer por que uma carta está no deck, 35 para montar um."
-     }
-    ],
-    "fonte": "Fonte: magicfinder.app, nov 2026"
    }
   ],
   "cta": {
-   "pergunta": "Você confia no valor do app <b>ou confere carta por carta</b>?",
+   "pergunta": "Você confere edição e idioma <b>ou deixa o app adivinhar</b>?",
    "quando": "Na Vitrine de acessórios da Fonte de Mana",
-   "salvar": "Guarde para conferir o valor da sua coleção"
+   "salvar": "Guarde para cadastrar a sua coleção do jeito certo"
   }
  },
- "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confia no valor que ele mostra para a sua coleção de Commander?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total usa a impressão mais barata de cada carta, com preço do TCGplayer, e o app avisa. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) na mais barata a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nO scanner reconheceu as cartas em inglês em poucos segundos, e escanear é grátis. O Véu do Verão, em português, ele achou que era uma Floresta. E o total é valor de mercado: na venda, a loja paga menos.\n\nFontes: gravação de tela do app (11 dez 2026), magicfinder.app e Scryfall. Reais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\nVocê confia no valor do app ou confere carta por carta?\n\n#colecao #commander #mtg",
+ "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção de Commander?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total soma a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. A solução está no próprio app: confirme a edição, o foil e o idioma de cada carta e o preço passa a ser o da sua.\n\nO Véu do Verão, em português, ele achou que era uma Floresta. Leitura automática erra em qualquer app: confira antes de salvar ou adicione pelo nome. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nFontes: gravação de tela do app (11 dez 2026), magicfinder.app e Scryfall. Reais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\nVocê confere edição e idioma ou deixa o app adivinhar?\n\n#colecao #commander #mtg",
  "threads": {
   "texto": "Um Lightning Bolt vale de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74), conforme a impressão.\n\nNa hora de dizer quanto vale a coleção, tem quem conte cada carta pela versão que tem na mão, com edição e estado. Tem quem use o preço da mais barata e diga que o resto é sorte de colecionador.\n\nPreços do Scryfall, reais pela cotação de 9 dez (Banco Central, PTAX).\n\nNa sua coleção, vale o preço da sua versão ou o da mais barata?",
   "obs": "Enquete: A minha versão, A mais barata"
  },
  "enquete": {
-  "pergunta": "Você confere o valor das suas cartas?",
+  "pergunta": "Você confere a edição das suas cartas?",
   "opcoes": [
    "Carta por carta",
    "Confio no app",
-   "Nem sei quanto vale"
+   "Nem sei qual tenho"
   ]
  }
 }

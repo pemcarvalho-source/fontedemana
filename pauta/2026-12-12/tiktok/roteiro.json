@@ -7,8 +7,8 @@
  "carta": "pauta/2026-12-12/tiktok/carta.jpg",
  "credito": "Arte: Bag of Holding, Dmitry Burmak",
  "fx": "Reais pela cotação de 9 dez (Banco Central, PTAX)",
- "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confia no valor que ele mostra?\n\nNa minha coleção, 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total usa a impressão mais barata de cada carta (o app avisa, com preço do TCGplayer). Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) na mais barata a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nO scanner reconheceu as cartas em inglês em poucos segundos e escanear é grátis. Mas o Véu do Verão, em português, ele achou que era uma Floresta. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
- "comentario": "Você confia no valor que o app mostra ou confere carta por carta? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana.",
+ "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total soma a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. A solução está no próprio app: confirme a edição, o foil e o idioma de cada carta e o preço passa a ser o da sua.\n\nO Véu do Verão, em português, ele achou que era uma Floresta. Leitura automática erra em qualquer app, então confira antes de salvar ou adicione pelo nome. Escanear é grátis. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Você confere edição e idioma das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana.",
  "cenas": [
   {
    "tipo": "rosto",
@@ -30,41 +30,53 @@
    "titulo": "Aponta, reconhece e salva",
    "video": "pauta/2026-12-12/tiktok/tela-1.mp4",
    "inicio": 0,
-   "narracao": "Aponta a câmera, ele reconhece a carta e já salva. Escanear é grátis.",
-   "segundos": 5.4
+   "narracao": "Aponta a câmera: ele reconhece a carta e salva.",
+   "segundos": 3.9
   },
   {
    "tipo": "texto",
    "cor": "R",
    "kicker": "A pegadinha",
-   "titulo": "Conta a impressão mais barata",
+   "titulo": "Soma a impressão mais barata",
    "sub": "Lightning Bolt: US$ 0,64 (R$ 3,64)",
    "rodape": "Na Alpha, de 1993: US$ 630 (R$ 3.581,74). Scryfall, dez 2026",
-   "narracao": "O total usa a impressão mais barata. Um Bolt vai de 64 centavos a 630 dólares, uns 3.600 reais.",
+   "narracao": "Ele soma a impressão mais barata: o Bolt vai de 64 centavos a 630 dólares.",
    "arte": "pauta/2026-12-12/tiktok/arte-3.jpg",
    "credito": "Arte: Lightning Bolt, Christopher Rush (Alpha)",
-   "segundos": 7.6
+   "segundos": 6.2
+  },
+  {
+   "tipo": "clipe",
+   "cor": "G",
+   "chip": "A solução",
+   "kicker": "Confirme a sua versão",
+   "titulo": "Edição, foil e idioma mudam o preço",
+   "video": "pauta/2026-12-12/tiktok/tela-3.mp4",
+   "inicio": 0,
+   "narracao": "Mas dá para confirmar a edição, e o preço vira o da sua carta.",
+   "segundos": 5.8
   },
   {
    "tipo": "clipe",
    "cor": "B",
    "chip": "Tela acelerada",
    "kicker": "Onde ele errou",
-   "titulo": "A carta em português virou Floresta",
+   "titulo": "Carta em português virou Floresta",
    "video": "pauta/2026-12-12/tiktok/tela-2.mp4",
    "inicio": 0,
-   "narracao": "E errou: o Véu do Verão, em português, ele achou que era uma Floresta.",
-   "segundos": 5.8
+   "narracao": "Errou o Véu do Verão, em português. Leitura automática erra em qualquer app.",
+   "segundos": 5.4
   },
   {
    "tipo": "rosto",
    "cor": "M",
-   "kicker": "E você?",
-   "titulo": "Confia no valor do app?",
-   "narracao": "Você confia no valor que o app mostra ou confere carta por carta?",
-   "gravar": "Com o Véu do Verão na mão, olhando para a câmera, e faz a pergunta.",
+   "kicker": "O segredo",
+   "titulo": "Saber usar os recursos do app",
+   "narracao": "O segredo é saber usar os recursos: confira edição e idioma.",
+   "gravar": "Olhando para a câmera, com o celular na mão mostrando a tela de uma carta escaneada (o botão Confirm edition).",
    "caixa": "topo",
-   "segundos": 5.4
+   "sub": "Confirme edição, foil e idioma de cada carta",
+   "segundos": 4.7
   }
  ]
 }
