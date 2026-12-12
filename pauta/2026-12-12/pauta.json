@@ -6,14 +6,14 @@
   "avisos": [
     {
       "id": "ligafest-stories",
-      "hora": "10:00",
+      "hora": "14:00",
       "rede": "Instagram Stories",
-      "titulo": "Stories: começou a LigaFest e a Nathanna está lá",
-      "oQue": "Lembrete da série As cartas da Nathanna (Chefe Goblin na terça, Fada Macabra na sexta). Antes de postar, confira no site da LigaFest (ligafest.com.br) os dias e os horários dela; se o site não mostrar, não ponha horário.",
+      "titulo": "Stories: cheguei na LigaFest e a Nathanna está lá",
+      "oQue": "Poste assim que chegar ao evento (você vai a partir das 14h). Lembrete da série As cartas da Nathanna (Chefe Goblin na terça, Fada Macabra na sexta). Antes de postar, confira no site da LigaFest (ligafest.com.br) os dias e os horários dela; se o site não mostrar, não ponha horário.",
       "textos": [
         {
           "rotulo": "Story 1",
-          "texto": "Começou a LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita."
+          "texto": "Cheguei na LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita."
         },
         {
           "rotulo": "Story 2",
@@ -28,10 +28,10 @@
     },
     {
       "id": "ligafest-gravar",
-      "hora": "09:00",
+      "hora": "14:15",
       "rede": "Gravação",
       "titulo": "LigaFest: o que gravar com a Nathanna e as fotos das cartas",
-      "oQue": "Você vai nos dois dias, meio período. De preferência grave a Nathanna no sábado, para o vídeo sair no domingo, último dia do evento. As perguntas não repetem a CCXP (Bitterblossom, Wanderwine, o convite, o processo e o foil já saíram). As fotos das cartas assinadas viram o carrossel de segunda.",
+      "oQue": "Hoje você chega às 14h: grave logo depois dos stories, antes que a mesa dela encha. De preferência grave a Nathanna no sábado, para o vídeo sair no domingo, último dia do evento. As perguntas não repetem a CCXP (Bitterblossom, Wanderwine, o convite, o processo e o foil já saíram). As fotos das cartas assinadas viram o carrossel de segunda.",
       "roteiro": [
         {
           "cena": "Cena 1, você, uns 3 s",
