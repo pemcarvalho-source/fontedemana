@@ -1,165 +1,382 @@
 {
- "data": "2026-12-12",
- "fx": "Valores em reais pela cotação de 9 dez (Banco Central, PTAX).",
- "avisos": [
-  {
-   "id": "ligafest-stories",
-   "hora": "10:00",
-   "rede": "Instagram Stories",
-   "titulo": "Stories: começou a LigaFest e a Nathanna está lá",
-   "oQue": "Lembrete da série As cartas da Nathanna (Chefe Goblin na terça, Fada Macabra na sexta). Antes de postar, confira no site da LigaFest (ligafest.com.br) os dias e os horários dela; se o site não mostrar, não ponha horário.",
-   "textos": [
+  "data": "2026-12-12",
+  "fx": "Valores em reais pela cotação de 11 dez, US$ 1 = R$ 5,7407 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
+  "avisos": [
     {
-     "rotulo": "Story 1",
-     "texto": "Começou a LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita."
+      "id": "ligafest-stories",
+      "hora": "10:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories: começou a LigaFest e a Nathanna está lá",
+      "oQue": "Lembrete da série As cartas da Nathanna (Chefe Goblin na terça, Fada Macabra na sexta). Antes de postar, confira no site da LigaFest (ligafest.com.br) os dias e os horários dela; se o site não mostrar, não ponha horário.",
+      "textos": [
+        {
+          "rotulo": "Story 1",
+          "texto": "Começou a LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita."
+        },
+        {
+          "rotulo": "Story 2",
+          "texto": "A Nathanna Érica, que fez o Chefe Goblin e a Fada Macabra de papel recortado, está entre as presenças especiais. Que carta você levaria para ela autografar?"
+        }
+      ],
+      "passos": [
+        "Story 1: o sticker de link para ligafest.com.br.",
+        "Story 2: a foto da sua Fada Macabra autografada (pauta/2026-12-06/ccxp/capa-faerie.jpg) e a caixa de perguntas com o texto.",
+        "Marque @theartofnathannaerica no story 2."
+      ]
     },
     {
-     "rotulo": "Story 2",
-     "texto": "A Nathanna Érica, que fez o Chefe Goblin e a Fada Macabra de papel recortado, está entre as presenças especiais. Que carta você levaria para ela autografar?"
+      "id": "ligafest-gravar",
+      "hora": "09:00",
+      "rede": "Gravação",
+      "titulo": "LigaFest: o que gravar com a Nathanna e as fotos das cartas",
+      "oQue": "Você vai nos dois dias, meio período. De preferência grave a Nathanna no sábado, para o vídeo sair no domingo, último dia do evento. As perguntas não repetem a CCXP (Bitterblossom, Wanderwine, o convite, o processo e o foil já saíram). As fotos das cartas assinadas viram o carrossel de segunda.",
+      "roteiro": [
+        {
+          "cena": "Cena 1, você, uns 3 s",
+          "tela": "Você na frente da mesa dela, com o cartaz da LigaFest atrás se der",
+          "fala": "Vim na LigaFest reencontrar a Nathanna."
+        },
+        {
+          "cena": "Cena 2, pergunta 1",
+          "tela": "Você e ela; se der, o print do Chefe Goblin e a sua Fada Macabra na mesa",
+          "fala": "Goblin ou fada: qual deu mais trabalho para recortar? E quanto tempo leva uma carta?"
+        },
+        {
+          "cena": "Cena 3, pergunta 2",
+          "tela": "Ela respondendo",
+          "fala": "Na CCXP você contou que nem conhecia o jogo. E agora, já jogou uma partida?"
+        },
+        {
+          "cena": "Cena 4, pergunta 3",
+          "tela": "Ela autografando, se ela topar",
+          "fala": "Uma dica para quem traz carta para você autografar."
+        },
+        {
+          "cena": "Cena 5, opcional",
+          "tela": "Ela lendo no seu celular dois ou três comentários de seguidores",
+          "fala": "Pediram estas cartas em papel recortado. Qual você faria?"
+        },
+        {
+          "cena": "Cena 6, você, uns 4 s",
+          "tela": "Você para a câmera",
+          "fala": "Que carta você levaria para ela autografar?"
+        }
+      ],
+      "passos": [
+        "Celular na vertical e Vídeo HDR desligado. Um vídeo por pergunta, num canto mais silencioso; segure o celular perto de quem fala.",
+        "Peça autorização para gravar e confirme a collab de novo (@theartofnathannaerica).",
+        "Fotos para segunda: cada carta assinada sozinha, na vertical e em fundo liso, e, se o artista topar, ele assinando. Splinter Twin: leve a da Special Guests, que é arte da Marina Banker.",
+        "Hellkite Courser com o Caio Monteiro e Konstrari Charm com a Matheus Graef, se der tempo nos dois dias.",
+        "Nada de rosto de desconhecido em close, de criança ou de jogador de torneio."
+      ]
+    },
+    {
+      "id": "ligafest-enviar",
+      "hora": "22:00",
+      "rede": "Gravação",
+      "titulo": "Mandar as gravações da Nathanna para o vídeo de domingo",
+      "oQue": "Mande na conversa com o Claude os vídeos das cenas 1 a 6, o que mudou nas respostas e se ela confirmou a collab. O vídeo sai a partir disso, com acabamento na Picsart, para postar no domingo.",
+      "passos": [
+        "Mande os vídeos juntos, numa mensagem só.",
+        "Se gravou no domingo, mande no domingo de manhã: o vídeo sai à tarde."
+      ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-11",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Vitrine com publi do MagicFinder: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, o detalhe da impressão mais barata e como editar edição, preço e foil para o valor ficar certo. Quatro cenas, uns 24 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo, com a tela do app ao fundo.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, você no canto, uns 4 s",
+          "tela": "Descobri no MagicFinder: Quanto valem suas cartas? O celular mostra (tela do app ao fundo, você num círculo no canto de baixo)",
+          "fala": "Hoje eu descobri como ver quanto valem as minhas cartas pelo celular.",
+          "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
+        },
+        {
+          "cena": "Cena 2, só a voz, uns 4 s",
+          "tela": "Como escaneia: Aponta, reconhece e salva (sua gravação de tela)",
+          "fala": "Você aponta a câmera, ele reconhece a carta e salva.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 8 s",
+          "tela": "Um detalhe que merece atenção: Mesma carta, preço bem diferente. Lightning Bolt: US$ 0,64 (R$ 3,64)",
+          "fala": "Só tem um detalhe que merece atenção: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, você no canto, uns 8 s",
+          "tela": "O padrão é a mais barata: Mas dá para editar edição, preço e foil (tela do app ao fundo, você num círculo no canto de baixo)",
+          "fala": "O padrão do app é cotar pela mais barata, mas não se preocupe: você consegue editar a condição da carta, a edição em que ela foi impressa e também se é foil ou comum. E isso ajusta o valor da sua carta. Por isso é importante saber os recursos que a plataforma oferece para você.",
+          "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
+        }
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
+        "Cenas 1 e 4: você vira um círculo no canto de baixo, com a tela do app ao fundo. Grave sem o celular na mão, rosto no centro e perto, com fundo simples atrás.",
+        "A gravação de tela já entrou nas cenas 1, 2 e 4 (valores e botões destacados): não precisa escanear de novo.",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo a esta conversa) dizendo \"vídeos do TikTok de 2026-12-12\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Vitrine: o valor do app tem pegadinha (publi MagicFinder)",
+      "oQue": "Você descobriu como ver quanto valem suas cartas pelo celular: o scan, o detalhe da impressão mais barata e como editar condição, edição e foil para o valor ficar certo. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Publi com o MagicFinder. Descobri como ver quanto valem minhas cartas de Magic pelo celular: você sabe quanto vale a sua coleção de Commander?\n\nAponto a câmera, o app reconhece a carta e salva. Escanear é grátis. Minhas 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38.\n\nSó tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. Mas dá para editar a condição, a edição e se a carta é foil ou comum, e isso ajusta o valor. Por isso vale conhecer os recursos do app. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você confere a condição, a edição e o foil das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
+        }
+      ],
+      "passos": [
+        "Ative o conteúdo de marca (parceria paga) antes de postar.",
+        "Poste com um som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Marque @magicfinderapp e fixe o comentário com o link."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Escaneei minhas cartas no MagicFinder: o valor tem pegadinha",
+      "oQue": "Post de debate do conteúdo original de hoje (Vitrine de acessórios) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Um Lightning Bolt vale de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74), conforme a impressão.\n\nNa hora de dizer quanto vale a coleção, tem quem conte cada carta pela versão que tem na mão, com edição e estado. Tem quem use o preço da mais barata e diga que o resto é sorte de colecionador.\n\nPreços do Scryfall, reais pela cotação de 9 dez (Banco Central, PTAX).\n\nNa sua coleção, vale o preço da sua versão ou o da mais barata?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete: A minha versão, A mais barata",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Vitrine de acessórios: Escaneei minhas cartas no MagicFinder: o…",
+      "origem": "original:2026-12-12",
+      "oQue": "Carrossel original de 7 imagens (Vitrine de acessórios): Escaneei minhas cartas no MagicFinder: o valor tem pegadinha. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/original/carrossel-07.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Publi com o MagicFinder. Descobri como ver quanto valem minhas cartas de Magic pelo celular: você sabe quanto vale a sua coleção de Commander?\n\nMinhas 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. Só tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a condição, a edição e se a carta é foil ou comum, e isso ajusta o valor. Escanear é grátis. O Véu do Verão, em português, ele achou que era uma Floresta: leitura automática erra em qualquer app, então confira antes de salvar. E o total é valor de mercado (na venda, a loja paga menos).\n\nFontes: gravação de tela do app (11 dez 2026), magicfinder.app e Scryfall. Reais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\nVocê confere a condição, a edição e o foil das suas cartas ou deixa o app adivinhar?\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Você confere a edição das suas cartas? com Carta por carta, Confio no app e Nem sei qual tenho.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Blasphemous Act no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed68/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "21:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Escaneei minhas cartas no MagicFinder: o valor tem…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Publi com o MagicFinder. Descobri como ver quanto valem minhas cartas de Magic pelo celular: você sabe quanto vale a sua coleção de Commander?\n\nAponto a câmera, o app reconhece a carta e salva. Escanear é grátis. Minhas 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38.\n\nSó tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. Mas dá para editar a condição, a edição e se a carta é foil ou comum, e isso ajusta o valor. Por isso vale conhecer os recursos do app. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você confere a condição, a edição e o foil das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
+      ]
     }
-   ],
-   "passos": [
-    "Story 1: o sticker de link para ligafest.com.br.",
-    "Story 2: a foto da sua Fada Macabra autografada (pauta/2026-12-06/ccxp/capa-faerie.jpg) e a caixa de perguntas com o texto.",
-    "Marque @theartofnathannaerica no story 2."
-   ]
-  },
-  {
-   "id": "ligafest-gravar",
-   "hora": "09:00",
-   "rede": "Gravação",
-   "titulo": "LigaFest: o que gravar com a Nathanna e as fotos das cartas",
-   "oQue": "Você vai nos dois dias, meio período. De preferência grave a Nathanna no sábado, para o vídeo sair no domingo, último dia do evento. As perguntas não repetem a CCXP (Bitterblossom, Wanderwine, o convite, o processo e o foil já saíram). As fotos das cartas assinadas viram o carrossel de segunda.",
-   "roteiro": [
-    {
-     "cena": "Cena 1, você, uns 3 s",
-     "tela": "Você na frente da mesa dela, com o cartaz da LigaFest atrás se der",
-     "fala": "Vim na LigaFest reencontrar a Nathanna."
-    },
-    {
-     "cena": "Cena 2, pergunta 1",
-     "tela": "Você e ela; se der, o print do Chefe Goblin e a sua Fada Macabra na mesa",
-     "fala": "Goblin ou fada: qual deu mais trabalho para recortar? E quanto tempo leva uma carta?"
-    },
-    {
-     "cena": "Cena 3, pergunta 2",
-     "tela": "Ela respondendo",
-     "fala": "Na CCXP você contou que nem conhecia o jogo. E agora, já jogou uma partida?"
-    },
-    {
-     "cena": "Cena 4, pergunta 3",
-     "tela": "Ela autografando, se ela topar",
-     "fala": "Uma dica para quem traz carta para você autografar."
-    },
-    {
-     "cena": "Cena 5, opcional",
-     "tela": "Ela lendo no seu celular dois ou três comentários de seguidores",
-     "fala": "Pediram estas cartas em papel recortado. Qual você faria?"
-    },
-    {
-     "cena": "Cena 6, você, uns 4 s",
-     "tela": "Você para a câmera",
-     "fala": "Que carta você levaria para ela autografar?"
-    }
-   ],
-   "passos": [
-    "Celular na vertical e Vídeo HDR desligado. Um vídeo por pergunta, num canto mais silencioso; segure o celular perto de quem fala.",
-    "Peça autorização para gravar e confirme a collab de novo (@theartofnathannaerica).",
-    "Fotos para segunda: cada carta assinada sozinha, na vertical e em fundo liso, e, se o artista topar, ele assinando. Splinter Twin: leve a da Special Guests, que é arte da Marina Banker.",
-    "Hellkite Courser com o Caio Monteiro e Konstrari Charm com a Matheus Graef, se der tempo nos dois dias.",
-    "Nada de rosto de desconhecido em close, de criança ou de jogador de torneio."
-   ]
-  },
-  {
-   "id": "ligafest-enviar",
-   "hora": "22:00",
-   "rede": "Gravação",
-   "titulo": "Mandar as gravações da Nathanna para o vídeo de domingo",
-   "oQue": "Mande na conversa com o Claude os vídeos das cenas 1 a 6, o que mudou nas respostas e se ela confirmou a collab. O vídeo sai a partir disso, com acabamento na Picsart, para postar no domingo.",
-   "passos": [
-    "Mande os vídeos juntos, numa mensagem só.",
-    "Se gravou no domingo, mande no domingo de manhã: o vídeo sai à tarde."
-   ]
-  },
-  {
-   "id": "gravacao",
-   "dia": "2026-12-11",
-   "hora": "19:15",
-   "rede": "Gravação",
-   "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Vitrine com publi do MagicFinder: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, o detalhe da impressão mais barata e como editar edição, preço e foil para o valor ficar certo. Quatro cenas, uns 24 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo, com a tela do app ao fundo.",
-   "arquivos": [
-    {
-     "nome": "Vídeo mudo",
-     "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-mudo.mp4"
-    }
-   ],
-   "roteiro": [
-    {
-     "cena": "Cena 1, você no canto, uns 4 s",
-     "tela": "Descobri no MagicFinder: Quanto valem suas cartas? O celular mostra (tela do app ao fundo, você num círculo no canto de baixo)",
-     "fala": "Hoje eu descobri como ver quanto valem as minhas cartas pelo celular.",
-     "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
-    },
-    {
-     "cena": "Cena 2, só a voz, uns 4 s",
-     "tela": "Como escaneia: Aponta, reconhece e salva (sua gravação de tela)",
-     "fala": "Você aponta a câmera, ele reconhece a carta e salva.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 3, só a voz, uns 8 s",
-     "tela": "Um detalhe que merece atenção: Mesma carta, preço bem diferente. Lightning Bolt: US$ 0,64 (R$ 3,64)",
-     "fala": "Só tem um detalhe que merece atenção: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 4, você no canto, uns 8 s",
-     "tela": "O padrão é a mais barata: Mas dá para editar edição, preço e foil (tela do app ao fundo, você num círculo no canto de baixo)",
-     "fala": "O padrão do app é cotar pela mais barata, mas não se preocupe: você consegue editar a condição da carta, a edição em que ela foi impressa e também se é foil ou comum. E isso ajusta o valor da sua carta. Por isso é importante saber os recursos que a plataforma oferece para você.",
-     "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
-    }
-   ],
-   "passos": [
-    "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
-    "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
-    "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
-    "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
-    "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
-    "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-    "Cenas 1 e 4: você vira um círculo no canto de baixo, com a tela do app ao fundo. Grave sem o celular na mão, rosto no centro e perto, com fundo simples atrás.",
-    "A gravação de tela já entrou nas cenas 1, 2 e 4 (valores e botões destacados): não precisa escanear de novo.",
-    "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo a esta conversa) dizendo \"vídeos do TikTok de 2026-12-12\"."
-   ]
-  },
-  {
-   "id": "tiktok",
-   "hora": "11:30",
-   "rede": "TikTok",
-   "titulo": "Vitrine: o valor do app tem pegadinha (publi MagicFinder)",
-   "oQue": "Você descobriu como ver quanto valem suas cartas pelo celular: o scan, o detalhe da impressão mais barata e como editar condição, edição e foil para o valor ficar certo. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
-   "arquivos": [
-    {
-     "nome": "Vídeo do TikTok narrado",
-     "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-narrado.mp4"
-    }
-   ],
-   "textos": [
-    {
-     "rotulo": "Legenda",
-     "texto": "Publi com o MagicFinder. Descobri como ver quanto valem minhas cartas de Magic pelo celular: você sabe quanto vale a sua coleção de Commander?\n\nAponto a câmera, o app reconhece a carta e salva. Escanear é grátis. Minhas 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38.\n\nSó tem um detalhe que merece atenção: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. Mas dá para editar a condição, a edição e se a carta é foil ou comum, e isso ajusta o valor. Por isso vale conhecer os recursos do app. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
-    },
-    {
-     "rotulo": "Comentário fixado",
-     "texto": "Você confere a condição, a edição e o foil das suas cartas ou deixa o app adivinhar? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
-    }
-   ],
-   "passos": [
-    "Ative o conteúdo de marca (parceria paga) antes de postar.",
-    "Poste com um som em alta da biblioteca do TikTok, volume entre 15% e 20%.",
-    "Voz própria não precisa de rótulo de IA.",
-    "Marque @magicfinderapp e fixe o comentário com o link."
-   ]
-  }
- ]
+  ]
 }
