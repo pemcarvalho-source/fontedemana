@@ -87,7 +87,7 @@
    "hora": "19:15",
    "rede": "Gravação",
    "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Vitrine com publi do MagicFinder, com a sua gravação de tela de 11/12: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, a pegadinha da impressão mais barata, como confirmar a edição para o preço ficar certo e o erro no Véu do Verão. Seis cenas, duas com você (abertura e fecho), uns 30 s de fala.",
+   "oQue": "Vitrine com publi do MagicFinder, com a sua gravação de tela de 11/12: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, a pegadinha da impressão mais barata, como confirmar a edição para o preço ficar certo e o erro no Véu do Verão. Seis cenas, só a primeira com você, uns 30 s de fala.",
    "arquivos": [
     {
      "nome": "Vídeo mudo",
@@ -126,10 +126,10 @@
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 6, rosto, uns 5 s",
-     "tela": "O segredo: Saber usar os recursos do app",
+     "cena": "Cena 6, só a voz, uns 5 s",
+     "tela": "Confirme a edição: Saber usar os recursos do app (sua gravação de tela)",
      "fala": "O segredo é saber usar os recursos: confira edição e idioma.",
-     "como": "Rosto: Olhando para a câmera, com o celular na mão mostrando a tela de uma carta escaneada (o botão Confirm edition)."
+     "como": "Só a voz: pode gravar em vídeo ou áudio"
     }
    ],
    "passos": [
@@ -139,8 +139,8 @@
     "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
     "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
     "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-    "A gravação de tela já entrou nas cenas 2, 4 e 5: não precisa escanear de novo.",
-    "Na cena 1, deixe a tela da coleção do app aberta para virar o celular para a câmera. Na cena 6, deixe aberta a tela de uma carta escaneada, com o botão Confirm edition.",
+    "A gravação de tela já entrou nas cenas 2, 4, 5 e 6 (na 6, com o botão Confirm edition destacado): não precisa escanear de novo.",
+    "Na cena 1, deixe a tela da coleção do app aberta para virar o celular para a câmera.",
     "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo a esta conversa) dizendo \"vídeos do TikTok de 2026-12-12\"."
    ]
   },

@@ -68,14 +68,14 @@
    "segundos": 5.4
   },
   {
-   "tipo": "rosto",
-   "cor": "M",
-   "kicker": "O segredo",
+   "tipo": "clipe",
+   "cor": "G",
+   "chip": "O segredo",
+   "kicker": "Confirme a edição",
    "titulo": "Saber usar os recursos do app",
+   "video": "pauta/2026-12-12/tiktok/tela-4.mp4",
+   "inicio": 0,
    "narracao": "O segredo é saber usar os recursos: confira edição e idioma.",
-   "gravar": "Olhando para a câmera, com o celular na mão mostrando a tela de uma carta escaneada (o botão Confirm edition).",
-   "caixa": "topo",
-   "sub": "Confirme edição, foil e idioma de cada carta",
    "segundos": 4.7
   }
  ]
