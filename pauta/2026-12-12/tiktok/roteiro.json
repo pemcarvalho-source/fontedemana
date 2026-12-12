@@ -14,17 +14,17 @@
    "tipo": "rosto",
    "cor": "G",
    "chip": "Publi",
-   "kicker": "Escaneei minhas cartas no app",
-   "titulo": "O valor do app tem pegadinha",
-   "sub": "US$ 17,30 (R$ 98,36) por 38 cartas, na conta do MagicFinder",
-   "narracao": "O app diz 17 dólares, uns 100 reais. Mas tem pegadinha.",
+   "kicker": "Descobri no MagicFinder",
+   "titulo": "Quanto valem suas cartas? O celular mostra",
+   "sub": "Minhas 38 cartas: US$ 17,30 (R$ 98,36) na conta do app",
+   "narracao": "Descobri como ver quanto valem minhas cartas pelo celular.",
    "gravar": "Olhando para a câmera, sem o celular, rosto no centro: você entra num círculo no canto de baixo, com a tela do app atrás.",
    "caixa": "topo",
    "arte": "pauta/2026-12-12/tiktok/arte-1.jpg",
    "credito": "Imagem: tela do MagicFinder, 11 dez 2026",
    "canto": true,
    "fundo": "pauta/2026-12-12/tiktok/fundo-1.mp4",
-   "segundos": 4.7
+   "segundos": 3.9
   },
   {
    "tipo": "clipe",
