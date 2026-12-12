@@ -2,71 +2,81 @@
   "data": "2026-12-13",
   "pilar": "debate",
   "item": null,
-  "tema": "Debate da semana #3: Star Wars no Magic, você compra ou passa?",
-  "cartas": ["Lin Sivvi, Defiant Hero", "Dawnsire, Sunstar Dreadnought", "The Borg Queen"],
+  "tema": "Debate da semana #3: nave ou dragão? Três coleções no espaço em três anos",
+  "cartas": ["Dawnsire, Sunstar Dreadnought", "Entropic Battlecruiser", "Ureni, the Song Unending", "Infinite Guideline Station", "Shivan Dragon"],
   "fx": null,
   "carrossel": {
     "capa": {
       "cor": "R",
       "chip": "Debate da semana #3",
-      "kicker": "Star Wars no Magic",
-      "titulo": "Você <b>compra</b> ou <b>passa</b>?",
-      "sub": "A Wizards confirmou o crossover para 2027. Os dois lados, com o mesmo espaço.",
+      "kicker": "Magic no espaço",
+      "titulo": "<b>Nave</b> ou <b>dragão</b>?",
+      "sub": "Três coleções no espaço em três anos. Os dois lados, com o mesmo espaço.",
       "arte": "pauta/2026-12-13/tiktok/arte.jpg",
-      "credito": "Arte: Lin Sivvi, Defiant Hero, rk post (Nemesis)"
+      "credito": "Arte: Dawnsire, Sunstar Dreadnought, Jaime Jones (Edge of Eternities)"
     },
     "cartoes": [
       {
-        "cor": "G",
-        "titulo": "O que é oficial",
+        "cor": "U",
+        "titulo": "3 viagens em 3 anos",
         "itens": [
-          {"cor": "G", "html": "Anúncio da Wizards em <b>8 de dezembro</b>: parceria de vários anos com a Lucasfilm."},
-          {"cor": "G", "html": "Primeira coleção em <b>2027</b>, no papel e no MTG Arena."},
-          {"cor": "G", "html": "Data, cartas e produtos ficam para o <b>começo de 2027</b>."}
+          {"cor": "U", "html": "<b>Edge of Eternities</b>, ago 2025: a primeira coleção principal de Magic no espaço."},
+          {"cor": "U", "html": "<b>Star Trek</b>, nov 2026."},
+          {"cor": "U", "html": "<b>Star Wars</b>, 2027, ainda sem data."}
         ],
-        "nota": {"rotulo": "Ainda não sabemos", "texto": "se vem precon de Commander. Agosto ou novembro, por enquanto, é só palpite."},
-        "fonte": "Fonte: Wizards of the Coast, dez 2026"
+        "nota": {"rotulo": "De 1993 a 2025", "texto": "nenhuma coleção principal fora do planeta."},
+        "fonte": "Fontes: Scryfall, Wizards e GamesRadar"
       },
       {
-        "cor": "G",
-        "titulo": "Lado Compra",
+        "cor": "M",
+        "titulo": "E a fantasia?",
         "itens": [
-          {"cor": "G", "html": "É a franquia que faltava: muita gente achava que <b>nunca</b> ia acontecer."},
-          {"cor": "G", "html": "Star Wars faz <b>50 anos</b> em 2027, e a coleção chega no aniversário."},
-          {"cor": "G", "html": "Puxa gente nova e quem parou de jogar de volta para a mesa de Commander."}
+          {"cor": "M", "html": "No mesmo período, <b>5 planos</b> de fantasia do próprio Magic."},
+          {"cor": "M", "html": "Tarkir (abr 2025), Lorwyn (jan 2026), Strixhaven (abr 2026), Reality Fracture (out 2026) e Nauctis (fev 2027)."}
         ],
-        "fonte": "Fontes: Wizards of the Coast e Draftsim, dez 2026"
+        "nota": {"rotulo": "Fora da conta", "texto": "super-heróis, Final Fantasy, O Hobbit, Avatar, Tartarugas Ninja e Aetherdrift."},
+        "fonte": "Contagem da Fonte de Mana pelo Scryfall"
+      },
+      {
+        "cor": "U",
+        "titulo": "Lado Nave",
+        "itens": [
+          {"cor": "U", "html": "Magic precisava de <b>ar novo</b>: nave e estação viraram mecânica."},
+          {"cor": "U", "html": "Ficção científica chama gente que nunca abriu um booster."},
+          {"cor": "U", "html": "A fantasia continua com mais coleções: <b>5 contra 3</b>."}
+        ],
+        "fonte": "Fontes: GamesRadar, 2025, e Scryfall"
       },
       {
         "cor": "R",
-        "titulo": "Lado Passa",
+        "titulo": "Lado Dragão",
         "itens": [
-          {"cor": "R", "html": "Relatos de lojas com o pré do <b>Star Trek</b> esvaziado, e evento encurtado ou cancelado."},
-          {"cor": "R", "html": "Mark Rosewater: daqui para a frente, <b>3 de cada 6</b> coleções do ano são crossover."},
-          {"cor": "R", "html": "Coleção a cada dois ou três meses: pouco tempo para conhecer as cartas."}
+          {"cor": "R", "html": "Magic nasceu de <b>mago e dragão</b>: o Shivan Dragon é de 1993."},
+          {"cor": "R", "html": "Crítica do AV Club achou o jogo do espaço <b>lento e defensivo</b>."},
+          {"cor": "R", "html": "Uma viagem por ano: o espaço deixa de ser novidade."}
         ],
-        "fonte": "Fontes: Wargamer, nov 2026, e GamesRadar, mai 2026"
+        "fonte": "Fontes: Scryfall e AV Club, jul 2025"
       },
       {
         "cor": "M",
         "titulo": "A tensão numa frase",
         "itens": [
-          {"cor": "M", "html": "De um lado, a galáxia que todo mundo conhece. Do outro, o cansaço de <b>mais uma</b> coleção."},
-          {"cor": "M", "html": "As duas coisas podem ser verdade ao mesmo tempo na mesma mesa."}
+          {"cor": "M", "html": "Quem quer nave pede <b>novidade</b>. Quem quer dragão pede o Magic que <b>conheceu</b>."},
+          {"cor": "M", "html": "Os dois cabem na mesma mesa de Commander?"}
         ],
-        "fonte": "Fontes: Wizards, Wargamer e GamesRadar"
+        "fonte": "Fontes: Scryfall, GamesRadar e AV Club"
       }
     ],
     "cta": {
-      "pergunta": "Star Wars no Magic: você <b>compra</b> ou <b>passa</b>?",
-      "quando": "Detalhes da coleção no começo de 2027",
-      "salvar": "Salve para lembrar dos dois lados quando a data sair"
+      "pergunta": "<b>Nave</b> ou <b>dragão</b>: qual Magic você quer na mesa?",
+      "quando": "Star Wars chega em 2027",
+      "salvar": "Salve para lembrar da conta quando a data de Star Wars sair"
     }
   },
-  "legenda": "Star Wars no Magic: você compra ou passa? Debate da semana de Commander sobre o crossover confirmado pela Wizards para 2027.\n\nO que é oficial: parceria de vários anos, primeira coleção em 2027, no papel e no Arena. Data e cartas só no começo do ano.\n\nCompra: é a franquia que faltava e chega nos 50 anos de Star Wars.\nPassa: depois do Star Trek, tem gente cansada de crossover, e 3 de cada 6 coleções do ano vão ser de outras marcas.\n\nFontes: Wizards of the Coast, Draftsim, Wargamer e GamesRadar. Mais no fontedemana.com.br\n\nDe que lado você está: compra ou passa?\n\n#starwars #commander #mtg",
+  "legenda": "Commander e Magic no espaço: nave ou dragão, qual Magic você quer na mesa? Debate da semana sobre as três coleções no espaço em três anos.\n\nNo espaço: Edge of Eternities (2025), Star Trek (2026) e Star Wars (2027). Até 2025, nenhuma coleção principal fora do planeta.\nNa fantasia do próprio Magic, no mesmo período: Tarkir, Lorwyn, Strixhaven, Reality Fracture e Nauctis.\n\nNave: ar novo, mecânica nova e fã de ficção científica na mesa.\nDragão: Magic nasceu de mago e dragão, e teve crítica achando o jogo no espaço lento.\n\nFontes: Scryfall, Wizards of the Coast, GamesRadar e AV Club. Mais no fontedemana.com.br\n\nDe que lado você está: nave ou dragão?\n\n#edgeofeternities #commander #mtg",
   "threads": {
-    "texto": "Star Wars no Magic divide a mesa antes de ter uma carta revelada.\n\nA Wizards confirmou o crossover para 2027, sem data e sem cartas. Quem compra diz que é a franquia que faltava, nos 50 anos da saga. Quem passa lembra do pré do Star Trek esvaziado e de metade das coleções do ano virando crossover.\n\nNa sua mesa de Commander, você compra ou passa?",
-    "obs": "Dá para pôr enquete com Compra e Passa."
+    "texto": "Magic passou de 1993 a 2025 sem uma coleção principal no espaço. Agora são três em três anos: Edge of Eternities, Star Trek e Star Wars.\n\nNo mesmo período, a fantasia do próprio Magic teve cinco planos, de Tarkir ao fundo do mar de Nauctis.\n\nQuem quer nave diz que o jogo precisava de ar novo. Quem quer dragão diz que Magic nasceu de mago e dragão.\n\nNa sua mesa de Commander, você é time nave ou time dragão?",
+    "obs": "Dá para pôr enquete com Nave e Dragão."
   },
-  "enquete": {"pergunta": "Star Wars no Magic: compra ou passa?", "opcoes": ["Compra", "Passa"]}
+  "enquete": {"pergunta": "Magic no espaço: nave ou dragão?", "opcoes": ["Nave", "Dragão"]}
 }

@@ -59,10 +59,10 @@
     {
       "id": "gravacao",
       "dia": "2026-12-12",
-      "hora": "19:15",
+      "hora": "20:30",
       "rede": "Gravação",
       "titulo": "Gravar o vídeo de amanhã (você aparece)",
-      "oQue": "Debate da semana #3: Star Wars no Magic, você compra ou passa? Você aparece nas cenas 1 e 5; nas outras, só a voz. Os dois lados com o mesmo espaço: no fecho, nada de tomar partido.",
+      "oQue": "Debate da semana #3: nave ou dragão? Três coleções no espaço em três anos (tema trocado às 19:30; o de Star Wars saiu). Você aparece nas cenas 1 e 6; nas outras, só a voz. Os dois lados com o mesmo espaço: no fecho, nada de tomar partido.",
       "arquivos": [
         {
           "nome": "Vídeo mudo (referência)",
@@ -72,33 +72,39 @@
       "roteiro": [
         {
           "cena": "Cena 1, rosto, uns 4 s",
-          "tela": "Star Wars no Magic: Você compra ou passa?",
-          "fala": "Star Wars no Magic: você compra ou passa?",
-          "como": "Rosto: Olhando para a câmera, com uma carta de Magic na mão. Na palavra passa, levanta a sobrancelha."
+          "tela": "Nave ou dragão?: 3 anos, 3 coleções no espaço",
+          "fala": "Magic foi pro espaço três vezes em três anos.",
+          "como": "Rosto: Olhando para a câmera, com uma carta de Magic na mão. No três vezes, mostra três dedos."
         },
         {
-          "cena": "Cena 2, só a voz, uns 7 s",
-          "tela": "Anúncio oficial, 8 dez: Star Wars chega ao Magic em 2027",
-          "fala": "A Wizards confirmou: Star Wars chega em 2027, no papel e no Arena. Data e cartas, ainda nada.",
+          "cena": "Cena 2, só a voz, uns 6 s",
+          "tela": "No espaço: 2025, 2026 e 2027",
+          "fala": "Edge of Eternities, Star Trek e Star Wars. Antes, desde 1993, nenhuma coleção no espaço.",
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
           "cena": "Cena 3, só a voz, uns 7 s",
-          "tela": "Lado Compra: A franquia que faltava",
-          "fala": "Compra: é a franquia que faltava, faz 50 anos em 2027 e deve lotar mesa de Commander.",
+          "tela": "Na fantasia: 5 planos no mesmo período",
+          "fala": "No mesmo período, a fantasia do próprio Magic teve cinco planos, de Tarkir ao fundo do mar.",
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
-          "cena": "Cena 4, só a voz, uns 6 s",
-          "tela": "Lado Passa: Cansaço de crossover",
-          "fala": "Passa: depois do Star Trek, tem gente cansada. E metade das coleções do ano vira crossover.",
+          "cena": "Cena 4, só a voz, uns 5 s",
+          "tela": "Lado Nave: Magic precisava de ar novo",
+          "fala": "Nave: o espaço trouxe mecânica nova e fã de ficção científica pra mesa.",
           "como": "Só a voz: pode gravar em vídeo ou áudio"
         },
         {
-          "cena": "Cena 5, rosto, uns 2 s",
-          "tela": "Debate da semana: E você: compra ou passa?",
-          "fala": "E você: compra ou passa?",
-          "como": "Rosto: Abre as duas mãos, uma de cada lado, como uma balança, e fica meio segundo olhando para a câmera, sem sorrir para nenhum lado."
+          "cena": "Cena 5, só a voz, uns 6 s",
+          "tela": "Lado Dragão: Magic nasceu de mago e dragão",
+          "fala": "Dragão: Magic nasceu na fantasia, e teve crítica achando o jogo no espaço lento.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 6, rosto, uns 3 s",
+          "tela": "Debate da semana: Nave ou dragão?",
+          "fala": "Nave ou dragão: qual Magic você quer?",
+          "como": "Rosto: Se tiver, uma carta de dragão numa mão e um artefato na outra; senão, as mãos abertas como balança. Olha para a câmera, sem tomar partido."
         }
       ],
       "passos": [
@@ -115,7 +121,7 @@
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "TikTok: Star Wars no Magic, compra ou passa?",
+      "titulo": "TikTok: nave ou dragão? Magic no espaço",
       "oQue": "Debate da semana #3 em vídeo, com você na abertura e no fecho. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
       "arquivos": [
         {
@@ -126,11 +132,11 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Star Wars no Magic: você compra ou passa? A Wizards confirmou o crossover para 2027 e a mesa de Commander já se dividiu.\n\nCompra: é a franquia que faltava e chega nos 50 anos de Star Wars. Passa: depois do Star Trek, tem gente cansada de crossover.\n\nFontes: Wizards of the Coast, Wargamer e GamesRadar. Mais no fontedemana.com.br\n\n#starwars #commander #mtg"
+          "texto": "Commander e Magic no espaço: nave ou dragão, qual Magic você quer na mesa? Três coleções no espaço em três anos: Edge of Eternities (2025), Star Trek (2026) e Star Wars (2027).\n\nNo mesmo período, os planos de fantasia do próprio Magic foram cinco: Tarkir, Lorwyn, Strixhaven, Reality Fracture e Nauctis.\n\nNave: o espaço trouxe mecânica nova e fã de ficção científica. Dragão: Magic nasceu na fantasia, e teve crítica achando o jogo no espaço lento.\n\nFontes: Scryfall, Wizards of the Coast, GamesRadar e AV Club. Mais no fontedemana.com.br\n\n#edgeofeternities #commander #mtg"
         },
         {
           "rotulo": "Comentário fixado",
-          "texto": "Star Wars no Magic: compra ou passa? Todo domingo tem um Debate da semana. Mais em fontedemana.com.br"
+          "texto": "Nave ou dragão: qual Magic você quer na mesa? Todo domingo tem um Debate da semana. Mais em fontedemana.com.br"
         }
       ],
       "passos": [
