@@ -87,7 +87,7 @@
    "hora": "19:15",
    "rede": "Gravação",
    "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Vitrine com publi do MagicFinder, com a sua gravação de tela de 11/12: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, a pegadinha da impressão mais barata, como confirmar a edição para o preço ficar certo e o erro no Véu do Verão. Seis cenas, só a primeira com você, uns 30 s de fala.",
+   "oQue": "Vitrine com publi do MagicFinder: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, a pegadinha da impressão mais barata e como editar edição, preço e foil para o valor ficar certo. Quatro cenas, uns 23 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo, com a tela do app ao fundo.",
    "arquivos": [
     {
      "nome": "Vídeo mudo",
@@ -96,10 +96,10 @@
    ],
    "roteiro": [
     {
-     "cena": "Cena 1, rosto, uns 5 s",
-     "tela": "Escaneei minhas cartas no app: US$ 17,30 (R$ 98,36). Tem pegadinha",
+     "cena": "Cena 1, você no canto, uns 5 s",
+     "tela": "Escaneei minhas cartas no app: O valor do app tem pegadinha (tela do app ao fundo, você num círculo no canto de baixo)",
      "fala": "O app diz 17 dólares, uns 100 reais. Mas tem pegadinha.",
-     "como": "Rosto: Olhando para a câmera, com as cartas na mão; vira o celular para a câmera com a tela da coleção e o valor total."
+     "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
     },
     {
      "cena": "Cena 2, só a voz, uns 4 s",
@@ -109,27 +109,15 @@
     },
     {
      "cena": "Cena 3, só a voz, uns 6 s",
-     "tela": "A pegadinha: Soma a impressão mais barata. Lightning Bolt: US$ 0,64 (R$ 3,64)",
-     "fala": "Ele soma a impressão mais barata: o Bolt vai de 64 centavos a 630 dólares.",
+     "tela": "A pegadinha: Mesma carta, preço bem diferente. Lightning Bolt: US$ 0,64 (R$ 3,64)",
+     "fala": "A pegadinha: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 4, só a voz, uns 6 s",
-     "tela": "Confirme a sua versão: Edição, foil e idioma mudam o preço (sua gravação de tela)",
-     "fala": "Mas dá para confirmar a edição, e o preço vira o da sua carta.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 5, só a voz, uns 5 s",
-     "tela": "Onde ele errou: Carta em português virou Floresta (sua gravação de tela)",
-     "fala": "Errou o Véu do Verão, em português. Leitura automática erra em qualquer app.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 6, só a voz, uns 5 s",
-     "tela": "Confirme a edição: Saber usar os recursos do app (sua gravação de tela)",
-     "fala": "O segredo é saber usar os recursos: confira edição e idioma.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
+     "cena": "Cena 4, você no canto, uns 8 s",
+     "tela": "O padrão é a mais barata: Mas dá para editar edição, preço e foil (tela do app ao fundo, você num círculo no canto de baixo)",
+     "fala": "O padrão é cotar a mais barata. Mas dá para editar edição, preço e foil ou comum. Saiba usar os recursos.",
+     "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
     }
    ],
    "passos": [
@@ -139,8 +127,8 @@
     "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
     "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
     "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-    "A gravação de tela já entrou nas cenas 2, 4, 5 e 6 (na 6, com o botão Confirm edition destacado): não precisa escanear de novo.",
-    "Na cena 1, deixe a tela da coleção do app aberta para virar o celular para a câmera.",
+    "Cenas 1 e 4: você vira um círculo no canto de baixo, com a tela do app ao fundo. Grave sem o celular na mão, rosto no centro e perto, com fundo simples atrás.",
+    "A gravação de tela já entrou nas cenas 1, 2 e 4 (valores e botões destacados): não precisa escanear de novo.",
     "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo a esta conversa) dizendo \"vídeos do TikTok de 2026-12-12\"."
    ]
   },
@@ -149,7 +137,7 @@
    "hora": "11:30",
    "rede": "TikTok",
    "titulo": "Vitrine: o valor do app tem pegadinha (publi MagicFinder)",
-   "oQue": "Suas cartas escaneadas no MagicFinder: o valor pela impressão mais barata, como confirmar a edição para o preço ficar certo e a carta em português que ele não reconheceu. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
+   "oQue": "Suas cartas escaneadas no MagicFinder: o valor pela impressão mais barata e como editar edição, preço e foil para o preço ficar certo. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
    "arquivos": [
     {
      "nome": "Vídeo do TikTok (mudo)",
@@ -159,7 +147,7 @@
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total soma a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall. A solução está no próprio app: confirme a edição, o foil e o idioma de cada carta e o preço passa a ser o da sua.\n\nO Véu do Verão, em português, ele achou que era uma Floresta. Leitura automática erra em qualquer app, então confira antes de salvar ou adicione pelo nome. Escanear é grátis. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+     "texto": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confere a edição de cada carta da sua coleção?\n\n38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o padrão é cotar a impressão mais barata de cada carta, com preço do TCGplayer. Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nA solução está no próprio app: dá para editar a edição, o preço e se a carta é foil ou comum. Por isso vale saber usar os recursos que ele tem. Escanear é grátis, e o total é valor de mercado (na venda, a loja paga menos).\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
     },
     {
      "rotulo": "Comentário fixado",
