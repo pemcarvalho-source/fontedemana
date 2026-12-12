@@ -1,73 +1,70 @@
 {
  "data": "2026-12-12",
  "pilar": "vitrine",
- "tema": "Escaneei o fichário inteiro no MagicFinder: quanto ele vale?",
+ "tema": "Escaneei minhas cartas no MagicFinder: o valor tem pegadinha",
  "item": null,
  "arte": "pauta/2026-12-12/tiktok/arte.jpg",
  "carta": "pauta/2026-12-12/tiktok/carta.jpg",
  "credito": "Arte: Bag of Holding, Dmitry Burmak",
- "fx": null,
- "legenda": "Publi com o MagicFinder. Escaneei meu fichário de Magic inteiro: você sabe quanto vale a sua coleção de cartas?\n\nNo app, a câmera reconhece a carta, uma a uma ou em lote, e salva edição, idioma, quantidade e foil. Escanear e catalogar a coleção inteira é grátis e sem limite de cartas. A IA do app é que gasta crédito, em qualquer plano.\n\nO total que aparece é valor de mercado, não o que uma loja pagaria pelas cartas.\n\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#fichario #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
- "comentario": "Você sabe quanto vale o seu fichário ou vive de memória? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana.",
+ "fx": "Reais pela cotação de 9 dez (Banco Central, PTAX)",
+ "legenda": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confia no valor que ele mostra?\n\nNa minha coleção, 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total usa a impressão mais barata de cada carta (o app avisa, com preço do TCGplayer). Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) na mais barata a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nO scanner reconheceu as cartas em inglês em poucos segundos e escanear é grátis. Mas o Véu do Verão, em português, ele achou que era uma Floresta. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Você confia no valor que o app mostra ou confere carta por carta? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana.",
  "cenas": [
   {
    "tipo": "rosto",
    "cor": "G",
    "chip": "Publi",
-   "kicker": "Fichário inteiro no app",
-   "titulo": "Quanto vale o meu fichário?",
-   "sub": "Escaneei tudo no MagicFinder",
-   "narracao": "Escaneei o fichário inteiro. Olha quanto ele vale.",
-   "gravar": "Olhando para a câmera, com o fichário aberto; no fim, vira o celular para a câmera com o valor total do app na tela.",
+   "kicker": "Escaneei minhas cartas no app",
+   "titulo": "US$ 17,30 (R$ 98,36). Tem pegadinha",
+   "sub": "38 cartas no MagicFinder, que converte para R$ 99,38",
+   "narracao": "O app diz 17 dólares, uns 100 reais. Mas tem pegadinha.",
+   "gravar": "Olhando para a câmera, com as cartas na mão; vira o celular para a câmera com a tela da coleção e o valor total.",
    "caixa": "topo",
-   "segundos": 3.6
+   "segundos": 4.7
   },
   {
-   "tipo": "texto",
+   "tipo": "clipe",
    "cor": "A",
-   "kicker": "Como escaneei",
-   "titulo": "A câmera reconhece a carta",
-   "sub": "Uma a uma ou em lote, com edição, idioma, quantidade e foil",
-   "narracao": "A câmera reconhece a carta, uma a uma ou em lote, com edição e foil.",
-   "segundos": 6.2
-  },
-  {
-   "tipo": "rosto",
-   "cor": "M",
-   "kicker": "A mais cara do fichário",
-   "titulo": "Saiu do fichário direto pra mão",
-   "narracao": "Esta é a carta mais cara do meu fichário.",
-   "gravar": "Tira do fichário a carta mais cara que o app achou e mostra para a câmera; diga o nome dela depois da fala.",
-   "caixa": "topo",
-   "segundos": 3.9
+   "chip": "Tela acelerada",
+   "kicker": "Como escaneia",
+   "titulo": "Aponta, reconhece e salva",
+   "video": "pauta/2026-12-12/tiktok/tela-1.mp4",
+   "inicio": 0,
+   "narracao": "Aponta a câmera, ele reconhece a carta e já salva. Escanear é grátis.",
+   "segundos": 5.4
   },
   {
    "tipo": "texto",
+   "cor": "R",
+   "kicker": "A pegadinha",
+   "titulo": "Conta a impressão mais barata",
+   "sub": "Lightning Bolt: US$ 0,64 (R$ 3,64)",
+   "rodape": "Na Alpha, de 1993: US$ 630 (R$ 3.581,74). Scryfall, dez 2026",
+   "narracao": "O total usa a impressão mais barata. Um Bolt vai de 64 centavos a 630 dólares, uns 3.600 reais.",
+   "arte": "pauta/2026-12-12/tiktok/arte-3.jpg",
+   "credito": "Arte: Lightning Bolt, Christopher Rush (Alpha)",
+   "segundos": 7.6
+  },
+  {
+   "tipo": "clipe",
    "cor": "B",
-   "kicker": "Antes de vender",
-   "titulo": "Valor de mercado não é preço de venda",
-   "sub": "Na hora de vender, a loja paga menos que a vitrine",
-   "narracao": "Mas esse total é valor de mercado. Na venda, a loja paga bem menos.",
-   "segundos": 5.8
-  },
-  {
-   "tipo": "texto",
-   "cor": "G",
-   "kicker": "O que é grátis",
-   "titulo": "Escanear não gasta crédito",
-   "sub": "A coleção inteira, sem limite. Só a IA do app usa créditos",
-   "narracao": "Escanear a coleção inteira é grátis e sem limite. Só a IA gasta crédito.",
+   "chip": "Tela acelerada",
+   "kicker": "Onde ele errou",
+   "titulo": "A carta em português virou Floresta",
+   "video": "pauta/2026-12-12/tiktok/tela-2.mp4",
+   "inicio": 0,
+   "narracao": "E errou: o Véu do Verão, em português, ele achou que era uma Floresta.",
    "segundos": 5.8
   },
   {
    "tipo": "rosto",
    "cor": "M",
-   "kicker": "E o seu fichário?",
-   "titulo": "Você sabe quanto ele vale?",
-   "narracao": "E você, sabe quanto vale o seu fichário ou vive de memória?",
-   "gravar": "Fecha o fichário olhando para a câmera e faz a pergunta.",
+   "kicker": "E você?",
+   "titulo": "Confia no valor do app?",
+   "narracao": "Você confia no valor que o app mostra ou confere carta por carta?",
+   "gravar": "Com o Véu do Verão na mão, olhando para a câmera, e faz a pergunta.",
    "caixa": "topo",
-   "segundos": 5
+   "segundos": 5.4
   }
  ]
 }

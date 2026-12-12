@@ -1,6 +1,6 @@
 {
  "data": "2026-12-12",
- "fx": null,
+ "fx": "Valores em reais pela cotação de 9 dez (Banco Central, PTAX).",
  "avisos": [
   {
    "id": "ligafest-stories",
@@ -87,7 +87,7 @@
    "hora": "19:15",
    "rede": "Gravação",
    "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Vitrine de acessórios com publi do MagicFinder: o fichário inteiro escaneado no modo Lote. Seis cenas, três com você (abertura, a carta mais cara e o fecho), uns 30 s de fala. Leia cada fala como está; na cena 1, pode dizer o valor total que o app mostrou.",
+   "oQue": "Vitrine com publi do MagicFinder, refeita com a sua gravação de tela de 11/12: o valor do app (US$ 17,30 (R$ 98,36) por 38 cartas), a pegadinha da impressão mais barata e o erro no Véu do Verão. Cinco cenas, duas com você (abertura e fecho), uns 30 s de fala.",
    "arquivos": [
     {
      "nome": "Vídeo mudo",
@@ -96,40 +96,34 @@
    ],
    "roteiro": [
     {
-     "cena": "Cena 1, rosto, uns 4 s",
-     "tela": "Fichário inteiro no app: Quanto vale o meu fichário?",
-     "fala": "Escaneei o fichário inteiro. Olha quanto ele vale.",
-     "como": "Rosto: Olhando para a câmera, com o fichário aberto; no fim, vira o celular para a câmera com o valor total do app na tela."
+     "cena": "Cena 1, rosto, uns 5 s",
+     "tela": "Escaneei minhas cartas no app: US$ 17,30 (R$ 98,36). Tem pegadinha",
+     "fala": "O app diz 17 dólares, uns 100 reais. Mas tem pegadinha.",
+     "como": "Rosto: Olhando para a câmera, com as cartas na mão; vira o celular para a câmera com a tela da coleção e o valor total."
     },
     {
-     "cena": "Cena 2, só a voz, uns 6 s",
-     "tela": "Como escaneei: A câmera reconhece a carta. Uma a uma ou em lote, com edição, idioma, quantidade e foil",
-     "fala": "A câmera reconhece a carta, uma a uma ou em lote, com edição e foil.",
+     "cena": "Cena 2, só a voz, uns 5 s",
+     "tela": "Como escaneia: Aponta, reconhece e salva (sua gravação de tela, acelerada)",
+     "fala": "Aponta a câmera, ele reconhece a carta e já salva. Escanear é grátis.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 3, rosto, uns 4 s",
-     "tela": "A mais cara do fichário: Saiu do fichário direto pra mão",
-     "fala": "Esta é a carta mais cara do meu fichário.",
-     "como": "Rosto: Tira do fichário a carta mais cara que o app achou e mostra para a câmera; diga o nome dela depois da fala."
+     "cena": "Cena 3, só a voz, uns 8 s",
+     "tela": "A pegadinha: Conta a impressão mais barata. Lightning Bolt: US$ 0,64 (R$ 3,64)",
+     "fala": "O total usa a impressão mais barata. Um Bolt vai de 64 centavos a 630 dólares, uns 3.600 reais.",
+     "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
      "cena": "Cena 4, só a voz, uns 6 s",
-     "tela": "Antes de vender: Valor de mercado não é preço de venda. Na hora de vender, a loja paga menos que a vitrine",
-     "fala": "Mas esse total é valor de mercado. Na venda, a loja paga bem menos.",
+     "tela": "Onde ele errou: A carta em português virou Floresta (sua gravação de tela, acelerada)",
+     "fala": "E errou: o Véu do Verão, em português, ele achou que era uma Floresta.",
      "como": "Só a voz: pode gravar em vídeo ou áudio"
     },
     {
-     "cena": "Cena 5, só a voz, uns 6 s",
-     "tela": "O que é grátis: Escanear não gasta crédito. A coleção inteira, sem limite. Só a IA do app usa créditos",
-     "fala": "Escanear a coleção inteira é grátis e sem limite. Só a IA gasta crédito.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 6, rosto, uns 5 s",
-     "tela": "E o seu fichário?: Você sabe quanto ele vale?",
-     "fala": "E você, sabe quanto vale o seu fichário ou vive de memória?",
-     "como": "Rosto: Fecha o fichário olhando para a câmera e faz a pergunta."
+     "cena": "Cena 5, rosto, uns 5 s",
+     "tela": "E você?: Confia no valor do app?",
+     "fala": "Você confia no valor que o app mostra ou confere carta por carta?",
+     "como": "Rosto: Com o Véu do Verão na mão, olhando para a câmera, e faz a pergunta."
     }
    ],
    "passos": [
@@ -139,17 +133,17 @@
     "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
     "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
     "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-    "Antes de gravar, escaneie o fichário no modo Lote e tire o print do valor total e das 5 cartas mais caras, sem endereço nem dado pessoal.",
-    "Se der, grave também a tela do celular escaneando e um vídeo de cima, com o celular deitado, virando as páginas do fichário: entram entre as cenas.",
-    "Mande os vídeos e os prints ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-12\"."
+    "A gravação de tela já entrou nas cenas 2 e 4: não precisa escanear de novo.",
+    "Na cena 1, deixe a tela da coleção do app aberta para virar o celular para a câmera. Na cena 5, tenha o Véu do Verão à mão.",
+    "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo a esta conversa) dizendo \"vídeos do TikTok de 2026-12-12\"."
    ]
   },
   {
    "id": "tiktok",
    "hora": "11:30",
    "rede": "TikTok",
-   "titulo": "Vitrine: quanto vale o meu fichário? (publi MagicFinder)",
-   "oQue": "O fichário inteiro escaneado no MagicFinder, o que é grátis e o cuidado com valor de mercado. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
+   "titulo": "Vitrine: o valor do app tem pegadinha (publi MagicFinder)",
+   "oQue": "Suas cartas escaneadas no MagicFinder: o valor pela impressão mais barata e a carta em português que ele não reconheceu. Peça da parceria: Publi na primeira linha e conteúdo de marca ativado.",
    "arquivos": [
     {
      "nome": "Vídeo do TikTok (mudo)",
@@ -159,11 +153,11 @@
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Publi com o MagicFinder. Escaneei meu fichário de Magic inteiro: você sabe quanto vale a sua coleção de cartas?\n\nNo app, a câmera reconhece a carta, uma a uma ou em lote, e salva edição, idioma, quantidade e foil. Escanear e catalogar a coleção inteira é grátis e sem limite de cartas. A IA do app é que gasta crédito, em qualquer plano.\n\nO total que aparece é valor de mercado, não o que uma loja pagaria pelas cartas.\n\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#fichario #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+     "texto": "Publi com o MagicFinder. Escaneei minhas cartas de Magic no app: você confia no valor que ele mostra?\n\nNa minha coleção, 38 cartas deram US$ 17,30 (R$ 98,36); o próprio app converte para R$ 99,38. A pegadinha: o total usa a impressão mais barata de cada carta (o app avisa, com preço do TCGplayer). Um Lightning Bolt vai de US$ 0,64 (R$ 3,64) na mais barata a US$ 630 (R$ 3.581,74) na Alpha, pelo Scryfall.\n\nO scanner reconheceu as cartas em inglês em poucos segundos e escanear é grátis. Mas o Véu do Verão, em português, ele achou que era uma Floresta. E o total é valor de mercado: na venda, a loja paga menos.\n\nReais pela cotação de 9 dez (Banco Central, PTAX).\nPlanos do MagicFinder: https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\nMais em fontedemana.com.br\n\n#colecao #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
     },
     {
      "rotulo": "Comentário fixado",
-     "texto": "Você sabe quanto vale o seu fichário ou vive de memória? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
+     "texto": "Você confia no valor que o app mostra ou confere carta por carta? Publi: o link do MagicFinder é https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T (escanear a coleção é grátis). Vitrine de acessórios da Fonte de Mana."
     }
    ],
    "passos": [
