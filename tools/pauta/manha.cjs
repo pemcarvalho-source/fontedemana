@@ -2,7 +2,7 @@
 /* Monta a pauta de postagem do dia da Fonte de Mana sem precisar de IA.
    Uso: node tools/pauta/manha.cjs <raiz do repositório> <AAAA-MM-DD>
    Junta: o kit do jornal de hoje (kit/edN/kit.json e arquivos), o conteúdo original preparado na noite anterior
-   (pauta/<data>/original/), os avisos da noite (gravação e TikTok, em pauta/<data>/pauta.json) e a grade de
+   (pauta/<data>/original/), os avisos da noite (TikTok, em pauta/<data>/pauta.json; a gravação da noite anterior fica de fora) e a grade de
    tools/conteudo/plano.json. Decide quem fica com o feed pela força do dia (kit.json > pauta.forca).
    Depois roda tools/pauta/pauta.cjs (página, lista de dias e calendário) e limpa mídia com mais de 7 dias.
    Pode rodar quantas vezes quiser: o resultado é o mesmo para os mesmos arquivos. */
@@ -113,7 +113,9 @@ const comTopico = passos => TOPICO ? passos.slice(0, -1).concat(['Toque em Adici
 const anterior = json('pauta/' + DATA + '/pauta.json');
 // mantém tudo o que não é montado aqui (gravação e TikTok da noite, e qualquer aviso avulso); o resto é refeito
 const MONTADOS = ['threads-manha', 'threads-conversa', 'stories-manha', 'feed', 'stories-meio-dia', 'threads-tarde', 'stories-tarde', 'reels', 'reels-teste', 'threads-noite', 'comentarios', 'stories-parceria'];
-const daNoite = (anterior && anterior.avisos || []).filter(a => !MONTADOS.includes(a.id));
+// a gravação com roteiro é da noite (aviso com dia anterior): sai da pauta da manhã para não repetir (pedido do Paulo em 12/12/2026)
+const gravacaoDaNoite = a => a.rede === 'Gravação' && a.dia && a.dia < DATA;
+const daNoite = (anterior && anterior.avisos || []).filter(a => !MONTADOS.includes(a.id) && !gravacaoDaNoite(a));
 const gerados = [];
 const add = a => { if (a.hora) gerados.push(a); };
 

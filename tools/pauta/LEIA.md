@@ -14,7 +14,7 @@ Leia antes `tools/REGRAS.md`. A estratégia (notícia + original, força do dia,
 | --- | --- | --- |
 | 18:21 | Noite | Conteúdo original de amanhã: TikTok narrado, carrossel original e post de debate do Threads, mais os avisos de gravação e do TikTok |
 | 5:55 | Jornal | Edição, site e Kit de Redes, com a força do dia no kit (`tools/jornal/LEIA.md`) |
-| 7:20 | Manhã | `node tools/pauta/manha.cjs . HOJE` monta o resto da pauta sozinho |
+| 7:20 | Manhã | `node tools/pauta/manha.cjs . HOJE` monta o resto da pauta sozinho, só com os posts e a rotina nas redes: o aviso de gravação com roteiro da noite anterior sai da pauta da manhã (desde 12/12/2026, pedido do Paulo) e só aparece na pauta preparada à noite |
 | Na hora do anúncio | Plantão | Só nos dias marcados em `plano.json` > `plantao.eventos`: carrossel curto, TikTok em modo foto, Threads e Stories do anúncio do dia, com avisos `plantao-*` na pauta (`tools/conteudo/PLANTAO.md`) |
 
 Escreva só na pasta `pauta/`. Nunca chame ferramenta paga do vidIQ e nunca mexa em tarefas agendadas.

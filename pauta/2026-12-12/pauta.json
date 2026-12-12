@@ -84,57 +84,6 @@
       ]
     },
     {
-      "id": "gravacao",
-      "dia": "2026-12-11",
-      "hora": "19:15",
-      "rede": "Gravação",
-      "titulo": "Gravar o vídeo de amanhã (você aparece)",
-      "oQue": "Vitrine com publi do MagicFinder: o valor do app, US$ 17,30 (R$ 98,36) por 38 cartas, o detalhe da impressão mais barata e como editar edição, preço e foil para o valor ficar certo. Quatro cenas, uns 24 s de fala. Nas cenas 1 e 4 você aparece num círculo no canto de baixo, com a tela do app ao fundo.",
-      "arquivos": [
-        {
-          "nome": "Vídeo mudo",
-          "url": "https://fontedemana.com.br/pauta/2026-12-12/tiktok/tiktok-mudo.mp4"
-        }
-      ],
-      "roteiro": [
-        {
-          "cena": "Cena 1, você no canto, uns 4 s",
-          "tela": "Descobri no MagicFinder: Quanto valem suas cartas? O celular mostra (tela do app ao fundo, você num círculo no canto de baixo)",
-          "fala": "Hoje eu descobri como ver quanto valem as minhas cartas pelo celular.",
-          "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
-        },
-        {
-          "cena": "Cena 2, só a voz, uns 4 s",
-          "tela": "Como escaneia: Aponta, reconhece e salva (sua gravação de tela)",
-          "fala": "Você aponta a câmera, ele reconhece a carta e salva.",
-          "como": "Só a voz: pode gravar em vídeo ou áudio"
-        },
-        {
-          "cena": "Cena 3, só a voz, uns 8 s",
-          "tela": "Um detalhe que merece atenção: Mesma carta, preço bem diferente. Lightning Bolt: US$ 0,64 (R$ 3,64)",
-          "fala": "Só tem um detalhe que merece atenção: um Bolt vai de 64 centavos a 630 dólares, conforme a impressão.",
-          "como": "Só a voz: pode gravar em vídeo ou áudio"
-        },
-        {
-          "cena": "Cena 4, você no canto, uns 8 s",
-          "tela": "O padrão é a mais barata: Mas dá para editar edição, preço e foil (tela do app ao fundo, você num círculo no canto de baixo)",
-          "fala": "O padrão do app é cotar pela mais barata, mas não se preocupe: você consegue editar a condição da carta, a edição em que ela foi impressa e também se é foil ou comum. E isso ajusta o valor da sua carta. Por isso é importante saber os recursos que a plataforma oferece para você.",
-          "como": "Rosto no canto: grave em vídeo, olhando para a câmera, sem o celular na mão; a tela do app entra atrás de você na montagem"
-        }
-      ],
-      "passos": [
-        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
-        "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
-        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
-        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
-        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
-        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
-        "Cenas 1 e 4: você vira um círculo no canto de baixo, com a tela do app ao fundo. Grave sem o celular na mão, rosto no centro e perto, com fundo simples atrás.",
-        "A gravação de tela já entrou nas cenas 1, 2 e 4 (valores e botões destacados): não precisa escanear de novo.",
-        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo a esta conversa) dizendo \"vídeos do TikTok de 2026-12-12\"."
-      ]
-    },
-    {
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
