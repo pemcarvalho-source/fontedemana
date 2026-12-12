@@ -1,0 +1,103 @@
+{
+ "n": 68,
+ "data": "12 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "titulo": "Sábado calmo, board wipe no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. Faltam <b>dois dias</b> para a atualização de <b>14 de dezembro</b>, e a carta do dia limpa a mesa por uma mana.",
+   "credito": "Arte: Anticipate, Tyler Jacobson"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nos próximos dias",
+    "itens": [
+     {"cor": "W", "html": "<b>11 a 17 dez</b>: segunda rodada da Festa de Commander de Star Trek."},
+     {"cor": "B", "html": "<b>14 dez</b>: atualização do Commander, com ban, desban, Game Changers e brackets."},
+     {"cor": "A", "html": "<b>16 dez</b>: Secret Lair <i>Doomsdrop</i>, do Doctor Doom. Cartas e preço ainda não saíram."},
+     {"cor": "A", "html": "<b>18 dez</b>: Secret Lair de Duna sem foil nas lojas WPN."}
+    ],
+    "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Blasphemous Act",
+   "habilidades": [
+    {"rotulo": "Fica barata", "texto": "Cada criatura na mesa, de qualquer jogador, tira uma mana do custo."},
+    {"rotulo": "13 de dano", "texto": "Causa 13 de dano em cada criatura. Quase nada sobrevive."},
+    {"rotulo": "Pega as suas", "texto": "Não escolhe lado: suas criaturas morrem junto."}
+   ],
+   "extra": "Em <b>1.721.756 decks</b> no EDHREC, 33,9% dos possíveis. US$ 1,36 (R$ 7,81) no Scryfall. Reais: PTAX de 11 dez",
+   "credito": "Ilustração de Daarken"
+  },
+  "ban": {
+   "numero": "2",
+   "unidade": "DIAS",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num dia só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {"cor": "W", "data": "11 a 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"},
+   {"cor": "A", "data": "23 dez", "texto": "Últimos dias de precons no MTGO"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Sábado calmo, board wipe no Topdeck",
+   "pilulas": ["Sem fato novo", "Commander em 14 dez", "Blasphemous Act"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nos próximos dias",
+   "itens": [
+    "11 a 17 dez: segunda rodada da Festa de Commander de Star Trek.",
+    "14 dez: atualização do Commander, com ban e Game Changers.",
+    "16 dez: Secret Lair do Doctor Doom, cartas ainda não reveladas."
+   ],
+   "fonte": "Fontes: Wizards, WPN, MTG Insider e MTG Rocks"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Blasphemous Act</b> causa 13 de dano em cada criatura.",
+    "Cada criatura na mesa tira uma mana do custo.",
+    "Com oito criaturas, sai por uma mana vermelha."
+   ]
+  },
+  "cena4": {
+   "texto": "Faltam dois dias para a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic que limpa a mesa por uma mana e a agenda da semana: sábado calmo, sem fato novo confirmado.\n\nDe 11 a 17 de dezembro tem a segunda rodada da Festa de Commander de Star Trek. Em 14 de dezembro sai a atualização do Commander, num dia só dela, com ban, desban, Game Changers e brackets. Em 16 de dezembro chega o Secret Lair do Doctor Doom, ainda sem cartas reveladas, e em 18 de dezembro o Secret Lair de Duna sem foil chega às lojas WPN.\n\nNo Topdeck do Dia, Blasphemous Act. Custa nove manas no papel, mas cada criatura na mesa, de qualquer jogador, tira uma do custo. Com oito criaturas, sai por uma mana vermelha e causa 13 de dano em cada criatura. Está em 1.721.756 decks no EDHREC e sai a US$ 1,36 (R$ 7,81) no Scryfall.\n\nPega no pulo: a redução conta as criaturas no momento em que você conjura, e o mínimo é sempre uma mana vermelha.\n\nQual foi o board wipe mais bem jogado que você já viu na mesa?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Anticipate, Tyler Jacobson. Topdeck: Blasphemous Act, Daarken.\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX).\n\n#boardwipe #commander #mtg",
+  "legendaVideo": "Commander e Magic num sábado calmo: faltam dois dias para a atualização do Commander de 14 de dezembro.\n\nNo Topdeck, Blasphemous Act, o board wipe vermelho que fica mais barato a cada criatura na mesa e causa 13 de dano em todas. Está em 1.721.756 decks no EDHREC.\n\nNa sua mesa, quando é a hora certa de limpar tudo?\n\nTudo em fontedemana.com.br\n\n#boardwipe #commander #mtg",
+  "threadsPost": "Sábado calmo no Commander, sem fato novo confirmado. Faltam dois dias para a atualização de 14 de dezembro. No Topdeck, Blasphemous Act: cada criatura na mesa tira uma mana do custo, e com oito criaturas ele sai por uma mana vermelha e causa 13 de dano em todas. Está em 1.721.756 decks no EDHREC e sai a US$ 1,36 (R$ 7,81). Você segura ou solta cedo? fontedemana.com.br\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Sábado calmo no Commander, sem fato novo confirmado. A atualização do Commander segue marcada para 14 de dezembro, daqui a dois dias, com ban, desban, Game Changers e brackets na mesa.",
+   "Antes e depois disso: até 17 de dezembro tem a segunda rodada da Festa de Commander de Star Trek. Em 16 de dezembro chega o Secret Lair do Doctor Doom, e em 18 de dezembro o de Duna sem foil vai para as lojas WPN.",
+   "No Topdeck do Dia, Blasphemous Act, de Innistrad. Custa nove manas no papel, mas cada criatura na mesa, de qualquer jogador, tira uma do custo. Depois causa 13 de dano em cada criatura, as suas também.",
+   "Pega no pulo: a redução conta as criaturas no momento em que você conjura, e o mínimo é sempre uma mana vermelha. Ele está em 1.721.756 decks no EDHREC e sai a US$ 1,36 (R$ 7,81) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Blasphemous Act está em um de cada três decks que podem jogar ele. Na sua mesa, você limpa tudo cedo ou espera o oponente gastar a mão?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Sábado sem fato novo confirmado de Commander; a atualização de 14 de dezembro já estava na agenda.",
+  "storyPergunta": "Qual board wipe nunca sai do seu deck?",
+  "enquete": {
+   "pergunta": "Blasphemous Act no seu deck?",
+   "opcoes": ["Sempre", "Só às vezes", "Não jogo vermelho"]
+  }
+ }
+}
