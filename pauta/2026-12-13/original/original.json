@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-13",
+  "pilar": "debate",
+  "item": null,
+  "tema": "Debate da semana #3: Star Wars no Magic, você compra ou passa?",
+  "cartas": ["Lin Sivvi, Defiant Hero", "Dawnsire, Sunstar Dreadnought", "The Borg Queen"],
+  "fx": null,
+  "carrossel": {
+    "capa": {
+      "cor": "R",
+      "chip": "Debate da semana #3",
+      "kicker": "Star Wars no Magic",
+      "titulo": "Você <b>compra</b> ou <b>passa</b>?",
+      "sub": "A Wizards confirmou o crossover para 2027. Os dois lados, com o mesmo espaço.",
+      "arte": "pauta/2026-12-13/tiktok/arte.jpg",
+      "credito": "Arte: Lin Sivvi, Defiant Hero, rk post (Nemesis)"
+    },
+    "cartoes": [
+      {
+        "cor": "G",
+        "titulo": "O que é oficial",
+        "itens": [
+          {"cor": "G", "html": "Anúncio da Wizards em <b>8 de dezembro</b>: parceria de vários anos com a Lucasfilm."},
+          {"cor": "G", "html": "Primeira coleção em <b>2027</b>, no papel e no MTG Arena."},
+          {"cor": "G", "html": "Data, cartas e produtos ficam para o <b>começo de 2027</b>."}
+        ],
+        "nota": {"rotulo": "Ainda não sabemos", "texto": "se vem precon de Commander. Agosto ou novembro, por enquanto, é só palpite."},
+        "fonte": "Fonte: Wizards of the Coast, dez 2026"
+      },
+      {
+        "cor": "G",
+        "titulo": "Lado Compra",
+        "itens": [
+          {"cor": "G", "html": "É a franquia que faltava: muita gente achava que <b>nunca</b> ia acontecer."},
+          {"cor": "G", "html": "Star Wars faz <b>50 anos</b> em 2027, e a coleção chega no aniversário."},
+          {"cor": "G", "html": "Puxa gente nova e quem parou de jogar de volta para a mesa de Commander."}
+        ],
+        "fonte": "Fontes: Wizards of the Coast e Draftsim, dez 2026"
+      },
+      {
+        "cor": "R",
+        "titulo": "Lado Passa",
+        "itens": [
+          {"cor": "R", "html": "Relatos de lojas com o pré do <b>Star Trek</b> esvaziado, e evento encurtado ou cancelado."},
+          {"cor": "R", "html": "Mark Rosewater: daqui para a frente, <b>3 de cada 6</b> coleções do ano são crossover."},
+          {"cor": "R", "html": "Coleção a cada dois ou três meses: pouco tempo para conhecer as cartas."}
+        ],
+        "fonte": "Fontes: Wargamer, nov 2026, e GamesRadar, mai 2026"
+      },
+      {
+        "cor": "M",
+        "titulo": "A tensão numa frase",
+        "itens": [
+          {"cor": "M", "html": "De um lado, a galáxia que todo mundo conhece. Do outro, o cansaço de <b>mais uma</b> coleção."},
+          {"cor": "M", "html": "As duas coisas podem ser verdade ao mesmo tempo na mesma mesa."}
+        ],
+        "fonte": "Fontes: Wizards, Wargamer e GamesRadar"
+      }
+    ],
+    "cta": {
+      "pergunta": "Star Wars no Magic: você <b>compra</b> ou <b>passa</b>?",
+      "quando": "Detalhes da coleção no começo de 2027",
+      "salvar": "Salve para lembrar dos dois lados quando a data sair"
+    }
+  },
+  "legenda": "Star Wars no Magic: você compra ou passa? Debate da semana de Commander sobre o crossover confirmado pela Wizards para 2027.\n\nO que é oficial: parceria de vários anos, primeira coleção em 2027, no papel e no Arena. Data e cartas só no começo do ano.\n\nCompra: é a franquia que faltava e chega nos 50 anos de Star Wars.\nPassa: depois do Star Trek, tem gente cansada de crossover, e 3 de cada 6 coleções do ano vão ser de outras marcas.\n\nFontes: Wizards of the Coast, Draftsim, Wargamer e GamesRadar. Mais no fontedemana.com.br\n\nDe que lado você está: compra ou passa?\n\n#starwars #commander #mtg",
+  "threads": {
+    "texto": "Star Wars no Magic divide a mesa antes de ter uma carta revelada.\n\nA Wizards confirmou o crossover para 2027, sem data e sem cartas. Quem compra diz que é a franquia que faltava, nos 50 anos da saga. Quem passa lembra do pré do Star Trek esvaziado e de metade das coleções do ano virando crossover.\n\nNa sua mesa de Commander, você compra ou passa?",
+    "obs": "Dá para pôr enquete com Compra e Passa."
+  },
+  "enquete": {"pergunta": "Star Wars no Magic: compra ou passa?", "opcoes": ["Compra", "Passa"]}
+}

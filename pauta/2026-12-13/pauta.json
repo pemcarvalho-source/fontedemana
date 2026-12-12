@@ -55,6 +55,91 @@
         "Uma foto por carta, na vertical e em fundo liso.",
         "Diga quais artistas toparam ser marcados e o @ de cada um."
       ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-12",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Debate da semana #3: Star Wars no Magic, você compra ou passa? Você aparece nas cenas 1 e 5; nas outras, só a voz. Os dois lados com o mesmo espaço: no fecho, nada de tomar partido.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (referência)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 4 s",
+          "tela": "Star Wars no Magic: Você compra ou passa?",
+          "fala": "Star Wars no Magic: você compra ou passa?",
+          "como": "Rosto: Olhando para a câmera, com uma carta de Magic na mão. Na palavra passa, levanta a sobrancelha."
+        },
+        {
+          "cena": "Cena 2, só a voz, uns 7 s",
+          "tela": "Anúncio oficial, 8 dez: Star Wars chega ao Magic em 2027",
+          "fala": "A Wizards confirmou: Star Wars chega em 2027, no papel e no Arena. Data e cartas, ainda nada.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 7 s",
+          "tela": "Lado Compra: A franquia que faltava",
+          "fala": "Compra: é a franquia que faltava, faz 50 anos em 2027 e deve lotar mesa de Commander.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, só a voz, uns 6 s",
+          "tela": "Lado Passa: Cansaço de crossover",
+          "fala": "Passa: depois do Star Trek, tem gente cansada. E metade das coleções do ano vira crossover.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 5, rosto, uns 2 s",
+          "tela": "Debate da semana: E você: compra ou passa?",
+          "fala": "E você: compra ou passa?",
+          "como": "Rosto: Abre as duas mãos, uma de cada lado, como uma balança, e fica meio segundo olhando para a câmera, sem sorrir para nenhum lado."
+        }
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio, num lugar silencioso, com o celular a um palmo da boca.",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode responder à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-13\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Star Wars no Magic, compra ou passa?",
+      "oQue": "Debate da semana #3 em vídeo, com você na abertura e no fecho. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Star Wars no Magic: você compra ou passa? A Wizards confirmou o crossover para 2027 e a mesa de Commander já se dividiu.\n\nCompra: é a franquia que faltava e chega nos 50 anos de Star Wars. Passa: depois do Star Trek, tem gente cansada de crossover.\n\nFontes: Wizards of the Coast, Wargamer e GamesRadar. Mais no fontedemana.com.br\n\n#starwars #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Star Wars no Magic: compra ou passa? Todo domingo tem um Debate da semana. Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Poste com som em alta entre 15% e 20% de volume, pela biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixe o comentário.",
+        "Se os vídeos não chegarem, poste o vídeo mudo com música em alta.",
+        "Acabamento Picsart pendente: sai junto com a narração, quando os vídeos chegarem."
+      ]
     }
   ]
 }
