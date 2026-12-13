@@ -28,7 +28,7 @@
    "titulo": "2025, 2026 e 2027",
    "sub": "Edge of Eternities, Star Trek e Star Wars. Desde 1993, nenhuma coleção principal no espaço.",
    "rodape": "Fontes: Scryfall, Wizards e GamesRadar",
-   "narracao": "Edge of Eternities, Star Trek e Star Wars. Antes desses três, desde 1993, nenhuma coleção no espaço.",
+   "narracao": "Edge of Eternities, Star Trek e Star Wars. Antes, desde 1993, nenhuma coleção no espaço.",
    "arte": "pauta/2026-12-13/tiktok/arte-2.jpg",
    "credito": "Arte: Entropic Battlecruiser, Josiah \"Jo\" Cameron (Edge of Eternities)",
    "segundos": 6.2
@@ -74,9 +74,10 @@
    "cor": "R",
    "kicker": "Debate da semana",
    "titulo": "Nave ou dragão?",
-   "narracao": "Nave ou dragão? Qual você quer ver mais em Magic?",
+   "narracao": "Nave ou dragão? Qual você quer em Magic?",
    "gravar": "Se tiver, uma carta de dragão numa mão e um artefato na outra; senão, as mãos abertas como balança. Olha para a câmera, sem tomar partido.",
    "segundos": 3.2
   }
- ]
+ ],
+ "rostoGravado": true
 }
