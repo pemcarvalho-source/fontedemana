@@ -197,7 +197,7 @@ Uma mecânica em duas peças. **Lado B**: as 5 subestimadas, com poucos decks do
 
 - **Top 5**: uma carta por tela com imagem, decks no EDHREC e preço; número no título da capa; CTA com motivo para salvar.
 - **Deck em 40 segundos**: sempre o bracket esperado, o preço aproximado e o plano em três passos.
-- **Debate**: os dois lados com o mesmo espaço; a enquete mostra as duas opções frente a frente.
+- **Debate**: os dois lados com o mesmo espaço; a enquete mostra as duas opções frente a frente. Fecho com o Paulo (pedido dele em 12/12/2026, estreia no "nave ou dragão" de 13/12): o fundo atrás dele mostra uma carta de cada lado do debate, inteiras, no alto, ao lado da cabeça e acima dos ombros, logo abaixo da caixa do título (nunca escondidas atrás dele). Ferramenta: `tools/pauta/picsart/fundo-cartas-lados.py` (cartas em `image_uris.large` do Scryfall), rodada no vídeo da cena antes do `--narrar`; se o texto da carta na mão dele sair ao contrário, use `--espelhar`; se o vão ao lado da cabeça for estreito, diminua `--largura` e ajuste `--esq`/`--dir`. Abra os quadros antes de seguir. Peça no aviso de gravação que ele grave o fecho com espaço livre dos dois lados da cabeça.
 
 ## Datas comemorativas
 
