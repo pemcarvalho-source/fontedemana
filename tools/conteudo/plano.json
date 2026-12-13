@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-10 v5.23",
+  "versao": "2026-12-13 v5.24",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -541,6 +541,62 @@
       ],
       "sugestao": "Carrossel com uma tela por personagem: o nome e a cor que a gente aposta (rotulada como palpite) e a carta cheia do comandante de Magic que joga assim hoje. Vídeo: cena 1 rosto \"Cinco personagens de Star Wars que eu quero de comandante\". CTA de duas opções: \"Vader ou Yoda primeiro?\".",
       "cuidado": "Nada de imagem de Star Wars gerada por IA: só cartas de Magic do Scryfall e texto. Tudo que não for oficial leva \"palpite\". Acabamento na Picsart."
+    },
+    {
+      "dia": "2026-12-15",
+      "pilar": "lore",
+      "rosto": true,
+      "motivo": "Semana pós-LigaFest aprovada pelo Paulo em 13/12/2026 (19h35 e 20h03): um tema por dia no carrossel das 12h e no vídeo das 19h (sábado 21h); notícia de ban, coleção ou live entra por cima, como plantão, e nunca sai por causa disso. Plano em claude/semana-14-12-pos-ligafest-plano.md (projeto). Fecha a votação dos 1.000 (Stories de 11/12: Inseto, Goblin ou Humano; venceu Inseto). Entra no lugar do Dicionário de terça (a fila só anda uma semana).",
+      "tema": "Vocês escolheram inseto: o comandante do meu próximo deck é a Grist, the Hunger Tide (revelação e quem ela é)",
+      "material": [
+        "A carta (Scryfall): Grist, the Hunger Tide {1}{B}{G}, Legendary Planeswalker — Grist, lealdade 3. \"As long as Grist isn't on the battlefield, it's a 1/1 Insect creature in addition to its other types.\" +1: cria um token Inseto 1/1 preto e verde e mói 1; se moer um Inseto, põe 1 marcador de lealdade e repete. −2: você pode sacrificar uma criatura; se fizer, destrói criatura ou planeswalker alvo. −5: cada oponente perde vida igual ao número de cards de criatura no seu cemitério. Primeira impressão: Modern Horizons 2 (2021), arte de Yongjae Choi.",
+        "Lore (fonte oficial, magic.wizards.com/en/story/grist-planeswalker): Grist é uma planeswalker insetoide, ao mesmo tempo um organismo só e a rainha de uma colmeia que forma o corpo dela; quando chega num plano novo, se liga aos enxames de lá para montar uma forma nova. mtg.wiki (página Grist): plano de origem não revelado; quando ela viaja, um clarão no céu avisa os fazendeiros da praga que vem. A história com Ajani e Tamiyo em Eldraine só é canônica nos quadrinhos da BOOM!; dizer isso se usar.",
+        "Grist é ela (pronome feminino na fonte oficial).",
+        "O Paulo comprou a Grist na LigaFest de 13/12/2026, no estande da Xplace (confirmar o @ da loja antes de marcar).",
+        "A regra de por que um planeswalker pode ser comandante fica para o Chama o Juiz de sexta (18/12): aqui só a provocação."
+      ],
+      "sugestao": "Roteiro (o Paulo grava na segunda 14/12 à noite): 1 rosto, com a carta escondida: \"Vocês escolheram inseto. O comandante do meu próximo deck é...\"; 2 rosto, mostrando a carta: \"Grist. Comprei na LigaFest, na Xplace.\"; 3 só a voz, carta na tela: \"Ela é uma planeswalker. Mas fora do campo, é um inseto 1/1.\"; 4 só a voz: \"No campo, cria insetos, mói o grimório e destrói criatura.\"; 5 só a voz, arte: \"Na história, ela é uma só e um enxame inteiro: a rainha da colmeia.\"; 6 só a voz: \"Chega num plano, junta os insetos de lá e monta um corpo novo.\"; 7 rosto: \"Sexta eu explico como uma planeswalker vira comandante.\"",
+      "cuidado": "Só a arte oficial da carta (Scryfall, com crédito a Yongjae Choi). Não dizer o formato do deck (DC500 ou Commander) até o Paulo confirmar. Acabamento na Picsart."
+    },
+    {
+      "dia": "2026-12-16",
+      "pilar": "vitrine",
+      "rosto": true,
+      "motivo": "Semana pós-LigaFest aprovada pelo Paulo em 13/12/2026 (19h35 e 20h03): um tema por dia no carrossel das 12h e no vídeo das 19h (sábado 21h); notícia de ban, coleção ou live entra por cima, como plantão, e nunca sai por causa disso. Plano em claude/semana-14-12-pos-ligafest-plano.md (projeto). Entra no lugar da Matemática da Mesa de quarta. Reel de produto: o formato que mais rendeu (sleeves Viper 2,7 vezes e deckbox Viper 3,4 vezes a mediana dos Reels). Também é a vitrine para propor parceria à Gem: 48 h depois, os números vão para a marca com o mídia kit.",
+      "tema": "Gem Acessórios: perfect fit, o que é e quando usar (mais o bloco de vida)",
+      "material": [
+        "O Paulo ganhou numa ativação da Gem Acessórios na LigaFest (13/12/2026): um pacote de perfect fit, uma squeeze e um bloquinho que serve para anotar pontos de vida. Nome exato, tamanho e quantidade do perfect fit e o @ da marca: confirmar com o Paulo.",
+        "Perfect fit é a sleeve interna, justa na carta, que vai por baixo da sleeve normal (dupla proteção contra umidade e poeira). Explicar sem pressupor que a pessoa sabe o termo.",
+        "Transparência: dizer \"ganhei numa ativação da Gem na LigaFest\". Não é publi (não há acordo) e não chamar de presente da marca. Sem link."
+      ],
+      "sugestao": "Gravação (o Paulo grava na terça 15/12 à noite): 1 rosto, com o pacote: \"Ganhei isso numa ativação da Gem na LigaFest.\"; 2 mãos: o perfect fit entrando na carta e a carta entrando na sleeve normal; 3 só a voz: o que é e por que usar; 4 mãos: o bloquinho anotando a vida numa partida; 5 rosto: \"Você usa perfect fit nas suas cartas?\" (pergunta com as opções na tela: sim, só nas caras, não).",
+      "cuidado": "Nada de \"publi\" nem de preço que não seja da marca. Mostrar o logo da Gem. Acabamento na Picsart."
+    },
+    {
+      "dia": "2026-12-18",
+      "pilar": "regra",
+      "motivo": "Semana pós-LigaFest aprovada pelo Paulo em 13/12/2026 (19h35 e 20h03): um tema por dia no carrossel das 12h e no vídeo das 19h (sábado 21h); notícia de ban, coleção ou live entra por cima, como plantão, e nunca sai por causa disso. Plano em claude/semana-14-12-pos-ligafest-plano.md (projeto). É o pilar normal de sexta (Chama o Juiz), só com o tema fixado: continua a revelação da Grist de terça.",
+      "tema": "Uma planeswalker pode ser comandante? O caso da Grist, the Hunger Tide",
+      "material": [
+        "Ruling oficial (Scryfall, 18/6/2021): \"Grist, the Hunger Tide can be your commander as its first ability works before the game begins during deck construction.\"",
+        "Ruling oficial: fora do campo ela é Legendary Planeswalker Creature — Grist Insect; no campo, só planeswalker. Por isso pode ser buscada por Chord of Calling, anulada por Essence Scatter (não por Negate) e o Duress não a faz ser descartada.",
+        "Regra do comandante: confira e cite o número nas Regras Abrangentes atuais (seção 903) antes de afirmar.",
+        "Quiz sugerido: o oponente joga Essence Scatter na Grist que você está conjurando. Funciona? A) Sim B) Não C) Só no Commander. Resposta: A (ela é criatura na pilha)."
+      ],
+      "cuidado": "Só a arte oficial da carta (Scryfall, com crédito)."
+    },
+    {
+      "dia": "2026-12-19",
+      "pilar": "historia",
+      "motivo": "Semana pós-LigaFest aprovada pelo Paulo em 13/12/2026 (19h35 e 20h03): um tema por dia no carrossel das 12h e no vídeo das 19h (sábado 21h); notícia de ban, coleção ou live entra por cima, como plantão, e nunca sai por causa disso. Plano em claude/semana-14-12-pos-ligafest-plano.md (projeto). Entra no lugar do Qual entra? de sábado. É a carta da Marina Banker que o Paulo mandou assinar na LigaFest (12/12).",
+      "tema": "Splinter Twin: a carta que foi banida no Modern, voltou oito anos depois e no Commander nunca saiu (a cópia assinada pela Marina Banker)",
+      "material": [
+        "A carta (Scryfall): Splinter Twin {2}{R}{R}, Encantamento — Aura. A criatura encantada ganha \"{T}: Crie uma ficha que é cópia desta criatura, exceto que tem ímpeto. Exile essa ficha no início da próxima etapa final.\" Primeira impressão: Rise of the Eldrazi (2010), arte de Goran Josic. A versão da Special Guests (2026) é da Marina Banker (@marinabankr).",
+        "Ban: banida no Modern no anúncio de 18/1/2016, \"In the interest of competitive diversity\" (magic.wizards.com, January 18, 2016 Banned and Restricted Announcement). Desbanida no Modern em 16/12/2024 (magic.wizards.com, Banned and Restricted December 16, 2024). No Commander, sempre foi legal.",
+        "Combo: Splinter Twin em Deceiver Exarch ou Pestermite. A cópia entra e desvira a criatura original, que cria outra cópia: fichas com ímpeto infinitas. Mostrar como a mesa jogando (combo em 2 ou 3 cenas).",
+        "Foto: a Splinter Twin assinada pela Marina Banker está na pasta ligafest da Picsart (IMG_5269) e no Reel de 13/12."
+      ],
+      "cuidado": "Crédito à Marina Banker e marcação @marinabankr. Valor só com fonte e data (LigaMagic no dia)."
     },
     {
       "dia": "2026-11-25",
