@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-09-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: o combo Heliod e Walking Ballista
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-feed@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Combo da semana #2: Heliod\, Sun-Crowned e Wa
@@ -94,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-threads-manha@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Combo da semana #2: Heliod\, Sun-Crowned e W
@@ -145,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-threads-conversa@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-stories-tarde@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -197,7 +197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-papel-feed@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel Como se faz uma carta de Mag
@@ -240,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-stories-parceria@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: alerta de preço
@@ -282,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Combo da semana #2: Heliod\, Sun-Crow
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-gravacao@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261208T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -373,7 +373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-1k-gravar@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o Reels dos 1.000: vocês escolhem o meu p
@@ -404,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-1k-stories-hoje@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T001000Z
 DURATION:PT15M
 SUMMARY:21:10 Instagram Stories: Stories: chegamos a 1.000 seguidores
@@ -425,7 +425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-09-comentarios@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -447,7 +447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-gravacao@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261209T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -496,7 +496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: Star Wars no Magic\, boato ou real
@@ -532,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-threads-manha@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Star Wars no Magic: o que era boato\, o que 
@@ -558,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-threads-conversa@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -585,7 +585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-feed@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Termômetro: Star Wars no Magic: o que era bo
@@ -632,7 +632,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -656,7 +656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-stories-tarde@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -681,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Star Wars no Magic: o que era boato\,
@@ -724,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-10-comentarios@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -746,7 +746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-1k-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Reels: Extra: 1.000 seguidores\, vocês escolhem o meu próxi
@@ -782,7 +782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-1k-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Instagram Stories: Stories: enquete do próximo deck
@@ -801,7 +801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-1k-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: 1.000 seguidores no TikTok
@@ -829,7 +829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-gravacao@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261210T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
@@ -868,7 +868,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: História de uma carta #5: Faerie Macabre
@@ -910,7 +910,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-threads-manha@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: História de uma carta #5: Faerie Macabre\, 
@@ -937,7 +937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-threads-conversa@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -964,7 +964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-feed@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: História de uma carta #5: Faerie Macabre\, a
@@ -1015,7 +1015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1039,7 +1039,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-stories-tarde@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1064,7 +1064,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261211T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #5: Faerie Mac
@@ -1112,7 +1112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-11-comentarios@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1134,7 +1134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T170000Z
 DURATION:PT15M
 SUMMARY:14:00 Instagram Stories: Stories: cheguei na LigaFest e a Nathanna 
@@ -1162,7 +1162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-gravar@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T171500Z
 DURATION:PT15M
 SUMMARY:14:15 Gravação: LigaFest: o que gravar com a Nathanna e as fotos 
@@ -1205,7 +1205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-enviar@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da Nathanna para o vídeo d
@@ -1226,7 +1226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Vitrine: o valor do app tem pegadinha (publi MagicFin
@@ -1278,7 +1278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-threads-manha@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Escaneei minhas cartas no MagicFinder: o val
@@ -1306,7 +1306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-threads-conversa@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1333,7 +1333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-feed@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Escaneei minhas carta
@@ -1389,7 +1389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1413,7 +1413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-stories-tarde@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1437,7 +1437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Escaneei minhas cartas no MagicFinder
@@ -1490,7 +1490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-comentarios@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1512,7 +1512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-stories-manha@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Instagram Stories: Stories: ontem na LigaFest\, hoje é o úl
@@ -1520,10 +1520,10 @@ SUMMARY:09:00 Instagram Stories: Stories: ontem na LigaFest\, hoje é o úl
 DESCRIPTION:Uma tela com as 3 cartas assinadas e o nome de cada artista\, a
  visando o Reel das 11h. Às 11h\, repostar o Reel nos Stories.\n\nArquivos
  :\n- Tela do Stories: https://fontedemana.com.br/pauta/2026-12-13/ligafest
- /stories-dia2.png\n\nPasso a passo:\n1. Poste a tela e marque os três art
- istas.\n2. Às 11h\, depois do Reel\, compartilhe o Reel nos Stories.\n\nP
- auta completa: https://fontedemana.com.br/pauta/2026-12-13/#ligafest-stori
- es-manha
+ /stories-dia2.png\n\nPasso a passo:\n1. Poste a tela e marque @marinabankr
+ \, @omiosures e @theartofnathannaerica.\n2. Às 11h\, depois do Reel\, com
+ partilhe o Reel nos Stories.\n\nPauta completa: https://fontedemana.com.br
+ /pauta/2026-12-13/#ligafest-stories-manha
 URL:https://fontedemana.com.br/pauta/2026-12-13/#ligafest-stories-manha
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1534,7 +1534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels do dia 1 da LigaFest\, 3 cartas assinadas
@@ -1547,23 +1547,23 @@ DESCRIPTION:Peça extra\; o Debate do dia continua. Troca o Reel com a Nath
  ia1.mp4\n- Capa (Splinter Twin assinada): https://fontedemana.com.br/pauta
  /2026-12-13/ligafest/capa-dia1.jpg\n\nLegenda:\nDia 1 da LigaFest: três i
  lustradores brasileiros de Magic assinaram as minhas cartas.\n\nSplinter T
- win\, da Special Guests\, assinada pela Marina Banker.\nKonstrari Charm\, 
- de Reality Fracture\, assinada pelo Matheus Graef.\nChefe Goblin\, a carta
-  da Nathanna Érica que abriu a série na terça\, agora autografada (@the
- artofnathannaerica).\n\nE no estande da Central Acessórios ainda acertei 
- o 12 no dado.\n\nHoje é o último dia da LigaFest\, no Centro de Convenç
- ões Frei Caneca\, com entrada gratuita.\n\nMais no fontedemana.com.br\n\n
- #ligafest #commander #mtg\n\nFonte de Mana is unofficial Fan Content permi
- tted under the Fan Content Policy. Not approved/endorsed by Wizards. Porti
- ons of the materials used are property of Wizards of the Coast. ©Wizards 
- of the Coast LLC.\n\nComentário fixado:\nQual carta você levaria para as
- sinar? Mais em fontedemana.com.br\n\nPasso a passo:\n1. Capa: o quadro da 
- Splinter Twin assinada (arquivo da capa).\n2. Marque a Marina Banker\, o M
- atheus Graef e @theartofnathannaerica no vídeo.\n3. Localização: Centro
-  de Convenções Frei Caneca.\n4. Música\, se quiser: aba Royalty free\, 
- volume baixo\, sem cobrir a sua fala no fim.\n5. Cole a legenda e fixe o c
- omentário.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-13
- /#ligafest-reels
+ win\, da Special Guests\, assinada pela Marina Banker (@marinabankr).\nKon
+ strari Charm\, de Reality Fracture\, assinada pelo Matheus Graef (@omiosur
+ es).\nChefe Goblin\, a carta da Nathanna Érica que abriu a série na ter
+ ça\, agora autografada (@theartofnathannaerica).\n\nE no estande da Centr
+ al Acessórios ainda acertei o 12 no dado.\n\nHoje é o último dia da Lig
+ aFest\, no Centro de Convenções Frei Caneca\, com entrada gratuita.\n\nM
+ ais no fontedemana.com.br\n\n#ligafest #commander #mtg\n\nFonte de Mana is
+  unofficial Fan Content permitted under the Fan Content Policy. Not approv
+ ed/endorsed by Wizards. Portions of the materials used are property of Wiz
+ ards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQua
+ l carta você levaria para assinar? Mais em fontedemana.com.br\n\nPasso a 
+ passo:\n1. Capa: o quadro da Splinter Twin assinada (arquivo da capa).\n2.
+  Marque @marinabankr\, @omiosures e @theartofnathannaerica no vídeo.\n3. 
+ Localização: Centro de Convenções Frei Caneca.\n4. Música\, se quiser
+ : aba Royalty free\, volume baixo\, sem cobrir a sua fala no fim.\n5. Cole
+  a legenda e fixe o comentário.\n\nPauta completa: https://fontedemana.co
+ m.br/pauta/2026-12-13/#ligafest-reels
 URL:https://fontedemana.com.br/pauta/2026-12-13/#ligafest-reels
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1573,7 +1573,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: TikTok: nave ou dragão? Magic no espaço
@@ -1603,7 +1603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok do dia 1 da LigaFest
@@ -1633,7 +1633,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-gravacao@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261212T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1684,7 +1684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -1706,7 +1706,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-ligafest-feed@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261214T193000Z
 DURATION:PT15M
 SUMMARY:16:30 Instagram feed: Extra: carrossel 4 cartas\, 4 ilustradores da
@@ -1729,7 +1729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1751,7 +1751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1787,7 +1787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1808,7 +1808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1828,7 +1828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1846,7 +1846,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1877,7 +1877,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1903,7 +1903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261213T013541Z
+DTSTAMP:20261213T020109Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
