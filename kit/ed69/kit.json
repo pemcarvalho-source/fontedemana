@@ -1,0 +1,104 @@
+{
+ "n": 69,
+ "data": "13 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "W",
+   "titulo": "LigaFest termina hoje no Frei Caneca",
+   "sub": "Último dia do evento de card games em São Paulo, das <b>10h às 20h</b>, com <b>entrada gratuita</b>. E amanhã sai a atualização do Commander.",
+   "credito": "Arte: Clachan Festival, Kev Fang"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "LigaFest, último dia",
+    "itens": [
+     {"cor": "W", "html": "<b>Hoje, 13 dez</b>, das 10h às 20h, no Centro de Convenções Frei Caneca."},
+     {"cor": "W", "html": "Rua Frei Caneca, 569, na Consolação. <b>Entrada gratuita</b>."},
+     {"cor": "A", "html": "Os torneios oficiais somam <b>mais de R$ 250 mil</b> em prêmios."},
+     {"cor": "G", "html": "Magic divide os dois andares com Pokémon, One Piece, Lorcana e outros."}
+    ],
+    "nota": {"rotulo": "No Brasil", "texto": "quem está em São Paulo ainda pega o último dia, então leve o deck de Commander."},
+    "fonte": "Fontes: Omelete e ABCdoABC"
+   }
+  ],
+  "topdeck": {
+   "titulo": "The One Ring",
+   "habilidades": [
+    {"rotulo": "Escudo de entrada", "texto": "Conjurou? Proteção contra tudo até o seu próximo turno."},
+    {"rotulo": "Compra crescente", "texto": "Cada toque compra mais: 1, 2, 3. Em quatro turnos, 10 cartas."},
+    {"rotulo": "O preço do fardo", "texto": "Perde 1 de vida por marcador no começo do seu turno."}
+   ],
+   "extra": "Game Changer, em <b>843.740 decks</b> no EDHREC. US$ 115,20 (R$ 661,33) no Scryfall. Reais: PTAX de 11 dez",
+   "credito": "Ilustração de Veli Nyström"
+  },
+  "ban": {
+   "numero": "1",
+   "unidade": "DIA",
+   "texto": "Para a atualização do Commander de 14 de dezembro, num anúncio só dela: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {"cor": "W", "data": "13 dez", "texto": "Último dia da LigaFest"},
+   {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander"},
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom"},
+   {"cor": "W", "data": "até 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"}
+  ],
+  "sussurro": "Vazaram as listas dos quatro precons de Nauctis? Um vídeo e a PC Games dizem que sim, mas a Wizards não confirmou nada."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "LigaFest termina hoje no Frei Caneca",
+   "pilulas": ["Entrada gratuita", "10h às 20h", "Commander amanhã"]
+  },
+  "cena2": {
+   "rotulo": "No Brasil",
+   "cor": "W",
+   "titulo": "Último dia da LigaFest",
+   "itens": [
+    "Hoje, das 10h às 20h, no Centro de Convenções Frei Caneca.",
+    "Entrada gratuita, com ingresso pelo site do evento.",
+    "Mais de R$ 250 mil em prêmios nos torneios oficiais."
+   ],
+   "fonte": "Fontes: Omelete e ABCdoABC"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>The One Ring</b> dá proteção contra tudo ao entrar.",
+    "Cada toque compra mais cartas: 1, 2, 3.",
+    "É Game Changer, um dia antes da revisão."
+   ]
+  },
+  "cena4": {
+   "texto": "Amanhã sai a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": "Vazaram os quatro precons de Nauctis? Sem confirmação."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic e LigaFest: hoje é o último dia do evento de card games em São Paulo.\n\nA LigaFest vai das 10h às 20h no Centro de Convenções Frei Caneca, na Rua Frei Caneca, 569, com entrada gratuita. Os torneios oficiais somam mais de R$ 250 mil em prêmios, e Magic divide os dois andares com Pokémon, One Piece, Lorcana e outros jogos.\n\nAmanhã, 14 de dezembro, sai a atualização do Commander, com ban, desban, Game Changers e brackets.\n\nNo Topdeck do Dia, The One Ring. Conjurou, ganha proteção contra tudo até o seu próximo turno. Depois, cada toque compra mais cartas: uma, duas, três. Em quatro turnos são 10 cartas. Está em 843.740 decks no EDHREC, está na lista de Game Changers e sai a US$ 115,20 (R$ 661,33) no Scryfall.\n\nPega no pulo: o escudo só vem se você conjurou o Anel. Entrou por reanimação, não tem proteção.\n\nVocê tira o The One Ring do deck se ele virar ban amanhã, ou acha que ele fica?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Clachan Festival, Kev Fang. Topdeck: The One Ring, Veli Nyström.\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX).\n\n#ligafest #commander #mtg",
+  "legendaVideo": "Commander e Magic no domingo: hoje é o último dia da LigaFest, no Frei Caneca, em São Paulo, das 10h às 20h e com entrada gratuita.\n\nNo Topdeck, The One Ring, o Game Changer que compra cada vez mais cartas, um dia antes da atualização do Commander de 14 de dezembro.\n\nNa sua mesa, qual Game Changer deveria sair da lista?\n\nTudo em fontedemana.com.br\n\n#ligafest #commander #mtg",
+  "threadsPost": "Hoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, em São Paulo: das 10h às 20h, entrada gratuita e mais de R$ 250 mil em prêmios nos torneios oficiais. Amanhã sai a atualização do Commander. Você foi à LigaFest ou vai hoje? fontedemana.com.br",
+  "threadsFio": [
+   "Hoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, em São Paulo. Vai das 10h às 20h, com entrada gratuita, e os torneios oficiais somam mais de R$ 250 mil em prêmios.",
+   "Amanhã, 14 de dezembro, sai a atualização do Commander, num anúncio só dela. Pode trazer ban, desban, Game Changers e brackets.",
+   "Nos Sussurros: um vídeo do The Commander's Quarters e a PC Games dizem que as listas dos precons de Nauctis vazaram. A Wizards não confirmou nada.",
+   "No Topdeck, The One Ring. Conjurou, ganha proteção contra tudo até o próximo turno, e cada toque compra mais cartas. Está em 843.740 decks no EDHREC e sai a US$ 115,20 (R$ 661,33). Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "The One Ring está em 843.740 decks no EDHREC e é Game Changer. Amanhã sai a atualização do Commander. Na sua mesa, ele já decidiu alguma partida?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "A Notícia Lendária é evento no Brasil, não anúncio oficial que muda a mesa; a atualização de 14 dez já estava na agenda.",
+  "storyPergunta": "Você foi à LigaFest? Conta o que achou",
+  "enquete": {
+   "pergunta": "The One Ring na revisão de amanhã?",
+   "opcoes": ["Fica como está", "Vira ban"]
+  }
+ }
+}
