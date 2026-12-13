@@ -3,14 +3,55 @@
   "fx": "Valores em reais pela cotação de 11 dez (Banco Central, PTAX).",
   "avisos": [
     {
-      "id": "ligafest-feed",
-      "hora": "16:30",
-      "rede": "Instagram feed",
-      "titulo": "Extra: carrossel 4 cartas, 4 ilustradores da LigaFest",
-      "oQue": "Carrossel extra, montado com as suas fotos de domingo. Uma tela por carta assinada: Fada Macabra (Nathanna Érica), Splinter Twin da Special Guests (Marina Banker), Konstrari Charm (Matheus Graef, Reality Fracture) e Hellkite Courser (Caio Monteiro, Commander Legends). Cada tela traz o artista, o que a carta faz, como ela entra no Commander e o valor, conferido no dia.",
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Treta das Cores #3, Vader preto ou vermelho",
+      "oQue": "Esquete da Treta das Cores com o Vader: o Preto e o Vermelho brigam, o Rosewater dá o veredito e a resposta é Rakdos. Sem imagem do Vader, só as cores e a carta.",
+      "arquivos": [
+        {
+          "nome": "Vídeo (mudo até chegar a narração)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-14/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander e Star Wars: o Darth Vader no Magic seria preto ou vermelho?\n\nO Preto diz que é ambição e poder a qualquer custo. O Vermelho diz que é raiva e paixão. O Mark Rosewater, designer-chefe do Magic, já respondeu no blog dele: depende da época, mas a versão mais icônica é preto e vermelho.\n\nNa mesa, preto e vermelho juntos é Rakdos. Rakdos, Lord of Riots custa US$ 2,17 (R$ 12,46) e comanda mais de 11 mil decks no EDHREC.\n\nNessa treta, quem tinha razão: o Preto ou o Vermelho?\n\nFontes: blog do Mark Rosewater (via Popverse), Scryfall, EDHREC. Reais pela cotação de 11 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Nessa treta, quem tinha razão: o Preto (ambição) ou o Vermelho (fúria)? Treta das Cores: cada semana, duas cores brigam por uma jogada."
+        }
+      ],
       "passos": [
-        "Marque só os artistas que toparam.",
-        "Cole a legenda e fixe o comentário (saem com o carrossel)."
+        "Poste com um som de duelo em alta da biblioteca do TikTok, entre 15% e 20% do volume.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixe o comentário.",
+        "Se os vídeos da gravação não chegarem, poste o vídeo mudo com música em alta.",
+        "Acabamento Picsart pendente: sai junto com a narração."
+      ]
+    },
+    {
+      "id": "maiscara-reels",
+      "hora": "12:00",
+      "rede": "Reels",
+      "titulo": "Extra: Reels \"Procurei a carta mais cara da LigaFest\"",
+      "oQue": "Peça extra no lugar do carrossel das cartas assinadas (já saiu no Reel de domingo). Contagem regressiva loja por loja até a campeã: por que vale tanto e como funciona no deck. Sai às 12h, antes do plantão da atualização do Commander (13h10). O vídeo e a legenda entram aqui quando as fotos chegarem na Picsart.",
+      "passos": [
+        "Suba hoje à noite na Picsart as fotos das cartas mais caras de cada loja, com o preço legível e o nome da loja.",
+        "Marque as lojas no vídeo.",
+        "Cole a legenda e fixe o comentário quando estiverem aqui."
+      ]
+    },
+    {
+      "id": "maiscara-tiktok",
+      "hora": "15:30",
+      "rede": "TikTok",
+      "titulo": "Extra: TikTok da carta mais cara da LigaFest",
+      "oQue": "O mesmo vídeo do Reels das 12h.",
+      "passos": [
+        "Poste com o áudio original e cole a legenda."
       ]
     },
     {
@@ -74,36 +115,6 @@
         "Nas cenas dos personagens, mude o tom: o Preto grave e debochado, o Vermelho alto e impaciente.",
         "Tenha à mão uma carta preta e uma vermelha (um Pântano e uma Montanha servem) para as cenas 1 e 5.",
         "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-14\"."
-      ]
-    },
-    {
-      "id": "tiktok",
-      "hora": "11:30",
-      "rede": "TikTok",
-      "titulo": "TikTok: Treta das Cores #3, Vader preto ou vermelho",
-      "oQue": "Esquete da Treta das Cores com o Vader: o Preto e o Vermelho brigam, o Rosewater dá o veredito e a resposta é Rakdos. Sem imagem do Vader, só as cores e a carta.",
-      "arquivos": [
-        {
-          "nome": "Vídeo (mudo até chegar a narração)",
-          "url": "https://fontedemana.com.br/pauta/2026-12-14/tiktok/tiktok-mudo.mp4"
-        }
-      ],
-      "textos": [
-        {
-          "rotulo": "Legenda",
-          "texto": "Commander e Star Wars: o Darth Vader no Magic seria preto ou vermelho?\n\nO Preto diz que é ambição e poder a qualquer custo. O Vermelho diz que é raiva e paixão. O Mark Rosewater, designer-chefe do Magic, já respondeu no blog dele: depende da época, mas a versão mais icônica é preto e vermelho.\n\nNa mesa, preto e vermelho juntos é Rakdos. Rakdos, Lord of Riots custa US$ 2,17 (R$ 12,46) e comanda mais de 11 mil decks no EDHREC.\n\nNessa treta, quem tinha razão: o Preto ou o Vermelho?\n\nFontes: blog do Mark Rosewater (via Popverse), Scryfall, EDHREC. Reais pela cotação de 11 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
-        },
-        {
-          "rotulo": "Comentário fixado",
-          "texto": "Nessa treta, quem tinha razão: o Preto (ambição) ou o Vermelho (fúria)? Treta das Cores: cada semana, duas cores brigam por uma jogada."
-        }
-      ],
-      "passos": [
-        "Poste com um som de duelo em alta da biblioteca do TikTok, entre 15% e 20% do volume.",
-        "Voz própria não precisa de rótulo de IA.",
-        "Fixe o comentário.",
-        "Se os vídeos da gravação não chegarem, poste o vídeo mudo com música em alta.",
-        "Acabamento Picsart pendente: sai junto com a narração."
       ]
     }
   ]
