@@ -3,57 +3,109 @@
   "fx": null,
   "avisos": [
     {
-      "id": "ligafest-reels",
-      "hora": "11:00",
-      "rede": "Reels",
-      "titulo": "Extra: Reels com a Nathanna na LigaFest (collab), #3 da série",
-      "oQue": "Peça extra; o Debate do dia continua. O vídeo é montado com as gravações de sábado e o link entra aqui quando ficar pronto. Poste assim que estiver pronto, enquanto o evento está acontecendo. A legenda é ajustada às respostas dela.",
-      "textos": [
+      "id": "ligafest-stories-manha",
+      "hora": "09:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories: ontem na LigaFest, hoje é o último dia",
+      "oQue": "Uma tela com as 3 cartas assinadas e o nome de cada artista, avisando o Reel das 11h. Às 11h, repostar o Reel nos Stories.",
+      "arquivos": [
         {
-          "rotulo": "Legenda",
-          "texto": "Reencontrei a Nathanna Érica na LigaFest: goblin ou fada, qual deu mais trabalho para recortar? Ela responde no vídeo.\n\nÉ o #3 da série As cartas da Nathanna, que teve o Chefe Goblin na terça e a Fada Macabra na sexta. Hoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita.\n\nArte e entrevista: @theartofnathannaerica\n\nMais no fontedemana.com.br\n\n#ligafest #mtg #commander\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
-        },
-        {
-          "rotulo": "Comentário fixado",
-          "texto": "Que carta você levaria para a Nathanna autografar? Mais em fontedemana.com.br"
+          "nome": "Tela do Stories",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/ligafest/stories-dia2.png"
         }
       ],
       "passos": [
-        "Convide @theartofnathannaerica como colaboradora.",
+        "Poste a tela e marque os três artistas.",
+        "Às 11h, depois do Reel, compartilhe o Reel nos Stories."
+      ]
+    },
+    {
+      "id": "ligafest-reels",
+      "hora": "11:00",
+      "rede": "Reels",
+      "titulo": "Extra: Reels do dia 1 da LigaFest, 3 cartas assinadas",
+      "oQue": "Peça extra; o Debate do dia continua. Troca o Reel com a Nathanna (não houve gravação com ela). O vídeo está pronto, montado na Picsart com o seu material de sábado: as mãos assinando, as 3 cartas com o nome de cada artista, os estandes e você no dado da Central. Poste às 11h, com o evento acontecendo.",
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Dia 1 da LigaFest: três ilustradores brasileiros de Magic assinaram as minhas cartas.\n\nSplinter Twin, da Special Guests, assinada pela Marina Banker.\nKonstrari Charm, de Reality Fracture, assinada pelo Matheus Graef.\nChefe Goblin, a carta da Nathanna Érica que abriu a série na terça, agora autografada (@theartofnathannaerica).\n\nE no estande da Central Acessórios ainda acertei o 12 no dado.\n\nHoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita.\n\nMais no fontedemana.com.br\n\n#ligafest #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Qual carta você levaria para assinar? Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Capa: o quadro da Splinter Twin assinada (arquivo da capa).",
+        "Marque a Marina Banker, o Matheus Graef e @theartofnathannaerica no vídeo.",
         "Localização: Centro de Convenções Frei Caneca.",
+        "Música, se quiser: aba Royalty free, volume baixo, sem cobrir a sua fala no fim.",
         "Cole a legenda e fixe o comentário."
+      ],
+      "arquivos": [
+        {
+          "nome": "Reels do dia 1 da LigaFest (29 s)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/ligafest/ligafest-dia1.mp4"
+        },
+        {
+          "nome": "Capa (Splinter Twin assinada)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/ligafest/capa-dia1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: nave ou dragão? Magic no espaço",
+      "oQue": "Debate da semana #3 em vídeo, com você na abertura e no fecho. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok (narrado)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander e Magic no espaço: nave ou dragão, qual Magic você quer na mesa? Três coleções no espaço em três anos: Edge of Eternities (2025), Star Trek (2026) e Star Wars (2027).\n\nNo mesmo período, os planos de fantasia do próprio Magic foram cinco: Tarkir, Lorwyn, Strixhaven, Reality Fracture e Nauctis.\n\nNave: o espaço trouxe mecânica nova e fã de ficção científica. Dragão: Magic nasceu na fantasia, e teve crítica achando o jogo no espaço lento.\n\nFontes: Scryfall, Wizards of the Coast, GamesRadar e AV Club. Mais no fontedemana.com.br\n\n#edgeofeternities #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Nave ou dragão: qual Magic você quer na mesa? Todo domingo tem um Debate da semana. Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Poste com som em alta entre 15% e 20% de volume, pela biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixe o comentário."
       ]
     },
     {
       "id": "ligafest-tiktok",
       "hora": "13:30",
       "rede": "TikTok",
-      "titulo": "Extra: TikTok com a Nathanna na LigaFest",
+      "titulo": "Extra: TikTok do dia 1 da LigaFest",
       "oQue": "O mesmo vídeo do Reels, com a mesma legenda.",
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Reencontrei a Nathanna Érica na LigaFest: goblin ou fada, qual deu mais trabalho para recortar? Ela responde no vídeo.\n\nÉ o #3 da série As cartas da Nathanna, que teve o Chefe Goblin na terça e a Fada Macabra na sexta. Hoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita.\n\nArte e entrevista: @theartofnathannaerica\n\nMais no fontedemana.com.br\n\n#ligafest #mtg #commander\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "Dia 1 da LigaFest: três ilustradores brasileiros de Magic assinaram as minhas cartas.\n\nSplinter Twin, da Special Guests, assinada pela Marina Banker.\nKonstrari Charm, de Reality Fracture, assinada pelo Matheus Graef.\nChefe Goblin, a carta da Nathanna Érica que abriu a série na terça, agora autografada.\n\nE no estande da Central Acessórios ainda acertei o 12 no dado.\n\nHoje é o último dia da LigaFest, no Centro de Convenções Frei Caneca, com entrada gratuita.\n\nMais no fontedemana.com.br\n\n#ligafest #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         },
         {
           "rotulo": "Comentário fixado",
-          "texto": "Que carta você levaria para a Nathanna autografar? Mais em fontedemana.com.br"
+          "texto": "Qual carta você levaria para assinar? Mais em fontedemana.com.br"
         }
       ],
       "passos": [
         "Poste com o áudio original.",
         "Cole a legenda e fixe o comentário."
-      ]
-    },
-    {
-      "id": "ligafest-enviar-cartas",
-      "hora": "21:45",
-      "rede": "Gravação",
-      "titulo": "Mandar as fotos das cartas assinadas para o carrossel de segunda",
-      "oQue": "Mande na conversa com o Claude a foto de cada carta assinada (Splinter Twin, Konstrari Charm, Hellkite Courser e o que mais conseguir) e as fotos dos artistas assinando, se eles toparam. O carrossel sai na segunda às 16:30.",
-      "passos": [
-        "Uma foto por carta, na vertical e em fundo liso.",
-        "Diga quais artistas toparam ser marcados e o @ de cada um."
+      ],
+      "arquivos": [
+        {
+          "nome": "Reels do dia 1 da LigaFest (29 s)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-13/ligafest/ligafest-dia1.mp4"
+        }
       ]
     },
     {
@@ -118,31 +170,14 @@
       ]
     },
     {
-      "id": "tiktok",
-      "hora": "11:30",
-      "rede": "TikTok",
-      "titulo": "TikTok: nave ou dragão? Magic no espaço",
-      "oQue": "Debate da semana #3 em vídeo, com você na abertura e no fecho. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
-      "arquivos": [
-        {
-          "nome": "Vídeo do TikTok (narrado)",
-          "url": "https://fontedemana.com.br/pauta/2026-12-13/tiktok/tiktok-narrado.mp4"
-        }
-      ],
-      "textos": [
-        {
-          "rotulo": "Legenda",
-          "texto": "Commander e Magic no espaço: nave ou dragão, qual Magic você quer na mesa? Três coleções no espaço em três anos: Edge of Eternities (2025), Star Trek (2026) e Star Wars (2027).\n\nNo mesmo período, os planos de fantasia do próprio Magic foram cinco: Tarkir, Lorwyn, Strixhaven, Reality Fracture e Nauctis.\n\nNave: o espaço trouxe mecânica nova e fã de ficção científica. Dragão: Magic nasceu na fantasia, e teve crítica achando o jogo no espaço lento.\n\nFontes: Scryfall, Wizards of the Coast, GamesRadar e AV Club. Mais no fontedemana.com.br\n\n#edgeofeternities #commander #mtg"
-        },
-        {
-          "rotulo": "Comentário fixado",
-          "texto": "Nave ou dragão: qual Magic você quer na mesa? Todo domingo tem um Debate da semana. Mais em fontedemana.com.br"
-        }
-      ],
+      "id": "ligafest-enviar-cartas",
+      "hora": "21:45",
+      "rede": "Gravação",
+      "titulo": "Mandar as fotos das cartas assinadas para o carrossel de segunda",
+      "oQue": "Mande na conversa com o Claude a foto de cada carta assinada (Splinter Twin, Konstrari Charm, Hellkite Courser e o que mais conseguir) e as fotos dos artistas assinando, se eles toparam. O carrossel sai na segunda às 16:30.",
       "passos": [
-        "Poste com som em alta entre 15% e 20% de volume, pela biblioteca do TikTok.",
-        "Voz própria não precisa de rótulo de IA.",
-        "Fixe o comentário."
+        "Uma foto por carta, na vertical e em fundo liso.",
+        "Diga quais artistas toparam ser marcados e o @ de cada um."
       ]
     }
   ]
