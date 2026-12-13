@@ -1,0 +1,48 @@
+{
+  "data": "2026-12-14",
+  "pilar": "todamesa",
+  "item": "O que faz board wipe e pede desculpa",
+  "tema": "Toda mesa tem um #5: o que faz board wipe e pede desculpa",
+  "cartas": ["Wrath of God", "Farewell", "Armageddon"],
+  "fx": "Valores em reais pela cotação de 11 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "W", "chip": "Toda mesa tem um #5", "kicker": "Commander", "titulo": "O que faz board wipe e <b>pede desculpa</b>",
+             "sub": "Ele limpa a mesa de todo mundo e passa o resto do turno se explicando. <b>Precisa?</b>",
+             "arte": "pauta/2026-12-14/original/arte.jpg", "credito": "Arte: Wrath of God, Willian Murai"},
+    "cartoes": [
+      {"cor": "W", "titulo": "O que ele sempre diz",
+       "itens": [
+         {"cor": "W", "html": "\"Gente, desculpa. <b>De verdade.</b>\""},
+         {"cor": "W", "html": "\"Juro que eu não queria fazer isso.\""},
+         {"cor": "W", "html": "\"Se ajuda, eu perdi <b>mais criatura</b> que vocês.\""}
+       ],
+       "nota": {"rotulo": "E aí", "texto": "ele joga a mesma carta de novo duas rodadas depois."},
+       "fonte": "Fonte: observação de mesa"},
+      {"cor": "W", "titulo": "A carta que ele adora", "carta": "pauta/2026-12-14/original/carta-1.jpg",
+       "itens": [
+         {"cor": "W", "html": "Wrath of God destrói <b>todas as criaturas</b> por 4 manas, e nenhuma pode ser regenerada."},
+         {"cor": "W", "html": "Está em <b>mais de 210 mil decks</b> no EDHREC. US$ 3,71 (R$ 21,30)."}
+       ],
+       "fx": "Reais pela cotação de 11 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: Scryfall e EDHREC, dez 2026"},
+      {"cor": "U", "titulo": "Board wipe é proibido?",
+       "itens": [
+         {"cor": "U", "html": "Não. Os brackets do Commander <b>não vetam</b> board wipe de criaturas em nenhum nível."},
+         {"cor": "B", "html": "O que os brackets 1 a 3 vetam é destruir <b>terreno em massa</b>, como Armageddon."},
+         {"cor": "R", "html": "Exceção: Farewell virou Game Changer em fevereiro e só entra do <b>bracket 3</b> para cima."}
+       ],
+       "fonte": "Fonte: Wizards, Commander Brackets (2025 e fev 2026)"},
+      {"cor": "G", "titulo": "Dica de mesa",
+       "itens": [
+         {"cor": "G", "html": "Troque o pedido de desculpa pelo <b>motivo</b>: diga qual ameaça o wipe parou."},
+         {"cor": "G", "html": "Deck com muito wipe? Fale <b>antes da partida</b>, na conversa sobre o bracket do deck."}
+       ],
+       "nota": {"rotulo": "Resumo", "texto": "wipe faz parte do jogo, a surpresa é que incomoda."},
+       "fonte": "Fonte: Wizards, Commander Brackets"}
+    ],
+    "cta": {"pergunta": "Na sua mesa, board wipe <b>pede desculpa</b> ou não?", "quando": "Depois de limpar a mesa de todo mundo", "salvar": "Guarde para a próxima vez que alguém reclamar do seu wipe"}
+  },
+  "legenda": "Commander: toda mesa tem um jogador que faz board wipe e pede desculpa. Precisa?\n\nEle joga Wrath of God, limpa a mesa de todo mundo e passa o resto do turno se explicando. A carta está em mais de 210 mil decks no EDHREC e custa US$ 3,71 (R$ 21,30).\n\nE não é carta proibida: os brackets do Commander não vetam board wipe de criaturas. O que os brackets 1 a 3 vetam é destruir terreno em massa. A exceção é Farewell, que virou Game Changer em fevereiro.\n\nDica de mesa: troque o pedido de desculpa pelo motivo, qual ameaça o wipe parou.\n\nNa sua mesa, board wipe pede desculpa ou não?\n\nFontes: Wizards (Commander Brackets), Scryfall, EDHREC. Valores em reais pela cotação de 11 dez (Banco Central, PTAX).\nTodo dia tem Magic em fontedemana.com.br\n\n#boardwipe #commander #mtg",
+  "threads": {"texto": "Board wipe não precisa de pedido de desculpa.\n\nToda mesa tem aquele jogador que joga Wrath of God e passa o resto do turno se explicando. Só que wipe de criatura é liberado em todos os brackets do Commander; o que a Wizards veta nos brackets 1 a 3 é destruir terreno em massa.\n\nTem quem ache que pedir desculpa é educação e tem quem ache que é só o jogo. Na sua mesa, quem faz o wipe se explica ou só passa o turno?", "obs": "Enquete com duas opções: Se explica ou Só passa o turno"},
+  "enquete": {"pergunta": "Board wipe pede desculpa?", "opcoes": ["Sim, é educação", "Não, é o jogo"]}
+}
