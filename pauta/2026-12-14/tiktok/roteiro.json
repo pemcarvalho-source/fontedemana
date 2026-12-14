@@ -1,96 +1,83 @@
 {
- "data": "2026-12-14",
- "pilar": "treta",
- "tema": "Treta das Cores #3: o Darth Vader no Magic é preto ou vermelho?",
- "item": null,
- "arte": "pauta/2026-12-14/tiktok/arte.jpg",
- "carta": "pauta/2026-12-14/tiktok/carta.jpg",
- "credito": "Arte: Rakdos, Lord of Riots, Yigit Koroglu",
- "fx": "Reais pela cotação de 11 dez (Banco Central, PTAX)",
- "mesa": {
-  "cima": "preto",
-  "baixo": "vermelho",
-  "cartas": {
-   "cima": "pauta/2026-12-14/tiktok/carta-2.jpg",
-   "baixo": "pauta/2026-12-14/tiktok/carta-3.jpg"
-  }
- },
- "legenda": "Commander e Star Wars: o Darth Vader no Magic seria preto ou vermelho?\n\nO Preto diz que é ambição e poder a qualquer custo. O Vermelho diz que é raiva e paixão. O Mark Rosewater, designer-chefe do Magic, já respondeu no blog dele: depende da época, mas a versão mais icônica é preto e vermelho.\n\nNa mesa, preto e vermelho juntos é Rakdos. Rakdos, Lord of Riots custa US$ 2,17 (R$ 12,46) e comanda mais de 11 mil decks no EDHREC.\n\nNessa treta, quem tinha razão: o Preto ou o Vermelho?\n\nFontes: blog do Mark Rosewater (via Popverse), Scryfall, EDHREC. Reais pela cotação de 11 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
- "comentario": "Nessa treta, quem tinha razão: o Preto (ambição) ou o Vermelho (fúria)? Treta das Cores: cada semana, duas cores brigam por uma jogada.",
- "cenas": [
-  {
-   "tipo": "rosto",
-   "cor": "M",
-   "chip": "Treta das Cores #3",
-   "kicker": "Star Wars no Magic",
-   "titulo": "Vader: preto ou vermelho?",
-   "sub": "Duas cores brigam pelo vilão mais famoso da galáxia.",
-   "narracao": "Darth Vader no Magic: preto ou vermelho?",
-   "gravar": "Olha para a câmera com uma carta preta numa mão e uma vermelha na outra; levanta uma de cada vez na pergunta",
-   "segundos": 3.2
+  "data": "2026-12-14",
+  "pilar": "treta",
+  "tema": "Treta das Cores #3: o Darth Vader no Magic é preto ou vermelho?",
+  "item": null,
+  "arte": "pauta/2026-12-14/tiktok/arte.jpg",
+  "carta": "pauta/2026-12-14/tiktok/carta.jpg",
+  "credito": "Arte: Rakdos, Lord of Riots, Yigit Koroglu",
+  "fx": "Reais pela cotação de 11 dez (Banco Central, PTAX)",
+  "mesa": {
+    "cima": "preto",
+    "baixo": "vermelho",
+    "cartas": {
+      "cima": "pauta/2026-12-14/tiktok/carta-2.jpg",
+      "baixo": "pauta/2026-12-14/tiktok/carta-3.jpg"
+    }
   },
-  {
-   "tipo": "texto",
-   "cor": "B",
-   "chip": "O Preto",
-   "kicker": "Ambição a qualquer custo",
-   "titulo": "Poder acima de tudo. Ele é meu.",
-   "personagem": "preto",
-   "humor": "debochado",
-   "mesa": {},
-   "narracao": "Ambição, poder a qualquer custo, lado sombrio. Esse aí é meu.",
-   "sub": "O lado sombrio é ambição pura.",
-   "segundos": 4.7
-  },
-  {
-   "tipo": "texto",
-   "cor": "R",
-   "chip": "O Vermelho",
-   "kicker": "Paixão e fúria",
-   "titulo": "Virou Vader na raiva. Vermelho!",
-   "personagem": "vermelho",
-   "humor": "impaciente",
-   "mesa": {},
-   "narracao": "Ele virou Vader num acesso de raiva. Isso é paixão. Vermelho puro!",
-   "sub": "Paixão e emoção mandam nele.",
-   "segundos": 5
-  },
-  {
-   "tipo": "texto",
-   "cor": "B",
-   "chip": "O Preto",
-   "kicker": "Controle frio",
-   "titulo": "Enforca sem encostar. Preto.",
-   "personagem": "preto",
-   "humor": "debochado",
-   "mesa": {},
-   "narracao": "Ele enforca gente sem encostar. Isso é controle, querido. Preto.",
-   "sub": "Força à distância é controle.",
-   "segundos": 4.3
-  },
-  {
-   "tipo": "rosto",
-   "cor": "M",
-   "chip": "Veredito",
-   "kicker": "Mark Rosewater, no blog",
-   "titulo": "Os dois: preto e vermelho",
-   "sub": "Depende da época, mas o Vader mais icônico é preto e vermelho.",
-   "narracao": "O Rosewater respondeu: os dois. O Vader mais icônico é preto e vermelho.",
-   "gravar": "Volta para a câmera, junta as duas cartas na mão e mostra as duas lado a lado, com cara de juiz",
-   "segundos": 5.4
-  },
-  {
-   "tipo": "carta",
-   "cor": "M",
-   "chip": "Ou seja, Rakdos",
-   "kicker": "Preto e vermelho na mesa",
-   "carta": "pauta/2026-12-14/tiktok/carta-1.jpg",
-   "valor": "US$ 2,17",
-   "real": "(R$ 12,46)",
-   "sub": "Só entra se alguém já perdeu vida",
-   "fonte": "Scryfall e EDHREC, dez 2026",
-   "narracao": "Ou seja, Rakdos. Esse demônio comanda mais de 11 mil decks e só entra depois de sangue.",
-   "segundos": 6.9
-  }
- ]
+  "legenda": "Commander e Star Wars: o Darth Vader no Magic seria preto ou vermelho?\n\nO Preto diz que é ambição e poder a qualquer custo. O Vermelho diz que é raiva e paixão. O Mark Rosewater, designer-chefe do Magic, já respondeu no blog dele: depende da época, mas a versão mais icônica é preto e vermelho.\n\nNa mesa, preto e vermelho juntos é Rakdos. Rakdos, Lord of Riots custa US$ 2,17 (R$ 12,46) e comanda mais de 11 mil decks no EDHREC.\n\nNessa treta, quem tinha razão: o Preto ou o Vermelho?\n\nFontes: blog do Mark Rosewater (via Popverse), Scryfall, EDHREC. Reais pela cotação de 11 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+  "comentario": "Nessa treta, quem tinha razão: o Preto (ambição) ou o Vermelho (fúria)? Treta das Cores: cada semana, duas cores brigam por uma jogada.",
+  "cenas": [
+    {
+      "tipo": "rosto",
+      "cor": "M",
+      "chip": "Treta das Cores #3",
+      "kicker": "Star Wars no Magic",
+      "titulo": "Vader: preto ou vermelho?",
+      "sub": "Duas cores brigam pelo vilão mais famoso da galáxia.",
+      "narracao": "Darth Vader no Magic: preto ou vermelho?",
+      "gravar": "Olha para a câmera com uma carta preta numa mão e uma vermelha na outra; levanta uma de cada vez na pergunta",
+      "segundos": 3.2
+    },
+    {
+      "tipo": "texto",
+      "cor": "B",
+      "chip": "O Preto",
+      "kicker": "Ambição a qualquer custo",
+      "titulo": "Poder acima de tudo. Ele é meu.",
+      "personagem": "preto",
+      "humor": "debochado",
+      "mesa": {},
+      "narracao": "Ambição, poder a qualquer custo, lado sombrio. Esse aí é meu.",
+      "sub": "O lado sombrio é ambição pura.",
+      "segundos": 4.7
+    },
+    {
+      "tipo": "texto",
+      "cor": "R",
+      "chip": "O Vermelho",
+      "kicker": "Paixão e fúria",
+      "titulo": "Virou Vader na raiva. Vermelho!",
+      "personagem": "vermelho",
+      "humor": "impaciente",
+      "mesa": {},
+      "narracao": "Ele virou Vader num acesso de raiva. Isso é paixão. Vermelho puro!",
+      "sub": "Paixão e emoção mandam nele.",
+      "segundos": 5
+    },
+    {
+      "tipo": "rosto",
+      "cor": "M",
+      "chip": "Veredito",
+      "kicker": "Mark Rosewater, no blog",
+      "titulo": "Os dois: preto e vermelho",
+      "sub": "Depende da época, mas o Vader mais icônico é preto e vermelho.",
+      "narracao": "O Rosewater respondeu: os dois. Preto e vermelho é o Vader icônico.",
+      "gravar": "Volta para a câmera, junta as duas cartas na mão e mostra as duas lado a lado, com cara de juiz",
+      "segundos": 5.4
+    },
+    {
+      "tipo": "carta",
+      "cor": "M",
+      "chip": "Ou seja, Rakdos",
+      "kicker": "Preto e vermelho na mesa",
+      "carta": "pauta/2026-12-14/tiktok/carta-1.jpg",
+      "valor": "US$ 2,17",
+      "real": "(R$ 12,46)",
+      "sub": "Só entra se alguém já perdeu vida",
+      "fonte": "Scryfall e EDHREC, dez 2026",
+      "narracao": "Ou seja, Rakdos. Esse demônio comanda mais de 11 mil decks e só entra depois de sangue.",
+      "segundos": 6.9
+    }
+  ]
 }
