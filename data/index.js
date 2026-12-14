@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Mana Vault",
   "The One Ring",
   "Blasphemous Act",
   "Koma, World-Eater",
@@ -68,6 +69,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 70,
+   "date": "2026-12-14",
+   "dateLabel": "Segunda-feira, 14 de dezembro de 2026",
+   "head": "Atualização do Commander sai hoje às 13h, com mais de 9 mil palavras",
+   "biome": "U"
+  },
   {
    "n": 69,
    "date": "2026-12-13",
@@ -277,13 +285,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Sábado, 14 de novembro de 2026",
    "head": "Weekly Winners: Urza dobra de preço com os Borg e Uchuulon sobe 48%",
    "biome": "B"
-  },
-  {
-   "n": 39,
-   "date": "2026-11-13",
-   "dateLabel": "Sexta, 13 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "R"
   }
  ]
 };
