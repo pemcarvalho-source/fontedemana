@@ -1,0 +1,138 @@
+{
+  "data": "2026-12-14",
+  "evento": "ban-commander-dez",
+  "tipo": "ban",
+  "tema": "Commander de dezembro: Griselbrand e Sylvan Primordial liberados",
+  "fonte": {
+    "nome": "Wizards of the Coast",
+    "url": "https://magic.wizards.com/it/news/announcements/commander-banned-and-restricted-december-14-2026"
+  },
+  "cartas": [
+    "Griselbrand",
+    "Sylvan Primordial",
+    "Entomb",
+    "Demonic Consultation",
+    "Tainted Pact",
+    "Displacer Kitten",
+    "Mana Drain",
+    "Mox Opal",
+    "Mox Amber",
+    "Gemstone Caverns",
+    "Biorhythm",
+    "Coalition Victory",
+    "Consecrated Sphinx",
+    "Panoptic Mirror",
+    "Rhystic Study",
+    "Iona, Shield of Emeria",
+    "Jeweled Lotus",
+    "Thassa's Oracle"
+  ],
+  "fx": null,
+  "carrossel": {
+    "capa": {
+      "cor": "B",
+      "chip": "Saiu agora",
+      "kicker": "Commander, 14 dez",
+      "titulo": "Griselbrand e Sylvan Primordial <b>liberados</b>",
+      "sub": "Nenhum ban novo. <b>10 cartas</b> entram nos Game Changers, 4 saem, e os brackets ganham nomes novos.",
+      "arte": "pauta/2026-12-14/plantao/arte.jpg",
+      "credito": "Arte: Griselbrand, de Igor Kieryluk"
+    },
+    "cartoes": [
+      {
+        "cor": "B",
+        "titulo": "Griselbrand volta",
+        "carta": "pauta/2026-12-14/plantao/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "B",
+            "html": "Banido desde 2012, volta já como <b>Game Changer</b>. O painel chama de a liberação mais arriscada"
+          },
+          {
+            "cor": "B",
+            "html": "Motivo: hoje a vida cai mais rápido na mesa e os <b>brackets</b> limitam onde ele aparece"
+          }
+        ],
+        "fonte": "Fonte: Wizards, 14 dez"
+      },
+      {
+        "cor": "G",
+        "titulo": "Sylvan Primordial volta",
+        "carta": "pauta/2026-12-14/plantao/carta-2.jpg",
+        "itens": [
+          {
+            "cor": "G",
+            "html": "Banido desde 2014, também entra como <b>Game Changer</b>: fica fora do Bracket 2"
+          },
+          {
+            "cor": "G",
+            "html": "Motivo: o formato já tem sete manas mais fortes, e conjurar ele do jeito justo virou jogada divertida"
+          }
+        ],
+        "fonte": "Fonte: Wizards, 14 dez"
+      },
+      {
+        "cor": "R",
+        "titulo": "Game Changers: entra e sai",
+        "itens": [
+          {
+            "cor": "R",
+            "html": "Entram: <b>Entomb, Demonic Consultation, Tainted Pact, Mana Drain</b> e <b>Displacer Kitten</b>"
+          },
+          {
+            "cor": "R",
+            "html": "Mana rápida que entra: <b>Mox Opal, Mox Amber</b> e <b>Gemstone Caverns</b>"
+          },
+          {
+            "cor": "R",
+            "html": "Saem: <b>Biorhythm, Coalition Victory, Consecrated Sphinx</b> e <b>Panoptic Mirror</b>"
+          }
+        ],
+        "nota": {
+          "rotulo": "Fica como está",
+          "texto": "Rhystic Study segue legal, Iona e Jeweled Lotus seguem banidas"
+        },
+        "fonte": "Fonte: Wizards, 14 dez"
+      },
+      {
+        "cor": "U",
+        "titulo": "Brackets com nomes novos",
+        "itens": [
+          {
+            "cor": "U",
+            "html": "1 Exhibition, 2 <b>Battlecruiser</b>, 3 <b>Clash</b>, 4 <b>High-Power</b>, 5 <b>Unlimited</b>"
+          },
+          {
+            "cor": "U",
+            "html": "Bracket 3: até <b>3</b> Game Changers, sem mana rápida. Bracket 4: até <b>6</b>, no máximo 3 de mana rápida"
+          },
+          {
+            "cor": "U",
+            "html": "Os antigos 4 e 5 viram o novo <b>5</b>, sem restrição nenhuma e com o cEDH dentro"
+          }
+        ],
+        "nota": {
+          "rotulo": "Próxima revisão",
+          "texto": "8 de março de 2027, logo depois da MagicCon: Detroit"
+        },
+        "fonte": "Fonte: Wizards, 14 dez"
+      }
+    ],
+    "cta": {
+      "pergunta": "Griselbrand liberado: você colocaria ele nas suas 99?",
+      "quando": "Amanhã às 6h, a edição completa",
+      "salvar": "Salva para conferir os brackets novos na hora de montar"
+    }
+  },
+  "legenda": "Atualização do Commander de 14/12: Griselbrand e Sylvan Primordial estão liberados, os dois já como Game Changers. Nenhuma carta nova foi banida.\n\nNos Game Changers entram Entomb, Demonic Consultation, Tainted Pact, Mana Drain, Displacer Kitten, Mox Opal, Mox Amber e Gemstone Caverns. Saem Biorhythm, Coalition Victory, Consecrated Sphinx e Panoptic Mirror.\n\nOs brackets mudam de nome: Exhibition, Battlecruiser, Clash, High-Power e Unlimited. No 3 cabem até 3 Game Changers sem mana rápida, no 4 até 6. Os antigos 4 e 5 viram o novo 5.\n\nRhystic Study segue legal, e Iona e Jeweled Lotus seguem banidas. A próxima revisão é em 8 de março de 2027.\n\nGriselbrand liberado: você colocaria ele nas suas 99?\n\nAmanhã às 6h, a edição completa em fontedemana.com.br\n\n#gamechangers #commander #mtg",
+  "threads": {
+    "texto": "Saiu a atualização do Commander: Griselbrand e Sylvan Primordial estão liberados, já como Game Changers. Nenhum ban novo. Entram nos Game Changers Entomb, Mana Drain, Displacer Kitten, Mox Opal e mais 4. Saem Consecrated Sphinx, Biorhythm, Coalition Victory e Panoptic Mirror. Os brackets ganham nomes novos e os antigos 4 e 5 viram um só.\nGriselbrand nas suas 99?\nAmanhã às 6h, a edição completa em fontedemana.com.br"
+  },
+  "enquete": {
+    "pergunta": "Griselbrand liberado no Commander: acertaram?",
+    "opcoes": [
+      "Acertaram",
+      "Vai dar ruim"
+    ]
+  }
+}
