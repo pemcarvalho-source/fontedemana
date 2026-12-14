@@ -1,14 +1,14 @@
 {
  "data": "2026-12-15",
  "pilar": "lore",
- "tema": "Vocês escolheram inseto: a Grist, the Hunger Tide é a comandante do próximo deck",
+ "tema": "Vocês escolheram inseto: a Grist nasceu larva e virou um enxame planeswalker",
  "item": null,
  "arte": "pauta/2026-12-15/tiktok/arte.jpg",
  "carta": "pauta/2026-12-15/tiktok/carta.jpg",
  "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
- "fx": "Reais pela cotação de 11 dez (Banco Central, PTAX)",
- "legenda": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist, the Hunger Tide. Qual inseto não pode faltar num deck dela?\n\nGrist é uma planeswalker que, fora do campo, conta como uma criatura Inseto 1/1. Na história, ela é um organismo só e também a rainha da colmeia que forma o corpo dela. Comprei a minha na LigaFest, no estande da Xplace.\n\nFontes: Magic Story (Wizards), Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 11 dez (Banco Central, PTAX).\n\n#grist #commander #mtg",
- "comentario": "Qual inseto não pode faltar num deck da Grist? Sexta tem Chama o Juiz explicando como uma planeswalker vira comandante. Lore em 1 minuto conta as histórias do Multiverso.",
+ "fx": null,
+ "legenda": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist. Ela nasceu larva e virou uma planeswalker que é um enxame inteiro. Uma planeswalker pode ser comandante? Qual é o seu palpite?\n\nNa história, Grist começou como larva num plano que nunca foi revelado, comendo plantas e cadáveres. Saiu do casulo já planeswalker, e ninguém sabe ao certo de onde veio a centelha. Hoje ela não tem corpo fixo: se espalha pelos insetos do lugar, cresce a cada vítima e, quando chega num plano, um clarão no céu avisa os fazendeiros que a praga vem aí. Comprei a minha na LigaFest, no estande da Xplace. Sexta, no Chama o Juiz, eu explico como ela pode ser comandante.\n\nFontes: Magic Story (Wizards), Scryfall, mtg.wiki e Bell of Lost Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg",
+ "comentario": "Uma planeswalker pode ser comandante? Sim, não ou depende? Sexta, no Chama o Juiz, tem a resposta. Lore em 1 minuto conta as histórias do Multiverso.",
  "cenas": [
   {
    "tipo": "rosto",
@@ -30,53 +30,53 @@
    "segundos": 2.8
   },
   {
-   "tipo": "carta",
-   "cor": "M",
-   "chip": "A carta",
-   "kicker": "Planeswalker e inseto",
-   "carta": "pauta/2026-12-15/tiktok/carta-1.jpg",
-   "valor": "US$ 0,77",
-   "real": "(R$ 4,42)",
-   "sub": "Fora do campo, conta como Inseto 1/1",
-   "fonte": "Scryfall, dez 2026",
-   "narracao": "É planeswalker. Mas fora do campo, conta como inseto 1/1.",
-   "segundos": 4.3
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "Como tudo começou",
+   "titulo": "Ela nasceu larva",
+   "sub": "Num plano que ninguém conhece, comendo plantas e cadáveres",
+   "arte": "pauta/2026-12-15/tiktok/arte-3.jpg",
+   "credito": "Arte: Grist, Voracious Larva, Chris Rahn (Modern Horizons 3)",
+   "narracao": "Nasceu larva, num plano desconhecido, comendo plantas e cadáveres.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "O casulo",
+   "titulo": "Saiu do casulo planeswalker",
+   "sub": "A centelha veio de algo que ela comeu? Ou do mana preto? Ninguém sabe",
+   "arte": "pauta/2026-12-15/tiktok/arte-4.jpg",
+   "credito": "Arte: Grist, the Plague Swarm, Chris Rahn (Modern Horizons 3)",
+   "narracao": "Saiu do casulo planeswalker. A centelha? Talvez de algo que comeu.",
+   "segundos": 4.7
   },
   {
    "tipo": "texto",
    "cor": "M",
-   "kicker": "No campo",
-   "titulo": "Cria insetos e mói o grimório",
-   "sub": "Moeu um inseto? Ganha lealdade e repete. E ainda destrói criatura.",
-   "narracao": "No campo, cria insetos e mói. Moeu inseto, repete. E ainda destrói criatura.",
+   "kicker": "Sem corpo fixo",
+   "titulo": "Ela é o enxame",
+   "sub": "Se espalha pelos insetos do lugar e cresce a cada vítima",
+   "narracao": "Ela não tem corpo fixo: vira o enxame. Cada vítima deixa ela maior.",
    "segundos": 5.4
   },
   {
    "tipo": "texto",
    "cor": "M",
-   "kicker": "Na história",
-   "titulo": "Uma só e um enxame inteiro",
-   "sub": "Grist é um organismo e também a rainha da colmeia que forma o corpo dela",
-   "narracao": "Na história, ela é uma só e o enxame todo: a rainha da colmeia.",
-   "segundos": 5.8
-  },
-  {
-   "tipo": "texto",
-   "cor": "M",
-   "kicker": "De plano em plano",
-   "titulo": "Chega e monta um corpo novo",
-   "sub": "Em cada plano, ela se liga aos enxames de lá",
-   "narracao": "Chega num plano, junta os insetos de lá e monta um corpo novo.",
-   "segundos": 5.4
+   "kicker": "O aviso no céu",
+   "titulo": "Um clarão antes da praga",
+   "sub": "Quando ela chega num plano, os fazendeiros já sabem o que vem",
+   "narracao": "Quando ela chega, um clarão no céu avisa os fazendeiros: vem praga.",
+   "segundos": 5
   },
   {
    "tipo": "rosto",
    "cor": "U",
    "kicker": "Sexta no Chama o Juiz",
    "titulo": "Planeswalker pode ser comandante?",
-   "narracao": "Sexta eu explico como uma planeswalker vira comandante.",
-   "gravar": "Segura a Grist ao lado do rosto e levanta a sobrancelha no fim, como quem guarda um segredo.",
-   "segundos": 3.6
+   "narracao": "Planeswalker pode ser comandante? Sexta eu conto. Qual seu palpite?",
+   "gravar": "Segura a Grist ao lado do rosto, faz a pergunta olhando para a câmera e levanta a sobrancelha no fim.",
+   "segundos": 4.3
   }
  ]
 }

@@ -1,23 +1,63 @@
 {
   "data": "2026-12-15",
-  "fx": "Valores em reais pela cotação de 11 dez (Banco Central, PTAX).",
+  "fx": null,
   "avisos": [
     {
       "id": "gravacao",
       "dia": "2026-12-14",
-      "hora": "19:15",
+      "hora": "20:45",
       "rede": "Gravação",
       "titulo": "Gravar o vídeo de amanhã (você aparece)",
-      "oQue": "Lore em 1 minuto #2: a revelação do inseto que venceu a votação dos 1.000, a Grist, the Hunger Tide. Você aparece nas cenas 1, 2 e 7, com a Grist que comprou na LigaFest; nas outras, só a voz.",
-      "arquivos": [{"nome": "Vídeo mudo (para ver o ritmo)", "url": "https://fontedemana.com.br/pauta/2026-12-15/tiktok/tiktok-mudo.mp4"}],
+      "oQue": "Lore em 1 minuto #2, só a história da Grist: nasceu larva, saiu do casulo planeswalker, virou enxame e chega com um clarão no céu. Preço e habilidades ficam para sexta. Você aparece nas cenas 1, 2 e 7; se já gravou, as cenas 1 e 2 não mudaram, regrave da 3 à 7.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (para ver o ritmo)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-15/tiktok/tiktok-mudo.mp4"
+        }
+      ],
       "roteiro": [
-        {"cena": "Cena 1, rosto, uns 4 s", "tela": "Votação dos 1.000: Vocês escolheram inseto", "fala": "Vocês escolheram inseto. Meu próximo comandante é...", "como": "Rosto: carta virada para baixo na mão, olhando para a câmera com cara de suspense. Corta antes de mostrar."},
-        {"cena": "Cena 2, rosto, uns 3 s", "tela": "Comprei na LigaFest: Grist, the Hunger Tide", "fala": "Grist! Comprei na LigaFest, na Xplace.", "como": "Rosto: vira a Grist para a câmera, perto da lente, e segura uns 2 segundos parada para dar para ler."},
-        {"cena": "Cena 3, só a voz, uns 4 s", "tela": "A carta: fora do campo, conta como Inseto 1/1, US$ 0,77 (R$ 4,42)", "fala": "É planeswalker. Mas fora do campo, conta como inseto 1/1.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
-        {"cena": "Cena 4, só a voz, uns 5 s", "tela": "No campo: cria insetos e mói o grimório", "fala": "No campo, cria insetos e mói. Moeu inseto, repete. E ainda destrói criatura.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
-        {"cena": "Cena 5, só a voz, uns 6 s", "tela": "Na história: uma só e um enxame inteiro", "fala": "Na história, ela é uma só e o enxame todo: a rainha da colmeia.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
-        {"cena": "Cena 6, só a voz, uns 5 s", "tela": "De plano em plano: chega e monta um corpo novo", "fala": "Chega num plano, junta os insetos de lá e monta um corpo novo.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
-        {"cena": "Cena 7, rosto, uns 4 s", "tela": "Sexta no Chama o Juiz: planeswalker pode ser comandante?", "fala": "Sexta eu explico como uma planeswalker vira comandante.", "como": "Rosto: segura a Grist ao lado do rosto e levanta a sobrancelha no fim, como quem guarda um segredo."}
+        {
+          "cena": "Cena 1, rosto, uns 3 s",
+          "tela": "Votação dos 1.000: Vocês escolheram inseto",
+          "fala": "Vocês escolheram inseto. Meu próximo comandante é...",
+          "como": "Rosto: Carta virada para baixo na mão, olhando para a câmera com cara de suspense. Corta antes de mostrar."
+        },
+        {
+          "cena": "Cena 2, rosto, uns 3 s",
+          "tela": "Comprei na LigaFest: Grist, the Hunger Tide",
+          "fala": "Grist! Comprei na LigaFest, na Xplace.",
+          "como": "Rosto: Vira a Grist para a câmera, perto da lente, e segura uns 2 segundos parada para dar para ler."
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 4 s",
+          "tela": "Como tudo começou: Ela nasceu larva",
+          "fala": "Nasceu larva, num plano desconhecido, comendo plantas e cadáveres.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, só a voz, uns 5 s",
+          "tela": "O casulo: Saiu do casulo planeswalker",
+          "fala": "Saiu do casulo planeswalker. A centelha? Talvez de algo que comeu.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 5, só a voz, uns 5 s",
+          "tela": "Sem corpo fixo: Ela é o enxame",
+          "fala": "Ela não tem corpo fixo: vira o enxame. Cada vítima deixa ela maior.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 6, só a voz, uns 5 s",
+          "tela": "O aviso no céu: Um clarão antes da praga",
+          "fala": "Quando ela chega, um clarão no céu avisa os fazendeiros: vem praga.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 7, rosto, uns 4 s",
+          "tela": "Sexta no Chama o Juiz: Planeswalker pode ser comandante?",
+          "fala": "Planeswalker pode ser comandante? Sexta eu conto. Qual seu palpite?",
+          "como": "Rosto: Segura a Grist ao lado do rosto, faz a pergunta olhando para a câmera e levanta a sobrancelha no fim."
+        }
       ],
       "passos": [
         "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
@@ -34,12 +74,23 @@
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "TikTok: Grist, o inseto que venceu a votação",
-      "oQue": "Lore em 1 minuto #2: você revela a Grist, the Hunger Tide, a comandante votada nos 1.000, e conta quem ela é na carta e na história.",
-      "arquivos": [{"nome": "Vídeo do TikTok (mudo)", "url": "https://fontedemana.com.br/pauta/2026-12-15/tiktok/tiktok-mudo.mp4"}],
+      "titulo": "TikTok: a Grist nasceu larva e virou enxame",
+      "oQue": "Lore em 1 minuto #2: você revela a Grist, the Hunger Tide, a comandante votada nos 1.000, e conta a história dela, da larva à praga. Fecha com a pergunta de sexta: planeswalker pode ser comandante?",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok (mudo)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-15/tiktok/tiktok-mudo.mp4"
+        }
+      ],
       "textos": [
-        {"rotulo": "Legenda", "texto": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist, the Hunger Tide. Qual inseto não pode faltar num deck dela?\n\nGrist é uma planeswalker que, fora do campo, conta como uma criatura Inseto 1/1. Na história, ela é um organismo só e também a rainha da colmeia que forma o corpo dela. Comprei a minha na LigaFest, no estande da Xplace.\n\nFontes: Magic Story (Wizards), Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 11 dez (Banco Central, PTAX).\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."},
-        {"rotulo": "Comentário fixado", "texto": "Qual inseto não pode faltar num deck da Grist? Sexta tem Chama o Juiz explicando como uma planeswalker vira comandante. Lore em 1 minuto conta as histórias do Multiverso."}
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist. Ela nasceu larva e virou uma planeswalker que é um enxame inteiro. Uma planeswalker pode ser comandante? Qual é o seu palpite?\n\nNa história, Grist começou como larva num plano que nunca foi revelado, comendo plantas e cadáveres. Saiu do casulo já planeswalker, e ninguém sabe ao certo de onde veio a centelha. Hoje ela não tem corpo fixo: se espalha pelos insetos do lugar, cresce a cada vítima e, quando chega num plano, um clarão no céu avisa os fazendeiros que a praga vem aí. Comprei a minha na LigaFest, no estande da Xplace. Sexta, no Chama o Juiz, eu explico como ela pode ser comandante.\n\nFontes: Magic Story (Wizards), Scryfall, mtg.wiki e Bell of Lost Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Uma planeswalker pode ser comandante? Sim, não ou depende? Sexta, no Chama o Juiz, tem a resposta. Lore em 1 minuto conta as histórias do Multiverso."
+        }
       ],
       "passos": [
         "Postar com som em alta, volume entre 15% e 20%, pela biblioteca do TikTok.",
