@@ -1,0 +1,104 @@
+{
+ "n": 70,
+ "data": "14 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "titulo": "Atualização do Commander sai hoje às 13h",
+   "sub": "Gavin Verhey avisou: são <b>mais de 9 mil palavras</b>, com ban, desban, Game Changers e brackets na mesa. Ele pede leitura do texto inteiro.",
+   "credito": "Arte: Read the Runes, Alan Pollack"
+  },
+  "cartoes": [
+   {
+    "cor": "U",
+    "titulo": "Commander, hoje às 13h",
+    "itens": [
+     {"cor": "U", "html": "Sai por volta das <b>8h do Pacífico, 13h de Brasília</b>, nesta segunda."},
+     {"cor": "U", "html": "<b>Mais de 9 mil palavras</b>, escritas por Verhey e pelo painel do Commander."},
+     {"cor": "R", "html": "Ele pediu leitura do texto inteiro e respeito nas reações."},
+     {"cor": "B", "html": "Nenhuma decisão saiu antes. Rhystic Study e Jeweled Lotus seguem só como palpite."}
+    ],
+    "nota": {"rotulo": "Na sua mesa", "texto": "segure trocas e fichário até a tarde, porque o que entra nas 99 pode mudar."},
+    "fonte": "Fontes: MTG Insider, TheGamer e MTG Rocks"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Mana Vault",
+   "habilidades": [
+    {"rotulo": "Um vira três", "texto": "Paga 1, vira e ganha três manas incolores."},
+    {"rotulo": "Não desvira sozinho", "texto": "Fica virado. Para usar de novo, paga 4 no começo do seu turno."},
+    {"rotulo": "Dói enquanto virado", "texto": "Virado na sua compra, você toma 1 de dano."}
+   ],
+   "extra": "Game Changer, em <b>616.462 decks</b> no EDHREC. US$ 110,57 (R$ 634,75) no Scryfall. Reais: PTAX de 11 dez",
+   "credito": "Ilustração de Christine Choi"
+  },
+  "ban": {
+   "numero": "0",
+   "unidade": "DIAS",
+   "texto": "A atualização do Commander é hoje, por volta das 13h de Brasília: pode trazer ban, desban, Game Changers e brackets."
+  },
+  "turnos": [
+   {"cor": "B", "data": "14 dez", "texto": "Atualização do Commander, 13h"},
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom"},
+   {"cor": "W", "data": "até 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"},
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"}
+  ],
+  "sussurro": "Verhey na WeeklyMTG de amanhã para responder perguntas? Só o MTG Insider contou, e a Wizards não anunciou a pauta."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Atualização do Commander sai hoje às 13h",
+   "pilulas": ["Mais de 9 mil palavras", "13h de Brasília", "Leia tudo"]
+  },
+  "cena2": {
+   "rotulo": "Na mesa",
+   "cor": "U",
+   "titulo": "O que Verhey avisou",
+   "itens": [
+    "Sai por volta das 13h de Brasília, nesta segunda.",
+    "Mais de 9 mil palavras, dele e do painel do Commander.",
+    "Pediu leitura do texto inteiro e respeito nas reações."
+   ],
+   "fonte": "Fontes: MTG Insider, TheGamer e MTG Rocks"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Mana Vault</b>: paga 1 e ganha três manas.",
+    "Não desvira sozinho e dói enquanto fica virado.",
+    "É Game Changer, no dia da atualização."
+   ]
+  },
+  "cena4": {
+   "texto": "Hoje, por volta das 13h, sai a atualização do Commander, com ban, desban, Game Changers e brackets.",
+   "sussurro": "Verhey na WeeklyMTG de amanhã? Sem confirmação."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic e a atualização do formato: o anúncio sai hoje, por volta das 13h de Brasília.\n\nGavin Verhey contou num vídeo no domingo que o texto passa de 9 mil palavras, escrito por ele e pelo painel do Commander. Ele pediu que a galera leia tudo antes de reagir, porque o texto explica o motivo de cada decisão, e pediu respeito nas reações. Nenhuma decisão saiu antes: ban de Rhystic Study e desban de Jeweled Lotus seguem só como palpite.\n\nNo Topdeck do Dia, Mana Vault. Paga 1 e ganha três manas incolores, mas ele não desvira sozinho: para usar de novo, você paga 4 no começo do turno. E se ele estiver virado na sua compra, você toma 1 de dano. Está em 616.462 decks no EDHREC, é Game Changer e sai a US$ 110,57 (R$ 634,75) no Scryfall.\n\nPega no pulo: o dano vem na etapa de compra, então dá para desvirar pagando 4 na manutenção e escapar dele.\n\nQual mudança você quer ver na atualização de hoje?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Read the Runes, Alan Pollack. Topdeck: Mana Vault, Christine Choi.\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX).\n\n#commanderupdate #commander #mtg",
+  "legendaVideo": "Commander e Magic nesta segunda: a atualização do formato sai hoje, por volta das 13h de Brasília, com mais de 9 mil palavras, segundo Gavin Verhey.\n\nNo Topdeck, Mana Vault, o Game Changer de um mana que dá três.\n\nNa sua mesa, qual carta você acha que muda de status hoje?\n\nTudo em fontedemana.com.br\n\n#commanderupdate #commander #mtg",
+  "threadsPost": "A atualização do Commander sai hoje, por volta das 13h de Brasília. Gavin Verhey avisou que o texto passa de 9 mil palavras, escrito por ele e pelo painel do formato, e pediu leitura do texto inteiro antes de reagir. Pode trazer ban, desban, Game Changers e brackets. Qual mudança você quer ver? fontedemana.com.br",
+  "threadsFio": [
+   "A atualização do Commander sai hoje, por volta das 8h do Pacífico, 13h de Brasília. Gavin Verhey contou num vídeo que o texto passa de 9 mil palavras, escrito por ele e pelo painel do formato.",
+   "Ele pediu que a galera leia tudo antes de reagir, porque o texto explica cada decisão, e pediu respeito nas reações. Nenhuma decisão saiu antes do anúncio.",
+   "Nos Sussurros: o MTG Insider diz que Verhey vai à WeeklyMTG desta terça para responder perguntas. Só uma fonte, e a Wizards não anunciou a pauta.",
+   "No Topdeck, Mana Vault. Paga 1 e ganha três manas, mas não desvira sozinho e dói enquanto fica virado. Está em 616.462 decks no EDHREC e sai a US$ 110,57 (R$ 634,75). Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 11 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Mais de 9 mil palavras: é o tamanho da atualização do Commander que sai hoje às 13h. Na sua mesa, qual carta você torce para mudar de status?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "A Notícia Lendária é o aviso do tamanho e do horário; o anúncio em si sai às 13h e a data já estava na agenda.",
+  "storyPergunta": "Qual carta você quer ver mudar hoje no Commander?",
+  "enquete": {
+   "pergunta": "Você lê as 9 mil palavras inteiras?",
+   "opcoes": ["Leio tudo", "Só o resumo"]
+  }
+ }
+}
