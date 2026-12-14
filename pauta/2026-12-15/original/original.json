@@ -1,0 +1,51 @@
+{
+  "data": "2026-12-15",
+  "pilar": "lore",
+  "item": null,
+  "tema": "Vocês escolheram inseto: quem é a Grist, the Hunger Tide na história e na mesa",
+  "cartas": ["Grist, the Hunger Tide"],
+  "fx": "Valores em reais pela cotação de 11 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Lore em 1 minuto #2", "kicker": "Vocês escolheram inseto",
+             "titulo": "Grist, a planeswalker que <b>é um enxame</b>",
+             "sub": "A comandante do meu próximo deck, votada nos 1.000: quem ela é na história e o que faz na mesa",
+             "arte": "pauta/2026-12-15/tiktok/arte.jpg", "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi"},
+    "cartoes": [
+      {"cor": "M", "titulo": "Planeswalker e inseto", "carta": "pauta/2026-12-15/original/carta-1.jpg",
+       "itens": [
+         {"cor": "M", "html": "3 manas, preto e verde, entra com <b>lealdade 3</b>"},
+         {"cor": "G", "html": "Fora do campo, na mão ou no cemitério, ela conta como <b>criatura Inseto 1/1</b>"}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "B", "titulo": "No campo",
+       "itens": [
+         {"cor": "G", "html": "<b>+1:</b> cria um Inseto 1/1 e mói uma carta. Moeu inseto? Ganha lealdade e repete"},
+         {"cor": "B", "html": "<b>−2:</b> sacrifica uma criatura e destrói uma criatura ou planeswalker"},
+         {"cor": "B", "html": "<b>−5:</b> cada oponente perde vida igual às criaturas no seu cemitério"}
+       ],
+       "nota": {"rotulo": "Na mesa", "texto": "os insetos do +1 viram o sacrifício do −2, e o cemitério cheio arma o −5"},
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "M", "titulo": "Na história",
+       "itens": [
+         {"cor": "M", "html": "Um organismo só e também <b>a rainha da colmeia</b> que forma o corpo dela"},
+         {"cor": "G", "html": "Em cada plano novo, se liga aos enxames de lá e <b>monta um corpo novo</b>"},
+         {"cor": "B", "html": "A própria Wizards diz que <b>pouco se sabe</b> sobre ela"}
+       ],
+       "fonte": "Fonte: Magic Story (Wizards), dez 2026"},
+      {"cor": "A", "titulo": "Na mesa da galera",
+       "itens": [
+         {"cor": "A", "html": "<b>8.451 decks</b> com a Grist de comandante no EDHREC"},
+         {"cor": "A", "html": "A impressão comum de Modern Horizons 2 sai por <b>US$ 0,77 (R$ 4,42)</b>"}
+       ],
+       "fx": "Reais pela cotação de 11 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"}
+    ],
+    "cta": {"pergunta": "Qual inseto não pode faltar num deck da <b>Grist</b>?",
+            "quando": "Sexta: planeswalker pode ser comandante?",
+            "salvar": "Salve para lembrar quem é a Grist na próxima mesa"}
+  },
+  "legenda": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist, the Hunger Tide. Qual inseto não pode faltar num deck dela?\n\nGrist é uma planeswalker preta e verde que, fora do campo, conta como uma criatura Inseto 1/1. No campo, cria insetos, mói o grimório e destrói criatura. Na história, ela é um organismo só e também a rainha da colmeia que forma o corpo dela, e em cada plano novo monta um corpo com os enxames de lá. No EDHREC, 8.451 decks já têm a Grist no comando.\n\nComprei a minha na LigaFest, no estande da Xplace. Sexta tem Chama o Juiz explicando como uma planeswalker pode ser comandante.\n\nFontes: Magic Story (Wizards), Scryfall e EDHREC. Mais em fontedemana.com.br\nValores em reais pela cotação de 11 dez (Banco Central, PTAX).\n\n#grist #commander #mtg",
+  "threads": {"texto": "Planeswalker no comando divide a mesa. A Grist, the Hunger Tide venceu a votação dos 1.000 aqui da página e vai comandar meu próximo deck. Fora do campo ela conta como Inseto 1/1, e no EDHREC já são 8.451 decks com ela no comando. Tem quem ache justo, porque a carta foi feita para isso. E tem quem ache que planeswalker comandante foge do espírito do formato. Na sua mesa, comandante planeswalker é bem-vindo ou recebe nariz torcido?",
+              "obs": "Enquete com duas opções: bem-vindo ou nariz torcido"},
+  "enquete": {"pergunta": "Planeswalker de comandante na sua mesa?", "opcoes": ["Bem-vindo", "Nariz torcido"]}
+}

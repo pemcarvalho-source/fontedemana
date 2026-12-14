@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-15",
+ "pilar": "lore",
+ "tema": "Vocês escolheram inseto: a Grist, the Hunger Tide é a comandante do próximo deck",
+ "item": null,
+ "arte": "pauta/2026-12-15/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-15/tiktok/carta.jpg",
+ "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
+ "fx": "Reais pela cotação de 11 dez (Banco Central, PTAX)",
+ "legenda": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist, the Hunger Tide. Qual inseto não pode faltar num deck dela?\n\nGrist é uma planeswalker que, fora do campo, conta como uma criatura Inseto 1/1. Na história, ela é um organismo só e também a rainha da colmeia que forma o corpo dela. Comprei a minha na LigaFest, no estande da Xplace.\n\nFontes: Magic Story (Wizards), Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 11 dez (Banco Central, PTAX).\n\n#grist #commander #mtg",
+ "comentario": "Qual inseto não pode faltar num deck da Grist? Sexta tem Chama o Juiz explicando como uma planeswalker vira comandante. Lore em 1 minuto conta as histórias do Multiverso.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Lore em 1 min #2",
+   "kicker": "Votação dos 1.000",
+   "titulo": "Vocês escolheram inseto",
+   "narracao": "Vocês escolheram inseto. Meu próximo comandante é...",
+   "gravar": "Carta virada para baixo na mão, olhando para a câmera com cara de suspense. Corta antes de mostrar.",
+   "segundos": 3.2
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "Comprei na LigaFest",
+   "titulo": "Grist, the Hunger Tide",
+   "narracao": "Grist! Comprei na LigaFest, na Xplace.",
+   "gravar": "Vira a Grist para a câmera, perto da lente, e segura uns 2 segundos parada para dar para ler.",
+   "segundos": 2.8
+  },
+  {
+   "tipo": "carta",
+   "cor": "M",
+   "chip": "A carta",
+   "kicker": "Planeswalker e inseto",
+   "carta": "pauta/2026-12-15/tiktok/carta-1.jpg",
+   "valor": "US$ 0,77",
+   "real": "(R$ 4,42)",
+   "sub": "Fora do campo, conta como Inseto 1/1",
+   "fonte": "Scryfall, dez 2026",
+   "narracao": "É planeswalker. Mas fora do campo, conta como inseto 1/1.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "No campo",
+   "titulo": "Cria insetos e mói o grimório",
+   "sub": "Moeu um inseto? Ganha lealdade e repete. E ainda destrói criatura.",
+   "narracao": "No campo, cria insetos e mói. Moeu inseto, repete. E ainda destrói criatura.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "Na história",
+   "titulo": "Uma só e um enxame inteiro",
+   "sub": "Grist é um organismo e também a rainha da colmeia que forma o corpo dela",
+   "narracao": "Na história, ela é uma só e o enxame todo: a rainha da colmeia.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "De plano em plano",
+   "titulo": "Chega e monta um corpo novo",
+   "sub": "Em cada plano, ela se liga aos enxames de lá",
+   "narracao": "Chega num plano, junta os insetos de lá e monta um corpo novo.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "rosto",
+   "cor": "U",
+   "kicker": "Sexta no Chama o Juiz",
+   "titulo": "Planeswalker pode ser comandante?",
+   "narracao": "Sexta eu explico como uma planeswalker vira comandante.",
+   "gravar": "Segura a Grist ao lado do rosto e levanta a sobrancelha no fim, como quem guarda um segredo.",
+   "segundos": 3.6
+  }
+ ]
+}

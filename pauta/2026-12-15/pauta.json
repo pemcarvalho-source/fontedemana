@@ -1,0 +1,52 @@
+{
+  "data": "2026-12-15",
+  "fx": "Valores em reais pela cotação de 11 dez (Banco Central, PTAX).",
+  "avisos": [
+    {
+      "id": "gravacao",
+      "dia": "2026-12-14",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Lore em 1 minuto #2: a revelação do inseto que venceu a votação dos 1.000, a Grist, the Hunger Tide. Você aparece nas cenas 1, 2 e 7, com a Grist que comprou na LigaFest; nas outras, só a voz.",
+      "arquivos": [{"nome": "Vídeo mudo (para ver o ritmo)", "url": "https://fontedemana.com.br/pauta/2026-12-15/tiktok/tiktok-mudo.mp4"}],
+      "roteiro": [
+        {"cena": "Cena 1, rosto, uns 4 s", "tela": "Votação dos 1.000: Vocês escolheram inseto", "fala": "Vocês escolheram inseto. Meu próximo comandante é...", "como": "Rosto: carta virada para baixo na mão, olhando para a câmera com cara de suspense. Corta antes de mostrar."},
+        {"cena": "Cena 2, rosto, uns 3 s", "tela": "Comprei na LigaFest: Grist, the Hunger Tide", "fala": "Grist! Comprei na LigaFest, na Xplace.", "como": "Rosto: vira a Grist para a câmera, perto da lente, e segura uns 2 segundos parada para dar para ler."},
+        {"cena": "Cena 3, só a voz, uns 4 s", "tela": "A carta: fora do campo, conta como Inseto 1/1, US$ 0,77 (R$ 4,42)", "fala": "É planeswalker. Mas fora do campo, conta como inseto 1/1.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
+        {"cena": "Cena 4, só a voz, uns 5 s", "tela": "No campo: cria insetos e mói o grimório", "fala": "No campo, cria insetos e mói. Moeu inseto, repete. E ainda destrói criatura.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
+        {"cena": "Cena 5, só a voz, uns 6 s", "tela": "Na história: uma só e um enxame inteiro", "fala": "Na história, ela é uma só e o enxame todo: a rainha da colmeia.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
+        {"cena": "Cena 6, só a voz, uns 5 s", "tela": "De plano em plano: chega e monta um corpo novo", "fala": "Chega num plano, junta os insetos de lá e monta um corpo novo.", "como": "Só a voz: pode gravar em vídeo ou áudio"},
+        {"cena": "Cena 7, rosto, uns 4 s", "tela": "Sexta no Chama o Juiz: planeswalker pode ser comandante?", "fala": "Sexta eu explico como uma planeswalker vira comandante.", "como": "Rosto: segura a Grist ao lado do rosto e levanta a sobrancelha no fim, como quem guarda um segredo."}
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio, num lugar silencioso, com o celular a um palmo da boca.",
+        "Tenha a Grist na mão nas cenas 1, 2 e 7. Não diga o formato do deck (DC500 ou Commander) ainda.",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-15\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Grist, o inseto que venceu a votação",
+      "oQue": "Lore em 1 minuto #2: você revela a Grist, the Hunger Tide, a comandante votada nos 1.000, e conta quem ela é na carta e na história.",
+      "arquivos": [{"nome": "Vídeo do TikTok (mudo)", "url": "https://fontedemana.com.br/pauta/2026-12-15/tiktok/tiktok-mudo.mp4"}],
+      "textos": [
+        {"rotulo": "Legenda", "texto": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist, the Hunger Tide. Qual inseto não pode faltar num deck dela?\n\nGrist é uma planeswalker que, fora do campo, conta como uma criatura Inseto 1/1. Na história, ela é um organismo só e também a rainha da colmeia que forma o corpo dela. Comprei a minha na LigaFest, no estande da Xplace.\n\nFontes: Magic Story (Wizards), Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 11 dez (Banco Central, PTAX).\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."},
+        {"rotulo": "Comentário fixado", "texto": "Qual inseto não pode faltar num deck da Grist? Sexta tem Chama o Juiz explicando como uma planeswalker vira comandante. Lore em 1 minuto conta as histórias do Multiverso."}
+      ],
+      "passos": [
+        "Postar com som em alta, volume entre 15% e 20%, pela biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixar o comentário logo depois de postar.",
+        "Se os vídeos não chegarem, postar o vídeo mudo com música em alta."
+      ]
+    }
+  ]
+}
