@@ -30,15 +30,15 @@
    "segundos": 2.8
   },
   {
-   "tipo": "texto",
+   "tipo": "carta",
    "cor": "B",
    "kicker": "Como tudo começou",
    "titulo": "Ela nasceu larva",
    "sub": "Num plano que ninguém conhece, comendo plantas e cadáveres",
-   "arte": "pauta/2026-12-15/tiktok/arte-3.jpg",
-   "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
    "narracao": "Nasceu larva, num plano desconhecido, comendo plantas e cadáveres.",
-   "segundos": 3.9
+   "segundos": 3.9,
+   "carta": "pauta/2026-12-15/tiktok/carta-1.jpg",
+   "chip": "A larva"
   },
   {
    "tipo": "texto",
