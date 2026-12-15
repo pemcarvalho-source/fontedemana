@@ -3,48 +3,112 @@
   "pilar": "lore",
   "item": null,
   "tema": "Vocês escolheram inseto: a Grist nasceu larva e virou um enxame planeswalker",
-  "cartas": ["Grist, the Hunger Tide", "Grist, Voracious Larva"],
+  "cartas": [
+    "Grist, the Hunger Tide"
+  ],
   "fx": null,
   "carrossel": {
-    "capa": {"cor": "G", "chip": "Lore em 1 minuto #2", "kicker": "Vocês escolheram inseto",
-             "titulo": "Grist nasceu larva e <b>virou um enxame</b>",
-             "sub": "A comandante do meu próximo deck, votada nos 1.000: do casulo à praga que cobre planos inteiros",
-             "arte": "pauta/2026-12-15/tiktok/arte.jpg", "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi"},
+    "capa": {
+      "cor": "G",
+      "chip": "Lore em 1 minuto #2",
+      "kicker": "Vocês escolheram inseto",
+      "titulo": "Grist nasceu larva e <b>virou um enxame</b>",
+      "sub": "A comandante do meu próximo deck, votada nos 1.000: do casulo à praga que cobre planos inteiros",
+      "arte": "pauta/2026-12-15/tiktok/arte.jpg",
+      "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (showcase)"
+    },
     "cartoes": [
-      {"cor": "B", "titulo": "Ela nasceu larva", "carta": "pauta/2026-12-15/original/carta-1.jpg",
-       "itens": [
-         {"cor": "B", "html": "Num plano que <b>nunca foi revelado</b>, comendo plantas e cadáveres"},
-         {"cor": "G", "html": "Essa fase virou carta em Modern Horizons 3: <b>Grist, Voracious Larva</b>"}
-       ],
-       "fonte": "Fonte: Scryfall e mtg.wiki, dez 2026"},
-      {"cor": "B", "titulo": "Saiu do casulo",
-       "itens": [
-         {"cor": "B", "html": "Quando saiu do casulo, Grist <b>já era planeswalker</b>"},
-         {"cor": "M", "html": "De onde veio a centelha? De algo que ela comeu ou do <b>mana preto</b>"}
-       ],
-       "nota": {"rotulo": "Mistério", "texto": "a história nunca fechou essa conta, e é aí que mora a graça"},
-       "fonte": "Fonte: Bell of Lost Souls e mtg.wiki, dez 2026"},
-      {"cor": "G", "titulo": "Ela é o enxame",
-       "itens": [
-         {"cor": "G", "html": "Um organismo só e também <b>a rainha da colmeia</b> que forma o corpo dela"},
-         {"cor": "G", "html": "Não tem corpo fixo: se espalha pelos insetos do lugar e se junta num <b>monstro gigante</b>"},
-         {"cor": "B", "html": "Cada vítima deixa o enxame <b>maior e mais forte</b>"}
-       ],
-       "fonte": "Fonte: Magic Story (Wizards) e mtg.wiki, dez 2026"},
-      {"cor": "M", "titulo": "O clarão no céu",
-       "itens": [
-         {"cor": "M", "html": "Quando ela entra ou sai de um plano, <b>um clarão</b> corta o céu"},
-         {"cor": "B", "html": "Os fazendeiros já sabem: depois do clarão vem a <b>praga de insetos</b>"}
-       ],
-       "nota": {"rotulo": "Na mesa", "texto": "e essa praga pode sentar na cadeira de comandante? Sexta tem resposta"},
-       "fonte": "Fonte: mtg.wiki e Bell of Lost Souls, dez 2026"}
+      {
+        "cor": "G",
+        "titulo": "Ela nasceu larva",
+        "carta": "pauta/2026-12-15/original/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "B",
+            "html": "Num plano que <b>nunca foi revelado</b>, comendo plantas e cadáveres"
+          },
+          {
+            "cor": "G",
+            "html": "A minha é esta, a versão <b>showcase de Modern Horizons 2</b>"
+          }
+        ],
+        "fonte": "Fonte: mtg.wiki e Bell of Lost Souls, dez 2026"
+      },
+      {
+        "cor": "B",
+        "titulo": "Saiu do casulo",
+        "itens": [
+          {
+            "cor": "B",
+            "html": "Quando saiu do casulo, Grist <b>já era planeswalker</b>"
+          },
+          {
+            "cor": "M",
+            "html": "De onde veio a centelha? De algo que ela comeu ou do <b>mana preto</b>"
+          }
+        ],
+        "nota": {
+          "rotulo": "Mistério",
+          "texto": "a história nunca fechou essa conta, e é aí que mora a graça"
+        },
+        "fonte": "Fonte: Bell of Lost Souls e mtg.wiki, dez 2026"
+      },
+      {
+        "cor": "G",
+        "titulo": "Ela é o enxame",
+        "itens": [
+          {
+            "cor": "G",
+            "html": "Um organismo só e também <b>a rainha da colmeia</b> que forma o corpo dela"
+          },
+          {
+            "cor": "G",
+            "html": "Não tem corpo fixo: se espalha pelos insetos do lugar e se junta num <b>monstro gigante</b>"
+          },
+          {
+            "cor": "B",
+            "html": "Cada vítima deixa o enxame <b>maior e mais forte</b>"
+          }
+        ],
+        "fonte": "Fonte: Magic Story (Wizards) e mtg.wiki, dez 2026"
+      },
+      {
+        "cor": "M",
+        "titulo": "O clarão no céu",
+        "itens": [
+          {
+            "cor": "M",
+            "html": "Quando ela entra ou sai de um plano, <b>um clarão</b> corta o céu"
+          },
+          {
+            "cor": "B",
+            "html": "Os fazendeiros já sabem: depois do clarão vem a <b>praga de insetos</b>"
+          }
+        ],
+        "nota": {
+          "rotulo": "Na mesa",
+          "texto": "e essa praga pode sentar na cadeira de comandante? Sexta tem resposta"
+        },
+        "fonte": "Fonte: mtg.wiki e Bell of Lost Souls, dez 2026"
+      }
     ],
-    "cta": {"pergunta": "Uma planeswalker pode ser <b>comandante</b>? Qual é o seu palpite?",
-            "quando": "Sexta, no Chama o Juiz, eu explico",
-            "salvar": "Salve para lembrar quem é a Grist na próxima mesa"}
+    "cta": {
+      "pergunta": "Uma planeswalker pode ser <b>comandante</b>? Qual é o seu palpite?",
+      "quando": "Sexta, no Chama o Juiz, eu explico",
+      "salvar": "Salve para lembrar quem é a Grist na próxima mesa"
+    }
   },
   "legenda": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist. Ela nasceu larva e virou uma planeswalker que é um enxame inteiro. Uma planeswalker pode ser comandante? Qual é o seu palpite?\n\nNa história, Grist começou como larva num plano que nunca foi revelado, comendo plantas e cadáveres. Saiu do casulo já planeswalker, e ninguém sabe ao certo de onde veio a centelha: de algo que ela comeu ou do mana preto. Hoje ela é ao mesmo tempo um organismo só e a rainha da colmeia que forma o corpo dela. Se espalha pelos insetos do lugar, cresce a cada vítima e, quando chega num plano, um clarão no céu avisa os fazendeiros que a praga vem aí.\n\nComprei a minha na LigaFest, no estande da Xplace. Sexta, no Chama o Juiz, eu explico como ela pode ser comandante.\n\nFontes: Magic Story (Wizards), Scryfall, mtg.wiki e Bell of Lost Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg",
-  "threads": {"texto": "Planeswalker no comando divide a mesa. A Grist venceu a votação dos 1.000 aqui da página e vai comandar meu próximo deck. Na história ela nasceu larva, comendo plantas e cadáveres, saiu do casulo já planeswalker e hoje é um enxame inteiro: quando chega num plano, um clarão no céu avisa que a praga vem aí. Sexta eu explico como ela pode ser comandante. Na sua mesa, planeswalker comandante é bem-vindo ou recebe nariz torcido?",
-              "obs": "Enquete com duas opções: bem-vindo ou nariz torcido"},
-  "enquete": {"pergunta": "Planeswalker pode ser comandante?", "opcoes": ["Pode", "Não pode", "Depende"]}
+  "threads": {
+    "texto": "Planeswalker no comando divide a mesa. A Grist venceu a votação dos 1.000 aqui da página e vai comandar meu próximo deck. Na história ela nasceu larva, comendo plantas e cadáveres, saiu do casulo já planeswalker e hoje é um enxame inteiro: quando chega num plano, um clarão no céu avisa que a praga vem aí. Sexta eu explico como ela pode ser comandante. Na sua mesa, planeswalker comandante é bem-vindo ou recebe nariz torcido?",
+    "obs": "Enquete com duas opções: bem-vindo ou nariz torcido"
+  },
+  "enquete": {
+    "pergunta": "Planeswalker pode ser comandante?",
+    "opcoes": [
+      "Pode",
+      "Não pode",
+      "Depende"
+    ]
+  }
 }

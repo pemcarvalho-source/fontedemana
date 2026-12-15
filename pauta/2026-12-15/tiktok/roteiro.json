@@ -5,7 +5,7 @@
  "item": null,
  "arte": "pauta/2026-12-15/tiktok/arte.jpg",
  "carta": "pauta/2026-12-15/tiktok/carta.jpg",
- "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
+ "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2, showcase)",
  "fx": null,
  "legenda": "Commander: vocês escolheram inseto e a comandante do meu próximo deck é a Grist. Ela nasceu larva e virou uma planeswalker que é um enxame inteiro. Uma planeswalker pode ser comandante? Qual é o seu palpite?\n\nNa história, Grist começou como larva num plano que nunca foi revelado, comendo plantas e cadáveres. Saiu do casulo já planeswalker, e ninguém sabe ao certo de onde veio a centelha. Hoje ela não tem corpo fixo: se espalha pelos insetos do lugar, cresce a cada vítima e, quando chega num plano, um clarão no céu avisa os fazendeiros que a praga vem aí. Comprei a minha na LigaFest, no estande da Xplace. Sexta, no Chama o Juiz, eu explico como ela pode ser comandante.\n\nFontes: Magic Story (Wizards), Scryfall, mtg.wiki e Bell of Lost Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg",
  "comentario": "Uma planeswalker pode ser comandante? Sim, não ou depende? Sexta, no Chama o Juiz, tem a resposta. Lore em 1 minuto conta as histórias do Multiverso.",
@@ -36,7 +36,7 @@
    "titulo": "Ela nasceu larva",
    "sub": "Num plano que ninguém conhece, comendo plantas e cadáveres",
    "arte": "pauta/2026-12-15/tiktok/arte-3.jpg",
-   "credito": "Arte: Grist, Voracious Larva, Chris Rahn (Modern Horizons 3)",
+   "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
    "narracao": "Nasceu larva, num plano desconhecido, comendo plantas e cadáveres.",
    "segundos": 3.9
   },
@@ -47,7 +47,7 @@
    "titulo": "Saiu do casulo planeswalker",
    "sub": "A centelha veio de algo que ela comeu? Ou do mana preto? Ninguém sabe",
    "arte": "pauta/2026-12-15/tiktok/arte-4.jpg",
-   "credito": "Arte: Grist, the Plague Swarm, Chris Rahn (Modern Horizons 3)",
+   "credito": "Arte: Grist, the Hunger Tide, Victor Adame Minguez (Modern Horizons 2)",
    "narracao": "Saiu do casulo planeswalker. A centelha? Talvez de algo que comeu.",
    "segundos": 4.7
   },
@@ -67,7 +67,9 @@
    "titulo": "Um clarão antes da praga",
    "sub": "Quando ela chega num plano, os fazendeiros já sabem o que vem",
    "narracao": "Quando ela chega, um clarão no céu avisa os fazendeiros: vem praga.",
-   "segundos": 5
+   "segundos": 5,
+   "arte": "pauta/2026-12-15/tiktok/arte-6.jpg",
+   "credito": "Ilustração: Fonte de Mana"
   },
   {
    "tipo": "rosto",
@@ -78,5 +80,6 @@
    "gravar": "Segura a Grist ao lado do rosto, faz a pergunta olhando para a câmera e levanta a sobrancelha no fim.",
    "segundos": 4.3
   }
- ]
+ ],
+ "rostoGravado": true
 }
