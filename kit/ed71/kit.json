@@ -1,0 +1,69 @@
+{
+ "n": 71,
+ "data": "15 dez",
+ "carrossel": {
+  "capa": {"cor": "B", "titulo": "Griselbrand está liberado no Commander", "sub": "Sylvan Primordial volta junto, e os dois já entram como <b>Game Changers</b>. Nenhum ban novo, e os brackets mudaram.", "credito": "Arte: Griselbrand, ZIUK"},
+  "cartoes": [
+   {"cor": "B", "titulo": "Duas cartas liberadas", "itens": [
+     {"cor": "B", "html": "<b>Griselbrand</b> estava fora desde 2012. O painel chama de sua liberação mais arriscada."},
+     {"cor": "G", "html": "<b>Sylvan Primordial</b> estava fora desde 2014."},
+     {"cor": "U", "html": "Cerca de <b>75%</b> eram a favor ou neutros em cada uma, na pesquisa do painel."},
+     {"cor": "R", "html": "Rhystic Study segue legal. Iona, Sundering Titan e Jeweled Lotus seguem banidas."}],
+    "nota": {"rotulo": "Na sua mesa", "texto": "tenha resposta para o cemitério desde os primeiros turnos."},
+    "fonte": "Fontes: Wizards e MTG Insider"},
+   {"cor": "A", "titulo": "O preço disparou", "linhas": [
+     {"nome": "Griselbrand", "valor": "US$ 54", "sub": "R$ 311,50, oferta mais barata", "porque": "Innistrad Remastered, horas depois da liberação"},
+     {"nome": "Sylvan Primordial", "valor": "US$ 20", "sub": "R$ 115,37, oferta mais barata", "porque": "Custava de um a dois dólares antes"}],
+    "nota": {"rotulo": "No seu bolso", "texto": "oferta no susto não é preço firme. Sem pressa de jogar, espere a poeira baixar."},
+    "fonte": "Fontes: MTG Rocks e CGMagazine. Reais: PTAX de 14 dez"},
+   {"cor": "U", "titulo": "Os brackets mudaram", "itens": [
+     {"cor": "U", "html": "<b>3, Clash</b>: até três Game Changers, nenhum de mana rápida."},
+     {"cor": "U", "html": "<b>4, High-Power</b>: até seis Game Changers, no máximo três de mana rápida."},
+     {"cor": "U", "html": "<b>5, Unlimited</b>: sem restrição, com o cEDH dentro."},
+     {"cor": "G", "html": "Sol Ring continua liberado em todos."}],
+    "nota": {"rotulo": "Na sua mesa", "texto": "uma Ancient Tomb sozinha já leva o deck para o bracket 4."},
+    "fonte": "Fontes: Wizards e MTG Insider"}
+  ],
+  "topdeck": {"titulo": "Necropotence", "habilidades": [
+    {"rotulo": "Adeus, compra normal", "texto": "Você pula a etapa de compra."},
+    {"rotulo": "Um de vida, uma carta", "texto": "Pague quantas vezes quiser, sem gastar mana."},
+    {"rotulo": "A carta chega no fim", "texto": "Tudo vai para a mão na sua próxima etapa final."}],
+   "extra": "Game Changer, em <b>270.547 decks</b> no EDHREC. US$ 33,68 (R$ 194,29) no Scryfall. Reais: PTAX de 14 dez",
+   "credito": "Ilustração de Dave Kendall"},
+  "ban": {"numero": "83", "unidade": "DIAS", "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."},
+  "turnos": [
+   {"cor": "U", "data": "15 dez", "texto": "WeeklyMTG com Gavin Verhey"},
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom, 14h"},
+   {"cor": "W", "data": "até 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"},
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"}],
+  "sussurro": "A WeeklyMTG de hoje traz o calendário de 2027? O Game Rant diz que sim, o Draftsim entendeu outra coisa. Não confirmado."
+ },
+ "video": {
+  "cena1": {"titulo": "Griselbrand está liberado no Commander", "pilulas": ["Banido de 2012 a 2026", "Já é Game Changer", "Nenhum ban novo"]},
+  "cena2": {"rotulo": "No bolso", "cor": "A", "titulo": "Oferta mais barata após a liberação", "itens": ["Griselbrand: US$ 54 (R$ 311,50). Um mês antes, US$ 6,68 (R$ 38,53).","Sylvan Primordial: US$ 20 (R$ 115,37).","É oferta no susto, ainda não é preço firme."],
+   "fonte": "Fontes: MTG Rocks e CGMagazine. Reais: PTAX de 14 dez"},
+  "cena3": {"linhas": ["<b>Necropotence</b>: um de vida, uma carta.", "Você pula a compra e recebe tudo na etapa final.", "Amanhã ela volta no drop do Doctor Doom."]},
+  "cena4": {"texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.", "sussurro": "Calendário de 2027 na live de hoje? Não confirmado."}
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic e uma volta de peso: Griselbrand está liberado depois de 14 anos de ban.\n\nSylvan Primordial, fora desde 2014, volta junto. Os dois já entram como Game Changers, e nenhuma carta nova foi banida. Rhystic Study segue legal, e Jeweled Lotus segue banida.\n\nO bolso sentiu na hora: a oferta mais barata de Griselbrand em Innistrad Remastered foi a US$ 54 (R$ 311,50), segundo a MTG Rocks. Sylvan Primordial aparecia a partir de US$ 20 (R$ 115,37), segundo a CGMagazine.\n\nOs brackets também mudaram. O 3 aceita até três Game Changers, mas nenhum de mana rápida. O 4 é novo, com até seis. O 5 juntou os antigos 4 e 5, com o cEDH dentro.\n\nNo Topdeck do Dia, Necropotence: você pula a compra, paga 1 de vida por carta e recebe tudo na sua próxima etapa final. Pega no pulo: se você pagar no turno de um oponente, a carta só chega no fim do seu turno.\n\nQual dos seus decks muda de bracket com as regras novas?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Griselbrand, ZIUK. Topdeck: Necropotence, Dave Kendall.\n\nValores em reais pela cotação de 14 dez (Banco Central, PTAX).\n\n#griselbrand #commander #mtg",
+  "legendaVideo": "Commander e Magic nesta terça: Griselbrand está liberado depois de 14 anos, já como Game Changer, e a oferta mais barata foi a US$ 54 (R$ 311,50) em poucas horas.\n\nNo Topdeck, Necropotence, que troca vida por carta desde 1995.\n\nVocê colocaria Griselbrand nas 99 ou de comandante?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 14 dez (Banco Central, PTAX).\n\n#griselbrand #commander #mtg",
+  "threadsPost": "Griselbrand foi a US$ 54 (R$ 311,50) poucas horas depois de ser liberado no Commander. Ele estava banido desde 2012 e volta como Game Changer, junto com Sylvan Primordial. Nenhum ban novo. Um mês atrás, a mesma versão valia US$ 6,68 (R$ 38,53). Você já jogou contra ele em outro formato? Como foi? fontedemana.com.br\n\nValores em reais pela cotação de 14 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Griselbrand e Sylvan Primordial estão liberados no Commander. Um estava fora desde 2012 e o outro desde 2014. Os dois voltam como Game Changers, e nenhuma carta nova foi banida.",
+   "O preço correu: a oferta mais barata de Griselbrand em Innistrad Remastered foi a US$ 54 (R$ 311,50), segundo a MTG Rocks. Sylvan Primordial aparecia a partir de US$ 20 (R$ 115,37), segundo a CGMagazine.",
+   "Os brackets mudaram. O 3 aceita até três Game Changers, nenhum de mana rápida. O 4 é novo, com até seis e no máximo três de mana rápida. O 5 juntou os antigos 4 e 5. Sol Ring continua liberado em todos.",
+   "Na lista de Game Changers entram também Entomb, Demonic Consultation, Tainted Pact, Mana Drain, Displacer Kitten, Mox Opal, Mox Amber e Gemstone Caverns. Saem Biorhythm, Coalition Victory, Consecrated Sphinx e Panoptic Mirror.",
+   "Amanhã, às 14h de Brasília, abre o Secret Lair do Doctor Doom: três drops, a US$ 29,99 (R$ 173,00) cada um sem foil. Tem Necropotence, Wrath of God e Sol Ring.",
+   "No Topdeck, Necropotence: você pula a compra, paga 1 de vida por carta e recebe tudo na sua próxima etapa final. Está em 270.547 decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 14 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [{"titulo": "Pergunta do dia", "texto": "Uma Ancient Tomb sozinha agora leva o deck para o bracket 4 do Commander. Para mim, faz sentido: mana rápida no turno 1 muda a partida inteira. Na sua mesa, qual carta de mana rápida já decidiu um jogo sozinha?", "obs": "Pergunta aberta, sem enquete"}]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "A atualização do Commander já saiu no plantão de ontem, então hoje conta como desdobramento.",
+  "storyPergunta": "Griselbrand nas suas 99: entra ou fica no fichário?",
+  "enquete": {"pergunta": "Os brackets novos ficaram melhores?", "opcoes": ["Melhoraram", "Preferia os antigos"]}
+ }
+}
