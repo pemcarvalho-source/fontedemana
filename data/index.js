@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Necropotence",
   "Mana Vault",
   "The One Ring",
   "Blasphemous Act",
@@ -69,6 +70,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 71,
+   "date": "2026-12-15",
+   "dateLabel": "Terça-feira, 15 de dezembro de 2026",
+   "head": "Griselbrand e Sylvan Primordial estão liberados no Commander",
+   "biome": "B"
+  },
   {
    "n": 70,
    "date": "2026-12-14",
@@ -278,13 +286,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Domingo, 15 de novembro de 2026",
    "head": "Crucible of Worlds volta no fundo do mar como Sunken Treasure de Nauctis",
    "biome": "A"
-  },
-  {
-   "n": 40,
-   "date": "2026-11-14",
-   "dateLabel": "Sábado, 14 de novembro de 2026",
-   "head": "Weekly Winners: Urza dobra de preço com os Borg e Uchuulon sobe 48%",
-   "biome": "B"
   }
  ]
 };
