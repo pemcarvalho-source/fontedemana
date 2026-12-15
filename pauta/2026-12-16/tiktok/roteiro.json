@@ -1,0 +1,86 @@
+{
+ "data": "2026-12-16",
+ "pilar": "vitrine",
+ "tema": "Perfect fit foil da Gem: a sleeve que dá brilho de foil à carta comum",
+ "item": null,
+ "arte": "pauta/2026-12-16/tiktok/arte.jpg",
+ "carta": null,
+ "credito": "Foto: Fonte de Mana",
+ "fx": null,
+ "legenda": "Sleeve perfect fit no Commander: você usa? Essa tem um truque a mais: a frente tem brilho de foil, e a carta comum ganha cara de foil sem ser.\n\nPerfect fit é a sleeve justinha, que veste a carta por dentro. A sleeve normal vai por cima, e são duas camadas contra poeira e umidade. Esta é a GEM Shield Foil Perfect Fit, com 100 unidades, que eu ganhei numa ativação da @gem_tcg na LigaFest, junto com um bloquinho para anotar a vida. No site da marca, o pacote sai por R$ 31,95 (15 dez).\n\nUm cuidado: em torneio competitivo, sleeve com padrão holográfico na frente não é permitida. Na dúvida, pergunte ao juiz antes.\n\nVocê usa perfect fit sempre, só nas caras ou nunca?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Você usa perfect fit nas suas cartas? Sempre, só nas caras ou nunca? Na Vitrine de acessórios, só o que passou pela minha mesa.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "A",
+   "chip": "Vitrine",
+   "kicker": "Olha de novo",
+   "titulo": "Essa carta não é foil",
+   "sub": "O brilho é da sleeve.",
+   "narracao": "Essa carta não é foil. O brilho é da sleeve.",
+   "gravar": "Segura perto do rosto uma carta comum (não foil) já dentro da perfect fit foil e inclina devagar na luz, para o brilho correr.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "clipe",
+   "cor": "A",
+   "chip": "Vitrine",
+   "kicker": "100 por R$ 31,95 no site da marca",
+   "titulo": "Perfect fit foil, da Gem",
+   "video": "pauta/2026-12-16/tiktok/pacote.mp4",
+   "caixa": "topo",
+   "narracao": "É uma perfect fit foil. Ganhei numa ativação da Gem na LigaFest.",
+   "segundos": 5
+  },
+  {
+   "tipo": "clipe",
+   "cor": "U",
+   "kicker": "O que é perfect fit",
+   "titulo": "A sleeve de dentro",
+   "video": "pauta/2026-12-16/tiktok/mesa.mp4",
+   "narracao": "Perfect fit veste a carta por dentro. A sleeve normal vai por cima.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "texto",
+   "cor": "W",
+   "kicker": "Por que usar",
+   "titulo": "Duas camadas contra poeira e umidade",
+   "sub": "Vale mais nas cartas caras e nas foils.",
+   "arte": "pauta/2026-12-16/tiktok/arte-4.jpg",
+   "credito": "Arte: Bubble Matrix, Brom (Weatherlight)",
+   "narracao": "São duas camadas contra poeira e umidade.",
+   "segundos": 3.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "O cuidado",
+   "titulo": "Em torneio competitivo, não pode",
+   "sub": "Padrão holográfico na frente da sleeve fica de fora. Na dúvida, pergunte ao juiz.",
+   "fonte": "Regras de Torneio do Magic, 3.11",
+   "arte": "pauta/2026-12-16/tiktok/arte-5.jpg",
+   "credito": "Arte: Rule of Law, Scott M. Fischer (Core Set 2020)",
+   "narracao": "Só que em torneio competitivo, brilho holográfico não pode.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "clipe",
+   "cor": "G",
+   "kicker": "Veio junto",
+   "titulo": "Bloquinho para anotar a vida",
+   "video": "pauta/2026-12-16/tiktok/mesa-2.mp4",
+   "narracao": "O bloquinho de vida veio junto. Fim da discussão.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "rosto",
+   "cor": "M",
+   "kicker": "Sempre, só nas caras ou nunca?",
+   "titulo": "Você usa perfect fit?",
+   "narracao": "E você, usa sempre, só nas caras ou nunca?",
+   "gravar": "Olhando para a câmera, com a carta brilhando numa mão e o pacote da Gem, logo para a frente, na outra.",
+   "segundos": 3.9
+  }
+ ]
+}

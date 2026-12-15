@@ -1,0 +1,104 @@
+{
+ "data": "2026-12-16",
+ "fx": null,
+ "avisos": [
+  {
+   "id": "gravacao",
+   "dia": "2026-12-15",
+   "hora": "19:15",
+   "rede": "Gravação",
+   "titulo": "Gravar o vídeo de amanhã (você aparece)",
+   "oQue": "Vitrine de acessórios: a perfect fit foil da Gem, que você ganhou na LigaFest. São 2 cenas com o seu rosto, 2 na mesa (só as mãos) e 3 só com a voz. Separe uma carta comum (não foil), o pacote, uma sleeve normal e o bloquinho.",
+   "arquivos": [
+    {
+     "nome": "Vídeo mudo, para ver as telas",
+     "url": "https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-mudo.mp4"
+    }
+   ],
+   "roteiro": [
+    {
+     "cena": "Cena 1, rosto, uns 4 s",
+     "tela": "Olha de novo. Essa carta não é foil",
+     "fala": "Essa carta não é foil. O brilho é da sleeve.",
+     "como": "Rosto: Segura perto do rosto uma carta comum (não foil) já dentro da perfect fit foil e inclina devagar na luz, para o brilho correr."
+    },
+    {
+     "cena": "Cena 2, só a voz, uns 5 s",
+     "tela": "100 por R$ 31,95 no site da marca. Perfect fit foil, da Gem",
+     "fala": "É uma perfect fit foil. Ganhei numa ativação da Gem na LigaFest.",
+     "como": "Só a voz: pode gravar em vídeo ou áudio. A tela mostra a sua foto do pacote."
+    },
+    {
+     "cena": "Cena 3, mesa e a voz, uns 5 s",
+     "tela": "O que é perfect fit. A sleeve de dentro",
+     "fala": "Perfect fit veste a carta por dentro. A sleeve normal vai por cima.",
+     "como": "Mesa, sem rosto: celular de cima e deitado (na horizontal), playmat no fundo. A carta entra na perfect fit e depois na sleeve normal. Fale por cima."
+    },
+    {
+     "cena": "Cena 4, só a voz, uns 3 s",
+     "tela": "Por que usar. Duas camadas contra poeira e umidade. Vale mais nas cartas caras e nas foils.",
+     "fala": "São duas camadas contra poeira e umidade.",
+     "como": "Só a voz: pode gravar em vídeo ou áudio"
+    },
+    {
+     "cena": "Cena 5, só a voz, uns 4 s",
+     "tela": "O cuidado. Em torneio competitivo, não pode. Padrão holográfico na frente da sleeve fica de fora. Na dúvida, pergunte ao juiz.",
+     "fala": "Só que em torneio competitivo, brilho holográfico não pode.",
+     "como": "Só a voz: pode gravar em vídeo ou áudio"
+    },
+    {
+     "cena": "Cena 6, mesa e a voz, uns 4 s",
+     "tela": "Veio junto. Bloquinho para anotar a vida",
+     "fala": "O bloquinho de vida veio junto. Fim da discussão.",
+     "como": "Mesa, sem rosto: celular de cima e deitado (na horizontal), playmat no fundo. Você anota a vida no bloquinho: 40, 37, 31. Fale por cima."
+    },
+    {
+     "cena": "Cena 7, rosto, uns 4 s",
+     "tela": "Sempre, só nas caras ou nunca? Você usa perfect fit?",
+     "fala": "E você, usa sempre, só nas caras ou nunca?",
+     "como": "Rosto: Olhando para a câmera, com a carta brilhando numa mão e o pacote da Gem, logo para a frente, na outra."
+    }
+   ],
+   "passos": [
+    "Antes de gravar, confira se a perfect fit dá mesmo brilho na carta comum. Se não der, avise o Claude: o gancho muda.",
+    "Cenas de rosto: celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+    "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto.",
+    "Luz de frente e fundo arrumado. Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo).",
+    "Cenas 3 e 6: o vídeo da mesa vai deitado, para caber tudo na tela.",
+    "Um vídeo por cena, com meio segundo de silêncio antes e depois. Nomeie cena_1, cena_2 e assim até cena_7.",
+    "Nas cenas só de voz, pode ser o Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+    "Mande tudo ao Claude no projeto MGT strategy dizendo \"vídeos do TikTok de 2026-12-16\". O acabamento na Picsart é feito depois da narração."
+   ]
+  },
+  {
+   "id": "tiktok",
+   "hora": "11:30",
+   "rede": "TikTok",
+   "titulo": "a perfect fit que dá brilho de foil",
+   "oQue": "Vitrine de acessórios: o que é perfect fit, por que usar e o truque da versão foil da Gem, que você ganhou na LigaFest. Fecha com a pergunta: sempre, só nas caras ou nunca?",
+   "arquivos": [
+    {
+     "nome": "Vídeo do TikTok (mudo)",
+     "url": "https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-mudo.mp4"
+    }
+   ],
+   "textos": [
+    {
+     "rotulo": "Legenda",
+     "texto": "Sleeve perfect fit no Commander: você usa? Essa tem um truque a mais: a frente tem brilho de foil, e a carta comum ganha cara de foil sem ser.\n\nPerfect fit é a sleeve justinha, que veste a carta por dentro. A sleeve normal vai por cima, e são duas camadas contra poeira e umidade. Esta é a GEM Shield Foil Perfect Fit, com 100 unidades, que eu ganhei numa ativação da @gem_tcg na LigaFest, junto com um bloquinho para anotar a vida. No site da marca, o pacote sai por R$ 31,95 (15 dez).\n\nUm cuidado: em torneio competitivo, sleeve com padrão holográfico na frente não é permitida. Na dúvida, pergunte ao juiz antes.\n\nVocê usa perfect fit sempre, só nas caras ou nunca?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+    },
+    {
+     "rotulo": "Comentário fixado",
+     "texto": "Você usa perfect fit nas suas cartas? Sempre, só nas caras ou nunca? Na Vitrine de acessórios, só o que passou pela minha mesa."
+    }
+   ],
+   "passos": [
+    "Postar com som em alta, volume entre 15% e 20%, pela biblioteca do TikTok.",
+    "Voz própria não precisa de rótulo de IA.",
+    "Fixar o comentário logo depois de postar.",
+    "Confira o @gem_tcg antes de postar: ele veio do site oficial da marca.",
+    "Se os vídeos não chegarem até lá, postar este vídeo mudo com música em alta. Acabamento Picsart pendente."
+   ]
+  }
+ ]
+}

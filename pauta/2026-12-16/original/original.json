@@ -1,0 +1,134 @@
+{
+ "data": "2026-12-16",
+ "pilar": "vitrine",
+ "item": null,
+ "tema": "Perfect fit: quando vale, quando atrapalha e o que muda na versão foil",
+ "cartas": [
+  "Bubble Matrix",
+  "Rule of Law"
+ ],
+ "fx": null,
+ "carrossel": {
+  "capa": {
+   "cor": "A",
+   "chip": "Vitrine",
+   "kicker": "A sleeve de dentro",
+   "titulo": "Perfect fit: <b>vale a pena</b> no seu deck?",
+   "sub": "Quando usar, quando atrapalha e a versão que dá <b>brilho de foil</b> à carta comum.",
+   "arte": "pauta/2026-12-16/tiktok/arte.jpg",
+   "credito": "Foto: Fonte de Mana"
+  },
+  "cartoes": [
+   {
+    "cor": "U",
+    "titulo": "O que é perfect fit",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "É uma sleeve <b>justa</b>, quase do tamanho da carta: 64 x 89 mm para uma carta de 63 x 88 mm."
+     },
+     {
+      "cor": "U",
+      "html": "Ela vai <b>por dentro</b>. A sleeve normal, a que você embaralha, entra por cima."
+     },
+     {
+      "cor": "W",
+      "html": "O nome disso é <b>double sleeve</b>: duas camadas contra poeira e umidade."
+     }
+    ],
+    "fonte": "Fonte: embalagem da Gem e Dragon Shield"
+   },
+   {
+    "cor": "G",
+    "titulo": "Quando vale a pena",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "<b>Carta cara</b> que sai do fichário para jogar toda semana."
+     },
+     {
+      "cor": "G",
+      "html": "<b>Carta foil</b>: a umidade é o que faz a foil curvar, e a camada extra ajuda a segurar."
+     },
+     {
+      "cor": "G",
+      "html": "<b>Mesa com bebida</b>: se derramar, o líquido tende a parar na sleeve de fora."
+     }
+    ],
+    "fonte": "Fonte: Draftsim e Dragon Shield"
+   },
+   {
+    "cor": "R",
+    "titulo": "Quando atrapalha",
+    "itens": [
+     {
+      "cor": "R",
+      "html": "O deck engrossa de <b>20% a 50%</b>. Confira se ainda cabe no seu deckbox."
+     },
+     {
+      "cor": "R",
+      "html": "Em torneio, <b>todas as sleeves iguais</b>: perfect fit só nas caras deixa essas cartas marcadas."
+     },
+     {
+      "cor": "A",
+      "html": "Na mesa de casa, combine antes com a galera."
+     }
+    ],
+    "fonte": "Fonte: Draftsim e Regras de Torneio do Magic, 3.11"
+   },
+   {
+    "cor": "A",
+    "titulo": "A versão foil da Gem",
+    "carta": "pauta/2026-12-16/original/carta-1.jpg",
+    "itens": [
+     {
+      "cor": "A",
+      "html": "A frente tem brilho de foil e o verso é transparente. <b>100 por R$ 31,95</b>."
+     },
+     {
+      "cor": "A",
+      "html": "A perfect fit comum da marca sai por <b>R$ 18,95</b>."
+     }
+    ],
+    "fonte": "Fonte: site da Gem Acessórios, 15 dez 2026"
+   },
+   {
+    "cor": "B",
+    "titulo": "Antes de levar ao torneio",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "Em evento <b>competitivo</b>, sleeve com padrão holográfico na frente ou no verso <b>não é permitida</b>."
+     },
+     {
+      "cor": "B",
+      "html": "Carta de <b>dupla face</b> pede sleeve totalmente opaca."
+     },
+     {
+      "cor": "W",
+      "html": "Quem decide no dia é o <b>juiz principal</b>. Pergunte antes da primeira rodada."
+     }
+    ],
+    "fonte": "Fonte: Regras de Torneio do Magic, 3.11"
+   }
+  ],
+  "cta": {
+   "pergunta": "Perfect fit: <b>sempre, só nas caras ou nunca</b>?",
+   "quando": "Vitrine de acessórios, o que passou pela mesa",
+   "salvar": "Salve para consultar antes de comprar sleeves"
+  }
+ },
+ "legenda": "Sleeve perfect fit no deck de Commander: vale a pena? Depende da carta e de onde você joga.\n\nPerfect fit é a sleeve justa que vai por dentro, com a sleeve normal por cima. Vale para carta cara e para foil, que sofre com a umidade. Em troca, o deck engrossa de 20% a 50%, então confira o deckbox.\n\nA da foto é a GEM Shield Foil Perfect Fit, que dá brilho de foil à carta comum. Ganhei numa ativação da @gem_tcg na LigaFest. No site da marca, 100 unidades saem por R$ 31,95, e a versão comum por R$ 18,95 (15 dez).\n\nEm torneio competitivo, sleeve com padrão holográfico não é permitida. Na dúvida, fale com o juiz antes.\n\nPerfect fit sempre, só nas caras ou nunca?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg",
+ "threads": {
+  "texto": "Com R$ 31,95 dá para deixar um deck inteiro de Commander com cara de foil, sem ter uma foil sequer. É uma perfect fit com brilho na frente, que veste a carta por dentro da sleeve normal. Ganhei um pacote na LigaFest. Tem quem ache lindo, porque foil de verdade custa caro e ainda curva. Tem quem diga que foil falsa é feio e atrapalha a leitura. Na sua mesa, isso passa ou vira piada?",
+  "obs": "Enquete com as opções: Acho lindo, Só foil de verdade, Prefiro sem brilho"
+ },
+ "enquete": {
+  "pergunta": "Você usa perfect fit nas cartas?",
+  "opcoes": [
+   "Sempre",
+   "Só nas caras",
+   "Nunca"
+  ]
+ }
+}
