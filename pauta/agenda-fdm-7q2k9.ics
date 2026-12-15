@@ -8,396 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-11-1k-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Reels: Extra: 1.000 seguidores\, vocês escolhem o meu próxi
- mo comandante
-DESCRIPTION:Peça extra\; a História da Fada Macabra segue às 19h. O víd
- eo está pronto\, montado na Picsart com as três gravações de quarta: o
-  print dos 1.000 de fundo na cena 1\, um comandante de exemplo de cada tip
- o na cena 2 e legenda na tela.\n\nArquivos:\n- Reels dos 1.000 (27 s): htt
- ps://fontedemana.com.br/pauta/2026-12-11/1k/reels-1000.mp4\n- Capa do Reel
- s: https://fontedemana.com.br/pauta/2026-12-11/1k/capa-1000.jpg\n\nLegenda
- :\n1.000 seguidores na Fonte de Mana: agora vocês escolhem o meu próximo
-  comandante. Inseto\, goblin ou humano?\n\nObrigado a cada um que joga Com
- mander com a gente. A votação vai até domingo (13/12) e escolhe só o t
- ipo do comandante: o deck não é tribal. Depois\, a gente decide junto qu
- al comandante e qual mecânica\, e a montagem vira série aqui no perfil.\
- n\nMais no fontedemana.com.br\n\n#commander #mtg #edh\n\nFonte de Mana is 
- unofficial Fan Content permitted under the Fan Content Policy. Not approve
- d/endorsed by Wizards. Portions of the materials used are property of Wiza
- rds of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nInse
- to\, goblin ou humano? O tipo que ganhar até domingo vira o meu próximo 
- comandante.\n\nPasso a passo:\n1. Poste o vídeo com o áudio original e e
- scolha a capa no primeiro quadro (o print dos 1.000).\n2. Música\, se qui
- ser: aba Royalty free\, volume baixo\, sem cobrir a voz.\n3. Cole a legend
- a e fixe o comentário.\n4. Responda os primeiros votos na primeira hora.\
- n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-11/#1k-reels
-URL:https://fontedemana.com.br/pauta/2026-12-11/#1k-reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Extra: 1.000 seguidores\, vocês escolhem o meu próximo
-  comandante
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-1k-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T153000Z
-DURATION:PT15M
-SUMMARY:12:30 Instagram Stories: Stories: enquete do próximo deck
-DESCRIPTION:Reforça a votação do Reels das 12h.\n\nArquivos:\n- Capa do 
- Reels: https://fontedemana.com.br/pauta/2026-12-11/1k/capa-1000.jpg\n\nEnq
- uete:\nMeu próximo comandante: de que tipo?\n\nPasso a passo:\n1. Sticker
-  de Enquete com Inseto\, Goblin e Humano.\n2. Fundo: um trecho do Reels ou
-  a capa dele.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-
- 11/#1k-stories
-URL:https://fontedemana.com.br/pauta/2026-12-11/#1k-stories
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Stories: enquete do próximo deck
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-1k-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T163000Z
-DURATION:PT15M
-SUMMARY:13:30 TikTok: Extra: 1.000 seguidores no TikTok
-DESCRIPTION:O mesmo vídeo do Reels das 12h\, com a mesma legenda.\n\nArqui
- vos:\n- Reels dos 1.000 (27 s): https://fontedemana.com.br/pauta/2026-12-1
- 1/1k/reels-1000.mp4\n\nLegenda:\n1.000 seguidores na Fonte de Mana: agora 
- vocês escolhem o meu próximo comandante. Inseto\, goblin ou humano?\n\nO
- brigado a cada um que joga Commander com a gente. A votação vai até dom
- ingo (13/12) e escolhe só o tipo do comandante: o deck não é tribal. De
- pois\, a gente decide junto qual comandante e qual mecânica\, e a montage
- m vira série aqui no perfil.\n\nMais no fontedemana.com.br\n\n#commander 
- #mtg #edh\n\nFonte de Mana is unofficial Fan Content permitted under the F
- an Content Policy. Not approved/endorsed by Wizards. Portions of the mater
- ials used are property of Wizards of the Coast. ©Wizards of the Coast LLC
- .\n\nComentário fixado:\nInseto\, goblin ou humano? O tipo que ganhar at
- é domingo vira o meu próximo comandante.\n\nPasso a passo:\n1. Poste com
-  o áudio original.\n2. Cole a legenda e fixe o comentário.\n\nPauta comp
- leta: https://fontedemana.com.br/pauta/2026-12-11/#1k-tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-11/#1k-tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: Extra: 1.000 seguidores no TikTok
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-gravacao@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261210T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
-DESCRIPTION:História de uma carta #5\, a Faerie Macabre (Fada Macabra)\, #
- 2 da série As cartas da Nathanna. Seis cenas curtas\, uns 30 s de fala no
-  total. Leia cada fala como está na tela.\n\nArquivos:\n- Vídeo mudo: ht
- tps://fontedemana.com.br/pauta/2026-12-11/tiktok/tiktok-mudo.mp4\n\nRoteir
- o de gravação:\nCena 1\, uns 4 s\nNa tela: História de uma carta #5: El
- a apaga o cemitério sem gastar mana. Faerie Macabre\, a Fada Macabra\nFal
- a: Esta fada apaga o cemitério do adversário sem gastar mana.\n\nCena 2\
- , uns 5 s\nNa tela: O que ela faz: Direto da mão. Descarte e exile até 2
-  cartas de cemitérios\nFala: Da mão\, a qualquer hora: descarte e exile 
- duas cartas de cemitérios.\n\nCena 3\, uns 5 s\nNa tela: Contra reanimaç
- ão: Exile o alvo em resposta. Sem alvo\, a mágica não resolve\nFala: V
- ão reanimar algo? Exile em resposta. Sem alvo\, a mágica não resolve.\n
- \nCena 4\, uns 4 s\nNa tela: Shadowmoor\, 2008: Nasceu comum\, com arte de
-  rk post. Hoje está em 5.590 decks no EDHREC\nFala: Nasceu comum em 2008.
-  Hoje está em mais de 5 mil decks.\n\nCena 5\, uns 5 s\nNa tela: Quanto v
- ale (LigaMagic\, preço médio): Arte da Nathanna R$ 197\, Foil de Shadowm
- oor R$ 368\, Mystery Booster 2 R$ 65\nFala: A da Nathanna sai a 197 reais.
-  A foil de 2008 passa dos 300.\n\nCena 6\, uns 5 s\nNa tela: LigaFest\, 12
-  e 13/12: Levei a minha para ela autografar. A Nathanna é presença espec
- ial na LigaFest\nFala: Levei a minha para ela autografar. Ela está na Lig
- aFest. Que carta você levaria?\n\n\nPasso a passo:\n1. Grave um áudio po
- r cena no Gravador do iPhone\, num lugar silencioso\, com o celular a um p
- almo da boca.\n2. Nomeie os áudios cena_1\, cena_2 até cena_6.\n3. Mande
-  os áudios ao Claude no projeto MGT strategy (pode ser respondendo à men
- sagem desta tarefa) dizendo "áudios do TikTok de 2026-12-11".\n\nPauta co
- mpleta: https://fontedemana.com.br/pauta/2026-12-11/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-11/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar a narração do TikTok de amanhã
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: História de uma carta #5: Faerie Macabre
-DESCRIPTION:A fada que apaga o cemitério sem gastar mana\, com a cópia qu
- e você levou para a Nathanna Érica autografar\, na véspera da LigaFest.
- \n\nArquivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/paut
- a/2026-12-11/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCarta de Magic para o 
- Commander: a Faerie Macabre (Fada Macabra) apaga o cemitério do adversár
- io sem gastar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 
- da série As cartas da Nathanna\, com a arte de papel recortado da Nathann
- a Érica (@theartofnathannaerica) na Special Guests. Eu levei a minha cóp
- ia para ela autografar. Ela é presença especial na LigaFest\, neste fim 
- de semana (12 e 13/12)\, em São Paulo.\n\nFontes: Scryfall (rulings)\, Li
- gaMagic (preço médio\, 10 dez 2026: Nathanna R$ 197\, foil de Shadowmoor
-  R$ 368\, Mystery Booster 2 R$ 65)\, EDHREC (5.590 decks)\, Regras Abrange
- ntes 608.2b. Valor de mercado\, não de venda.\n\nMais no fontedemana.com.
- br\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted
-  under the Fan Content Policy. Not approved/endorsed by Wizards. Portions 
- of the materials used are property of Wizards of the Coast. ©Wizards of t
- he Coast LLC.\n\nComentário fixado:\nVocê joga a Fada Macabra? Em qual c
- omandante? História de uma carta\, a série que conta o passado das carta
- s que marcaram o Commander.\n\nÁudio:\nEstilo: Documental curioso: piano 
- e cordas suaves\, clima de descoberta.\nRitmo: Lento a moderado\, uns 70 a
-  90 BPM\nPonto: Deixe a música crescer de leve quando a carta aparece e f
- eche junto com a pergunta final.\nVolume: Volume baixo\, uns 10% a 20%\, s
- em cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode usar mús
- ica em alta. Para impulsionar\, use a biblioteca de música comercial.\nBu
- sque por: documentary\, curious piano\, storytelling\n\nPasso a passo:\n1.
-  Poste com um som em alta da biblioteca do TikTok\, volume entre 15% e 20%
- .\n2. Voz própria não precisa de rótulo de IA.\n3. Marque @theartofnath
- annaerica e fixe o comentário.\n\nPauta completa: https://fontedemana.com
- .br/pauta/2026-12-11/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-11/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: História de uma carta #5: Faerie Macabre
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T153000Z
-DURATION:PT15M
-SUMMARY:12:30 Threads: Debate: História de uma carta #5: Faerie Macabre\, 
- a fada que limpa o…
-DESCRIPTION:Post de debate do conteúdo original de hoje (História de uma 
- carta) para puxar conversa.\n\nPost:\nUma carta de 3 manas que ninguém co
- njura está em 5.590 decks de Commander.\n\nA Faerie Macabre se descarta d
- a mão e exila duas cartas de cemitério\, sem gastar mana. Levei a minha 
- para a Nathanna Érica autografar\, e ela está na LigaFest no sábado e d
- omingo.\n\nTem quem diga que cemitério hate de graça é obrigatório. Te
- m quem prefira deixar o cemitério rolar e usar o espaço em outra carta.\
- n\nNa sua mesa\, a Fada Macabra entra ou fica no fichário?\n\nPasso a pas
- so:\n1. Abra o Threads e cole o Post.\n2. Dica: Enquete: Entra no deck\, F
- ica no fichário\n3. Toque em Adicionar tópico e escolha MTG.\n4. Publiqu
- e e responda quem comentar na primeira hora.\n\nPauta completa: https://fo
- ntedemana.com.br/pauta/2026-12-11/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-11/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: História de uma carta #5: Faerie Macabre\, a 
- fada que limpa o…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T154500Z
-DURATION:PT15M
-SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-11/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-11/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-feed@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: História de uma carta #5: Faerie Macabre\, a
-  fada que limpa o…
-DESCRIPTION:Carrossel original de 6 imagens (História de uma carta): Hist
- ória de uma carta #5: Faerie Macabre\, a fada que limpa o cemitério sem 
- mana. Feito para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: htt
- ps://fontedemana.com.br/pauta/2026-12-11/original/carrossel-01.jpg\n- Imag
- em 2 de 6: https://fontedemana.com.br/pauta/2026-12-11/original/carrossel-
- 02.jpg\n- Imagem 3 de 6: https://fontedemana.com.br/pauta/2026-12-11/origi
- nal/carrossel-03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/20
- 26-12-11/original/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.c
- om.br/pauta/2026-12-11/original/carrossel-05.jpg\n- Imagem 6 de 6: https:/
- /fontedemana.com.br/pauta/2026-12-11/original/carrossel-06.jpg\n\nLegenda:
- \nCarta de Magic para o Commander: a Faerie Macabre (Fada Macabra) apaga o
-  cemitério sem gastar mana. Você joga essa carta? Em qual comandante?\n\
- nÉ a #2 da série As cartas da Nathanna. Eu levei a minha cópia para a N
- athanna Érica (@theartofnathannaerica) autografar. Ela fez a arte de pape
- l recortado da Special Guests e é presença especial na LigaFest neste fi
- m de semana\, 12 e 13/12\, no Centro de Convenções Frei Caneca\, em São
-  Paulo\, com entrada gratuita.\n\nNo carrossel: o que a fada faz\, a hist
- ória desde Shadowmoor (2008)\, como usar contra reanimação e quanto ela
-  vale.\n\nFontes: Scryfall (rulings)\, LigaMagic (preço médio\, 10 dez 2
- 026: Nathanna R$ 197\, foil de Shadowmoor R$ 368\, Mystery Booster 2 R$ 65
- )\, EDHREC (5.590 decks)\, Regras Abrangentes 608.2b\, Band (LigaFest). Va
- lor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#c
- ommander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under t
- he Fan Content Policy. Not approved/endorsed by Wizards. Portions of the m
- aterials used are property of Wizards of the Coast. ©Wizards of the Coast
-  LLC.\n\nÁudio:\nEstilo: Documental curioso: piano e cordas suaves\, clim
- a de descoberta.\nRitmo: Lento a moderado\, uns 70 a 90 BPM\nPonto: Deixe 
- a música crescer de leve quando a carta aparece e feche junto com a pergu
- nta final.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde
- : Em Adicionar música\, só aparece o que a conta profissional pode usar.
-  Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: documenta
- ry\, curious piano\, storytelling\n\nPasso a passo:\n1. No Instagram\, toq
- ue em + e escolha Post.\n2. Selecione as 6 imagens na ordem\, da 1 à 6.\n
- 3. Toque em Adicionar música e escolha uma em alta que combine com o tema
- .\n4. Cole a Legenda e publique.\n\nPauta completa: https://fontedemana.co
- m.br/pauta/2026-12-11/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-11/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: História de uma carta #5: Faerie Macabre\, a f
- ada que limpa o…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Fada M
- acabra no seu deck? com Já jogo\, Vai entrar e Fica no fichário.\n3. Pub
- lique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-11/#sto
- ries-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-11/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Koma\, World-Eater no Topdeck do Dia e o 
- sticker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: 
- https://fontedemana.com.br/kit/ed67/carrossel-03.jpg\n\nÁudio:\nEstilo: A
- mbiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BP
- M\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, s
- em cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profissiona
- l pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque po
- r: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e
-  poste no Story.\n2. Adicione o sticker de Link para fontedemana.com.br co
- m o texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n
- \nPauta completa: https://fontedemana.com.br/pauta/2026-12-11/#stories-tar
- de
-URL:https://fontedemana.com.br/pauta/2026-12-11/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261211T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: História de uma carta #5: Faerie Mac
- abre\, a fada que…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 11/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCarta de Magic para o Commander:
-  a Faerie Macabre (Fada Macabra) apaga o cemitério do adversário sem gas
- tar mana. Você joga essa carta? Em qual comandante?\n\nÉ a #2 da série 
- As cartas da Nathanna\, com a arte de papel recortado da Nathanna Érica (
- @theartofnathannaerica) na Special Guests. Eu levei a minha cópia para el
- a autografar. Ela é presença especial na LigaFest\, neste fim de semana 
- (12 e 13/12)\, em São Paulo.\n\nFontes: Scryfall (rulings)\, LigaMagic (p
- reço médio\, 10 dez 2026: Nathanna R$ 197\, foil de Shadowmoor R$ 368\, 
- Mystery Booster 2 R$ 65)\, EDHREC (5.590 decks)\, Regras Abrangentes 608.2
- b. Valor de mercado\, não de venda.\n\nMais no fontedemana.com.br\n\n#com
- mander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the
-  Fan Content Policy. Not approved/endorsed by Wizards. Portions of the mat
- erials used are property of Wizards of the Coast. ©Wizards of the Coast L
- LC.\n\nComentário fixado:\nVocê joga a Fada Macabra? Em qual comandante?
-  História de uma carta\, a série que conta o passado das cartas que marc
- aram o Commander.\n\nÁudio:\nEstilo: Documental curioso: piano e cordas s
- uaves\, clima de descoberta.\nRitmo: Lento a moderado\, uns 70 a 90 BPM\nP
- onto: Deixe a música crescer de leve quando a carta aparece e feche junto
-  com a pergunta final.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir 
- a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música em 
- alta impede impulsionar.\nBusque por: documentary\, curious piano\, storyt
- elling\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2.
-  Escolha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram der
- ruba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (S
- ound Collection) e ponha uma música com volume baixo (uns 10%)\, sem cobr
- ir a voz. Não use música em alta: Reel com música licenciada não pode 
- ser impulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. C
- ole a Legenda e publique.\n6. Fixe o comentário e responda quem comentar 
- na primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026
- -12-11/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-11/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: História de uma carta #5: Faerie Macab
- re\, a fada que…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-11-comentarios@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261212T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-11/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-11/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T170000Z
 DURATION:PT15M
 SUMMARY:14:00 Instagram Stories: Stories: cheguei na LigaFest e a Nathanna 
@@ -425,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-gravar@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T171500Z
 DURATION:PT15M
 SUMMARY:14:15 Gravação: LigaFest: o que gravar com a Nathanna e as fotos 
@@ -468,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-enviar@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da Nathanna para o vídeo d
@@ -489,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Vitrine: o valor do app tem pegadinha (publi MagicFin
@@ -541,7 +153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Escaneei minhas cartas no MagicFinder: o val
@@ -569,7 +181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -596,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-feed@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Escaneei minhas carta
@@ -652,7 +264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -676,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261212T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -700,7 +312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Escaneei minhas cartas no MagicFinder
@@ -753,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-comentarios@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -775,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-stories-manha@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Instagram Stories: Stories: ontem na LigaFest\, hoje é o úl
@@ -797,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels do dia 1 da LigaFest\, 3 cartas assinadas
@@ -836,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: nave ou dragão? Magic no espaço
@@ -872,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok do dia 1 da LigaFest
@@ -902,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -924,7 +536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Debate da semana #3: nave ou dragão? Três 
@@ -951,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -978,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-feed@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Debate da semana #3: nave ou dragão? Três c
@@ -1027,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1050,7 +662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1074,7 +686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261213T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Debate da semana #3: nave ou dragão?
@@ -1119,7 +731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-comentarios@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1141,7 +753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Treta das Cores #3\, Vader preto ou vermelho
@@ -1183,7 +795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Reels: Extra: Reels "Procurei a carta mais cara da LigaFest"
@@ -1229,7 +841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T183000Z
 DURATION:PT15M
 SUMMARY:15:30 TikTok: Extra: TikTok da carta mais cara da LigaFest
@@ -1268,7 +880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #5: o que faz board wipe e 
@@ -1295,7 +907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1322,7 +934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-feed@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #5: o que faz board wipe e p
@@ -1372,7 +984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1396,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1420,7 +1032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Treta das Cores #3: o Darth Vader no 
@@ -1468,7 +1080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-comentarios@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261215T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1490,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-threads@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T164000Z
 DURATION:PT15M
 SUMMARY:13:40 Threads: Plantão: Commander de dezembro: Griselbrand e Sylva
@@ -1521,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-feed@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T164500Z
 DURATION:PT15M
 SUMMARY:13:45 Instagram feed: Plantão no feed: Commander de dezembro: Gris
@@ -1564,7 +1176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T165000Z
 DURATION:PT15M
 SUMMARY:13:50 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -1605,7 +1217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261214T171000Z
 DURATION:PT15M
 SUMMARY:14:10 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -1623,101 +1235,276 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fdm-2026-12-15-gravacao@fontedemana.com.br
-DTSTAMP:20261215T015753Z
-DTSTART:20261214T234500Z
-DURATION:PT15M
-SUMMARY:20:45 Gravação: Gravar o vídeo de amanhã (você aparece)
-DESCRIPTION:Lore em 1 minuto #2\, só a história da Grist: nasceu larva\, 
- saiu do casulo planeswalker\, virou enxame e chega com um clarão no céu.
-  Preço e habilidades ficam para sexta. Você aparece nas cenas 1\, 2 e 7\
- ; se já gravou\, as cenas 1 e 2 não mudaram\, regrave da 3 à 7.\n\nArqu
- ivos:\n- Vídeo mudo (para ver o ritmo): https://fontedemana.com.br/pauta/
- 2026-12-15/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, rost
- o\, uns 3 s\nNa tela: Votação dos 1.000: Vocês escolheram inseto\nComo 
- gravar: Rosto: Carta virada para baixo na mão\, olhando para a câmera co
- m cara de suspense. Corta antes de mostrar.\nFala: Vocês escolheram inset
- o. Meu próximo comandante é...\n\nCena 2\, rosto\, uns 3 s\nNa tela: Com
- prei na LigaFest: Grist\, the Hunger Tide\nComo gravar: Rosto: Vira a Gris
- t para a câmera\, perto da lente\, e segura uns 2 segundos parada para da
- r para ler.\nFala: Grist! Comprei na LigaFest\, na Xplace.\n\nCena 3\, só
-  a voz\, uns 4 s\nNa tela: Como tudo começou: Ela nasceu larva\nComo grav
- ar: Só a voz: pode gravar em vídeo ou áudio\nFala: Nasceu larva\, num p
- lano desconhecido\, comendo plantas e cadáveres.\n\nCena 4\, só a voz\, 
- uns 5 s\nNa tela: O casulo: Saiu do casulo planeswalker\nComo gravar: Só 
- a voz: pode gravar em vídeo ou áudio\nFala: Saiu do casulo planeswalker.
-  A centelha? Talvez de algo que comeu.\n\nCena 5\, só a voz\, uns 5 s\nNa
-  tela: Sem corpo fixo: Ela é o enxame\nComo gravar: Só a voz: pode grava
- r em vídeo ou áudio\nFala: Ela não tem corpo fixo: vira o enxame. Cada 
- vítima deixa ela maior.\n\nCena 6\, só a voz\, uns 5 s\nNa tela: O aviso
-  no céu: Um clarão antes da praga\nComo gravar: Só a voz: pode gravar e
- m vídeo ou áudio\nFala: Quando ela chega\, um clarão no céu avisa os f
- azendeiros: vem praga.\n\nCena 7\, rosto\, uns 4 s\nNa tela: Sexta no Cham
- a o Juiz: Planeswalker pode ser comandante?\nComo gravar: Rosto: Segura a 
- Grist ao lado do rosto\, faz a pergunta olhando para a câmera e levanta a
-  sobrancelha no fim.\nFala: Planeswalker pode ser comandante? Sexta eu con
- to. Qual seu palpite?\n\n\nPasso a passo:\n1. Celular na vertical\, câmer
- a da frente\, na altura dos olhos\, a um braço de distância.\n2. Rosto n
- o meio da tela\, com um palmo de espaço acima da cabeça: o título entra
-  no alto\, acima dela.\n3. Luz de frente (de frente para a janela) e fundo
-  arrumado\; a estante de cartas é ótima.\n4. Desligue o Vídeo HDR (Ajus
- tes\, Câmera\, Gravar Vídeo) para as cores não lavarem.\n5. Um vídeo p
- or cena\, falando para a câmera\, com meio segundo de silêncio antes e d
- epois\; nomeie cena_1\, cena_2... e mande todos juntos.\n6. Nas cenas sem 
- rosto\, só a voz conta: pode gravar em vídeo ou só o áudio\, num lugar
-  silencioso\, com o celular a um palmo da boca.\n7. Tenha a Grist na mão 
- nas cenas 1\, 2 e 7. Não diga o formato do deck (DC500 ou Commander) aind
- a.\n8. Mande os vídeos ao Claude no projeto MGT strategy (pode ser respon
- dendo à mensagem desta tarefa) dizendo "vídeos do TikTok de 2026-12-15".
- \n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-15/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-15/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar o vídeo de amanhã (você aparece)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-15-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261215T143000Z
 DURATION:PT15M
-SUMMARY:11:30 TikTok: TikTok: a Grist nasceu larva e virou enxame
+SUMMARY:11:30 TikTok: a Grist nasceu larva e virou enxame
 DESCRIPTION:Lore em 1 minuto #2: você revela a Grist\, the Hunger Tide\, a
   comandante votada nos 1.000\, e conta a história dela\, da larva à prag
  a. Fecha com a pergunta de sexta: planeswalker pode ser comandante?\n\nArq
- uivos:\n- Vídeo do TikTok (narrado): https://fontedemana.com.br/pauta/202
- 6-12-15/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander: vocês escolhera
- m inseto e a comandante do meu próximo deck é a Grist. Ela nasceu larva 
- e virou uma planeswalker que é um enxame inteiro. Uma planeswalker pode s
- er comandante? Qual é o seu palpite?\n\nNa história\, Grist começou com
- o larva num plano que nunca foi revelado\, comendo plantas e cadáveres. S
- aiu do casulo já planeswalker\, e ninguém sabe ao certo de onde veio a c
- entelha. Hoje ela não tem corpo fixo: se espalha pelos insetos do lugar\,
-  cresce a cada vítima e\, quando chega num plano\, um clarão no céu avi
- sa os fazendeiros que a praga vem aí. Comprei a minha na LigaFest\, no es
- tande da Xplace. Sexta\, no Chama o Juiz\, eu explico como ela pode ser co
- mandante.\n\nFontes: Magic Story (Wizards)\, Scryfall\, mtg.wiki e Bell of
-  Lost Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg\n\nFonte
-  de Mana is unofficial Fan Content permitted under the Fan Content Policy.
-  Not approved/endorsed by Wizards. Portions of the materials used are prop
- erty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário f
- ixado:\nUma planeswalker pode ser comandante? Sim\, não ou depende? Sexta
- \, no Chama o Juiz\, tem a resposta. Lore em 1 minuto conta as histórias 
- do Multiverso.\n\nPasso a passo:\n1. Postar com som em alta\, volume entre
-  15% e 20%\, pela biblioteca do TikTok.\n2. Voz própria não precisa de r
- ótulo de IA.\n3. Fixar o comentário logo depois de postar.\n\nPauta comp
- leta: https://fontedemana.com.br/pauta/2026-12-15/#tiktok
+ uivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-
+ 12-15/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander: vocês escolheram 
+ inseto e a comandante do meu próximo deck é a Grist. Ela nasceu larva e 
+ virou uma planeswalker que é um enxame inteiro. Uma planeswalker pode ser
+  comandante? Qual é o seu palpite?\n\nNa história\, Grist começou como 
+ larva num plano que nunca foi revelado\, comendo plantas e cadáveres. Sai
+ u do casulo já planeswalker\, e ninguém sabe ao certo de onde veio a cen
+ telha. Hoje ela não tem corpo fixo: se espalha pelos insetos do lugar\, c
+ resce a cada vítima e\, quando chega num plano\, um clarão no céu avisa
+  os fazendeiros que a praga vem aí. Comprei a minha na LigaFest\, no esta
+ nde da Xplace. Sexta\, no Chama o Juiz\, eu explico como ela pode ser coma
+ ndante.\n\nFontes: Magic Story (Wizards)\, Scryfall\, mtg.wiki e Bell of L
+ ost Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg\n\nFonte d
+ e Mana is unofficial Fan Content permitted under the Fan Content Policy. N
+ ot approved/endorsed by Wizards. Portions of the materials used are proper
+ ty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fix
+ ado:\nUma planeswalker pode ser comandante? Sim\, não ou depende? Sexta\,
+  no Chama o Juiz\, tem a resposta. Lore em 1 minuto conta as histórias do
+  Multiverso.\n\nÁudio:\nEstilo: Épico de fantasia: cordas e coral suave\
+ , clima de lenda.\nRitmo: Lento\, uns 60 a 80 BPM\nPonto: Suba um pouco na
+  virada da história\, quando o personagem entra em ação.\nVolume: Volum
+ e baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: c
+ onta pessoal pode usar música em alta. Para impulsionar\, use a bibliotec
+ a de música comercial.\nBusque por: epic fantasy\, cinematic\, legend\n\n
+ Passo a passo:\n1. Postar com som em alta\, volume entre 15% e 20%\, pela 
+ biblioteca do TikTok.\n2. Voz própria não precisa de rótulo de IA.\n3. 
+ Fixar o comentário logo depois de postar.\n\nPauta completa: https://font
+ edemana.com.br/pauta/2026-12-15/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-15/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TikTok: TikTok: a Grist nasceu larva e virou enxame
+DESCRIPTION:TikTok: a Grist nasceu larva e virou enxame
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-threads-manha@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261215T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Vocês escolheram inseto: a Grist nasceu lar
+ va e virou um…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Lore em 1 minuto)
+  para puxar conversa.\n\nPost:\nPlaneswalker no comando divide a mesa. A G
+ rist venceu a votação dos 1.000 aqui da página e vai comandar meu próx
+ imo deck. Na história ela nasceu larva\, comendo plantas e cadáveres\, s
+ aiu do casulo já planeswalker e hoje é um enxame inteiro: quando chega n
+ um plano\, um clarão no céu avisa que a praga vem aí. Sexta eu explico 
+ como ela pode ser comandante. Na sua mesa\, planeswalker comandante é bem
+ -vindo ou recebe nariz torcido?\n\nPasso a passo:\n1. Abra o Threads e col
+ e o Post.\n2. Dica: Enquete com duas opções: bem-vindo ou nariz torcido\
+ n3. Toque em Adicionar tópico e escolha MTG.\n4. Publique e responda quem
+  comentar na primeira hora.\n\nPauta completa: https://fontedemana.com.br/
+ pauta/2026-12-15/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-15/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Vocês escolheram inseto: a Grist nasceu larva
+  e virou um…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-threads-conversa@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261215T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-15/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-15/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-feed@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261215T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Vocês escolheram inseto: a
+  Grist nasceu larva e…
+DESCRIPTION:Carrossel original de 6 imagens (Lore em 1 minuto): Vocês esco
+ lheram inseto: a Grist nasceu larva e virou um enxame planeswalker. Feito 
+ para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontede
+ mana.com.br/pauta/2026-12-15/original/carrossel-01.jpg\n- Imagem 2 de 6: h
+ ttps://fontedemana.com.br/pauta/2026-12-15/original/carrossel-02.jpg\n- Im
+ agem 3 de 6: https://fontedemana.com.br/pauta/2026-12-15/original/carrosse
+ l-03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2026-12-15/ori
+ ginal/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/
+ 2026-12-15/original/carrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana
+ .com.br/pauta/2026-12-15/original/carrossel-06.jpg\n\nLegenda:\nCommander:
+  vocês escolheram inseto e a comandante do meu próximo deck é a Grist. 
+ Ela nasceu larva e virou uma planeswalker que é um enxame inteiro. Uma pl
+ aneswalker pode ser comandante? Qual é o seu palpite?\n\nNa história\, G
+ rist começou como larva num plano que nunca foi revelado\, comendo planta
+ s e cadáveres. Saiu do casulo já planeswalker\, e ninguém sabe ao certo
+  de onde veio a centelha: de algo que ela comeu ou do mana preto. Hoje ela
+  é ao mesmo tempo um organismo só e a rainha da colmeia que forma o corp
+ o dela. Se espalha pelos insetos do lugar\, cresce a cada vítima e\, quan
+ do chega num plano\, um clarão no céu avisa os fazendeiros que a praga v
+ em aí.\n\nComprei a minha na LigaFest\, no estande da Xplace. Sexta\, no 
+ Chama o Juiz\, eu explico como ela pode ser comandante.\n\nFontes: Magic S
+ tory (Wizards)\, Scryfall\, mtg.wiki e Bell of Lost Souls. Mais em fontede
+ mana.com.br\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan C
+ ontent permitted under the Fan Content Policy. Not approved/endorsed by Wi
+ zards. Portions of the materials used are property of Wizards of the Coast
+ . ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo: Épico de fantasia: cord
+ as e coral suave\, clima de lenda.\nRitmo: Lento\, uns 60 a 80 BPM\nPonto:
+  Suba um pouco na virada da história\, quando o personagem entra em açã
+ o.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adi
+ cionar música\, só aparece o que a conta profissional pode usar. Se a fa
+ ixa não aparecer\, use a aba Royalty free.\nBusque por: epic fantasy\, ci
+ nematic\, legend\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha
+  Post.\n2. Selecione as 6 imagens na ordem\, da 1 à 6.\n3. Toque em Adici
+ onar música e escolha uma em alta que combine com o tema.\n4. Cole a Lege
+ nda e publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-1
+ 2-15/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-15/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Lore em 1 minuto: Vocês escolheram inseto: a G
+ rist nasceu larva e…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261215T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Planes
+ walker pode ser comandante? com Pode\, Não pode e Depende.\n3. Publique.\
+ n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-15/#stories-me
+ io-dia
+URL:https://fontedemana.com.br/pauta/2026-12-15/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-stories-tarde@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261215T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Necropotence no Topdeck do Dia e o sticke
+ r de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https:
+ //fontedemana.com.br/kit/ed71/carrossel-05.jpg\n\nÁudio:\nEstilo: Ambient
+ e suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPon
+ to: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cob
+ rir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode
+  usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lof
+ i calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e poste
+  no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o te
+ xto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPaut
+ a completa: https://fontedemana.com.br/pauta/2026-12-15/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-15/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-reels@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261215T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Vocês escolheram inseto: a Grist nas
+ ceu larva e…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 15/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander: vocês escolheram ins
+ eto e a comandante do meu próximo deck é a Grist. Ela nasceu larva e vir
+ ou uma planeswalker que é um enxame inteiro. Uma planeswalker pode ser co
+ mandante? Qual é o seu palpite?\n\nNa história\, Grist começou como lar
+ va num plano que nunca foi revelado\, comendo plantas e cadáveres. Saiu d
+ o casulo já planeswalker\, e ninguém sabe ao certo de onde veio a centel
+ ha. Hoje ela não tem corpo fixo: se espalha pelos insetos do lugar\, cres
+ ce a cada vítima e\, quando chega num plano\, um clarão no céu avisa os
+  fazendeiros que a praga vem aí. Comprei a minha na LigaFest\, no estande
+  da Xplace. Sexta\, no Chama o Juiz\, eu explico como ela pode ser comanda
+ nte.\n\nFontes: Magic Story (Wizards)\, Scryfall\, mtg.wiki e Bell of Lost
+  Souls. Mais em fontedemana.com.br\n\n#grist #commander #mtg\n\nFonte de M
+ ana is unofficial Fan Content permitted under the Fan Content Policy. Not 
+ approved/endorsed by Wizards. Portions of the materials used are property 
+ of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado
+ :\nUma planeswalker pode ser comandante? Sim\, não ou depende? Sexta\, no
+  Chama o Juiz\, tem a resposta. Lore em 1 minuto conta as histórias do Mu
+ ltiverso.\n\nÁudio:\nEstilo: Épico de fantasia: cordas e coral suave\, c
+ lima de lenda.\nRitmo: Lento\, uns 60 a 80 BPM\nPonto: Suba um pouco na vi
+ rada da história\, quando o personagem entra em ação.\nVolume: Volume b
+ aixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty fr
+ ee (Sound Collection). Música em alta impede impulsionar.\nBusque por: ep
+ ic fantasy\, cinematic\, legend\n\nPasso a passo:\n1. No Instagram\, toque
+  em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salvo d
+ o TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áudio\, a
+ bra a aba Royalty free (Sound Collection) e ponha uma música com volume b
+ aixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel com mús
+ ica licenciada não pode ser impulsionado.\n4. Na capa\, use o primeiro qu
+ adro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentário 
+ e responda quem comentar na primeira hora.\n\nPauta completa: https://font
+ edemana.com.br/pauta/2026-12-15/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-15/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Vocês escolheram inseto: a Grist nasce
+ u larva e…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-15-comentarios@fontedemana.com.br
+DTSTAMP:20261215T102103Z
+DTSTART:20261216T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-15/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-15/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1739,7 +1526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1775,7 +1562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1796,7 +1583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1816,7 +1603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1834,7 +1621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1865,7 +1652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1891,7 +1678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T015753Z
+DTSTAMP:20261215T102103Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
