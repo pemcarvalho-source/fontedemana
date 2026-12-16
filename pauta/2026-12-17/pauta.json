@@ -76,17 +76,17 @@
    "hora": "11:30",
    "rede": "TikTok",
    "titulo": "Top 5 #11, personagens de Star Wars de comandante",
-   "oQue": "Cinco personagens de Star Wars que a gente quer de comandante (palpite) e o comandante de Magic que já joga assim hoje. Sem imagem de Star Wars, só cartas de Magic.",
+   "oQue": "Cinco personagens de Star Wars que a gente quer de comandante (palpite): o personagem no fundo e, na frente, o comandante de Magic que já joga assim hoje.",
    "arquivos": [
     {
-     "nome": "Vídeo do TikTok (mudo, até chegar a narração)",
-     "url": "https://fontedemana.com.br/pauta/2026-12-17/tiktok/tiktok-mudo.mp4"
+     "nome": "Vídeo do TikTok narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-17/tiktok/tiktok-narrado.mp4"
     }
    ],
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Commander e Star Wars: quais personagens você quer ver como comandante no Magic?\n\nA coleção chega em 2027 e ainda não tem carta, personagem nem precon confirmado. Então é palpite nosso, com um comandante que já existe e joga parecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldaren, quase 3 mil decks, US$ 3,17 (R$ 18,34)\n4. Boba Fett (branco, preto e vermelho): Mathas, Fiend Seeker, mais de 3 mil decks, US$ 0,70 (R$ 4,05)\n3. Yoda (verde e azul): Ezuri, Claw of Progress, mais de 7 mil decks, US$ 2,16 (R$ 12,50)\n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh, mais de 8 mil decks, US$ 4,51 (R$ 26,10) a dupla\n1. Palpatine (azul e preto): The Scarab God, mais de 14 mil decks, US$ 2,47 (R$ 14,29)\n\nA ordem é o número de decks no EDHREC. A cor do Vader é palpite do próprio Mark Rosewater; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards, Popverse, EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valores em reais pela cotação de 15 dez (Banco Central, PTAX).\nTodo dia tem mais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+     "texto": "Commander e Star Wars: quais personagens você quer ver como comandante no Magic?\n\nA coleção chega em 2027 e ainda não tem carta, personagem nem precon confirmado. Então é palpite nosso, com um comandante que já existe e joga parecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldaren, quase 3 mil decks, US$ 3,17 (R$ 18,34)\n4. Boba Fett (branco, preto e vermelho): Mathas, Fiend Seeker, mais de 3 mil decks, US$ 0,70 (R$ 4,05)\n3. Yoda (verde e azul): Ezuri, Claw of Progress, mais de 7 mil decks, US$ 2,16 (R$ 12,50)\n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh, mais de 8 mil decks, US$ 4,51 (R$ 26,10) a dupla\n1. Palpatine (azul e preto): The Scarab God, mais de 14 mil decks, US$ 2,47 (R$ 14,29)\n\nA ordem é o número de decks no EDHREC. A cor do Vader é palpite do próprio Mark Rosewater; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards, Popverse, EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valores em reais pela cotação de 15 dez (Banco Central, PTAX).\nImagens de Star Wars: Lucasfilm, via StarWars.com.\nTodo dia tem mais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
     },
     {
      "rotulo": "Comentário fixado",
@@ -96,8 +96,7 @@
    "passos": [
     "Poste com som em alta da biblioteca do TikTok, entre 15% e 20% do volume.",
     "Voz própria não precisa de rótulo de IA.",
-    "Fixe o comentário.",
-    "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+    "Fixe o comentário."
    ]
   }
  ]

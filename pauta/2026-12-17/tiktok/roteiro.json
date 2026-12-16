@@ -7,7 +7,7 @@
  "carta": null,
  "credito": "Arte: Kavaron, Memorial World, Adam Paquette",
  "fx": "Reais pela cotação de 15 dez (Banco Central, PTAX)",
- "legenda": "Commander e Star Wars: quais personagens você quer ver como comandante no Magic?\n\nA coleção chega em 2027 e ainda não tem carta, personagem nem precon confirmado. Então é palpite nosso, com um comandante que já existe e joga parecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldaren, quase 3 mil decks, US$ 3,17 (R$ 18,34)\n4. Boba Fett (branco, preto e vermelho): Mathas, Fiend Seeker, mais de 3 mil decks, US$ 0,70 (R$ 4,05)\n3. Yoda (verde e azul): Ezuri, Claw of Progress, mais de 7 mil decks, US$ 2,16 (R$ 12,50)\n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh, mais de 8 mil decks, US$ 4,51 (R$ 26,10) a dupla\n1. Palpatine (azul e preto): The Scarab God, mais de 14 mil decks, US$ 2,47 (R$ 14,29)\n\nA ordem é o número de decks no EDHREC. A cor do Vader é palpite do próprio Mark Rosewater; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards, Popverse, EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valores em reais pela cotação de 15 dez (Banco Central, PTAX).\nTodo dia tem mais em fontedemana.com.br\n\n#starwars #commander #mtg",
+ "legenda": "Commander e Star Wars: quais personagens você quer ver como comandante no Magic?\n\nA coleção chega em 2027 e ainda não tem carta, personagem nem precon confirmado. Então é palpite nosso, com um comandante que já existe e joga parecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldaren, quase 3 mil decks, US$ 3,17 (R$ 18,34)\n4. Boba Fett (branco, preto e vermelho): Mathas, Fiend Seeker, mais de 3 mil decks, US$ 0,70 (R$ 4,05)\n3. Yoda (verde e azul): Ezuri, Claw of Progress, mais de 7 mil decks, US$ 2,16 (R$ 12,50)\n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh, mais de 8 mil decks, US$ 4,51 (R$ 26,10) a dupla\n1. Palpatine (azul e preto): The Scarab God, mais de 14 mil decks, US$ 2,47 (R$ 14,29)\n\nA ordem é o número de decks no EDHREC. A cor do Vader é palpite do próprio Mark Rosewater; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards, Popverse, EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valores em reais pela cotação de 15 dez (Banco Central, PTAX).\nImagens de Star Wars: Lucasfilm, via StarWars.com.\nTodo dia tem mais em fontedemana.com.br\n\n#starwars #commander #mtg",
  "comentario": "Vader ou Yoda primeiro? E qual comandante de hoje já joga como um personagem de Star Wars? Toda quinta tem Top 5 aqui. fontedemana.com.br",
  "cenas": [
   {
@@ -17,9 +17,10 @@
    "kicker": "Star Wars no Magic, palpite",
    "titulo": "5 personagens que eu quero de comandante",
    "sub": "E o comandante de Magic que já joga assim hoje.",
-   "narracao": "Cinco personagens de Star Wars que eu quero de comandante.",
+   "narracao": "Cinco personagens de Star Wars que eu quero como comandante.",
    "gravar": "Olhando para a câmera, com um comandante seu na mão, de costas. Em \"comandante\", vira a carta para a câmera e corta.",
-   "segundos": 4.3
+   "segundos": 4.3,
+   "caixa": "topo"
   },
   {
    "tipo": "carta",
@@ -33,7 +34,7 @@
    "fonte": "Quase 3 mil decks. EDHREC e Scryfall",
    "narracao": "Vader: a Olivia fere de longe e puxa a criatura para o lado dela.",
    "arte": "pauta/2026-12-17/tiktok/arte-2.jpg",
-   "credito": "Arte: Olivia Voldaren, Eric Deschamps",
+   "credito": "Imagem: Lucasfilm, via StarWars.com",
    "segundos": 5.8
   },
   {
@@ -48,7 +49,7 @@
    "fonte": "Mais de 3 mil decks. EDHREC e Scryfall",
    "narracao": "Boba Fett: o Mathas põe recompensa na criatura dos outros.",
    "arte": "pauta/2026-12-17/tiktok/arte-3.jpg",
-   "credito": "Arte: Mathas, Fiend Seeker, Joe Slucher",
+   "credito": "Imagem: Lucasfilm, via StarWars.com",
    "segundos": 4.3
   },
   {
@@ -63,7 +64,7 @@
    "fonte": "Mais de 7 mil decks. EDHREC e Scryfall",
    "narracao": "Yoda: o Ezuri treina os pequenos até virarem gigantes.",
    "arte": "pauta/2026-12-17/tiktok/arte-4.jpg",
-   "credito": "Arte: Ezuri, Claw of Progress, James Ryman",
+   "credito": "Imagem: Lucasfilm, via StarWars.com",
    "segundos": 3.9
   },
   {
@@ -78,7 +79,7 @@
    "fonte": "Mais de 8 mil decks. EDHREC e Scryfall",
    "narracao": "Mando e Grogu: o Ardenn arma o Rograkh, que custa zero.",
    "arte": "pauta/2026-12-17/tiktok/arte-5.jpg",
-   "credito": "Arte: Ardenn, Intrepid Archaeologist, Jason Rainville",
+   "credito": "Imagem: Lucasfilm, via StarWars.com",
    "segundos": 4.7
   },
   {
@@ -91,9 +92,9 @@
    "real": "(R$ 14,29)",
    "sub": "Morreu? No fim do turno ele volta para a mão",
    "fonte": "Mais de 14 mil decks. EDHREC e Scryfall",
-   "narracao": "E o Palpatine: o Scarab God morre e, de algum jeito, volta.",
+   "narracao": "E por fim, Palpatine. O Scarab God morre e, de algum jeito, volta.",
    "arte": "pauta/2026-12-17/tiktok/arte-6.jpg",
-   "credito": "Arte: The Scarab God, Lius Lasahido",
+   "credito": "Imagem: Lucasfilm, via StarWars.com",
    "segundos": 5
   },
   {
@@ -102,10 +103,11 @@
    "kicker": "Star Wars no Magic em 2027",
    "titulo": "Vader ou Yoda primeiro?",
    "destaque": "@fontedemana",
-   "narracao": "Vader ou Yoda primeiro?",
+   "narracao": "E aí, Vader ou Yoda primeiro?",
    "arte": "pauta/2026-12-17/tiktok/arte-7.jpg",
-   "credito": "Arte: Evendo, Waking Haven, Adam Paquette",
+   "credito": "Imagem: Lucasfilm, via StarWars.com",
    "segundos": 2.5
   }
- ]
+ ],
+ "rostoGravado": true
 }

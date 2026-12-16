@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-stories-manha@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Instagram Stories: Stories: ontem na LigaFest\, hoje é o úl
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels do dia 1 da LigaFest\, 3 cartas assinadas
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: nave ou dragão? Magic no espaço
@@ -106,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok do dia 1 da LigaFest
@@ -136,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -158,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Debate da semana #3: nave ou dragão? Três 
@@ -185,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-feed@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Debate da semana #3: nave ou dragão? Três c
@@ -261,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -284,7 +284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -308,7 +308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261213T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Debate da semana #3: nave ou dragão?
@@ -353,7 +353,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-comentarios@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -375,7 +375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Treta das Cores #3\, Vader preto ou vermelho
@@ -417,7 +417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Reels: Extra: Reels "Procurei a carta mais cara da LigaFest"
@@ -463,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T183000Z
 DURATION:PT15M
 SUMMARY:15:30 TikTok: Extra: TikTok da carta mais cara da LigaFest
@@ -502,7 +502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #5: o que faz board wipe e 
@@ -529,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -556,7 +556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-feed@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #5: o que faz board wipe e p
@@ -606,7 +606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -630,7 +630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -654,7 +654,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Treta das Cores #3: o Darth Vader no 
@@ -702,7 +702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-comentarios@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -724,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-threads@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T164000Z
 DURATION:PT15M
 SUMMARY:13:40 Threads: Plantão: Commander de dezembro: Griselbrand e Sylva
@@ -755,7 +755,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-feed@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T164500Z
 DURATION:PT15M
 SUMMARY:13:45 Instagram feed: Plantão no feed: Commander de dezembro: Gris
@@ -798,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T165000Z
 DURATION:PT15M
 SUMMARY:13:50 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -839,7 +839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-stories@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261214T171000Z
 DURATION:PT15M
 SUMMARY:14:10 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -858,7 +858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a Grist nasceu larva e virou enxame
@@ -902,7 +902,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Vocês escolheram inseto: a Grist nasceu lar
@@ -929,7 +929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -956,7 +956,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-feed@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Vocês escolheram inseto: a
@@ -1007,7 +1007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1031,7 +1031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1055,7 +1055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261215T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Vocês escolheram inseto: a Grist nas
@@ -1104,7 +1104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-comentarios@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1126,7 +1126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a perfect fit que dá brilho de foil
@@ -1172,7 +1172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Perfect fit: quando vale\, quando atrapalha 
@@ -1199,7 +1199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1226,7 +1226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-feed@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Perfect fit: quando v
@@ -1279,7 +1279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1303,7 +1303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1328,7 +1328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Perfect fit foil da Gem: a sleeve que
@@ -1377,7 +1377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-stories-parceria@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: busca em português
@@ -1410,7 +1410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-comentarios@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261217T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1432,7 +1432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-gravacao@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261216T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1493,41 +1493,40 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261217T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #11\, personagens de Star Wars de comandante
 DESCRIPTION:Cinco personagens de Star Wars que a gente quer de comandante (
- palpite) e o comandante de Magic que já joga assim hoje. Sem imagem de St
- ar Wars\, só cartas de Magic.\n\nArquivos:\n- Vídeo do TikTok (mudo\, at
- é chegar a narração): https://fontedemana.com.br/pauta/2026-12-17/tikto
- k/tiktok-mudo.mp4\n\nLegenda:\nCommander e Star Wars: quais personagens vo
- cê quer ver como comandante no Magic?\n\nA coleção chega em 2027 e aind
- a não tem carta\, personagem nem precon confirmado. Então é palpite nos
- so\, com um comandante que já existe e joga parecido:\n\n5. Darth Vader (
- preto e vermelho): Olivia Voldaren\, quase 3 mil decks\, US$ 3\,17 (R$ 18\
- ,34)\n4. Boba Fett (branco\, preto e vermelho): Mathas\, Fiend Seeker\, ma
- is de 3 mil decks\, US$ 0\,70 (R$ 4\,05)\n3. Yoda (verde e azul): Ezuri\, 
- Claw of Progress\, mais de 7 mil decks\, US$ 2\,16 (R$ 12\,50)\n2. Mando e
-  Grogu (vermelho e branco): Ardenn e Rograkh\, mais de 8 mil decks\, US$ 4
- \,51 (R$ 26\,10) a dupla\n1. Palpatine (azul e preto): The Scarab God\, ma
- is de 14 mil decks\, US$ 2\,47 (R$ 14\,29)\n\nA ordem é o número de deck
- s no EDHREC. A cor do Vader é palpite do próprio Mark Rosewater\; as out
- ras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards\, Popverse\
- , EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valores em reais 
- pela cotação de 15 dez (Banco Central\, PTAX).\nTodo dia tem mais em fon
- tedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficia
- l Fan Content permitted under the Fan Content Policy. Not approved/endorse
- d by Wizards. Portions of the materials used are property of Wizards of th
- e Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nVader ou Yoda
-  primeiro? E qual comandante de hoje já joga como um personagem de Star W
- ars? Toda quinta tem Top 5 aqui. fontedemana.com.br\n\nPasso a passo:\n1. 
- Poste com som em alta da biblioteca do TikTok\, entre 15% e 20% do volume.
- \n2. Voz própria não precisa de rótulo de IA.\n3. Fixe o comentário.\n
- 4. Se os áudios não chegarem\, poste o vídeo mudo com música em alta.\
- n\nValores em reais pela cotação de 15 dez\, US$ 1 = R$ 5\,7868 (Banco C
- entral\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-1
- 2-17/#tiktok
+ palpite): o personagem no fundo e\, na frente\, o comandante de Magic que 
+ já joga assim hoje.\n\nArquivos:\n- Vídeo do TikTok narrado: https://fon
+ tedemana.com.br/pauta/2026-12-17/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCo
+ mmander e Star Wars: quais personagens você quer ver como comandante no M
+ agic?\n\nA coleção chega em 2027 e ainda não tem carta\, personagem nem
+  precon confirmado. Então é palpite nosso\, com um comandante que já ex
+ iste e joga parecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldare
+ n\, quase 3 mil decks\, US$ 3\,17 (R$ 18\,34)\n4. Boba Fett (branco\, pret
+ o e vermelho): Mathas\, Fiend Seeker\, mais de 3 mil decks\, US$ 0\,70 (R$
+  4\,05)\n3. Yoda (verde e azul): Ezuri\, Claw of Progress\, mais de 7 mil 
+ decks\, US$ 2\,16 (R$ 12\,50)\n2. Mando e Grogu (vermelho e branco): Arden
+ n e Rograkh\, mais de 8 mil decks\, US$ 4\,51 (R$ 26\,10) a dupla\n1. Palp
+ atine (azul e preto): The Scarab God\, mais de 14 mil decks\, US$ 2\,47 (R
+ $ 14\,29)\n\nA ordem é o número de decks no EDHREC. A cor do Vader é pa
+ lpite do próprio Mark Rosewater\; as outras são nossas.\n\nVader ou Yoda
+  primeiro?\n\nFontes: Wizards\, Popverse\, EDHREC (out a dez 2026) e Scryf
+ all (preço de 16 dez). Valores em reais pela cotação de 15 dez (Banco C
+ entral\, PTAX).\nImagens de Star Wars: Lucasfilm\, via StarWars.com.\nTodo
+  dia tem mais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte 
+ de Mana is unofficial Fan Content permitted under the Fan Content Policy. 
+ Not approved/endorsed by Wizards. Portions of the materials used are prope
+ rty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fi
+ xado:\nVader ou Yoda primeiro? E qual comandante de hoje já joga como um 
+ personagem de Star Wars? Toda quinta tem Top 5 aqui. fontedemana.com.br\n\
+ nPasso a passo:\n1. Poste com som em alta da biblioteca do TikTok\, entre 
+ 15% e 20% do volume.\n2. Voz própria não precisa de rótulo de IA.\n3. F
+ ixe o comentário.\n\nValores em reais pela cotação de 15 dez\, US$ 1 = 
+ R$ 5\,7868 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.
+ com.br/pauta/2026-12-17/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-17/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1537,7 +1536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1559,7 +1558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1595,7 +1594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1616,7 +1615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1636,7 +1635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1654,7 +1653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1685,7 +1684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1711,7 +1710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -1730,7 +1729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1767,7 +1766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1788,7 +1787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1819,7 +1818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261216T225944Z
+DTSTAMP:20261216T233232Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
