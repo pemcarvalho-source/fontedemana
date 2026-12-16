@@ -23,15 +23,15 @@
    "caixa": "topo"
   },
   {
-   "tipo": "rosto",
+   "tipo": "clipe",
    "cor": "A",
    "chip": "Vitrine",
    "kicker": "100 por R$ 31,95 no site da marca",
    "titulo": "Perfect fit foil, da Gem",
    "caixa": "topo",
    "narracao": "É uma perfect fit foil. Ganhei numa ativação da Gem na LigaFest.",
-   "gravar": "Já gravado: ele de rosto, e o pacote entra na tela quando ele diz que ganhou.",
-   "segundos": 5
+   "segundos": 5,
+   "video": "pauta/2026-12-16/tiktok/pacote.mp4"
   },
   {
    "tipo": "clipe",
