@@ -1,103 +1,286 @@
 {
- "data": "2026-12-16",
- "fx": null,
- "avisos": [
-  {
-   "id": "gravacao",
-   "dia": "2026-12-15",
-   "hora": "19:15",
-   "rede": "Gravação",
-   "titulo": "Gravar o vídeo de amanhã (você aparece)",
-   "oQue": "Vitrine de acessórios: a perfect fit foil da Gem, que você ganhou na LigaFest. São 2 cenas com o seu rosto, 2 na mesa (só as mãos) e 3 só com a voz. Separe uma carta comum (não foil), o pacote, uma sleeve normal e o bloquinho.",
-   "arquivos": [
+  "data": "2026-12-16",
+  "fx": "Valores em reais pela cotação de 15 dez, US$ 1 = R$ 5,7868 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
+  "avisos": [
     {
-     "nome": "Vídeo mudo, para ver as telas",
-     "url": "https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-mudo.mp4"
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "a perfect fit que dá brilho de foil",
+      "oQue": "Vitrine de acessórios: o que é perfect fit, por que usar e o truque da versão foil da Gem, que você ganhou na LigaFest. Fecha com a pergunta: já usou a foil ou só a normal?",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Sleeve perfect fit no Commander: você usa? Essa tem um truque a mais: a frente tem brilho de foil, e a carta comum ganha cara de foil sem ser.\n\nPerfect fit é a sleeve justinha, que veste a carta por dentro. A sleeve normal vai por cima, e são duas camadas contra poeira e umidade. Esta é a GEM Shield Foil Perfect Fit, com 100 unidades, que eu ganhei numa ativação da @gem_tcg na LigaFest, junto com um bloquinho para anotar a vida. No site da marca, o pacote sai por R$ 31,95 (15 dez).\n\nUm cuidado: em torneio competitivo, sleeve com padrão holográfico na frente não é permitida. Na dúvida, pergunte ao juiz antes.\n\nVocê já usou perfect fit foil ou só a normal?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Será que a Gem me manda uma sleeve para combinar com esse shield, @gem_tcg? E você, já usou perfect fit foil ou só a normal? Na Vitrine de acessórios, só o que passou pela minha mesa."
+        }
+      ],
+      "passos": [
+        "Postar com som em alta, volume entre 15% e 20%, pela biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixar o comentário logo depois de postar: ele leva o recado para a Gem.",
+        "Confira se o @gem_tcg aparece na busca do app antes de postar. Ele é o do Instagram, e no TikTok pode ser outro."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Perfect fit: quando vale, quando atrapalha e o que muda na…",
+      "oQue": "Post de debate do conteúdo original de hoje (Vitrine de acessórios) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Com R$ 31,95 dá para deixar um deck inteiro de Commander com cara de foil, sem ter uma foil sequer. É uma perfect fit com brilho na frente, que veste a carta por dentro da sleeve normal. Ganhei um pacote na LigaFest. Tem quem ache lindo, porque foil de verdade custa caro e ainda curva. Tem quem diga que foil falsa é feio e atrapalha a leitura. Na sua mesa, isso passa ou vira piada?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete com as opções: Acho lindo, Só foil de verdade, Prefiro sem brilho",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Vitrine de acessórios: Perfect fit: quando vale, quando atrapalha e…",
+      "origem": "original:2026-12-16",
+      "oQue": "Carrossel original de 7 imagens (Vitrine de acessórios): Perfect fit: quando vale, quando atrapalha e o que muda na versão foil. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/original/carrossel-07.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Sleeve perfect fit no deck de Commander: vale a pena? Depende da carta e de onde você joga.\n\nPerfect fit é a sleeve justa que vai por dentro, com a sleeve normal por cima. Vale para carta cara e para foil, que sofre com a umidade. Em troca, o deck engrossa de 20% a 50%, então confira o deckbox.\n\nA da foto é a GEM Shield Foil Perfect Fit, que dá brilho de foil à carta comum. Ganhei numa ativação da @gem_tcg na LigaFest. No site da marca, 100 unidades saem por R$ 31,95, e a versão comum por R$ 18,95 (15 dez).\n\nEm torneio competitivo, sleeve com padrão holográfico não é permitida. Na dúvida, fale com o juiz antes.\n\nPerfect fit sempre, só nas caras ou nunca?\n\nE fica o recado: será que a Gem me manda uma sleeve para combinar com esse shield?\n\nE fica o recado: será que a Gem me manda uma sleeve para combinar com esse shield?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Você usa perfect fit nas cartas? com Sempre, Só nas caras e Nunca.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Craterhoof Behemoth no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed72/carrossel-05.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Perfect fit foil da Gem: a sleeve que dá brilho de…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Sleeve perfect fit no Commander: você usa? Essa tem um truque a mais: a frente tem brilho de foil, e a carta comum ganha cara de foil sem ser.\n\nPerfect fit é a sleeve justinha, que veste a carta por dentro. A sleeve normal vai por cima, e são duas camadas contra poeira e umidade. Esta é a GEM Shield Foil Perfect Fit, com 100 unidades, que eu ganhei numa ativação da @gem_tcg na LigaFest, junto com um bloquinho para anotar a vida. No site da marca, o pacote sai por R$ 31,95 (15 dez).\n\nUm cuidado: em torneio competitivo, sleeve com padrão holográfico na frente não é permitida. Na dúvida, pergunte ao juiz antes.\n\nVocê já usou perfect fit foil ou só a normal?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Será que a Gem me manda uma sleeve para combinar com esse shield, @gem_tcg? E você, já usou perfect fit foil ou só a normal? Na Vitrine de acessórios, só o que passou pela minha mesa."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "stories-parceria",
+      "hora": "18:00",
+      "rede": "Instagram Stories",
+      "titulo": "Publi MagicFinder: busca em português",
+      "oQue": "Mostrar a busca em linguagem natural (1 crédito por busca) com uma pergunta de mesa. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
+      "arquivos": [],
+      "textos": [
+        {
+          "rotulo": "Link de indicação",
+          "texto": "https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T"
+        }
+      ],
+      "passos": [
+        "Grave a tela fazendo uma busca em português, por exemplo: vampiro preto barato que dá marcador +1/+1.",
+        "Story 1: o vídeo, com Publi e: busca por IA, 1 crédito. Confira no Scryfall se as cartas que aparecerem fazem mesmo isso antes de postar.",
+        "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
+        "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
+        "Se aparecer recurso de IA, escreva na tela que gasta crédito; scanner, coleção e decks podem ser chamados de grátis.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
+      ]
     }
-   ],
-   "roteiro": [
-    {
-     "cena": "Cena 1, rosto, uns 4 s",
-     "tela": "Olha de novo. Essa carta não é foil",
-     "fala": "Essa carta aqui não é foil. O brilho é da própria sleeve.",
-     "como": "Rosto: Segura perto do rosto uma carta comum (não foil) já dentro da perfect fit foil e inclina devagar na luz, para o brilho correr."
-    },
-    {
-     "cena": "Cena 2, só a voz, uns 5 s",
-     "tela": "100 por R$ 31,95 no site da marca. Perfect fit foil, da Gem",
-     "fala": "É uma perfect fit foil. Ganhei numa ativação da Gem na LigaFest.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio. A tela mostra a sua foto do pacote."
-    },
-    {
-     "cena": "Cena 3, mesa e a voz, uns 5 s",
-     "tela": "O que é perfect fit. A sleeve de dentro",
-     "fala": "Perfect fit veste a carta, e depois vem a sleeve.",
-     "como": "Mesa, sem rosto: celular de cima e deitado (na horizontal), playmat no fundo. A carta entra na perfect fit e depois na sleeve normal. Fale por cima."
-    },
-    {
-     "cena": "Cena 4, só a voz, uns 3 s",
-     "tela": "Por que usar. Duas camadas contra poeira e umidade",
-     "fala": "São duas camadas contra poeira e umidade.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 5, só a voz, uns 4 s",
-     "tela": "O cuidado. Em torneio competitivo, não pode",
-     "fala": "Em torneio competitivo, brilho holográfico não pode.",
-     "como": "Só a voz: pode gravar em vídeo ou áudio"
-    },
-    {
-     "cena": "Cena 6, mesa e a voz, uns 4 s",
-     "tela": "Veio no kit da ativação. Bloquinho para anotar a vida",
-     "fala": "De brinde, um bloquinho para anotar os pontos de vida.",
-     "como": "Mesa, sem rosto: celular de cima e deitado (na horizontal), playmat no fundo. Você anota a vida no bloquinho: 40, 37, 31. Fale por cima."
-    },
-    {
-     "cena": "Cena 7, rosto, uns 4 s",
-     "tela": "Já usou a foil ou só a normal? Você usa perfect fit?",
-     "fala": "E você, já usou a foil da Gem ou só as normais?",
-     "como": "Rosto: Olhando para a câmera, com a carta brilhando numa mão e o pacote da Gem, logo para a frente, na outra."
-    }
-   ],
-   "passos": [
-    "Antes de gravar, confira se a perfect fit dá mesmo brilho na carta comum. Se não der, avise o Claude: o gancho muda.",
-    "Cenas de rosto: celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
-    "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto.",
-    "Luz de frente e fundo arrumado. Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo).",
-    "Cenas 3 e 6: o vídeo da mesa vai deitado, para caber tudo na tela.",
-    "Um vídeo por cena, com meio segundo de silêncio antes e depois. Nomeie cena_1, cena_2 e assim até cena_7.",
-    "Nas cenas só de voz, pode ser o Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
-    "Mande tudo ao Claude no projeto MGT strategy dizendo \"vídeos do TikTok de 2026-12-16\". O acabamento na Picsart é feito depois da narração."
-   ]
-  },
-  {
-   "id": "tiktok",
-   "hora": "11:30",
-   "rede": "TikTok",
-   "titulo": "a perfect fit que dá brilho de foil",
-   "oQue": "Vitrine de acessórios: o que é perfect fit, por que usar e o truque da versão foil da Gem, que você ganhou na LigaFest. Fecha com a pergunta: já usou a foil ou só a normal?",
-   "arquivos": [
-    {
-     "nome": "Vídeo do TikTok narrado",
-     "url": "https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-narrado.mp4"
-    }
-   ],
-   "textos": [
-    {
-     "rotulo": "Legenda",
-     "texto": "Sleeve perfect fit no Commander: você usa? Essa tem um truque a mais: a frente tem brilho de foil, e a carta comum ganha cara de foil sem ser.\n\nPerfect fit é a sleeve justinha, que veste a carta por dentro. A sleeve normal vai por cima, e são duas camadas contra poeira e umidade. Esta é a GEM Shield Foil Perfect Fit, com 100 unidades, que eu ganhei numa ativação da @gem_tcg na LigaFest, junto com um bloquinho para anotar a vida. No site da marca, o pacote sai por R$ 31,95 (15 dez).\n\nUm cuidado: em torneio competitivo, sleeve com padrão holográfico na frente não é permitida. Na dúvida, pergunte ao juiz antes.\n\nVocê já usou perfect fit foil ou só a normal?\n\nFontes: Gem Acessórios, Dragon Shield, Draftsim e Regras de Torneio do Magic (3.11). Mais em fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
-    },
-    {
-     "rotulo": "Comentário fixado",
-     "texto": "Será que a Gem me manda uma sleeve para combinar com esse shield, @gem_tcg? E você, já usou perfect fit foil ou só a normal? Na Vitrine de acessórios, só o que passou pela minha mesa."
-    }
-   ],
-   "passos": [
-    "Postar com som em alta, volume entre 15% e 20%, pela biblioteca do TikTok.",
-    "Voz própria não precisa de rótulo de IA.",
-    "Fixar o comentário logo depois de postar: ele leva o recado para a Gem.",
-    "Confira se o @gem_tcg aparece na busca do app antes de postar. Ele é o do Instagram, e no TikTok pode ser outro."
-   ]
-  }
- ]
+  ]
 }
