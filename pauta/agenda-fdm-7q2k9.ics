@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T170000Z
 DURATION:PT15M
 SUMMARY:14:00 Instagram Stories: Stories: cheguei na LigaFest e a Nathanna 
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-gravar@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T171500Z
 DURATION:PT15M
 SUMMARY:14:15 Gravação: LigaFest: o que gravar com a Nathanna e as fotos 
@@ -80,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-ligafest-enviar@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T010000Z
 DURATION:PT15M
 SUMMARY:22:00 Gravação: Mandar as gravações da Nathanna para o vídeo d
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Vitrine: o valor do app tem pegadinha (publi MagicFin
@@ -153,7 +153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Escaneei minhas cartas no MagicFinder: o val
@@ -181,7 +181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -208,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-feed@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Escaneei minhas carta
@@ -264,7 +264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -288,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261212T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -312,7 +312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Escaneei minhas cartas no MagicFinder
@@ -365,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-12-comentarios@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -387,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-stories-manha@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T120000Z
 DURATION:PT15M
 SUMMARY:09:00 Instagram Stories: Stories: ontem na LigaFest\, hoje é o úl
@@ -409,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra: Reels do dia 1 da LigaFest\, 3 cartas assinadas
@@ -448,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: nave ou dragão? Magic no espaço
@@ -484,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T163000Z
 DURATION:PT15M
 SUMMARY:13:30 TikTok: Extra: TikTok do dia 1 da LigaFest
@@ -514,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T004500Z
 DURATION:PT15M
 SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
@@ -536,7 +536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T153000Z
 DURATION:PT15M
 SUMMARY:12:30 Threads: Debate: Debate da semana #3: nave ou dragão? Três 
@@ -563,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T154500Z
 DURATION:PT15M
 SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -590,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-feed@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Debate da semana #3: nave ou dragão? Três c
@@ -639,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -662,7 +662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -686,7 +686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261213T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Debate da semana #3: nave ou dragão?
@@ -731,7 +731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-13-comentarios@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -753,7 +753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Treta das Cores #3\, Vader preto ou vermelho
@@ -795,7 +795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Reels: Extra: Reels "Procurei a carta mais cara da LigaFest"
@@ -841,7 +841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T183000Z
 DURATION:PT15M
 SUMMARY:15:30 TikTok: Extra: TikTok da carta mais cara da LigaFest
@@ -880,7 +880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #5: o que faz board wipe e 
@@ -907,7 +907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -934,7 +934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-feed@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #5: o que faz board wipe e p
@@ -984,7 +984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1008,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1032,7 +1032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Treta das Cores #3: o Darth Vader no 
@@ -1080,7 +1080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-comentarios@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1102,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-threads@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T164000Z
 DURATION:PT15M
 SUMMARY:13:40 Threads: Plantão: Commander de dezembro: Griselbrand e Sylva
@@ -1133,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-feed@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T164500Z
 DURATION:PT15M
 SUMMARY:13:45 Instagram feed: Plantão no feed: Commander de dezembro: Gris
@@ -1176,7 +1176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T165000Z
 DURATION:PT15M
 SUMMARY:13:50 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -1217,7 +1217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261214T171000Z
 DURATION:PT15M
 SUMMARY:14:10 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -1236,7 +1236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a Grist nasceu larva e virou enxame
@@ -1280,7 +1280,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-threads-manha@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Vocês escolheram inseto: a Grist nasceu lar
@@ -1307,7 +1307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-threads-conversa@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1334,7 +1334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-feed@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Vocês escolheram inseto: a
@@ -1385,7 +1385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1409,7 +1409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-stories-tarde@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1433,7 +1433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Vocês escolheram inseto: a Grist nas
@@ -1482,7 +1482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-comentarios@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261216T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1504,7 +1504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-gravacao@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261215T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
@@ -1516,44 +1516,42 @@ DESCRIPTION:Vitrine de acessórios: a perfect fit foil da Gem\, que você g
  teiro de gravação:\nCena 1\, rosto\, uns 4 s\nNa tela: Olha de novo. Ess
  a carta não é foil\nComo gravar: Rosto: Segura perto do rosto uma carta 
  comum (não foil) já dentro da perfect fit foil e inclina devagar na luz\
- , para o brilho correr.\nFala: Essa carta não é foil. O brilho é da sle
- eve.\n\nCena 2\, só a voz\, uns 5 s\nNa tela: 100 por R$ 31\,95 no site d
- a marca. Perfect fit foil\, da Gem\nComo gravar: Só a voz: pode gravar em
-  vídeo ou áudio. A tela mostra a sua foto do pacote.\nFala: É uma perfe
- ct fit foil. Ganhei numa ativação da Gem na LigaFest.\n\nCena 3\, mesa e
-  a voz\, uns 5 s\nNa tela: O que é perfect fit. A sleeve de dentro\nComo 
- gravar: Mesa\, sem rosto: celular de cima e deitado (na horizontal)\, play
- mat no fundo. A carta entra na perfect fit e depois na sleeve normal. Fale
-  por cima.\nFala: Perfect fit veste a carta por dentro. A sleeve normal va
- i por cima.\n\nCena 4\, só a voz\, uns 3 s\nNa tela: Por que usar. Duas c
- amadas contra poeira e umidade. Vale mais nas cartas caras e nas foils.\nC
- omo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: São duas ca
- madas contra poeira e umidade.\n\nCena 5\, só a voz\, uns 4 s\nNa tela: O
-  cuidado. Em torneio competitivo\, não pode. Padrão holográfico na fren
- te da sleeve fica de fora. Na dúvida\, pergunte ao juiz.\nComo gravar: S
- ó a voz: pode gravar em vídeo ou áudio\nFala: Só que em torneio compet
- itivo\, brilho holográfico não pode.\n\nCena 6\, mesa e a voz\, uns 4 s\
- nNa tela: Veio junto. Bloquinho para anotar a vida\nComo gravar: Mesa\, se
- m rosto: celular de cima e deitado (na horizontal)\, playmat no fundo. Voc
- ê anota a vida no bloquinho: 40\, 37\, 31. Fale por cima.\nFala: O bloqui
- nho de vida veio junto. Fim da discussão.\n\nCena 7\, rosto\, uns 4 s\nNa
-  tela: Sempre\, só nas caras ou nunca? Você usa perfect fit?\nComo grava
- r: Rosto: Olhando para a câmera\, com a carta brilhando numa mão e o pac
- ote da Gem\, logo para a frente\, na outra.\nFala: E você\, usa sempre\, 
- só nas caras ou nunca?\n\n\nPasso a passo:\n1. Antes de gravar\, confira 
- se a perfect fit dá mesmo brilho na carta comum. Se não der\, avise o Cl
- aude: o gancho muda.\n2. Cenas de rosto: celular na vertical\, câmera da 
- frente\, na altura dos olhos\, a um braço de distância.\n3. Rosto no mei
- o da tela\, com um palmo de espaço acima da cabeça: o título entra no a
- lto.\n4. Luz de frente e fundo arrumado. Desligue o Vídeo HDR (Ajustes\, 
- Câmera\, Gravar Vídeo).\n5. Cenas 3 e 6: o vídeo da mesa vai deitado\, 
- para caber tudo na tela.\n6. Um vídeo por cena\, com meio segundo de sil
- êncio antes e depois. Nomeie cena_1\, cena_2 e assim até cena_7.\n7. Nas
-  cenas só de voz\, pode ser o Gravador do iPhone\, num lugar silencioso\,
-  com o celular a um palmo da boca.\n8. Mande tudo ao Claude no projeto MGT
-  strategy dizendo "vídeos do TikTok de 2026-12-16". O acabamento na Picsa
- rt é feito depois da narração.\n\nPauta completa: https://fontedemana.c
- om.br/pauta/2026-12-16/#gravacao
+ , para o brilho correr.\nFala: Essa carta aqui não é foil. O brilho é d
+ a própria sleeve.\n\nCena 2\, só a voz\, uns 5 s\nNa tela: 100 por R$ 31
+ \,95 no site da marca. Perfect fit foil\, da Gem\nComo gravar: Só a voz: 
+ pode gravar em vídeo ou áudio. A tela mostra a sua foto do pacote.\nFala
+ : É uma perfect fit foil. Ganhei numa ativação da Gem na LigaFest.\n\nC
+ ena 3\, mesa e a voz\, uns 5 s\nNa tela: O que é perfect fit. A sleeve de
+  dentro\nComo gravar: Mesa\, sem rosto: celular de cima e deitado (na hori
+ zontal)\, playmat no fundo. A carta entra na perfect fit e depois na sleev
+ e normal. Fale por cima.\nFala: Perfect fit veste a carta\, e depois vem a
+  sleeve.\n\nCena 4\, só a voz\, uns 3 s\nNa tela: Por que usar. Duas cama
+ das contra poeira e umidade\nComo gravar: Só a voz: pode gravar em vídeo
+  ou áudio\nFala: São duas camadas contra poeira e umidade.\n\nCena 5\, s
+ ó a voz\, uns 4 s\nNa tela: O cuidado. Em torneio competitivo\, não pode
+ \nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nFala: Em tornei
+ o competitivo\, brilho holográfico não pode.\n\nCena 6\, mesa e a voz\, 
+ uns 4 s\nNa tela: Veio no kit da ativação. Bloquinho para anotar a vida\
+ nComo gravar: Mesa\, sem rosto: celular de cima e deitado (na horizontal)\
+ , playmat no fundo. Você anota a vida no bloquinho: 40\, 37\, 31. Fale po
+ r cima.\nFala: De brinde\, um bloquinho para anotar os pontos de vida.\n\n
+ Cena 7\, rosto\, uns 4 s\nNa tela: Já usou a foil ou só a normal? Você 
+ usa perfect fit?\nComo gravar: Rosto: Olhando para a câmera\, com a carta
+  brilhando numa mão e o pacote da Gem\, logo para a frente\, na outra.\nF
+ ala: E você\, já usou a foil da Gem ou só as normais?\n\n\nPasso a pass
+ o:\n1. Antes de gravar\, confira se a perfect fit dá mesmo brilho na cart
+ a comum. Se não der\, avise o Claude: o gancho muda.\n2. Cenas de rosto: 
+ celular na vertical\, câmera da frente\, na altura dos olhos\, a um braç
+ o de distância.\n3. Rosto no meio da tela\, com um palmo de espaço acima
+  da cabeça: o título entra no alto.\n4. Luz de frente e fundo arrumado. 
+ Desligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo).\n5. Cenas 3 e 6
+ : o vídeo da mesa vai deitado\, para caber tudo na tela.\n6. Um vídeo po
+ r cena\, com meio segundo de silêncio antes e depois. Nomeie cena_1\, cen
+ a_2 e assim até cena_7.\n7. Nas cenas só de voz\, pode ser o Gravador do
+  iPhone\, num lugar silencioso\, com o celular a um palmo da boca.\n8. Man
+ de tudo ao Claude no projeto MGT strategy dizendo "vídeos do TikTok de 20
+ 26-12-16". O acabamento na Picsart é feito depois da narração.\n\nPauta
+  completa: https://fontedemana.com.br/pauta/2026-12-16/#gravacao
 URL:https://fontedemana.com.br/pauta/2026-12-16/#gravacao
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1563,37 +1561,38 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261216T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a perfect fit que dá brilho de foil
 DESCRIPTION:Vitrine de acessórios: o que é perfect fit\, por que usar e o
   truque da versão foil da Gem\, que você ganhou na LigaFest. Fecha com a
-  pergunta: sempre\, só nas caras ou nunca?\n\nArquivos:\n- Vídeo do TikT
- ok (mudo): https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-mudo.
- mp4\n\nLegenda:\nSleeve perfect fit no Commander: você usa? Essa tem um t
- ruque a mais: a frente tem brilho de foil\, e a carta comum ganha cara de 
- foil sem ser.\n\nPerfect fit é a sleeve justinha\, que veste a carta por 
- dentro. A sleeve normal vai por cima\, e são duas camadas contra poeira e
-  umidade. Esta é a GEM Shield Foil Perfect Fit\, com 100 unidades\, que e
- u ganhei numa ativação da @gem_tcg na LigaFest\, junto com um bloquinho 
- para anotar a vida. No site da marca\, o pacote sai por R$ 31\,95 (15 dez)
- .\n\nUm cuidado: em torneio competitivo\, sleeve com padrão holográfico 
- na frente não é permitida. Na dúvida\, pergunte ao juiz antes.\n\nVocê
-  usa perfect fit sempre\, só nas caras ou nunca?\n\nFontes: Gem Acessóri
- os\, Dragon Shield\, Draftsim e Regras de Torneio do Magic (3.11). Mais em
-  fontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unoffi
- cial Fan Content permitted under the Fan Content Policy. Not approved/endo
- rsed by Wizards. Portions of the materials used are property of Wizards of
-  the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nVocê usa 
- perfect fit nas suas cartas? Sempre\, só nas caras ou nunca? Na Vitrine d
- e acessórios\, só o que passou pela minha mesa.\n\nPasso a passo:\n1. Po
- star com som em alta\, volume entre 15% e 20%\, pela biblioteca do TikTok.
- \n2. Voz própria não precisa de rótulo de IA.\n3. Fixar o comentário l
- ogo depois de postar.\n4. Confira o @gem_tcg antes de postar: ele veio do 
- site oficial da marca.\n5. Se os vídeos não chegarem até lá\, postar e
- ste vídeo mudo com música em alta. Acabamento Picsart pendente.\n\nPauta
-  completa: https://fontedemana.com.br/pauta/2026-12-16/#tiktok
+  pergunta: já usou a foil ou só a normal?\n\nArquivos:\n- Vídeo do TikT
+ ok narrado: https://fontedemana.com.br/pauta/2026-12-16/tiktok/tiktok-narr
+ ado.mp4\n\nLegenda:\nSleeve perfect fit no Commander: você usa? Essa tem 
+ um truque a mais: a frente tem brilho de foil\, e a carta comum ganha cara
+  de foil sem ser.\n\nPerfect fit é a sleeve justinha\, que veste a carta 
+ por dentro. A sleeve normal vai por cima\, e são duas camadas contra poei
+ ra e umidade. Esta é a GEM Shield Foil Perfect Fit\, com 100 unidades\, q
+ ue eu ganhei numa ativação da @gem_tcg na LigaFest\, junto com um bloqui
+ nho para anotar a vida. No site da marca\, o pacote sai por R$ 31\,95 (15 
+ dez).\n\nUm cuidado: em torneio competitivo\, sleeve com padrão holográf
+ ico na frente não é permitida. Na dúvida\, pergunte ao juiz antes.\n\nV
+ ocê já usou perfect fit foil ou só a normal?\n\nFontes: Gem Acessórios
+ \, Dragon Shield\, Draftsim e Regras de Torneio do Magic (3.11). Mais em f
+ ontedemana.com.br\n\n#sleeves #commander #mtg\n\nFonte de Mana is unoffici
+ al Fan Content permitted under the Fan Content Policy. Not approved/endors
+ ed by Wizards. Portions of the materials used are property of Wizards of t
+ he Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nSerá que a 
+ Gem me manda uma sleeve para combinar com esse shield\, @gem_tcg? E você\
+ , já usou perfect fit foil ou só a normal? Na Vitrine de acessórios\, s
+ ó o que passou pela minha mesa.\n\nPasso a passo:\n1. Postar com som em a
+ lta\, volume entre 15% e 20%\, pela biblioteca do TikTok.\n2. Voz própria
+  não precisa de rótulo de IA.\n3. Fixar o comentário logo depois de pos
+ tar: ele leva o recado para a Gem.\n4. Confira se o @gem_tcg aparece na bu
+ sca do app antes de postar. Ele é o do Instagram\, e no TikTok pode ser o
+ utro.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-16/#tikt
+ ok
 URL:https://fontedemana.com.br/pauta/2026-12-16/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1603,7 +1602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1625,7 +1624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1661,7 +1660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1682,7 +1681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1702,7 +1701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1720,7 +1719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1751,7 +1750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1777,7 +1776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261215T213125Z
+DTSTAMP:20261216T024652Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
