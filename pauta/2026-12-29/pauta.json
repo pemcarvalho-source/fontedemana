@@ -1,46 +1,5 @@
 {
   "data": "2026-12-29",
   "fx": null,
-  "avisos": [
-    {
-      "id": "fra-booster-gravar",
-      "hora": "19:15",
-      "rede": "Gravação",
-      "titulo": "Gravar a abertura do Collector Booster de Reality Fracture",
-      "oQue": "O Reels extra de Ano Novo (1/1, às 11h) é a abertura do Collector Booster de Reality Fracture que você comprou na LigaFest. Grave hoje; se não der, amanhã (30/12). Mesmo formato do Marvel de 25/12. O vídeo é editado na Picsart, e o preço de cada carta é conferido no dia da edição.",
-      "roteiro": [
-        {
-          "cena": "Cena 1, rosto, uns 3 s",
-          "tela": "Você com o booster fechado na mão",
-          "fala": "Primeiro booster de 2027: o Collector de Reality Fracture da LigaFest."
-        },
-        {
-          "cena": "Cena 2, só imagem",
-          "tela": "Close nas mãos abrindo o pacote, na mesa",
-          "fala": "Sem fala: só a imagem; a narração entra na edição, se precisar."
-        },
-        {
-          "cena": "Cena 3, só imagem",
-          "tela": "Carta por carta, de frente para a câmera, uns 2 s cada; grave todas, o corte escolhe",
-          "fala": "Sem fala: só a imagem; a narração entra na edição, se precisar."
-        },
-        {
-          "cena": "Cena 4, só imagem",
-          "tela": "A melhor carta perto da câmera, parada uns 3 s; se for foil, incline para pegar o brilho",
-          "fala": "Sem fala: só a imagem; a narração entra na edição, se precisar."
-        },
-        {
-          "cena": "Cena 5, rosto, uns 3 s",
-          "tela": "Você com a melhor carta",
-          "fala": "Qual dessas você tirava do pacote?"
-        }
-      ],
-      "passos": [
-        "Celular na vertical e Vídeo HDR desligado. Luz de frente e mesa limpa.",
-        "Grave a abertura num vídeo só, sem cortar; as cenas 1 e 5 podem ser vídeos separados.",
-        "Depois, uma foto de todas as 15 cartas espalhadas na mesa.",
-        "Mande tudo na conversa com o Claude até a noite de 22/12."
-      ]
-    }
-  ]
+  "avisos": []
 }
