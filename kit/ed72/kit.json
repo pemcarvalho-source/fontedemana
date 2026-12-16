@@ -1,0 +1,69 @@
+{
+ "n": 72,
+ "data": "16 dez",
+ "carrossel": {
+  "capa": {"cor": "U", "titulo": "Primeval Titan e Emrakul seguem banidos", "sub": "Gavin Verhey respondeu os pedidos na <b>WeeklyMTG</b>. Para quase todos, a resposta foi: ainda não.", "credito": "Arte: Primeval Titan, Aleksi Briclot"},
+  "cartoes": [
+   {"cor": "U", "titulo": "Por que ainda não", "itens": [
+     {"cor": "G", "html": "<b>Primeval Titan</b>: o medo é ele entrar em todo deck verde."},
+     {"cor": "A", "html": "<b>Emrakul</b>: um ataque só costuma acabar com o jogo de uma pessoa."},
+     {"cor": "B", "html": "<b>Recurring Nightmare</b>: está na Reserved List e não pode ser reimpressa."},
+     {"cor": "U", "html": "<b>Mana híbrido</b>: volta à conversa em cerca de dois anos."}],
+    "nota": {"rotulo": "Na sua mesa", "texto": "a primeira chance de mudança é 8 de março de 2027."},
+    "fonte": "Fontes: EDHREC, Star City Games e Wizards"},
+   {"cor": "A", "titulo": "Doomsdrop: qual se paga?", "linhas": [
+     {"nome": "The Will of Doom", "valor": "US$ 47", "sub": "R$ 272,04 em cartas", "porque": "Só Necropotence vale US$ 33,80 (R$ 195,59)"},
+     {"nome": "Bound by Fate", "valor": "US$ 13", "sub": "R$ 73,61 em cartas"},
+     {"nome": "Squirrel Girl", "valor": "US$ 11", "sub": "R$ 65,80 em cartas"}],
+    "nota": {"rotulo": "No seu bolso", "texto": "cada drop custa US$ 29,99 (R$ 173,55) sem foil. Abre hoje, às 14h."},
+    "fonte": "Fontes: Wizards e Scryfall. Reais: PTAX de 15 dez"},
+   {"cor": "U", "titulo": "O que conta nos brackets", "itens": [
+     {"cor": "R", "html": "<b>Terrenos em massa</b>: atingir quatro ou mais por jogador. Blood Moon conta."},
+     {"cor": "B", "html": "<b>Sanguine Bond com Exquisite Blood</b>: é combo de duas cartas, só no 4 e no 5."},
+     {"cor": "G", "html": "<b>Duas cartas mais o comandante</b>: não conta como combo de duas cartas."}],
+    "nota": {"rotulo": "Na sua mesa", "texto": "vampiros com as duas juntas? O deck é bracket 4 ou 5."},
+    "fonte": "Fontes: EDHREC, MTG Rocks e Star City Games"}
+  ],
+  "topdeck": {"titulo": "Craterhoof Behemoth", "habilidades": [
+    {"rotulo": "Ímpeto", "texto": "Entrou, já pode atacar."},
+    {"rotulo": "Todo mundo cresce", "texto": "Tem dez criaturas? Cada uma ganha +10/+10 até o fim do turno."},
+    {"rotulo": "Atropelar para todas", "texto": "Bloquear com ficha não salva ninguém."}],
+   "extra": "Em <b>403.142 decks</b> no EDHREC. US$ 24,89 (R$ 144,03) no Scryfall. Reais: PTAX de 15 dez",
+   "credito": "Ilustração de Chris Rahn"},
+  "ban": {"numero": "82", "unidade": "DIAS", "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."},
+  "turnos": [
+   {"cor": "A", "data": "16 dez", "texto": "Secret Lair do Doctor Doom, 14h"},
+   {"cor": "W", "data": "até 17 dez", "texto": "Festa de Commander de Star Trek"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"},
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"}],
+  "sussurro": "Phyrexian Altar pode virar Game Changer um dia? Dito na live, segundo o EDHREC. Não confirmado."
+ },
+ "video": {
+  "cena1": {"titulo": "Primeval Titan e Emrakul seguem banidos", "pilulas": ["Verhey na WeeklyMTG", "Mana híbrido: ainda não"]},
+  "cena2": {"rotulo": "No bolso", "cor": "A", "titulo": "Doctor Doom: qual drop se paga?", "itens": ["The Will of Doom: US$ 47,01 (R$ 272,04) em cartas.", "Bound by Fate: US$ 12,72 (R$ 73,61).", "Cada drop custa US$ 29,99 (R$ 173,55). Hoje, 14h."],
+   "fonte": "Fontes: Wizards e Scryfall. Reais: PTAX de 15 dez"},
+  "cena3": {"linhas": ["<b>Craterhoof Behemoth</b>: dez criaturas, +10/+10 em cada.", "O X é contado uma vez só, quando a habilidade resolve.", "Bracket 2 ou 3? Nem o painel concorda."]},
+  "cena4": {"texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.", "sussurro": "Phyrexian Altar como Game Changer? Não confirmado."}
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e ban: Primeval Titan e Emrakul, the Aeons Torn seguem fora, e agora a gente sabe o porquê.\n\nGavin Verhey foi à WeeklyMTG um dia depois de liberar Griselbrand e Sylvan Primordial. O medo com o Primeval Titan é ele entrar em todo deck verde. Com Emrakul, é um ataque só acabar com o jogo de uma pessoa. Recurring Nightmare esbarra na Reserved List, e o mana híbrido só volta à conversa em cerca de dois anos.\n\nHoje, às 14h de Brasília, abre o Secret Lair do Doctor Doom. Somamos a versão mais barata de cada carta no Scryfall: The Will of Doom tem US$ 47,01 (R$ 272,04) em cartas, Bound by Fate tem US$ 12,72 (R$ 73,61) e Squirrel Girl, US$ 11,37 (R$ 65,80). Cada drop custa US$ 29,99 (R$ 173,55) sem foil.\n\nE uma da live para quem joga de vampiro: Sanguine Bond com Exquisite Blood conta como combo de duas cartas, então só entra nos brackets 4 e 5.\n\nNo Topdeck do Dia, Craterhoof Behemoth. Pega no pulo: o X é contado uma vez só, quando a habilidade resolve.\n\nQual carta banida você queria ver de volta no Commander?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Primeval Titan, Aleksi Briclot. Topdeck: Craterhoof Behemoth, Chris Rahn.\n\nValores em reais pela cotação de 15 dez (Banco Central, PTAX).\n\n#primevaltitan #commander #mtg",
+  "legendaVideo": "Commander e Magic nesta quarta: Primeval Titan e Emrakul seguem banidos, e Gavin Verhey explicou o porquê na WeeklyMTG.\n\nHoje, às 14h, abre o Secret Lair do Doctor Doom, e só um dos três drops tem mais valor em cartas do que os US$ 29,99 (R$ 173,55) cobrados.\n\nNo Topdeck, Craterhoof Behemoth, a carta que dividiu o próprio painel entre o bracket 2 e o 3.\n\nEm que bracket você colocaria o Craterhoof?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 15 dez (Banco Central, PTAX).\n\n#primevaltitan #commander #mtg",
+  "threadsPost": "Primeval Titan segue banido no Commander, e o motivo é simples: ele entraria em todo deck verde. Foi o que Gavin Verhey contou na WeeklyMTG. Emrakul também fica fora, porque um ataque só costuma acabar com o jogo de uma pessoa. A próxima atualização é em 8 de março de 2027. Se o Titan voltasse, qual terreno você buscaria primeiro? fontedemana.com.br",
+  "threadsFio": [
+   "Primeval Titan e Emrakul, the Aeons Torn seguem banidos no Commander. Na WeeklyMTG, Gavin Verhey explicou: o Titan entraria em todo deck verde, e um ataque de Emrakul costuma acabar com o jogo de uma pessoa.",
+   "Recurring Nightmare também fica: está na Reserved List, e muita gente não conseguiria a carta. O mana híbrido só volta à conversa em cerca de dois anos, porque os jogadores estão divididos.",
+   "Hoje, às 14h de Brasília, abre o Secret Lair do Doctor Doom. Cada drop custa US$ 29,99 (R$ 173,55) sem foil. The Will of Doom tem US$ 47,01 (R$ 272,04) em cartas. Bound by Fate tem US$ 12,72 (R$ 73,61), e Squirrel Girl, US$ 11,37 (R$ 65,80).",
+   "A live também tirou dúvida dos brackets. Destruição de terrenos em massa é o que atinge quatro ou mais terrenos por jogador, e Blood Moon conta. Sanguine Bond com Exquisite Blood é combo de duas cartas.",
+   "Sylvan Primordial foi de US$ 2,96 (R$ 17,13) a US$ 14,99 (R$ 86,74) em um dia, segundo a MTG Rocks. No papel, a carta só saiu em Gatecrash, de 2013.",
+   "No Topdeck, Craterhoof Behemoth: conte suas criaturas, e cada uma cresce esse tanto e ganha atropelar. Está em 403.142 decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 15 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [{"titulo": "Pergunta do dia", "texto": "Craterhoof Behemoth cabe no bracket 2? Gavin Verhey acha que pode caber, dependendo do jogo. Rachel Weeks, do mesmo painel, vê a carta no 3. Para mim, quem morre para ele no susto não sente que estava num jogo de bracket 2. Como foi a última vez que um Craterhoof acabou com a sua mesa?", "obs": "Pergunta aberta, sem enquete"}]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "A live explica a atualização de segunda, que já saiu no plantão. É desdobramento, sem mudança nova na mesa.",
+  "storyPergunta": "Qual carta banida você queria de volta no Commander?",
+  "enquete": {"pergunta": "Craterhoof Behemoth é de qual bracket?", "opcoes": ["Cabe no 2", "Do 3 para cima"]}
+ }
+}
