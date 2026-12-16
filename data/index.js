@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Craterhoof Behemoth",
   "Necropotence",
   "Mana Vault",
   "The One Ring",
@@ -70,6 +71,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 72,
+   "date": "2026-12-16",
+   "dateLabel": "Quarta-feira, 16 de dezembro de 2026",
+   "head": "Primeval Titan e Emrakul seguem banidos, e Verhey conta por quê",
+   "biome": "G"
+  },
   {
    "n": 71,
    "date": "2026-12-15",
@@ -278,13 +286,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-11-16",
    "dateLabel": "Segunda, 16 de novembro de 2026",
    "head": "Secret Lair do Extra Life abre venda hoje, com Balefire Dragon em estilo PS1",
-   "biome": "A"
-  },
-  {
-   "n": 41,
-   "date": "2026-11-15",
-   "dateLabel": "Domingo, 15 de novembro de 2026",
-   "head": "Crucible of Worlds volta no fundo do mar como Sunken Treasure de Nauctis",
    "biome": "A"
   }
  ]
