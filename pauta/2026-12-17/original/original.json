@@ -1,0 +1,133 @@
+{
+ "data": "2026-12-17",
+ "pilar": "top5",
+ "item": null,
+ "tema": "Top 5 #11: personagens de Star Wars que a gente quer de comandante",
+ "cartas": [
+  "Olivia Voldaren",
+  "Mathas, Fiend Seeker",
+  "Ezuri, Claw of Progress",
+  "Ardenn, Intrepid Archaeologist",
+  "Rograkh, Son of Rohgahh",
+  "The Scarab God",
+  "Kavaron, Memorial World"
+ ],
+ "fx": "Valores em reais pela cotação de 15 dez, US$ 1 = R$ 5,7868 (Banco Central, PTAX).",
+ "carrossel": {
+  "capa": {
+   "cor": "R",
+   "chip": "Top 5 #11",
+   "kicker": "Star Wars no Magic, palpite nosso",
+   "titulo": "5 personagens que a gente quer <b>de comandante</b>",
+   "sub": "Nenhuma carta foi revelada ainda. Mas <b>já existe comandante</b> que joga como cada um.",
+   "arte": "pauta/2026-12-17/tiktok/arte.jpg",
+   "credito": "Arte: Kavaron, Memorial World, Adam Paquette"
+  },
+  "cartoes": [
+   {
+    "cor": "R",
+    "titulo": "#5 Vader: preto e vermelho",
+    "cheia": true,
+    "carta": "pauta/2026-12-17/original/carta-1.jpg",
+    "itens": [
+     {
+      "cor": "R",
+      "html": "<b>Olivia</b>: quase 3 mil decks, US$ 3,17 (R$ 18,34)"
+     },
+     {
+      "cor": "R",
+      "html": "Fere de longe, transforma em vampiro e toma o controle da criatura"
+     }
+    ],
+    "fonte": "Fonte: EDHREC (out a dez) e Scryfall. Cotação de 15 dez (PTAX)"
+   },
+   {
+    "cor": "M",
+    "titulo": "#4 Boba Fett: cores de Mardu",
+    "cheia": true,
+    "carta": "pauta/2026-12-17/original/carta-2.jpg",
+    "itens": [
+     {
+      "cor": "M",
+      "html": "<b>Mathas</b>: mais de 3 mil decks, US$ 0,70 (R$ 4,05)"
+     },
+     {
+      "cor": "M",
+      "html": "Põe recompensa na criatura. Se morrer, os rivais do dono ganham carta e vida"
+     }
+    ],
+    "fonte": "Fonte: EDHREC (out a dez) e Scryfall. Cotação de 15 dez (PTAX)"
+   },
+   {
+    "cor": "G",
+    "titulo": "#3 Yoda: verde e azul",
+    "cheia": true,
+    "carta": "pauta/2026-12-17/original/carta-3.jpg",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "<b>Ezuri</b>: mais de 7 mil decks, US$ 2,16 (R$ 12,50)"
+     },
+     {
+      "cor": "G",
+      "html": "Cada criatura pequena que entra vira experiência para treinar outra"
+     }
+    ],
+    "fonte": "Fonte: EDHREC (out a dez) e Scryfall. Cotação de 15 dez (PTAX)"
+   },
+   {
+    "cor": "W",
+    "titulo": "#2 Mando e Grogu: dupla",
+    "cheia": true,
+    "carta": "pauta/2026-12-17/original/carta-4.png",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "<b>Ardenn e Rograkh</b>: mais de 8 mil decks, US$ 4,51 (R$ 26,10)"
+     },
+     {
+      "cor": "W",
+      "html": "Ardenn põe os equipamentos de graça no Rograkh, que custa zero"
+     }
+    ],
+    "fonte": "Fonte: EDHREC (out a dez) e Scryfall. Cotação de 15 dez (PTAX)"
+   },
+   {
+    "cor": "U",
+    "titulo": "#1 Palpatine: azul e preto",
+    "cheia": true,
+    "carta": "pauta/2026-12-17/original/carta-5.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "<b>The Scarab God</b>: mais de 14 mil decks, US$ 2,47 (R$ 14,29)"
+     },
+     {
+      "cor": "U",
+      "html": "Morreu? Volta para a mão no fim do turno. E traz zumbis de qualquer cemitério"
+     }
+    ],
+    "fonte": "Fonte: EDHREC (out a dez) e Scryfall. Cotação de 15 dez (PTAX)"
+   }
+  ],
+  "cta": {
+   "pergunta": "<b>Vader ou Yoda</b> primeiro?",
+   "quando": "Star Wars chega ao Magic em 2027",
+   "salvar": "Salva para conferir os palpites quando saírem as cartas"
+  }
+ },
+ "legenda": "Commander e Star Wars: quais personagens você quer ver como comandante no Magic?\n\nA coleção chega em 2027 e ainda não tem carta, personagem nem precon confirmado. Então é palpite nosso, com um comandante que já existe e joga parecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldaren, quase 3 mil decks, US$ 3,17 (R$ 18,34)\n4. Boba Fett (branco, preto e vermelho): Mathas, Fiend Seeker, mais de 3 mil decks, US$ 0,70 (R$ 4,05)\n3. Yoda (verde e azul): Ezuri, Claw of Progress, mais de 7 mil decks, US$ 2,16 (R$ 12,50)\n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh, mais de 8 mil decks, US$ 4,51 (R$ 26,10) a dupla\n1. Palpatine (azul e preto): The Scarab God, mais de 14 mil decks, US$ 2,47 (R$ 14,29)\n\nA ordem é o número de decks no EDHREC. A cor do Vader é palpite do próprio Mark Rosewater; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards, Popverse, EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valores em reais pela cotação de 15 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\n#starwars #commander #mtg",
+ "threads": {
+  "texto": "O Palpatine do Commander já existe e está em mais de 14 mil decks: The Scarab God, que morre e volta para a mão no fim do turno.\n\nStar Wars chega ao Magic em 2027, ainda sem nenhuma carta revelada. Tem quem espere o Vader oficial para montar o deck, e tem quem diga que o Magic já tem o seu, na Olivia Voldaren.\n\nNa sua mesa, qual comandante já joga como um personagem de Star Wars?",
+  "obs": "Enquete: esperar o Vader oficial ou jogar com um parecido"
+ },
+ "enquete": {
+  "pergunta": "Star Wars no Magic: quem você quer de comandante primeiro?",
+  "opcoes": [
+   "Darth Vader",
+   "Yoda",
+   "Palpatine",
+   "Mando e Grogu"
+  ]
+ }
+}
