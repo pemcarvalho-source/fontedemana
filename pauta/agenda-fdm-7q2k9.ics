@@ -8,374 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-13-ligafest-stories-manha@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T120000Z
-DURATION:PT15M
-SUMMARY:09:00 Instagram Stories: Stories: ontem na LigaFest\, hoje é o úl
- timo dia
-DESCRIPTION:Uma tela com as 3 cartas assinadas e o nome de cada artista\, a
- visando o Reel das 11h. Às 11h\, repostar o Reel nos Stories.\n\nArquivos
- :\n- Tela do Stories: https://fontedemana.com.br/pauta/2026-12-13/ligafest
- /stories-dia2.png\n\nPasso a passo:\n1. Poste a tela e marque @marinabankr
- \, @omiosures e @theartofnathannaerica.\n2. Às 11h\, depois do Reel\, com
- partilhe o Reel nos Stories.\n\nPauta completa: https://fontedemana.com.br
- /pauta/2026-12-13/#ligafest-stories-manha
-URL:https://fontedemana.com.br/pauta/2026-12-13/#ligafest-stories-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Stories: ontem na LigaFest\, hoje é o últi
- mo dia
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-ligafest-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T140000Z
-DURATION:PT15M
-SUMMARY:11:00 Reels: Extra: Reels do dia 1 da LigaFest\, 3 cartas assinadas
-DESCRIPTION:Peça extra\; o Debate do dia continua. Troca o Reel com a Nath
- anna (não houve gravação com ela). O vídeo está pronto\, montado na P
- icsart com o seu material de sábado: as mãos assinando\, as 3 cartas com
-  o nome de cada artista\, os estandes e você no dado da Central. Poste à
- s 11h\, com o evento acontecendo.\n\nArquivos:\n- Reels do dia 1 da LigaFe
- st (29 s): https://fontedemana.com.br/pauta/2026-12-13/ligafest/ligafest-d
- ia1.mp4\n- Capa (Splinter Twin assinada): https://fontedemana.com.br/pauta
- /2026-12-13/ligafest/capa-dia1.jpg\n\nLegenda:\nDia 1 da LigaFest: três i
- lustradores brasileiros de Magic assinaram as minhas cartas.\n\nSplinter T
- win\, da Special Guests\, assinada pela Marina Banker (@marinabankr).\nKon
- strari Charm\, de Reality Fracture\, assinada pelo Matheus Graef (@omiosur
- es).\nChefe Goblin\, a carta da Nathanna Érica que abriu a série na ter
- ça\, agora autografada (@theartofnathannaerica).\n\nE no estande da Centr
- al Acessórios ainda acertei o 12 no dado.\n\nHoje é o último dia da Lig
- aFest\, no Centro de Convenções Frei Caneca\, com entrada gratuita.\n\nM
- ais no fontedemana.com.br\n\n#ligafest #commander #mtg\n\nFonte de Mana is
-  unofficial Fan Content permitted under the Fan Content Policy. Not approv
- ed/endorsed by Wizards. Portions of the materials used are property of Wiz
- ards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQua
- l carta você levaria para assinar? Mais em fontedemana.com.br\n\nPasso a 
- passo:\n1. Capa: o quadro da Splinter Twin assinada (arquivo da capa).\n2.
-  Marque @marinabankr\, @omiosures e @theartofnathannaerica no vídeo.\n3. 
- Localização: Centro de Convenções Frei Caneca.\n4. Música\, se quiser
- : aba Royalty free\, volume baixo\, sem cobrir a sua fala no fim.\n5. Cole
-  a legenda e fixe o comentário.\n\nPauta completa: https://fontedemana.co
- m.br/pauta/2026-12-13/#ligafest-reels
-URL:https://fontedemana.com.br/pauta/2026-12-13/#ligafest-reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Extra: Reels do dia 1 da LigaFest\, 3 cartas assinadas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: nave ou dragão? Magic no espaço
-DESCRIPTION:Debate da semana #3 em vídeo\, com você na abertura e no fech
- o. O mesmo vídeo e a mesma legenda vão para o Reels das 19:00.\n\nArquiv
- os:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-12-
- 13/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander e Magic no espaço: na
- ve ou dragão\, qual Magic você quer na mesa? Três coleções no espaço
-  em três anos: Edge of Eternities (2025)\, Star Trek (2026) e Star Wars (
- 2027).\n\nNo mesmo período\, os planos de fantasia do próprio Magic fora
- m cinco: Tarkir\, Lorwyn\, Strixhaven\, Reality Fracture e Nauctis.\n\nNav
- e: o espaço trouxe mecânica nova e fã de ficção científica. Dragão:
-  Magic nasceu na fantasia\, e teve crítica achando o jogo no espaço lent
- o.\n\nFontes: Scryfall\, Wizards of the Coast\, GamesRadar e AV Club. Mais
-  no fontedemana.com.br\n\n#edgeofeternities #commander #mtg\n\nComentário
-  fixado:\nNave ou dragão: qual Magic você quer na mesa? Todo domingo tem
-  um Debate da semana. Mais em fontedemana.com.br\n\nÁudio:\nEstilo: Provo
- cativo leve: groove com personalidade\, clima de debate.\nRitmo: Moderado\
- , uns 90 a 105 BPM\nPonto: Troque a energia quando o outro lado entra.\nVo
- lume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca d
- o TikTok: conta pessoal pode usar música em alta. Para impulsionar\, use 
- a biblioteca de música comercial.\nBusque por: groovy\, funky\, debate\n\
- nPasso a passo:\n1. Poste com som em alta entre 15% e 20% de volume\, pela
-  biblioteca do TikTok.\n2. Voz própria não precisa de rótulo de IA.\n3.
-  Fixe o comentário.\n\nPauta completa: https://fontedemana.com.br/pauta/2
- 026-12-13/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-13/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: nave ou dragão? Magic no espaço
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-ligafest-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T163000Z
-DURATION:PT15M
-SUMMARY:13:30 TikTok: Extra: TikTok do dia 1 da LigaFest
-DESCRIPTION:O mesmo vídeo do Reels\, com a mesma legenda.\n\nArquivos:\n- 
- Reels do dia 1 da LigaFest (29 s): https://fontedemana.com.br/pauta/2026-1
- 2-13/ligafest/ligafest-dia1.mp4\n\nLegenda:\nDia 1 da LigaFest: três ilus
- tradores brasileiros de Magic assinaram as minhas cartas.\n\nSplinter Twin
- \, da Special Guests\, assinada pela Marina Banker.\nKonstrari Charm\, de 
- Reality Fracture\, assinada pelo Matheus Graef.\nChefe Goblin\, a carta da
-  Nathanna Érica que abriu a série na terça\, agora autografada.\n\nE no
-  estande da Central Acessórios ainda acertei o 12 no dado.\n\nHoje é o 
- último dia da LigaFest\, no Centro de Convenções Frei Caneca\, com entr
- ada gratuita.\n\nMais no fontedemana.com.br\n\n#ligafest #commander #mtg\n
- \nFonte de Mana is unofficial Fan Content permitted under the Fan Content 
- Policy. Not approved/endorsed by Wizards. Portions of the materials used a
- re property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComent
- ário fixado:\nQual carta você levaria para assinar? Mais em fontedemana.
- com.br\n\nPasso a passo:\n1. Poste com o áudio original.\n2. Cole a legen
- da e fixe o comentário.\n\nPauta completa: https://fontedemana.com.br/pau
- ta/2026-12-13/#ligafest-tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-13/#ligafest-tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: Extra: TikTok do dia 1 da LigaFest
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-ligafest-enviar-cartas@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261214T004500Z
-DURATION:PT15M
-SUMMARY:21:45 Gravação: Mandar as fotos das cartas assinadas para o carro
- ssel de segunda
-DESCRIPTION:Mande na conversa com o Claude a foto de cada carta assinada (S
- plinter Twin\, Konstrari Charm\, Hellkite Courser e o que mais conseguir) 
- e as fotos dos artistas assinando\, se eles toparam. O carrossel sai na se
- gunda às 16:30.\n\nPasso a passo:\n1. Uma foto por carta\, na vertical e 
- em fundo liso.\n2. Diga quais artistas toparam ser marcados e o @ de cada 
- um.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-13/#ligafe
- st-enviar-cartas
-URL:https://fontedemana.com.br/pauta/2026-12-13/#ligafest-enviar-cartas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Mandar as fotos das cartas assinadas para o carross
- el de segunda
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T153000Z
-DURATION:PT15M
-SUMMARY:12:30 Threads: Debate: Debate da semana #3: nave ou dragão? Três 
- coleções no espaço…
-DESCRIPTION:Post de debate do conteúdo original de hoje (Debate da semana)
-  para puxar conversa.\n\nPost:\nMagic passou de 1993 a 2025 sem uma coleç
- ão principal no espaço. Agora são três em três anos: Edge of Eterniti
- es\, Star Trek e Star Wars.\n\nNo mesmo período\, a fantasia do próprio 
- Magic teve cinco planos\, de Tarkir ao fundo do mar de Nauctis.\n\nQuem qu
- er nave diz que o jogo precisava de ar novo. Quem quer dragão diz que Mag
- ic nasceu de mago e dragão.\n\nNa sua mesa de Commander\, você é time n
- ave ou time dragão?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n
- 2. Dica: Dá para pôr enquete com Nave e Dragão.\n3. Toque em Adicionar 
- tópico e escolha MTG.\n4. Publique e responda quem comentar na primeira h
- ora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-13/#threa
- ds-manha
-URL:https://fontedemana.com.br/pauta/2026-12-13/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Debate da semana #3: nave ou dragão? Três co
- leções no espaço…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T154500Z
-DURATION:PT15M
-SUMMARY:12:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-13/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-13/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-feed@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Debate da semana #3: nave ou dragão? Três c
- oleções no espaço em três…
-DESCRIPTION:Carrossel original de 7 imagens (Debate da semana): Debate da s
- emana #3: nave ou dragão? Três coleções no espaço em três anos. Feit
- o para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https://fonte
- demana.com.br/pauta/2026-12-13/original/carrossel-01.jpg\n- Imagem 2 de 7:
-  https://fontedemana.com.br/pauta/2026-12-13/original/carrossel-02.jpg\n- 
- Imagem 3 de 7: https://fontedemana.com.br/pauta/2026-12-13/original/carros
- sel-03.jpg\n- Imagem 4 de 7: https://fontedemana.com.br/pauta/2026-12-13/o
- riginal/carrossel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com.br/paut
- a/2026-12-13/original/carrossel-05.jpg\n- Imagem 6 de 7: https://fontedema
- na.com.br/pauta/2026-12-13/original/carrossel-06.jpg\n- Imagem 7 de 7: htt
- ps://fontedemana.com.br/pauta/2026-12-13/original/carrossel-07.jpg\n\nLege
- nda:\nCommander e Magic no espaço: nave ou dragão\, qual Magic você que
- r na mesa? Debate da semana sobre as três coleções no espaço em três 
- anos.\n\nNo espaço: Edge of Eternities (2025)\, Star Trek (2026) e Star W
- ars (2027). Até 2025\, nenhuma coleção principal fora do planeta.\nNa f
- antasia do próprio Magic\, no mesmo período: Tarkir\, Lorwyn\, Strixhave
- n\, Reality Fracture e Nauctis.\n\nNave: ar novo\, mecânica nova e fã de
-  ficção científica na mesa.\nDragão: Magic nasceu de mago e dragão\, 
- e teve crítica achando o jogo no espaço lento.\n\nFontes: Scryfall\, Wiz
- ards of the Coast\, GamesRadar e AV Club. Mais no fontedemana.com.br\n\nDe
-  que lado você está: nave ou dragão?\n\n#edgeofeternities #commander #m
- tg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Cont
- ent Policy. Not approved/endorsed by Wizards. Portions of the materials us
- ed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁ
- udio:\nEstilo: Provocativo leve: groove com personalidade\, clima de debat
- e.\nRitmo: Moderado\, uns 90 a 105 BPM\nPonto: Troque a energia quando o o
- utro lado entra.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.
- \nOnde: Em Adicionar música\, só aparece o que a conta profissional pode
-  usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: gro
- ovy\, funky\, debate\n\nPasso a passo:\n1. No Instagram\, toque em + e esc
- olha Post.\n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque em A
- dicionar música e escolha uma em alta que combine com o tema.\n4. Cole a 
- Legenda e publique.\n\nPauta completa: https://fontedemana.com.br/pauta/20
- 26-12-13/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-13/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Debate da semana #3: nave ou dragão? Três col
- eções no espaço em três…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Magic 
- no espaço: nave ou dragão? com Nave e Dragão.\n3. Publique.\n\nPauta co
- mpleta: https://fontedemana.com.br/pauta/2026-12-13/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-13/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de The One Ring no Topdeck do Dia e o sticke
- r de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https:
- //fontedemana.com.br/kit/ed69/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambient
- e suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPon
- to: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cob
- rir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode
-  usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lof
- i calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e poste
-  no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o te
- xto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPaut
- a completa: https://fontedemana.com.br/pauta/2026-12-13/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-12-13/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261213T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Debate da semana #3: nave ou dragão?
-  Três coleções…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 13/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander e Magic no espaço: na
- ve ou dragão\, qual Magic você quer na mesa? Três coleções no espaço
-  em três anos: Edge of Eternities (2025)\, Star Trek (2026) e Star Wars (
- 2027).\n\nNo mesmo período\, os planos de fantasia do próprio Magic fora
- m cinco: Tarkir\, Lorwyn\, Strixhaven\, Reality Fracture e Nauctis.\n\nNav
- e: o espaço trouxe mecânica nova e fã de ficção científica. Dragão:
-  Magic nasceu na fantasia\, e teve crítica achando o jogo no espaço lent
- o.\n\nFontes: Scryfall\, Wizards of the Coast\, GamesRadar e AV Club. Mais
-  no fontedemana.com.br\n\n#edgeofeternities #commander #mtg\n\nFonte de Ma
- na is unofficial Fan Content permitted under the Fan Content Policy. Not a
- pproved/endorsed by Wizards. Portions of the materials used are property o
- f Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:
- \nNave ou dragão: qual Magic você quer na mesa? Todo domingo tem um Deba
- te da semana. Mais em fontedemana.com.br\n\nÁudio:\nEstilo: Provocativo l
- eve: groove com personalidade\, clima de debate.\nRitmo: Moderado\, uns 90
-  a 105 BPM\nPonto: Troque a energia quando o outro lado entra.\nVolume: Vo
- lume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Roya
- lty free (Sound Collection). Música em alta impede impulsionar.\nBusque p
- or: groovy\, funky\, debate\n\nPasso a passo:\n1. No Instagram\, toque em 
- + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salvo do Ti
- kTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áudio\, abra 
- a aba Royalty free (Sound Collection) e ponha uma música com volume baixo
-  (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel com música 
- licenciada não pode ser impulsionado.\n4. Na capa\, use o primeiro quadro
- \, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentário e re
- sponda quem comentar na primeira hora.\n\nPauta completa: https://fontedem
- ana.com.br/pauta/2026-12-13/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-13/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Debate da semana #3: nave ou dragão? T
- rês coleções…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-13-comentarios@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261214T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-13/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-13/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-14-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Treta das Cores #3\, Vader preto ou vermelho
@@ -417,7 +51,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Reels: Extra: Reels "Procurei a carta mais cara da LigaFest"
@@ -463,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-maiscara-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T183000Z
 DURATION:PT15M
 SUMMARY:15:30 TikTok: Extra: TikTok da carta mais cara da LigaFest
@@ -502,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #5: o que faz board wipe e 
@@ -529,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -556,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-feed@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #5: o que faz board wipe e p
@@ -606,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -630,7 +264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -654,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Treta das Cores #3: o Darth Vader no 
@@ -702,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-comentarios@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -724,7 +358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-threads@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T164000Z
 DURATION:PT15M
 SUMMARY:13:40 Threads: Plantão: Commander de dezembro: Griselbrand e Sylva
@@ -755,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-feed@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T164500Z
 DURATION:PT15M
 SUMMARY:13:45 Instagram feed: Plantão no feed: Commander de dezembro: Gris
@@ -798,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T165000Z
 DURATION:PT15M
 SUMMARY:13:50 TikTok: Plantão no TikTok: as mesmas imagens no modo foto
@@ -839,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-14-plantao-stories@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261214T171000Z
 DURATION:PT15M
 SUMMARY:14:10 Instagram Stories: Plantão nos Stories: o post com enquete
@@ -858,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a Grist nasceu larva e virou enxame
@@ -902,7 +536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Vocês escolheram inseto: a Grist nasceu lar
@@ -929,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -956,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-feed@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Vocês escolheram inseto: a
@@ -1007,7 +641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1031,7 +665,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1055,7 +689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261215T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Vocês escolheram inseto: a Grist nas
@@ -1104,7 +738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-15-comentarios@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1126,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a perfect fit que dá brilho de foil
@@ -1172,7 +806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-threads-manha@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Perfect fit: quando vale\, quando atrapalha 
@@ -1199,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-threads-conversa@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1226,7 +860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-feed@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Perfect fit: quando v
@@ -1279,7 +913,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1303,7 +937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-stories-tarde@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1328,7 +962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Perfect fit foil da Gem: a sleeve que
@@ -1377,7 +1011,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-stories-parceria@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261216T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: busca em português
@@ -1410,7 +1044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-16-comentarios@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261217T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1431,69 +1065,8 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fdm-2026-12-17-gravacao@fontedemana.com.br
-DTSTAMP:20261216T233232Z
-DTSTART:20261216T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
-DESCRIPTION:Top 5 #11: cinco personagens de Star Wars que a gente quer de c
- omandante\, cada um com o comandante de Magic que já joga parecido. Você
-  aparece só na cena 1\; as outras são cartas\, com a sua voz por baixo.\
- n\nArquivos:\n- Vídeo mudo (para conferir o ritmo): https://fontedemana.c
- om.br/pauta/2026-12-17/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nC
- ena 1\, rosto\, uns 4 s\nNa tela: Star Wars no Magic\, palpite: 5 personag
- ens que eu quero de comandante\nComo gravar: Rosto: Olhando para a câmera
- \, com um comandante seu na mão\, de costas. Em "comandante"\, vira a car
- ta para a câmera e corta.\nFala: Cinco personagens de Star Wars que eu qu
- ero de comandante.\n\nCena 2\, só a voz\, uns 6 s\nNa tela: #5 Olivia Vol
- daren: Palpite: Vader\, em Rakdos. Fere de longe e puxa a criatura para o 
- lado dela. US$ 3\,17 (R$ 18\,34)\nComo gravar: Só a voz: pode gravar em v
- ídeo ou áudio\nFala: Vader: a Olivia fere de longe e puxa a criatura par
- a o lado dela.\n\nCena 3\, só a voz\, uns 4 s\nNa tela: #4 Mathas\, Fiend
-  Seeker: Palpite: Boba Fett\, em Mardu. Se ela morrer\, os rivais do dono 
- ganham carta e vida. US$ 0\,70 (R$ 4\,05)\nComo gravar: Só a voz: pode gr
- avar em vídeo ou áudio\nFala: Boba Fett: o Mathas põe recompensa na cri
- atura dos outros.\n\nCena 4\, só a voz\, uns 4 s\nNa tela: #3 Ezuri\, Cla
- w of Progress: Palpite: Yoda\, verde e azul. Cada criatura pequena que ent
- ra faz outra crescer. US$ 2\,16 (R$ 12\,50)\nComo gravar: Só a voz: pode 
- gravar em vídeo ou áudio\nFala: Yoda: o Ezuri treina os pequenos até vi
- rarem gigantes.\n\nCena 5\, só a voz\, uns 5 s\nNa tela: #2 Ardenn e Rogr
- akh: Palpite: Mando e Grogu\, dupla. Um traz os equipamentos\, o outro cus
- ta zero de mana. US$ 4\,51 (R$ 26\,10)\nComo gravar: Só a voz: pode grava
- r em vídeo ou áudio\nFala: Mando e Grogu: o Ardenn arma o Rograkh\, que 
- custa zero.\n\nCena 6\, só a voz\, uns 5 s\nNa tela: #1 The Scarab God: P
- alpite: Palpatine\, azul e preto. Morreu? No fim do turno ele volta para a
-  mão. US$ 2\,47 (R$ 14\,29)\nComo gravar: Só a voz: pode gravar em víde
- o ou áudio\nFala: E o Palpatine: o Scarab God morre e\, de algum jeito\, 
- volta.\n\nCena 7\, só a voz\, uns 2 s\nNa tela: Star Wars no Magic em 202
- 7: Vader ou Yoda primeiro?\nComo gravar: Só a voz: pode gravar em vídeo 
- ou áudio\nFala: Vader ou Yoda primeiro?\n\n\nPasso a passo:\n1. Celular n
- a vertical\, câmera da frente\, na altura dos olhos\, a um braço de dist
- ância.\n2. Rosto no meio da tela\, com um palmo de espaço acima da cabe
- ça: o título entra no alto\, acima dela.\n3. Luz de frente (de frente pa
- ra a janela) e fundo arrumado\; a estante de cartas é ótima.\n4. Desligu
- e o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) para as cores não lava
- rem.\n5. Um vídeo por cena\, falando para a câmera\, com meio segundo de
-  silêncio antes e depois\; nomeie cena_1\, cena_2... e mande todos juntos
- .\n6. Nas cenas sem rosto\, só a voz conta: pode gravar em vídeo ou só 
- o áudio.\n7. Pronúncia: Mathas (mátas)\, Ezuri (ezúri)\, Ardenn (árde
- n)\, Rograkh (rógrak)\, Scarab God (scárab gód).\n8. Na cena 6\, faça 
- uma pausa curta antes de "de algum jeito": é a piada do vídeo.\n9. Mande
-  os 7 vídeos ou áudios ao Claude no projeto MGT strategy (pode ser respo
- ndendo à mensagem desta tarefa) dizendo "vídeos do TikTok de 2026-12-17"
- .\n\nValores em reais pela cotação de 15 dez\, US$ 1 = R$ 5\,7868 (Banco
-  Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2026
- -12-17/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-17/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar o vídeo de amanhã (você aparece)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-17-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261217T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #11\, personagens de Star Wars de comandante
@@ -1522,11 +1095,16 @@ DESCRIPTION:Cinco personagens de Star Wars que a gente quer de comandante (
  rty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fi
  xado:\nVader ou Yoda primeiro? E qual comandante de hoje já joga como um 
  personagem de Star Wars? Toda quinta tem Top 5 aqui. fontedemana.com.br\n\
- nPasso a passo:\n1. Poste com som em alta da biblioteca do TikTok\, entre 
- 15% e 20% do volume.\n2. Voz própria não precisa de rótulo de IA.\n3. F
- ixe o comentário.\n\nValores em reais pela cotação de 15 dez\, US$ 1 = 
- R$ 5\,7868 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.
- com.br/pauta/2026-12-17/#tiktok
+ nÁudio:\nEstilo: Animado de ranking: eletrônico ou funk instrumental com
+  batida marcada.\nRitmo: Rápido\, uns 115 a 130 BPM\nPonto: Um acento na 
+ entrada de cada posição.\nVolume: Volume baixo\, uns 10% a 20%\, sem cob
+ rir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode usar música em
+  alta. Para impulsionar\, use a biblioteca de música comercial.\nBusque p
+ or: upbeat\, countdown\, energetic beat\n\nPasso a passo:\n1. Poste com so
+ m em alta da biblioteca do TikTok\, entre 15% e 20% do volume.\n2. Voz pr
+ ópria não precisa de rótulo de IA.\n3. Fixe o comentário.\n\nValores e
+ m reais pela cotação de 16 dez\, US$ 1 = R$ 5\,7691 (Banco Central\, PTA
+ X).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-17/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-17/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1535,8 +1113,240 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-17-threads-manha@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261217T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Top 5 #11: personagens de Star Wars que a ge
+ nte quer de…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Top 5) para puxar
+  conversa.\n\nPost:\nO Palpatine do Commander já existe e está em mais d
+ e 14 mil decks: The Scarab God\, que morre e volta para a mão no fim do t
+ urno.\n\nStar Wars chega ao Magic em 2027\, ainda sem nenhuma carta revela
+ da. Tem quem espere o Vader oficial para montar o deck\, e tem quem diga q
+ ue o Magic já tem o seu\, na Olivia Voldaren.\n\nNa sua mesa\, qual coman
+ dante já joga como um personagem de Star Wars?\n\nPasso a passo:\n1. Abra
+  o Threads e cole o Post.\n2. Dica: Enquete: esperar o Vader oficial ou jo
+ gar com um parecido\n3. Toque em Adicionar tópico e escolha MTG.\n4. Publ
+ ique e responda quem comentar na primeira hora.\n\nPauta completa: https:/
+ /fontedemana.com.br/pauta/2026-12-17/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-17/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Top 5 #11: personagens de Star Wars que a gent
+ e quer de…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-17-threads-conversa@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261217T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-17/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-17/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-17-feed@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261217T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Top 5 #11: personagens de Star Wars que a gen
+ te quer de comandante
+DESCRIPTION:Carrossel original de 7 imagens (Top 5): Top 5 #11: personagens
+  de Star Wars que a gente quer de comandante. Feito para salvar e comparti
+ lhar.\n\nArquivos:\n- Imagem 1 de 7: https://fontedemana.com.br/pauta/2026
+ -12-17/original/carrossel-01.jpg\n- Imagem 2 de 7: https://fontedemana.com
+ .br/pauta/2026-12-17/original/carrossel-02.jpg\n- Imagem 3 de 7: https://f
+ ontedemana.com.br/pauta/2026-12-17/original/carrossel-03.jpg\n- Imagem 4 d
+ e 7: https://fontedemana.com.br/pauta/2026-12-17/original/carrossel-04.jpg
+ \n- Imagem 5 de 7: https://fontedemana.com.br/pauta/2026-12-17/original/ca
+ rrossel-05.jpg\n- Imagem 6 de 7: https://fontedemana.com.br/pauta/2026-12-
+ 17/original/carrossel-06.jpg\n- Imagem 7 de 7: https://fontedemana.com.br/
+ pauta/2026-12-17/original/carrossel-07.jpg\n\nLegenda:\nCommander e Star W
+ ars: quais personagens você quer ver como comandante no Magic?\n\nA cole
+ ção chega em 2027 e ainda não tem carta\, personagem nem precon confirm
+ ado. Então é palpite nosso\, com um comandante que já existe e joga par
+ ecido:\n\n5. Darth Vader (preto e vermelho): Olivia Voldaren\, quase 3 mil
+  decks\, US$ 3\,17 (R$ 18\,34)\n4. Boba Fett (branco\, preto e vermelho): 
+ Mathas\, Fiend Seeker\, mais de 3 mil decks\, US$ 0\,70 (R$ 4\,05)\n3. Yod
+ a (verde e azul): Ezuri\, Claw of Progress\, mais de 7 mil decks\, US$ 2\,
+ 16 (R$ 12\,50)\n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh\, m
+ ais de 8 mil decks\, US$ 4\,51 (R$ 26\,10) a dupla\n1. Palpatine (azul e p
+ reto): The Scarab God\, mais de 14 mil decks\, US$ 2\,47 (R$ 14\,29)\n\nA 
+ ordem é o número de decks no EDHREC. A cor do Vader é palpite do própr
+ io Mark Rosewater\; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nF
+ ontes: Wizards\, Popverse\, EDHREC (out a dez 2026) e Scryfall (preço de 
+ 16 dez). Valores em reais pela cotação de 15 dez (Banco Central\, PTAX).
+ \nMais em fontedemana.com.br\n\n#starwars #commander #mtg\n\nFonte de Mana
+  is unofficial Fan Content permitted under the Fan Content Policy. Not app
+ roved/endorsed by Wizards. Portions of the materials used are property of 
+ Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo: Anim
+ ado de ranking: eletrônico ou funk instrumental com batida marcada.\nRitm
+ o: Rápido\, uns 115 a 130 BPM\nPonto: Um acento na entrada de cada posiç
+ ão.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em A
+ dicionar música\, só aparece o que a conta profissional pode usar. Se a 
+ faixa não aparecer\, use a aba Royalty free.\nBusque por: upbeat\, countd
+ own\, energetic beat\n\nPasso a passo:\n1. No Instagram\, toque em + e esc
+ olha Post.\n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque em A
+ dicionar música e escolha uma em alta que combine com o tema.\n4. Cole a 
+ Legenda e publique.\n\nValores em reais pela cotação de 16 dez\, US$ 1 =
+  R$ 5\,7691 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana
+ .com.br/pauta/2026-12-17/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-17/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Top 5 #11: personagens de Star Wars que a gente
+  quer de comandante
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-17-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261217T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Star W
+ ars no Magic: quem você quer de comandante primeiro? com Darth Vader\, Yo
+ da\, Palpatine e Mando e Grogu.\n3. Publique.\n\nPauta completa: https://f
+ ontedemana.com.br/pauta/2026-12-17/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-17/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-17-stories-tarde@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261217T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Griselbrand no Topdeck do Dia e o sticker
+  de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https:/
+ /fontedemana.com.br/kit/ed73/carrossel-05.jpg\n\nÁudio:\nEstilo: Ambiente
+  suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPont
+ o: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobr
+ ir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode 
+ usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lofi
+  calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e poste 
+ no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o tex
+ to Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPauta
+  completa: https://fontedemana.com.br/pauta/2026-12-17/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-17/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-17-reels@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261217T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Top 5 #11: personagens de Star Wars q
+ ue a gente quer…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 17/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander e Star Wars: quais per
+ sonagens você quer ver como comandante no Magic?\n\nA coleção chega em 
+ 2027 e ainda não tem carta\, personagem nem precon confirmado. Então é 
+ palpite nosso\, com um comandante que já existe e joga parecido:\n\n5. Da
+ rth Vader (preto e vermelho): Olivia Voldaren\, quase 3 mil decks\, US$ 3\
+ ,17 (R$ 18\,34)\n4. Boba Fett (branco\, preto e vermelho): Mathas\, Fiend 
+ Seeker\, mais de 3 mil decks\, US$ 0\,70 (R$ 4\,05)\n3. Yoda (verde e azul
+ ): Ezuri\, Claw of Progress\, mais de 7 mil decks\, US$ 2\,16 (R$ 12\,50)\
+ n2. Mando e Grogu (vermelho e branco): Ardenn e Rograkh\, mais de 8 mil de
+ cks\, US$ 4\,51 (R$ 26\,10) a dupla\n1. Palpatine (azul e preto): The Scar
+ ab God\, mais de 14 mil decks\, US$ 2\,47 (R$ 14\,29)\n\nA ordem é o núm
+ ero de decks no EDHREC. A cor do Vader é palpite do próprio Mark Rosewat
+ er\; as outras são nossas.\n\nVader ou Yoda primeiro?\n\nFontes: Wizards\
+ , Popverse\, EDHREC (out a dez 2026) e Scryfall (preço de 16 dez). Valore
+ s em reais pela cotação de 15 dez (Banco Central\, PTAX).\nImagens de St
+ ar Wars: Lucasfilm\, via StarWars.com.\nTodo dia tem mais em fontedemana.c
+ om.br\n\n#starwars #commander #mtg\n\nFonte de Mana is unofficial Fan Cont
+ ent permitted under the Fan Content Policy. Not approved/endorsed by Wizar
+ ds. Portions of the materials used are property of Wizards of the Coast. 
+ ©Wizards of the Coast LLC.\n\nComentário fixado:\nVader ou Yoda primeiro
+ ? E qual comandante de hoje já joga como um personagem de Star Wars? Toda
+  quinta tem Top 5 aqui. fontedemana.com.br\n\nÁudio:\nEstilo: Animado de 
+ ranking: eletrônico ou funk instrumental com batida marcada.\nRitmo: Ráp
+ ido\, uns 115 a 130 BPM\nPonto: Um acento na entrada de cada posição.\nV
+ olume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\,
+  aba Royalty free (Sound Collection). Música em alta impede impulsionar.\
+ nBusque por: upbeat\, countdown\, energetic beat\n\nPasso a passo:\n1. No 
+ Instagram\, toque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\
+ , nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).\
+ n3. Em Áudio\, abra a aba Royalty free (Sound Collection) e ponha uma mú
+ sica com volume baixo (uns 10%)\, sem cobrir a voz. Não use música em al
+ ta: Reel com música licenciada não pode ser impulsionado.\n4. Na capa\, 
+ use o primeiro quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fi
+ xe o comentário e responda quem comentar na primeira hora.\n\nValores em 
+ reais pela cotação de 16 dez\, US$ 1 = R$ 5\,7691 (Banco Central\, PTAX)
+ .\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-17/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-17/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Top 5 #11: personagens de Star Wars que
+  a gente quer…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-17-comentarios@fontedemana.com.br
+DTSTAMP:20261217T102058Z
+DTSTART:20261218T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-17/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-17/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1558,7 +1368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1594,7 +1404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1615,7 +1425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1635,7 +1445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1653,7 +1463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1684,7 +1494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1710,7 +1520,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -1729,7 +1539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1766,7 +1576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1787,7 +1597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1818,7 +1628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261216T233232Z
+DTSTAMP:20261217T102058Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
