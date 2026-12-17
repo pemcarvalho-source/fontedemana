@@ -1,0 +1,36 @@
+{
+  "data": "2026-12-18",
+  "pilar": "regra",
+  "item": null,
+  "tema": "Chama o Juiz #11: uma planeswalker pode ser comandante? O caso da Grist",
+  "cartas": ["Grist, the Hunger Tide", "Essence Scatter", "Negate", "Wrath of God", "Chord of Calling", "Duress", "Teferi, Temporal Archmage"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Chama o Juiz #11", "kicker": "O caso da Grist", "titulo": "Uma planeswalker pode ser <b>comandante</b>?", "sub": "A Grist comanda mais de <b>5 mil decks</b>, e a carta não diz que pode. Como assim?", "arte": "pauta/2026-12-18/tiktok/arte.jpg", "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi"},
+    "cartoes": [
+      {"cor": "U", "titulo": "Essence Scatter na sua Grist", "itens": [
+        {"cor": "U", "html": "<b>A)</b> Anula, sim"},
+        {"cor": "U", "html": "<b>B)</b> Não anula, porque ela é planeswalker"},
+        {"cor": "U", "html": "<b>C)</b> Só anula se ela for a comandante"}
+      ], "nota": {"rotulo": "Antes de arrastar", "texto": "lembra que Essence Scatter só anula mágica de criatura"}, "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "U", "titulo": "Letra A: anula", "carta": "pauta/2026-12-18/original/carta-1.jpg", "itens": [
+        {"cor": "G", "html": "A primeira linha diz: <b>fora do campo</b>, ela também é uma criatura Inseto 1/1"},
+        {"cor": "U", "html": "Na pilha ela é criatura. Essence Scatter pega, <b>Negate não</b>"}
+      ], "fonte": "Fonte: ruling oficial da Grist, no Scryfall"},
+      {"cor": "G", "titulo": "Por isso ela comanda", "itens": [
+        {"cor": "G", "html": "O comandante precisa ser lendário e ser <b>criatura</b>, <b>veículo</b> ou nave com poder e resistência"},
+        {"cor": "G", "html": "A Grist passa como <b>criatura lendária</b>, porque a habilidade já vale na montagem do deck"},
+        {"cor": "U", "html": "Outras, como <b>Teferi, Temporal Archmage</b>, trazem a permissão escrita na carta"}
+      ], "nota": {"rotulo": "As demais", "texto": "planeswalker sem nenhuma das duas coisas não pode ser comandante"}, "fonte": "Fonte: Regras Abrangentes, 903.3 e 903.3a"},
+      {"cor": "W", "titulo": "O erro comum", "itens": [
+        {"cor": "W", "html": "Tratar a Grist como criatura <b>em campo</b>. Ali ela é só planeswalker, e <b>Wrath of God</b> não a destrói"},
+        {"cor": "G", "html": "No grimório ela é criatura: <b>Chord of Calling</b> com X igual a 3 busca a Grist e põe em campo"},
+        {"cor": "B", "html": "Na mão também: <b>Duress</b> não faz você descartar a Grist"}
+      ], "fonte": "Fonte: rulings oficiais da Grist, no Scryfall"}
+    ],
+    "cta": {"pergunta": "Planeswalker no comando: <b>regra justa ou brecha</b>?", "quando": "Toda sexta tem um Chama o Juiz novo", "salvar": "Salva para quando a mesa duvidar da sua Grist"}
+  },
+  "legenda": "Commander: uma planeswalker pode ser comandante? Em regra, não. A Grist, the Hunger Tide pode, e a carta nem diz isso com todas as letras.\n\nPrimeiro o quiz. Você conjura a Grist e alguém responde com Essence Scatter, que só anula mágica de criatura:\n\nA) Anula, sim\nB) Não anula, porque ela é planeswalker\nC) Só anula se ela for a comandante\n\nArrasta para ver a resposta, a regra do comandante e o erro comum quando ela já está em campo. Era a dúvida que ficou na terça, quando vocês escolheram inseto e a Grist virou a comandante do meu próximo deck.\n\nFontes: rulings oficiais da Grist (Scryfall), Regras Abrangentes (903.3 e 903.3a) e EDHREC (dez 2026). Mais regra explicada sem juridiquês em fontedemana.com.br\n\nRegra justa ou brecha?\n\n#grist #commander #mtg",
+  "threads": {"texto": "Mais de 5 mil decks de Commander têm a Grist no comando, e a carta dela não diz que pode. Ela é planeswalker, só que fora do campo também conta como criatura, e isso basta para a regra.\n\nTem quem ache genial e tem quem ache brecha: se a Grist pode, por que a sua planeswalker favorita não?\n\nNa sua mesa, alguém já estranhou um comandante e pediu para ler a carta? Qual era?", "obs": "Se perguntarem: Regras Abrangentes 903.3 e ruling oficial da Grist. Total de decks do EDHREC."},
+  "enquete": {"pergunta": "A Grist de comandante é regra justa ou brecha?", "opcoes": ["Regra justa", "Brecha"]}
+}

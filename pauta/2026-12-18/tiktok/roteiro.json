@@ -1,0 +1,94 @@
+{
+ "data": "2026-12-18",
+ "pilar": "regra",
+ "tema": "Chama o Juiz #11: uma planeswalker pode ser comandante? O caso da Grist",
+ "item": null,
+ "arte": "pauta/2026-12-18/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-18/tiktok/carta.jpg",
+ "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
+ "fx": null,
+ "legenda": "Commander: uma planeswalker pode ser comandante? A Grist explica, e tem quiz.\n\nVocê conjura a Grist e alguém responde com Essence Scatter, que só anula mágica de criatura. Funciona?\n\nA) Sim, anula\nB) Não, ela é planeswalker\nC) Só se ela for a comandante\n\nA resposta está no vídeo, com a regra. Era a dúvida que ficou na terça, quando vocês escolheram inseto e a Grist virou a comandante do meu próximo deck.\n\nFontes: ruling oficial da Grist (Scryfall) e Regras Abrangentes (903.3). Mais regra explicada sem juridiquês em fontedemana.com.br\n\nNa sua opinião, é regra justa ou brecha?\n\n#grist #commander #mtg",
+ "comentario": "Planeswalker no comando pela porta dos fundos: regra justa ou brecha? Toda sexta tem um Chama o Juiz novo. fontedemana.com.br",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Chama o Juiz #11",
+   "kicker": "A dúvida de terça",
+   "titulo": "Planeswalker pode ser comandante?",
+   "sub": "A Grist tem uma pegadinha",
+   "narracao": "Planeswalker pode ser comandante? Olha a pegadinha da Grist.",
+   "gravar": "Olhando para a câmera, com a sua Grist na mão, de costas. Em \"Grist\", vira a carta para a lente e corta.",
+   "caixa": "topo",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "quiz",
+   "cor": "U",
+   "chip": "Valendo",
+   "kicker": "Jogaram Essence Scatter",
+   "titulo": "Ele só anula criatura. Anula a Grist?",
+   "opcoes": [
+    "Sim, anula",
+    "Não, ela é planeswalker",
+    "Só se ela for a comandante"
+   ],
+   "contagem": 5,
+   "arte": "pauta/2026-12-18/tiktok/arte-2.jpg",
+   "credito": "Arte: Essence Scatter, Anastasia Ovchinnikova (Dominaria United)",
+   "narracao": "Essence Scatter só anula criatura. Anula a Grist? Qual é a certa? Cinco segundos.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "resposta",
+   "cor": "U",
+   "chip": "Resposta",
+   "kicker": "Chama o Juiz",
+   "titulo": "Letra A: na pilha, ela é criatura",
+   "opcoes": [
+    "Sim, anula",
+    "Não, ela é planeswalker",
+    "Só se ela for a comandante"
+   ],
+   "certa": "A",
+   "sub": "Fora do campo de batalha, a Grist também é uma criatura Inseto 1/1.",
+   "fonte": "Ruling oficial da Grist, no Scryfall",
+   "arte": "pauta/2026-12-18/tiktok/arte-3.jpg",
+   "credito": "Arte: Grist, the Hunger Tide, Victor Adame Minguez (Modern Horizons 2)",
+   "narracao": "Letra A. Fora do campo, a Grist também é criatura, um inseto um barra um.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "É por isso",
+   "kicker": "Criatura lendária no deck",
+   "carta": "pauta/2026-12-18/tiktok/carta-1.jpg",
+   "titulo": "Então pode ser comandante",
+   "sub": "Antes do jogo, ela já conta como criatura lendária",
+   "fonte": "Regras Abrangentes, 903.3, e ruling da Grist",
+   "narracao": "Por isso ela pode ser comandante: antes do jogo, já conta como criatura lendária.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "texto",
+   "cor": "W",
+   "kicker": "E quando ela entra em campo?",
+   "titulo": "Aí é só planeswalker",
+   "sub": "Wrath of God destrói todas as criaturas, e a Grist fica",
+   "arte": "pauta/2026-12-18/tiktok/arte-5.jpg",
+   "credito": "Arte: Wrath of God, Kev Walker (Double Masters)",
+   "narracao": "Entrou em campo? Aí é só planeswalker. Wrath of God passa, e ela fica.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Planeswalker no comando",
+   "titulo": "Regra justa ou brecha?",
+   "destaque": "@fontedemana",
+   "narracao": "E aí, regra justa ou brecha?",
+   "segundos": 2.8
+  }
+ ]
+}
