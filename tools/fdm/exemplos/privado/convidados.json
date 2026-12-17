@@ -1,0 +1,13 @@
+{
+  "contrato": "convidados",
+  "versao": 1,
+  "agente": "fdm-planejar",
+  "gerado": "2026-12-20T21:15:00-03:00",
+  "data": "2026-12-20",
+  "convidados": [
+    { "id": "c1", "nome": "Criadora Exemplo", "perfil": "@criadora.exemplo", "porQue": "Exemplo: faz conteúdo de Commander para quem está começando",
+      "tema": "Exemplo: primeiro deck sem gastar muito", "fonte": { "t": "Perfil público", "u": "https://www.instagram.com/" },
+      "situacao": "aprovado", "abordagem": { "rascunho": "Exemplo: Oi! Sou o Paulo, da Fonte de Mana. Curto muito seu conteúdo de Commander para iniciantes e queria te convidar para uma Live.", "enviadaEm": null },
+      "proximoPasso": "O Paulo revisa e manda a mensagem", "atualizado": "2026-12-20" }
+  ]
+}

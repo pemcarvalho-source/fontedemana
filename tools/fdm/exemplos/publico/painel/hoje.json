@@ -1,0 +1,24 @@
+{
+  "contrato": "painel-publico",
+  "versao": 1,
+  "agente": "fdm-supervisionar",
+  "gerado": "2026-12-21T00:09:00-03:00",
+  "data": "2026-12-21",
+  "postar": [
+    { "hora": "10:30", "rede": "Threads", "peca": "Exemplo: post do jornal" },
+    { "hora": "11:30", "rede": "TikTok", "peca": "Exemplo: Chama o Juiz narrado" },
+    { "hora": "12:00", "rede": "Instagram", "peca": "Exemplo: carrossel do jornal (o texto chega às 7h20)" }
+  ],
+  "gravar": [
+    { "hora": "19:15", "oQue": "Exemplo: vídeo de amanhã, você aparece na cena 1" }
+  ],
+  "aprovar": ["Plano da semana 2026-W52", "Mensagens do Canal da semana"],
+  "responder": 2,
+  "prazos": 1,
+  "execucoes": [
+    { "tarefa": "jornal", "resultado": "ok" },
+    { "tarefa": "pauta", "resultado": "ok" },
+    { "tarefa": "noite", "resultado": "parcial" }
+  ],
+  "alertas": ["Exemplo: o TikTok narrado de hoje ainda não foi montado"]
+}

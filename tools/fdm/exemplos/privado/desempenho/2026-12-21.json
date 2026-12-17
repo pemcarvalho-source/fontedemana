@@ -1,0 +1,16 @@
+{
+  "contrato": "desempenho",
+  "versao": 1,
+  "agente": "fdm-analisar",
+  "gerado": "2026-12-21T08:40:00-03:00",
+  "data": "2026-12-21",
+  "fonte": "metricool",
+  "janela": { "de": "2026-12-20", "ate": "2026-12-20" },
+  "pecas": [
+    { "rede": "tiktok", "formato": "vídeo", "publicado": "2026-12-20T11:30:00-03:00", "pauta": "pauta/2026-12-20#tiktok", "titulo": "Exemplo: Chama o Juiz",
+      "metricas": { "views": null, "curtidas": null, "comentarios": null, "compartilhamentos": null, "salvos": null, "retencaoMedia": null } }
+  ],
+  "contas": [
+    { "rede": "instagram", "seguidores": null, "ganhos": null }
+  ]
+}

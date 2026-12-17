@@ -1,0 +1,24 @@
+{
+  "contrato": "estado",
+  "versao": 1,
+  "agente": "fdm-supervisionar",
+  "gerado": "2026-12-21T00:08:00-03:00",
+  "data": "2026-12-21",
+  "execucoes": [
+    { "fase": "jornal", "tarefa": "Fonte de Mana diário", "inicio": "2026-12-20T05:55:20-03:00", "fim": "2026-12-20T06:05:10-03:00", "resultado": "ok",
+      "evidencias": [
+        { "tipo": "tarefa", "ref": "última execução concluída", "ok": true },
+        { "tipo": "commit", "ref": "Edição 76 de 2026-12-20", "ok": true },
+        { "tipo": "arquivo", "ref": "kit/ed76/index.html", "ok": true },
+        { "tipo": "deploy", "ref": "pages build and deployment", "ok": true }
+      ], "erro": null, "avisos": [] },
+    { "fase": "noite", "tarefa": "Fonte de Mana: original e gravação de amanhã", "inicio": "2026-12-20T18:21:30-03:00", "fim": "2026-12-20T18:31:00-03:00", "resultado": "parcial",
+      "evidencias": [
+        { "tipo": "commit", "ref": "Pauta de 2026-12-21: original e gravação", "ok": true },
+        { "tipo": "arquivo", "ref": "pauta/2026-12-21/tiktok/tiktok-narrado.mp4", "ok": false }
+      ], "erro": null, "avisos": ["Exemplo: o vídeo narrado depende dos áudios do Paulo"] }
+  ],
+  "passagens": [
+    { "de": "fdm-planejar", "para": "fdm-criar", "arquivo": "fdm/2026-12-21/briefs.json", "validador": "ausente", "detalhe": "Exemplo: a Estratégia ainda não grava briefs (onda 3)" }
+  ]
+}

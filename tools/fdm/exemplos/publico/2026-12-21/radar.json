@@ -1,0 +1,17 @@
+{
+  "contrato": "radar",
+  "versao": 1,
+  "agente": "fdm-aprender",
+  "gerado": "2026-12-20T18:40:00-03:00",
+  "data": "2026-12-21",
+  "itens": [
+    { "id": "r1", "tipo": "noticia", "titulo": "Exemplo: anúncio oficial da Wizards", "resumo": "Exemplo de item confirmado por fonte primária.", "rotulo": "FATO",
+      "fontes": [{ "t": "Wizards (anúncios)", "u": "https://magic.wizards.com/en/news/announcements" }] },
+    { "id": "r2", "tipo": "rumor", "titulo": "Exemplo: coleção que ainda não foi anunciada", "resumo": "Exemplo de rumor com uma fonte só.", "rotulo": "RUMOR",
+      "fontes": [{ "t": "MTG Salvation (fórum)", "u": "https://www.mtgsalvation.com/forums" }],
+      "pista": "Exemplo: lista de produtos de uma distribuidora", "contra": "Exemplo: a Wizards não confirmou e a lista já errou antes" },
+    { "id": "r3", "tipo": "preco", "titulo": "Exemplo: preço de uma carta em dólar", "resumo": "Preço do MTGStocks vale sozinho como preço.", "rotulo": "FATO",
+      "fontes": [{ "t": "MTGStocks", "u": "https://www.mtgstocks.com/news" }] },
+    { "id": "r4", "tipo": "outro", "titulo": "Exemplo: o que a galera quer ver", "resumo": "Lista de desejos, sem pista.", "rotulo": "DESEJO", "fontes": [] }
+  ]
+}
