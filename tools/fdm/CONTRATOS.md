@@ -106,7 +106,7 @@ O aviso de Fan Content não entra no arquivo: os scripts acrescentam.
 
 ### `estado`: registro das execuções
 
-`data`, `execucoes` e `passagens`.
+`data`, `execucoes` e `passagens`. O `data` (e o nome do arquivo) é o dia das execuções: o painel de 17/12 grava `estado/2026-12-16.json`. Nas ondas 1 a 4 quem grava é o `tools/fdm/painel.cjs`, a partir do status das tarefas agendadas, dos commits, dos arquivos e do deploy.
 
 - Cada execução tem: `fase`, `tarefa` (nome da tarefa agendada ou "sob demanda"), `inicio`, `fim`, `resultado`, `evidencias`, `erro` e `avisos`.
   - Fases aceitas: `jornal`, `pauta`, `noite`, `narracao`, `revisao`, `plantao`, `radar-eventos`, `painel`, `canal`, `performance`, `estrategia`, `geracao`, `operador`, `relacionamento` ou `outra`.
@@ -117,7 +117,7 @@ O aviso de Fan Content não entra no arquivo: os scripts acrescentam.
 
 ### `painel`: painel completo (Markdown)
 
-`painel/AAAA-MM-DD.md`, com o título `# Painel de DD/MM/AAAA` na primeira linha. Seções sugeridas: Postar hoje, Gravar, Aprovar, Responder, Prazos, Execuções de ontem.
+`painel/AAAA-MM-DD.md`, com o título `# Painel de DD/MM/AAAA` na primeira linha. Seções: Postar hoje, Gravar, Aprovar, Responder, Prazos, Execuções de ontem e Alertas (e Limpeza e Avisos do Supervisor, quando houver). Gravado pelo `tools/fdm/painel.cjs`, com o mesmo conteúdo do `hoje.json` e mais os detalhes que não podem ir para o público (links dos rascunhos, nomes de convidados, erros).
 
 ### `relacionamento`: comentário ou DM com rascunho
 

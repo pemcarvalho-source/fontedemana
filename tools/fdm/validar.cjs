@@ -544,4 +544,4 @@ if (require.main === module) {
   console.log('RESULTADO: tudo certo, ' + alvo + ' (' + r.contrato + ')');
   process.exit(0);
 }
-module.exports = { validarObjeto, validarArquivo, validarPasta, validarCaixa, semanaISO, segundaDaSemana };
+module.exports = { validarObjeto, validarArquivo, validarPasta, validarCaixa, arquivosDe, semanaISO, segundaDaSemana };
