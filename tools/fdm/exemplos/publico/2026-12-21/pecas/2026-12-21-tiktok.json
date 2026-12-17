@@ -1,0 +1,19 @@
+{
+  "contrato": "peca",
+  "versao": 1,
+  "agente": "fdm-criar",
+  "gerado": "2026-12-20T19:30:00-03:00",
+  "data": "2026-12-21",
+  "id": "2026-12-21-tiktok",
+  "brief": "2026-12-21-tiktok",
+  "rede": "tiktok",
+  "formato": "vídeo narrado",
+  "hora": "11:30",
+  "textos": {
+    "legenda": "Exemplo de legenda: seu comandante morreu e a mesa travou? A regra é mais simples do que parece. Arte de @artista.exemplo.",
+    "falas": ["Seu comandante morreu. Ele volta?", "Volta, se você quiser: ele pode ir para a zona de comando."]
+  },
+  "midia": ["pauta/2026-12-21/tiktok/tiktok-mudo.mp4"],
+  "fontes": [{ "t": "Regras Abrangentes", "u": "https://magic.wizards.com/en/rules" }],
+  "creditos": ["@artista.exemplo"]
+}

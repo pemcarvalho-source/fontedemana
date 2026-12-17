@@ -1,0 +1,17 @@
+{
+  "contrato": "relacionamento",
+  "versao": 1,
+  "agente": "fdm-relacionar",
+  "gerado": "2026-12-21T13:20:00-03:00",
+  "data": "2026-12-21",
+  "id": "2026-12-21-01",
+  "rede": "instagram",
+  "origem": "comentario",
+  "post": "Exemplo: carrossel do Chama o Juiz de 21/12",
+  "transcricao": "Exemplo: seguidor pergunta se dá para trocar de comandante no meio da partida.",
+  "interpretacao": "Dúvida de regra de quem está começando; pode virar Chama o Juiz.",
+  "rascunho": "Boa pergunta! Não dá: o comandante é escolhido antes do jogo e fica o mesmo até o fim. O que muda é o custo: cada vez que você lança ele da zona de comando de novo, custa 2 a mais.",
+  "alternativa": null,
+  "status": "rascunho",
+  "caixa": "2026-12-21-01"
+}

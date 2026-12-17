@@ -1,0 +1,10 @@
+{
+  "contrato": "recomendacoes",
+  "versao": 1,
+  "agente": "fdm-analisar",
+  "gerado": "2026-12-20T21:00:00-03:00",
+  "data": "2026-12-20",
+  "recomendacoes": [
+    { "id": "rec1", "tipo": "horario", "oQue": "Exemplo: testar o carrossel às 18:00 por duas semanas", "porQue": "Exemplo: os números da revisão ficam aqui, no privado", "confianca": "media", "status": "proposta", "validaAte": "2027-01-04" }
+  ]
+}

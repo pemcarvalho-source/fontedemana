@@ -1,6 +1,6 @@
 # Rotinas da Fonte de Mana: estrutura e refatoração
 
-Este arquivo é o mapa da reorganização das rotinas em skills sob um orquestrador, aprovada pelo Paulo em 16/10/2026. Toda sessão que mexer na estrutura atualiza a seção "Andamento".
+Este arquivo é o mapa da reorganização das rotinas em skills sob um orquestrador, aprovada pelo Paulo em 16/10/2026 e ampliada para um time de 7 agentes em 12/12/2026 (seção "Agentes"). Toda sessão que mexer na estrutura atualiza a seção "Andamento".
 
 ## Onde queremos chegar
 
@@ -8,20 +8,66 @@ Seis skills em `.claude/skills/`, versionadas junto com os scripts. Scripts faze
 
 | Skill | Faz | Grava |
 | --- | --- | --- |
-| `fdm-planejar` | Decide o que criar para site, Instagram, TikTok e Threads: força do dia, pilar, tema e peças por rede | `fdm/DATA/plano.json` |
+| `fdm-planejar` | Decide o que criar para site, Instagram, TikTok e Threads: força do dia, pilar, tema e peças por rede | `fdm/semana/AAAA-Www.json` e `fdm/DATA/briefs.json` |
 | `fdm-aprender` | Pesquisa do dia (notícias, regras, combos, história, vocabulário) e base de conhecimento com diretrizes de criação | `fdm/DATA/radar.json` e `conhecimento/` |
 | `fdm-criar` | Arte e texto de cada peça: edição do site, carrosséis, vídeos, legendas e Threads | `fdm/DATA/pecas/` |
 | `fdm-montar` | Distribui as peças por rede e horário e junta arte com texto (o `manha.cjs` evoluído) | `pauta/DATA/pauta.json` |
-| `fdm-analisar` | Lê o Metricool, avalia desempenho por peça, rede e horário e grava recomendações | `desempenho/recomendacoes.json` |
-| `fdm-orquestrar` | Ordem das fases, publicação, conferência e aviso | `fdm/DATA/estado.json` |
+| `fdm-analisar` | Lê o Metricool, avalia desempenho por peça, rede e horário e grava recomendações | `desempenho/recomendacoes.json` (repositório privado) |
+| `fdm-orquestrar` | Ordem das fases, publicação, conferência e aviso | `estado/AAAA-MM-DD.json` (repositório privado, a partir da onda 5) |
 
-Tarefas agendadas no fim da migração: madrugada (jornal e pauta numa execução só), noite (original e gravação de amanhã) e domingo (análise completa; mudança de estratégia vai para o Paulo aprovar). A narração continua sob demanda.
+Tarefas agendadas no fim da migração: madrugada (jornal e pauta numa execução só), noite (original e gravação de amanhã) e domingo (análise completa; mudança de estratégia vai para o Paulo aprovar). A narração continua sob demanda. A grade completa, com os agentes novos, está na seção "Agentes".
+
+Os caminhos dos arquivos de passagem e o que cada um exige estão em `tools/fdm/CONTRATOS.md` (validador: `node tools/fdm/validar.cjs <arquivo>`).
+
+## Agentes (plano de 12/12/2026)
+
+Com o crescimento da Fonte de Mana, o Paulo aprovou em 12/12/2026 um time de agentes que dirige o dia a dia e a semana. Cada agente é uma skill; roda dentro de uma tarefa agendada ou sob demanda numa conversa e conversa com os outros por arquivos de passagem (um grava, o validador confere, o próximo lê). **Regra número 1: o fluxo atual de produção e postagem não para em nenhum momento.**
+
+| Agente | Skill | Recebe | Entrega | Base atual |
+| --- | --- | --- | --- | --- |
+| 1. Performance | `fdm-analisar` | Metricool (marca fontedemana8), vidIQ, números do Paulo | Resultado por peça, rede e horário e recomendações (repositório privado) | Fase `revisao` |
+| 2. Estratégia | `fdm-planejar` e `fdm-aprender` | Notícias, rumores (rotulados), lore, combos, eventos, ilustradores, desempenho, caixa de entrada | Plano da semana para aprovação e briefs diários para a Geração | Fases `noite` e `plantao` e o radar de eventos |
+| 3. Canal | `fdm-canal` (nova) | Plano da semana, perguntas dos seguidores, achados de acessórios | Rascunhos da semana do Canal do Instagram (segunda alerta, quarta enquete, quinta onde jogar, sexta achados, aviso de Live), com #publi nas ofertas | Novo |
+| 4. Geração | `fdm-criar` | Briefs da Estratégia | Peças prontas (artes no Picsart, carrosséis, vídeos, legendas, áudio) | Fase `noite` e scripts de `tools/pauta/` |
+| 5. Relacionamento | `fdm-relacionar` (nova) | Prints de comentários e DMs que o Paulo manda na conversa | Interpretação e rascunho de resposta no jeito do Paulo (quem envia é ele); dúvidas recorrentes vão para a caixa de entrada | Novo |
+| 6. Operador | `fdm-montar` e fases `jornal` e `pauta` | Plano e peças | Jornal publicado, pauta com alarmes, conferência do deploy | Fases `jornal` e `pauta` |
+| 7. Supervisor | `fdm-supervisionar` (nova) | Estado de cada execução e das tarefas agendadas | Painel do dia, alertas de erro ou passagem quebrada, sugestão de ajustes | Novo, acima do `fdm-orquestrar` |
+
+O Supervisor não substitui o `fdm-orquestrar`: o orquestrador continua técnico (ordem das fases, publicação, conferência); o Supervisor audita e organiza a agenda do Paulo, sem publicar nada.
+
+**Repositório privado** `fontedemana-privado`: métricas, gastos, comentários, @ de seguidores, convidados, rascunhos do Canal e o estado dos agentes. Nada disso entra neste repositório, que é o site. Estrutura no modelo `tools/fdm/modelo-privado/`.
+
+**Painel no Morning brief.** O brief é montado de madrugada (em 16/12/2026 rodou das 0h32 às 0h41, 8 horas antes do horário da tarefa, 8h32) e o horário de silêncio segura a entrega até umas 6h30. Por isso o Supervisor roda à 0h07: grava o painel completo no repositório privado e a versão enxuta (só contagens, sem número, gasto ou @) no `hoje.json` do ramo `painel` deste repositório, que o brief lê com `curl`. A falha da manhã (jornal, pauta) continua chegando pela notificação das próprias tarefas.
+
+**Ondas de implantação**
+
+| Onda | O que entra | Risco para a produção |
+| --- | --- | --- |
+| 0 | Contratos e validador dos arquivos de passagem (`tools/fdm/`), estrutura do repositório privado, este plano | Nenhum |
+| 1 | Supervisor só leitura (painel e checagem das execuções) e Relacionamento sob demanda | Nenhum: só lê |
+| 2 | Canal (rascunhos semanais e achados) e Performance com um pulso diário leve | Nenhum: saídas novas |
+| 3 | Estratégia: plano da semana no domingo, em sombra, comparado com o que a fase `noite` decide hoje; a revisão semanal migra de segunda para domingo | Baixo: sombra |
+| 4 | Geração separada da fase `noite`, em sombra | Médio: sombra e régua |
+| 5 | Operador consolidado (jornal e pauta numa execução só na madrugada); as fases passam a gravar o próprio `estado`. Tarefas antigas ficam desligadas 7 dias antes de apagar | Médio: só depois das ondas 3 e 4 limpas |
+
+Grade final: madrugada (Operador), 0h07 (painel do Supervisor, entregue pelo Morning brief às 6h30), 18h21 (Geração para amanhã), domingo à noite (radar de eventos, Performance e Estratégia, com o plano da semana para aprovação) e Relacionamento sob demanda.
+
+**Garantias**
+
+1. Nada nas tarefas atuais muda até a substituta provar que funciona. Desenvolvimento em ramo próprio com PR; as tarefas publicam do `main`.
+2. Toda peça que substitui algo roda 2 ou 3 dias em `fdm/sombra/` (ramo `sombra`) e só assume quando a régua sai igual ou melhor.
+3. Primeiro o que só soma (ondas 1 e 2), depois o que substitui.
+4. Uma troca por vez, com o texto antigo da tarefa em `tools/rotinas/legado/` e volta pelo `git revert`.
+5. Este repositório nunca recebe métricas, gastos, comentários ou @ de seguidores (o validador recusa nos arquivos públicos).
+6. Mudança de estratégia, gasto com anúncio, mensagem do Canal e resposta a seguidor só saem com o ok do Paulo. Postagem no Instagram continua manual, com os alarmes da pauta.
+7. Ninguém mexe em `index.html`, `CNAME`, `lands/` e nos arquivos das fases das 5h55 e 7h20 enquanto elas podem estar rodando, nem trabalha no `main` entre 5h50 e 7h40.
+8. O Claude Code não cria, altera nem apaga tarefas agendadas: o Paulo faz isso na conversa do projeto, com o texto pronto que a sessão entrega.
 
 ## Como migrar sem parar a produção
 
 1. **Fase 0, preparar.** Desenvolvimento em ramo próprio com pull request; as tarefas publicam do `main`. Textos das tarefas guardados em `tools/rotinas/legado/`. Régua de regressão em `tools/testes/regressao.cjs`.
 2. **Fase 1, orquestrador casca.** `.claude/skills/fdm-orquestrar/SKILL.md` padroniza preparar, executar e encerrar, chamando os guias de hoje sem mudar o que fazem. A pauta troca primeiro; jornal e noite depois de 2 dias limpos.
-3. **Fase 2, extrair as skills**, uma por vez, do menor para o maior risco: montar, criar, planejar, aprender, analisar. Cada skill nova roda 2 ou 3 dias na sombra (`fdm/sombra/`, sem publicar) e só substitui a peça antiga quando a régua sair igual ou melhor.
+3. **Fase 2, extrair as skills**, uma por vez, do menor para o maior risco: montar, criar, planejar, aprender, analisar. Cada skill nova roda 2 ou 3 dias na sombra (`fdm/sombra/`, no ramo `sombra`, sem publicar e fora do `main`, para não ir ao site nem disparar deploy) e só substitui a peça antiga quando a régua sair igual ou melhor.
 4. **Fase 3, juntar jornal e pauta** na execução da madrugada. Tarefas antigas ficam desligadas 7 dias antes de serem apagadas.
 5. **Fase 4, recursos novos**: animação das artes (Chromium + ffmpeg, sem ferramenta paga), ciclo semanal de feedback com o Metricool, base de conhecimento.
 
@@ -43,7 +89,7 @@ Linha de base: em 16/10/2026 a régua sai igual para ed11, ed10 e a pauta de 16/
 - **Conectores**: Metricool não está ligado na tarefa do jornal; Spotify e Docs estão ligados sem uso.
 - **Tarefa antiga desligada** ("Fonte de Mana diário (antiga, desligada)") ainda existe, com o fluxo do artifact.
 - **Calendário muda a cada execução**: o `.ics` grava a hora da geração (DTSTAMP), então rodar a pauta de novo sempre gera um commit, mesmo sem mudança real.
-- **Ligar post a resultado** para a análise: cada post precisa de um identificador (código curto na legenda ou casamento por data e hora).
+- **Ligar post a resultado** para a análise: cada post precisa de um identificador (código curto na legenda ou casamento por data e hora). O contrato `desempenho` já reserva o campo `pauta` para essa ligação.
 
 ## Andamento
 
@@ -63,3 +109,4 @@ Linha de base: em 16/10/2026 a régua sai igual para ed11, ed10 e a pauta de 16/
 - 22/11/2026: personagem Vermelho e cena de mesa vista de cima no `personagens.cjs` (os dois personagens em medalhões, um de cada lado, e a jogada da cena: `equipar` ou `wipe`); cenas de personagem marcadas `personagemVideo` não contam como cenas do Paulo no `tiktok.cjs`; chiado do vídeo mudo mais alto para o corte de silêncio não encurtar cenas. Troca de 23/11 (Treta #2 com o Paulo nas cenas 1 e 5).
 - 22/11/2026: Treta das Cores com o Paulo na cena 1 e na última (veredito) e os personagens na mesa vista de cima como padrão, a partir de 23/11 (pedido do Paulo): `treta` sai de `rosto.soCena1`; `oQue`, `gancho` e `formato` do pilar, FORMATOS, ESTRATEGIA e LEIA (passo 6 com o `personagens.cjs`) atualizados.
 - 11/12/2026: limpeza dos kits antigos no `tools/kit/gerar.cjs` (`GUARDA_KITS = 8`): depois de gerar o kit do dia, apaga `.jpg`, `.png` e `.mp4` dos kits com mais de 7 edições e refaz a página deles só com os textos. Não roda com `--pagina`, então a régua da regressão não muda. A primeira limpeza tirou 553 MB (ed5 a ed59) e o site caiu de 930 MB para uns 400 MB. A mídia continua no histórico do git (último commit com tudo: 4ab2dda).
+- 16/12/2026: onda 0 dos agentes (plano de 12/12, seção "Agentes"). `tools/fdm/CONTRATOS.md` com os 14 contratos dos arquivos de passagem (5 públicos, 9 no repositório privado), `tools/fdm/validar.cjs` (um arquivo ou uma pasta; `--teste` roda os exemplos de `tools/fdm/exemplos/`, o modelo `tools/fdm/modelo-privado/` e os casos que precisam falhar), modelo do repositório privado `fontedemana-privado`. Ajustes aprovados pelo Paulo: `briefs.json` no lugar de `fdm/DATA/plano.json`; mídia das peças continua em `pauta/`; sombra no ramo `sombra`; Canal e convidados em JSON; prints de seguidores não são guardados e `relacionamento/` guarda 30 dias; painel do brief à 0h07 no ramo `painel`. Nenhum script, guia, skill ou tarefa da produção mudou; a régua saiu igual antes e depois (as diferenças das pautas adiantadas de 26/12, 30/12 e 1/1 já vinham do `main`).

@@ -1,0 +1,20 @@
+{
+  "contrato": "briefs",
+  "versao": 1,
+  "agente": "fdm-planejar",
+  "gerado": "2026-12-20T18:45:00-03:00",
+  "data": "2026-12-21",
+  "semana": "2026-W52",
+  "pilar": "Exemplo: Chama o Juiz",
+  "tema": "Exemplo: o comandante pode voltar para a zona de comando?",
+  "forca": "Exemplo: a pergunta que mais apareceu na caixa de entrada",
+  "rosto": true,
+  "pecas": [
+    { "id": "2026-12-21-tiktok", "rede": "tiktok", "formato": "vídeo narrado", "hora": "11:30",
+      "gancho": "Seu comandante morreu. Ele volta?",
+      "pontos": ["Exemplo: o dono escolhe mandar para a zona de comando", "Exemplo: o imposto sobe 2 a cada vez que lança de lá"],
+      "fontes": [{ "t": "Regras Abrangentes", "u": "https://magic.wizards.com/en/rules" }],
+      "radar": ["r1", "r2"],
+      "cuidado": "O item r2 é rumor: só com o rótulo RUMOR, nunca no gancho" }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "contrato": "semana",
+  "versao": 1,
+  "agente": "fdm-planejar",
+  "gerado": "2026-12-20T21:10:00-03:00",
+  "semana": "2026-W52",
+  "de": "2026-12-21",
+  "ate": "2026-12-27",
+  "status": "aguardando",
+  "aprovacao": null,
+  "dias": [
+    { "data": "2026-12-21", "pilar": "Exemplo: Chama o Juiz", "tema": "Exemplo: o comandante pode voltar para a zona de comando?", "rosto": true, "plantao": null, "site": "Edição do dia com o Topdeck",
+      "pecas": [
+        { "id": "2026-12-21-tiktok", "rede": "tiktok", "formato": "vídeo narrado", "hora": "11:30", "resumo": "Pergunta da caixa de entrada respondida em 5 cenas" },
+        { "id": "2026-12-21-feed", "rede": "instagram", "formato": "carrossel", "hora": "12:00", "resumo": "A mesma regra em 6 telas" }
+      ] },
+    { "data": "2026-12-22", "pilar": "Exemplo: Top 5", "tema": "Exemplo: cinco cartas de ramp que todo precon deveria ter", "rosto": false, "plantao": null, "site": null, "pecas": [] },
+    { "data": "2026-12-23", "pilar": "Exemplo: Treta das Cores", "tema": "Exemplo: azul ou verde no card draw", "rosto": true, "plantao": null, "site": null, "pecas": [] },
+    { "data": "2026-12-24", "pilar": "Exemplo: Data comemorativa", "tema": "Exemplo: véspera de Natal", "rosto": false, "plantao": null, "site": null, "pecas": [] },
+    { "data": "2026-12-25", "pilar": "Exemplo: Natal", "tema": "Exemplo: presente para quem joga Commander", "rosto": false, "plantao": null, "site": null, "pecas": [] },
+    { "data": "2026-12-26", "pilar": "Exemplo: Vitrine", "tema": "Exemplo: abertura de produto", "rosto": true, "plantao": null, "site": null, "pecas": [] },
+    { "data": "2026-12-27", "pilar": "Exemplo: Do zero à mesa", "tema": "Exemplo: o que fazer com as cartas repetidas", "rosto": false, "plantao": null, "site": null, "pecas": [] }
+  ],
+  "lives": [
+    { "data": "2026-12-22", "hora": "20:00", "tema": "Exemplo: perguntas da semana", "convidado": null, "anunciado": false }
+  ],
+  "canal": [
+    { "data": "2026-12-21", "tipo": "alerta" },
+    { "data": "2026-12-23", "tipo": "enquete" },
+    { "data": "2026-12-24", "tipo": "onde-jogar" },
+    { "data": "2026-12-25", "tipo": "achados" }
+  ],
+  "mudancas": [
+    { "id": "m1", "oQue": "Exemplo: Reels de sábado volta para as 19:00", "motivo": "Exemplo: o teste do horário terminou e a revisão recomenda voltar" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "contrato": "canal",
+  "versao": 1,
+  "agente": "fdm-canal",
+  "gerado": "2026-12-20T21:20:00-03:00",
+  "semana": "2026-W52",
+  "mensagens": [
+    { "id": "seg", "data": "2026-12-21", "tipo": "alerta", "texto": "Exemplo: o que muda na semana para quem joga Commander.", "oferta": false, "status": "rascunho" },
+    { "id": "qua", "data": "2026-12-23", "tipo": "enquete", "texto": "Exemplo: qual precon você abriria primeiro?", "opcoes": ["Opção A", "Opção B", "Opção C"], "oferta": false, "status": "rascunho" },
+    { "id": "qui", "data": "2026-12-24", "tipo": "onde-jogar", "texto": "Exemplo: onde jogar Commander em SP no fim de semana.", "oferta": false, "status": "rascunho" },
+    { "id": "sex", "data": "2026-12-25", "tipo": "achados", "texto": "Exemplo: achados da semana para a sua mesa. #publi", "oferta": true, "status": "rascunho",
+      "produtos": [
+        { "nome": "Exemplo: playmat com bordas costuradas", "categoria": "playmat", "loja": "shopee", "termos": ["playmat costurado", "tapete card game"], "faixa": { "min": 40, "max": 90 }, "link": null }
+      ] }
+  ]
+}

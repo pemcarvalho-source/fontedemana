@@ -1,0 +1,14 @@
+{
+  "contrato": "config",
+  "versao": 1,
+  "agente": "paulo",
+  "gerado": "2026-12-16T21:30:00-03:00",
+  "canal": {
+    "regraLinkConfirmada": false,
+    "maxOfertasSemana": 3,
+    "uteisPorOferta": 2,
+    "categorias": ["playmat", "dados", "contadores", "tokens", "deckbox", "mochila"],
+    "lojas": ["shopee", "amazon"]
+  },
+  "retencao": { "relacionamentoDias": 30 }
+}
