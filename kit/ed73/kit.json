@@ -1,0 +1,68 @@
+{
+ "n": 73,
+ "data": "17 dez",
+ "carrossel": {
+  "capa": {"cor": "A", "titulo": "Jeweled Lotus segue banida e mesmo assim sobe 22%", "sub": "Ela ficou de fora das liberações de segunda. Em três dias, foi a <b>US$ 80,45 (R$ 464,12)</b>.", "credito": "Arte: Jeweled Lotus, Alayna Danner"},
+  "cartoes": [
+   {"cor": "A", "titulo": "Banida e mais cara", "linhas": [
+     {"nome": "Lotus, Commander Legends", "valor": "+22%", "sub": "foi a US$ 80,45 (R$ 464,12)", "porque": "Custava US$ 65,81 (R$ 379,66) no domingo"},
+     {"nome": "Lotus, Commander Masters", "valor": "+13%", "sub": "foi a US$ 77,05 (R$ 444,51)", "porque": "Custava US$ 67,94 (R$ 391,95) no domingo"}],
+    "nota": {"rotulo": "No seu bolso", "texto": "a Lotus só volta à conversa em 4 de outubro de 2027, sem promessa."},
+    "fonte": "Fontes: MTG Insider e Scryfall. Reais: PTAX de 16 dez"},
+   {"cor": "A", "titulo": "Três dias de liberação", "linhas": [
+     {"nome": "Griselbrand", "valor": "+529%", "sub": "foi a US$ 50,71 (R$ 292,55)", "porque": "Versão de Innistrad Remastered"},
+     {"nome": "Sylvan Primordial", "valor": "US$ 17", "sub": "R$ 99,06 hoje no Scryfall", "porque": "Ontem marcava US$ 14,24 (R$ 82,15)"}],
+    "nota": {"rotulo": "No seu bolso", "texto": "as versões sem foil de Griselbrand estão quase no mesmo preço."},
+    "fonte": "Fontes: MTG Insider e Scryfall. Reais: PTAX de 16 dez"},
+   {"cor": "U", "titulo": "Três pedidos, três respostas", "itens": [
+     {"cor": "R", "html": "<b>Planeswalker como comandante</b>: descartado. O medo é a mesa travar."},
+     {"cor": "U", "html": "<b>Wishboard</b>: fica para depois. Pode haver novidade em 2027."},
+     {"cor": "A", "html": "<b>Borda prateada</b>: projeto parado. Por enquanto, converse antes do jogo."}],
+    "nota": {"rotulo": "Na sua mesa", "texto": "nada muda. Planeswalker só comanda se a própria carta disser que pode."},
+    "fonte": "Fontes: EDHREC e MTG Rocks"}
+  ],
+  "topdeck": {"titulo": "Griselbrand", "habilidades": [
+    {"rotulo": "Sete de vida, sete cartas", "texto": "Não custa mana. Com 40 de vida, dá para usar cinco vezes."},
+    {"rotulo": "Voar", "texto": "Um 7/7 que passa por cima de quase toda a mesa."},
+    {"rotulo": "Vínculo com a vida", "texto": "Bateu sem bloqueio, a próxima leva de sete cartas está paga."}],
+   "extra": "Em <b>9.048 decks</b> no EDHREC. US$ 54,65 (R$ 315,28) no Scryfall. Reais: PTAX de 16 dez",
+   "credito": "Ilustração de Igor Kieryluk"},
+  "ban": {"numero": "81", "unidade": "DIAS", "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."},
+  "turnos": [
+   {"cor": "W", "data": "17 dez", "texto": "Fim da Festa de Commander de Star Trek"},
+   {"cor": "A", "data": "18 dez", "texto": "Duna sem foil nas lojas WPN"},
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"}],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {"titulo": "Jeweled Lotus segue banida e mesmo assim sobe 22%", "pilulas": ["Três dias de alta", "Volta? Só em outubro"]},
+  "cena2": {"rotulo": "No bolso", "cor": "A", "titulo": "Quem subiu desde domingo", "linhas": [
+    {"nome": "Griselbrand", "numero": 529, "prefixo": "+", "sufixo": "%", "sub": "US$ 50,71 (R$ 292,55)"},
+    {"nome": "Jeweled Lotus", "numero": 22, "prefixo": "+", "sufixo": "%", "sub": "US$ 80,45 (R$ 464,12)"}],
+   "fonte": "Fonte: MTG Insider. Reais: PTAX de 16 dez"},
+  "cena3": {"linhas": ["<b>Griselbrand</b>: pague 7 de vida, compre sete cartas.", "Com 40 de vida, são cinco ativações seguidas.", "Com 7 exatos, você paga, zera e perde antes de comprar."]},
+  "cena4": {"texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.", "sussurro": null}
+ },
+ "textos": {
+  "legendaCarrossel": "Jeweled Lotus segue banida no Commander e mesmo assim ficou 22% mais cara em três dias.\n\nMuita gente apostava na volta dela na segunda. Não voltou, e o preço não caiu: a versão de Commander Legends foi de US$ 65,81 (R$ 379,66) para US$ 80,45 (R$ 464,12), segundo o MTG Insider. A conversa sobre ela só volta em 4 de outubro de 2027.\n\nGriselbrand, esse sim liberado, se firmou em US$ 50,71 (R$ 292,55) na versão de Innistrad Remastered, alta de 529%. Sylvan Primordial continua subindo e aparece hoje a US$ 17,17 (R$ 99,06) no Scryfall.\n\nDa live de terça, mais três respostas: planeswalker como comandante foi descartado, Wishboard fica para depois e o projeto da borda prateada está parado.\n\nNo Topdeck do Dia, Griselbrand. Pega no pulo: pagar a vida é custo. Com 7 de vida exatos, você zera e perde antes de as cartas chegarem.\n\nVocê guardou a sua Jeweled Lotus ou já passou para a frente?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Jeweled Lotus, Alayna Danner. Topdeck: Griselbrand, Igor Kieryluk.\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX).\n\n#jeweledlotus #commander #mtg",
+  "legendaVideo": "Commander e Magic nesta quinta: Jeweled Lotus segue banida e mesmo assim subiu 22% em três dias, para US$ 80,45 (R$ 464,12).\n\nGriselbrand, liberado na segunda, se firmou em US$ 50,71 (R$ 292,55), alta de 529%.\n\nNo Topdeck, ele mesmo: pague 7 de vida e compre sete cartas. Só não faça isso com 7 de vida exatos.\n\nGriselbrand entra no seu deck como comandante ou nas 99?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX).\n\n#jeweledlotus #commander #mtg",
+  "threadsPost": "Jeweled Lotus foi a US$ 80,45 (R$ 464,12), 22% a mais em três dias, e continua banida no Commander. Ela ficou de fora das liberações de segunda, e o preço subiu assim mesmo, segundo o MTG Insider. A conversa sobre a volta só recomeça em 4 de outubro de 2027. O que você fez com a sua quando ela foi banida? fontedemana.com.br\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Jeweled Lotus segue banida no Commander e mesmo assim ficou 22% mais cara em três dias. A versão de Commander Legends foi de US$ 65,81 (R$ 379,66) para US$ 80,45 (R$ 464,12), segundo o MTG Insider.",
+   "O painel quer ver primeiro como os novos brackets lidam com a mana rápida. A Lotus só volta à conversa em 4 de outubro de 2027, sem promessa de liberação.",
+   "Griselbrand se firmou em US$ 50,71 (R$ 292,55) na versão de Innistrad Remastered, alta de 529%. Sylvan Primordial aparece hoje a US$ 17,17 (R$ 99,06) no Scryfall.",
+   "Da WeeklyMTG: planeswalker como comandante foi descartado, porque a mesa pode travar. Wishboard e borda prateada ficam para depois e podem voltar à conversa em 2027.",
+   "Virar Game Changer quase não mexeu no preço. Mana Drain foi de US$ 54,54 (R$ 314,65) para US$ 55,85 (R$ 322,20). Entomb teve a maior alta do grupo, de US$ 15,70 (R$ 90,57) para US$ 17,05 (R$ 98,36).",
+   "No Topdeck, Griselbrand: pague 7 de vida, compre sete cartas. Já está em 9.048 decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [{"titulo": "Pergunta do dia", "texto": "US$ 80,45 (R$ 464,12) por uma carta que não pode entrar na mesa. Jeweled Lotus subiu 22% em três dias, banida e tudo. Para mim, pagar isso para esperar até outubro de 2027 é aposta, não compra. Valores em reais pela cotação de 16 dez (Banco Central, PTAX). Qual foi a carta mais cara que você comprou e nunca jogou?", "obs": "Pergunta aberta, sem enquete"}]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Variação de preço e desdobramento da atualização de segunda, que já saiu no plantão. Nada novo muda a mesa.",
+  "storyPergunta": "Jeweled Lotus: guardou ou passou para a frente?",
+  "enquete": {"pergunta": "Griselbrand entra no seu deck como?", "opcoes": ["Comandante", "Nas 99"]}
+ }
+}
