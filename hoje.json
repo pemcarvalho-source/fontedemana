@@ -2,7 +2,7 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-16T21:51:00-03:00",
+  "gerado": "2026-12-17T09:30:03-03:00",
   "data": "2026-12-17",
   "postar": [
     {
@@ -31,6 +31,11 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "peca": "Topdeck do Dia com link"
+    },
+    {
       "hora": "19:00",
       "rede": "Reels",
       "peca": "Vídeo original: Top 5 #11: personagens de Star Wars que a gente quer…"
@@ -42,9 +47,7 @@
     }
   ],
   "gravar": [],
-  "aprovar": [
-    "PR 2 do site: Agentes, onda 0: contratos dos arquivos de passagem e validador"
-  ],
+  "aprovar": [],
   "responder": 0,
   "prazos": 0,
   "execucoes": [
