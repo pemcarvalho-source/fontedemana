@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Griselbrand",
   "Craterhoof Behemoth",
   "Necropotence",
   "Mana Vault",
@@ -71,6 +72,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 73,
+   "date": "2026-12-17",
+   "dateLabel": "Quinta-feira, 17 de dezembro de 2026",
+   "head": "Jeweled Lotus segue banida e mesmo assim sobe 22% em três dias",
+   "biome": "A"
+  },
   {
    "n": 72,
    "date": "2026-12-16",
@@ -280,13 +288,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Terça, 17 de novembro de 2026",
    "head": "Verhey confirma mais uma atualização do Commander em 2026, com o Rhystic Study no radar",
    "biome": "U"
-  },
-  {
-   "n": 42,
-   "date": "2026-11-16",
-   "dateLabel": "Segunda, 16 de novembro de 2026",
-   "head": "Secret Lair do Extra Life abre venda hoje, com Balefire Dragon em estilo PS1",
-   "biome": "A"
   }
  ]
 };
