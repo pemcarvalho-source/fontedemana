@@ -1,0 +1,65 @@
+{
+  "contrato": "painel-publico",
+  "versao": 1,
+  "agente": "fdm-supervisionar",
+  "gerado": "2026-12-16T21:51:00-03:00",
+  "data": "2026-12-17",
+  "postar": [
+    {
+      "hora": "10:30",
+      "rede": "Threads",
+      "peca": "Debate: Top 5 #11: personagens de Star Wars que a gente quer de…"
+    },
+    {
+      "hora": "10:45",
+      "rede": "Threads",
+      "peca": "Responder posts de Magic e Commander de outras contas"
+    },
+    {
+      "hora": "11:30",
+      "rede": "TikTok",
+      "peca": "Top 5 #11, personagens de Star Wars de comandante"
+    },
+    {
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "peca": "Top 5 #11: personagens de Star Wars que a gente quer de comandante"
+    },
+    {
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "peca": "Repost do carrossel com enquete"
+    },
+    {
+      "hora": "19:00",
+      "rede": "Reels",
+      "peca": "Vídeo original: Top 5 #11: personagens de Star Wars que a gente quer…"
+    },
+    {
+      "hora": "21:30",
+      "rede": "Comentários",
+      "peca": "Responder os comentários de hoje e de ontem"
+    }
+  ],
+  "gravar": [],
+  "aprovar": [
+    "PR 2 do site: Agentes, onda 0: contratos dos arquivos de passagem e validador"
+  ],
+  "responder": 0,
+  "prazos": 0,
+  "execucoes": [
+    {
+      "tarefa": "Jornal (5h55)",
+      "resultado": "ok"
+    },
+    {
+      "tarefa": "Pauta (7h20)",
+      "resultado": "ok"
+    },
+    {
+      "tarefa": "Noite (18h21)",
+      "resultado": "ok"
+    }
+  ],
+  "alertas": []
+}
