@@ -1,0 +1,164 @@
+{
+ "n": 74,
+ "data": "18 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "A",
+   "titulo": "Duna chega hoje às lojas valendo 76% a mais",
+   "sub": "As oito lendas do <b>Balance of Power</b> somam <b>US$ 70,57 (R$ 407,13)</b> no Scryfall. O drop custou US$ 39,99 (R$ 230,71).",
+   "credito": "Arte: Shai-Hulud, Grzegorz Rutkowski"
+  },
+  "cartoes": [
+   {
+    "cor": "A",
+    "titulo": "O que vale no drop",
+    "linhas": [
+     {
+      "nome": "Princess Irulan Corrino",
+      "valor": "US$ 21",
+      "sub": "US$ 21,57 (R$ 124,44)"
+     },
+     {
+      "nome": "Muad'Dib",
+      "valor": "US$ 16",
+      "sub": "US$ 16,08 (R$ 92,77)"
+     },
+     {
+      "nome": "Shai-Hulud",
+      "valor": "US$ 48",
+      "sub": "US$ 48,18 (R$ 277,96)"
+     }
+    ],
+    "nota": {
+     "rotulo": "No seu bolso",
+     "texto": "pergunte na sua loja: não há data para o Brasil."
+    },
+    "fonte": "Fontes: WPN, Wizards e Scryfall. Reais: PTAX de 16 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Princess Irulan Corrino",
+   "habilidades": [
+    {
+     "rotulo": "Presente com veneno",
+     "texto": "Vira e dá duas cartas para você e duas para um oponente."
+    },
+    {
+     "rotulo": "A segunda carta cobra",
+     "texto": "A segunda carta do turno custa 2 de vida ao oponente."
+    },
+    {
+     "rotulo": "E a sua cura",
+     "texto": "Na sua segunda carta do turno, você ganha 2 de vida."
+    }
+   ],
+   "extra": "<b>3.846 decks</b> com ela no comando no EDHREC. US$ 21,57 (R$ 124,44) no Scryfall. Reais: PTAX de 16 dez",
+   "credito": "Ilustração de Jodie Muir"
+  },
+  "ban": {
+   "numero": "80",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {
+    "cor": "A",
+    "data": "18 dez",
+    "texto": "Duna sem foil nas lojas WPN"
+   },
+   {
+    "cor": "A",
+    "data": "23 dez",
+    "texto": "Warhammer e Fallout saem do MTGO"
+   },
+   {
+    "cor": "W",
+    "data": "8 jan",
+    "texto": "Sol Ring foil nas lojas do Brasil"
+   },
+   {
+    "cor": "G",
+    "data": "5 fev",
+    "texto": "Nauctis chega às lojas"
+   },
+   {
+    "cor": "B",
+    "data": "8 mar",
+    "texto": "Próxima atualização do Commander"
+   }
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Duna chega hoje às lojas valendo 76% a mais",
+   "pilulas": [
+    "Sem foil, só em inglês",
+    "Irulan na frente"
+   ]
+  },
+  "cena2": {
+   "rotulo": "No bolso",
+   "cor": "A",
+   "titulo": "Quanto vale o drop hoje",
+   "linhas": [
+    {
+     "nome": "Oito lendas somadas",
+     "numero": 70,
+     "prefixo": "US$ ",
+     "sufixo": "",
+     "sub": "US$ 70,57 (R$ 407,13)"
+    },
+    {
+     "nome": "Preço do drop",
+     "numero": 39,
+     "prefixo": "US$ ",
+     "sufixo": "",
+     "sub": "US$ 39,99 (R$ 230,71)"
+    }
+   ],
+   "fonte": "Fontes: Wizards e Scryfall. Reais: PTAX de 16 dez"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Princess Irulan Corrino</b>: vira e todo mundo compra duas.",
+    "A segunda carta do turno custa 2 de vida ao oponente.",
+    "Já é a 5ª comandante mais montada da semana no EDHREC."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Secret Lair de Duna chega hoje às lojas de Magic, e as cartas valem mais do que a caixa.\n\nO Balance of Power, o drop das oito lendas de Duna, entra nas lojas WPN nesta sexta, na versão sem foil e só em inglês. No site do Secret Lair ele custou US$ 39,99 (R$ 230,71). Somadas no Scryfall, as oito cartas valem hoje US$ 70,57 (R$ 407,13), 76% a mais.\n\nPrincess Irulan Corrino puxa a conta, com US$ 21,57 (R$ 124,44). Muad'Dib vem logo atrás, com US$ 16,08 (R$ 92,77). E o Shai-Hulud, do drop Deserts of Arrakis, marca sozinho US$ 48,18 (R$ 277,96).\n\nNo Japão a data é 25 de dezembro, e a página da WPN não traz data para o Brasil. Vale perguntar na sua loja antes de sair de casa.\n\nNo Topdeck do Dia, a própria Irulan, 5ª comandante mais montada da semana no EDHREC. Pega no pulo: o gatilho conta a segunda carta comprada no turno, então duas compradas de uma vez já disparam a perda de vida.\n\nVocê montaria a Irulan de comandante para dar cartas a todo mundo?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Shai-Hulud, Grzegorz Rutkowski. Topdeck: Princess Irulan Corrino, Jodie Muir.\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX).\n\n#duna #commander #mtg",
+  "legendaVideo": "Commander e Magic nesta sexta: o Secret Lair de Duna sem foil chega hoje às lojas WPN. As oito lendas do Balance of Power somam US$ 70,57 (R$ 407,13) no Scryfall, contra US$ 39,99 (R$ 230,71) do drop.\n\nNo Topdeck, Princess Irulan Corrino: ela vira e todo mundo compra duas, mas a segunda carta do turno custa 2 de vida ao oponente.\n\nQual lenda de Duna você colocaria no comando?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX).\n\n#duna #commander #mtg",
+  "threadsPost": "O Secret Lair de Duna chega hoje às lojas WPN, sem foil e só em inglês. As oito lendas do Balance of Power somam US$ 70,57 (R$ 407,13) no Scryfall, 76% acima dos US$ 39,99 (R$ 230,71) que o drop custou no site. A Irulan sozinha vale US$ 21,57 (R$ 124,44). Sua loja já recebeu? fontedemana.com.br\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "O Secret Lair de Duna sem foil chega hoje às lojas WPN. O Balance of Power, com as oito lendas, custou US$ 39,99 (R$ 230,71) no site do Secret Lair.",
+   "Somadas no Scryfall, as oito cartas valem hoje US$ 70,57 (R$ 407,13). Princess Irulan Corrino lidera, com US$ 21,57 (R$ 124,44), e Muad'Dib vem em seguida, com US$ 16,08 (R$ 92,77).",
+   "A WPN também lista o Deserts of Arrakis, o drop do verme. Só o Shai-Hulud marca US$ 48,18 (R$ 277,96). No Japão a data é 25 de dezembro, e não há data confirmada para o Brasil.",
+   "No Topdeck, a Irulan: vira e você e um oponente compram duas cartas. Quem compra a segunda carta do turno paga 2 de vida, e você ganha 2 na sua. Já são 3.846 decks com ela no comando no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 16 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "US$ 70,57 (R$ 407,13) em cartas numa caixa que custou US$ 39,99 (R$ 230,71). O Secret Lair de Duna chega hoje às lojas, e a conta fecha a favor de quem comprou. Para mim, Secret Lair bom é o que vira deck, não o que fica lacrado. Valores em reais pela cotação de 16 dez (Banco Central, PTAX). Qual Secret Lair você abriu e jogou de verdade?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Chegada às lojas de um produto já anunciado e variação de preço. Nada novo muda a mesa de Commander.",
+  "storyPergunta": "Sua loja já recebeu o Secret Lair de Duna?",
+  "enquete": {
+   "pergunta": "A Irulan entra no seu deck como?",
+   "opcoes": [
+    "Comandante",
+    "Nas 99"
+   ]
+  }
+ }
+}
