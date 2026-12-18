@@ -1,0 +1,88 @@
+{
+ "data": "2026-12-19",
+ "fx": null,
+ "avisos": [
+  {
+   "id": "gravacao",
+   "dia": "2026-12-18",
+   "hora": "19:15",
+   "rede": "Gravação",
+   "titulo": "Gravar a narração do TikTok de amanhã",
+   "oQue": "História de uma carta #6: Splinter Twin, a carta da Marina Banker. Seis falas curtas, uma por cena, só a voz.",
+   "arquivos": [
+    {
+     "nome": "Vídeo mudo",
+     "url": "https://fontedemana.com.br/pauta/2026-12-19/tiktok/tiktok-mudo.mp4"
+    }
+   ],
+   "roteiro": [
+    {
+     "cena": "Cena 1, uns 4 s",
+     "tela": "Banida por ganhar demais. No Commander, ela nunca saiu da mesa",
+     "fala": "Essa carta foi banida por ganhar demais. No Commander, nunca saiu."
+    },
+    {
+     "cena": "Cena 2, uns 4 s",
+     "tela": "Uma aura que copia a criatura. Vira a criatura e nasce uma cópia com ímpeto, que vai embora no fim do turno",
+     "fala": "De 2010: vira a criatura encantada e nasce uma cópia com ímpeto."
+    },
+    {
+     "cena": "Cena 3, uns 4 s",
+     "tela": "Vira o Exarch e nasce a cópia",
+     "fala": "Twin no Deceiver Exarch. Vira ele e nasce uma cópia."
+    },
+    {
+     "cena": "Cena 4, uns 4 s",
+     "tela": "Fichas infinitas com ímpeto",
+     "fala": "A cópia desvira o original. Repete: fichas infinitas com ímpeto."
+    },
+    {
+     "cena": "Cena 5, uns 5 s",
+     "tela": "Banida depois de 2 de 4 Pro Tours. Voltou ao Modern só em dezembro de 2024",
+     "fala": "Em 2016, banida no Modern depois de dois Pro Tours. Voltou só em 2024."
+    },
+    {
+     "cena": "Cena 6, uns 5 s",
+     "tela": "Em 32 mil decks. A minha veio assinada pela Marina Banker na LigaFest",
+     "fala": "No Commander, 32 mil decks. A minha veio assinada pela Marina Banker."
+    }
+   ],
+   "passos": [
+    "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+    "Nomeie cena_1, cena_2, até cena_6.",
+    "Nas cenas 3 e 4 (o combo na mesa), fale no ritmo da jogada: a carta vira, a cópia entra e desvira o original.",
+    "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-19\"."
+   ]
+  },
+  {
+   "id": "tiktok",
+   "hora": "11:30",
+   "rede": "TikTok",
+   "titulo": "TikTok: História de uma carta #6, Splinter Twin",
+   "oQue": "A carta banida no Modern por ganhar demais que nunca saiu do Commander, com o combo na mesa e a cópia assinada pela Marina Banker.",
+   "arquivos": [
+    {
+     "nome": "Vídeo do TikTok",
+     "url": "https://fontedemana.com.br/pauta/2026-12-19/tiktok/tiktok-mudo.mp4"
+    }
+   ],
+   "textos": [
+    {
+     "rotulo": "Legenda",
+     "texto": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi. Encantada no Deceiver Exarch ou na Pestermite, faz fichas infinitas com ímpeto.\nBanida no Modern em janeiro de 2016, voltou em dezembro de 2024. No Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), assinada por ela na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/2024), EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n#splintertwin #commander #mtg"
+    },
+    {
+     "rotulo": "Comentário fixado",
+     "texto": "Você joga a Splinter Twin? Em qual comandante: Kiki-Jiki, Krenko ou outro? Toda semana tem uma carta nova na série História de uma carta."
+    }
+   ],
+   "passos": [
+    "Poste com som em alta entre 15% e 20%, escolhido na biblioteca do TikTok.",
+    "Voz própria não precisa de rótulo de IA.",
+    "Marque @marinabankr na legenda ou no vídeo.",
+    "Fixe o comentário.",
+    "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+   ]
+  }
+ ]
+}

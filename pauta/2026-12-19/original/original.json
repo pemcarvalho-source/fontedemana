@@ -1,0 +1,36 @@
+{
+  "data": "2026-12-19",
+  "pilar": "historia",
+  "item": null,
+  "tema": "História de uma carta #6: Splinter Twin, banida no Modern e livre no Commander",
+  "cartas": ["Splinter Twin", "Deceiver Exarch", "Pestermite"],
+  "fx": "Valores em reais pela cotação de 16 dez, US$ 1 = R$ 5,7691 (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "R", "chip": "História #6", "kicker": "Splinter Twin", "titulo": "Banida por <b>ganhar demais</b>", "sub": "Ficou oito anos fora do Modern. No Commander, <b>nunca saiu</b>.", "arte": "pauta/2026-12-19/tiktok/arte.jpg", "credito": "Arte: Splinter Twin, Marina Banker (Special Guests)"},
+    "cartoes": [
+      {"cor": "R", "titulo": "2010: a aura que clona", "carta": "pauta/2026-12-19/original/carta-1.jpg",
+       "itens": [{"cor": "R", "html": "Saiu em <b>Rise of the Eldrazi</b>, com arte de Goran Josic, por quatro manas."},
+                 {"cor": "R", "html": "Vira a criatura encantada e nasce uma <b>cópia com ímpeto</b>, que vai embora no fim do turno."}],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "U", "titulo": "O combo de duas cartas", "carta": "pauta/2026-12-19/original/carta-2.jpg",
+       "itens": [{"cor": "U", "html": "Na <b>Deceiver Exarch</b>, a cópia entra e desvira o original. Vira de novo e repete: <b>fichas infinitas</b>."},
+                 {"cor": "U", "html": "A <b>Pestermite</b> faz o mesmo papel, e ainda voa."}],
+       "fonte": "Fonte: Commander Spellbook, dez 2026"},
+      {"cor": "B", "titulo": "Banida, e de volta",
+       "itens": [{"cor": "B", "html": "<b>18/1/2016</b>: banida no Modern pela diversidade do formato, depois de vencer 2 dos 4 Pro Tours de Modern."},
+                 {"cor": "B", "html": "<b>16/12/2024</b>: liberada, porque o formato ganhou respostas como Solitude e Force of Negation."},
+                 {"cor": "G", "html": "No Commander, <b>nunca foi banida</b>."}],
+       "nota": {"rotulo": "Resumo", "texto": "o que era forte demais para o Modern sempre coube na mesa de quatro."},
+       "fonte": "Fonte: Wizards, anúncios de banidas"},
+      {"cor": "M", "titulo": "A minha, assinada", "carta": "pauta/2026-12-19/original/carta-4.jpg",
+       "itens": [{"cor": "M", "html": "Versão da <b>Marina Banker</b> (@marinabankr) na Special Guests, assinada por ela na LigaFest."},
+                 {"cor": "A", "html": "Em <b>32 mil decks</b> no EDHREC. No Scryfall, US$ 4,81 (R$ 27,75) em 18 dez."}],
+       "fx": "Reais pela cotação de 16 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"}
+    ],
+    "cta": {"pergunta": "Você joga a <b>Splinter Twin</b>? Em qual comandante?", "quando": "Kiki-Jiki, Krenko ou outro", "salvar": "Salve para lembrar do combo na hora de montar o deck"}
+  },
+  "legenda": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi, com arte de Goran Josic.\nNa Deceiver Exarch ou na Pestermite, vira combo de duas cartas: fichas infinitas com ímpeto.\nBanida no Modern em 18/1/2016, depois de vencer 2 dos 4 Pro Tours de Modern. Liberada em 16/12/2024.\nNo Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), assinada por ela na LigaFest.\n\nFontes: anúncios de banidas da Wizards, EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\nQual comandante leva a sua Twin?\n\n#splintertwin #commander #mtg",
+  "threads": {"texto": "Splinter Twin ficou oito anos banida no Modern. No Commander, nunca saiu da mesa e está em 32 mil decks no EDHREC.\n\nDuas cartas, Twin e Deceiver Exarch, e a partida acaba com fichas infinitas.\n\nTem quem diga que combo de duas cartas é jogada justa, porque a mesa tem três pessoas para responder. E tem quem ache que pede conversa antes da partida.\n\nNa sua mesa, combo de duas cartas é jogo normal ou precisa de aviso?", "obs": "Enquete: jogo normal ou precisa de aviso"},
+  "enquete": {"pergunta": "Combo de duas cartas na sua mesa?", "opcoes": ["Jogo normal", "Precisa de aviso"]}
+}

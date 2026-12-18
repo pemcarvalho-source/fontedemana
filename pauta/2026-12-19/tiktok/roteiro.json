@@ -1,0 +1,78 @@
+{
+ "data": "2026-12-19",
+ "pilar": "historia",
+ "tema": "História de uma carta #6: Splinter Twin, banida no Modern e livre no Commander",
+ "item": null,
+ "arte": "pauta/2026-12-19/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-19/tiktok/carta.jpg",
+ "credito": "Arte: Splinter Twin, Marina Banker (Special Guests)",
+ "fx": null,
+ "legenda": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi. Encantada no Deceiver Exarch ou na Pestermite, faz fichas infinitas com ímpeto.\nBanida no Modern em janeiro de 2016, voltou em dezembro de 2024. No Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), assinada por ela na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/2024), EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n#splintertwin #commander #mtg",
+ "comentario": "Você joga a Splinter Twin? Em qual comandante: Kiki-Jiki, Krenko ou outro? Toda semana tem uma carta nova na série História de uma carta.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "R",
+   "chip": "História #6",
+   "kicker": "Splinter Twin",
+   "titulo": "Banida por ganhar demais",
+   "sub": "No Commander, ela nunca saiu da mesa",
+   "narracao": "Essa carta foi banida por ganhar demais. No Commander, nunca saiu.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "Rise of the Eldrazi, 2010",
+   "titulo": "Uma aura que copia a criatura",
+   "sub": "Vira a criatura e nasce uma cópia com ímpeto, que vai embora no fim do turno",
+   "narracao": "De 2010: vira a criatura encantada e nasce uma cópia com ímpeto.",
+   "arte": "pauta/2026-12-19/tiktok/arte-2.jpg",
+   "credito": "Arte: Splinter Twin, Goran Josic (Rise of the Eldrazi)",
+   "segundos": 5
+  },
+  {
+   "tipo": "clipe",
+   "cor": "R",
+   "chip": "Combo 1 de 2",
+   "kicker": "Twin + Deceiver Exarch",
+   "titulo": "Vira o Exarch e nasce a cópia",
+   "video": "pauta/2026-12-19/tiktok/combo-1.mp4",
+   "narracao": "Twin no Deceiver Exarch. Vira ele e nasce uma cópia.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "clipe",
+   "cor": "R",
+   "chip": "Combo 2 de 2",
+   "kicker": "A cópia desvira o original",
+   "titulo": "Fichas infinitas com ímpeto",
+   "video": "pauta/2026-12-19/tiktok/combo-2.mp4",
+   "narracao": "A cópia desvira o original. Repete: fichas infinitas com ímpeto.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "Modern, janeiro de 2016",
+   "titulo": "Banida depois de 2 de 4 Pro Tours",
+   "sub": "Voltou ao Modern só em dezembro de 2024",
+   "narracao": "Em 2016, banida no Modern depois de dois Pro Tours. Voltou só em 2024.",
+   "arte": "pauta/2026-12-19/tiktok/arte-ex.jpg",
+   "credito": "Arte: Deceiver Exarch, Izzy (New Phyrexia)",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "No Commander",
+   "titulo": "Em 32 mil decks",
+   "sub": "A minha veio assinada pela Marina Banker na LigaFest",
+   "rodape": "Você joga? Em qual comandante?",
+   "narracao": "No Commander, 32 mil decks. A minha veio assinada pela Marina Banker.",
+   "arte": "pauta/2026-12-19/tiktok/arte-6.jpg",
+   "credito": "Foto: Fonte de Mana. Arte: Marina Banker",
+   "segundos": 5
+  }
+ ]
+}
