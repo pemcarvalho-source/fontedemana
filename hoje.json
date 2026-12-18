@@ -2,13 +2,13 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-17T09:30:03-03:00",
-  "data": "2026-12-17",
+  "gerado": "2026-12-18T00:08:36-03:00",
+  "data": "2026-12-18",
   "postar": [
     {
       "hora": "10:30",
       "rede": "Threads",
-      "peca": "Debate: Top 5 #11: personagens de Star Wars que a gente quer de…"
+      "peca": "Debate: Chama o Juiz #11: uma planeswalker pode ser comandante? O…"
     },
     {
       "hora": "10:45",
@@ -18,12 +18,12 @@
     {
       "hora": "11:30",
       "rede": "TikTok",
-      "peca": "Top 5 #11, personagens de Star Wars de comandante"
+      "peca": "Chama o Juiz #11, a Grist como comandante"
     },
     {
       "hora": "12:00",
       "rede": "Instagram feed",
-      "peca": "Top 5 #11: personagens de Star Wars que a gente quer de comandante"
+      "peca": "Chama o Juiz #11: uma planeswalker pode ser comandante? O caso da…"
     },
     {
       "hora": "12:00",
@@ -31,14 +31,9 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
-      "hora": "15:00",
-      "rede": "Instagram Stories",
-      "peca": "Topdeck do Dia com link"
-    },
-    {
       "hora": "19:00",
       "rede": "Reels",
-      "peca": "Vídeo original: Top 5 #11: personagens de Star Wars que a gente quer…"
+      "peca": "Vídeo original: Chama o Juiz #11: uma planeswalker pode ser…"
     },
     {
       "hora": "21:30",
@@ -53,7 +48,7 @@
   "execucoes": [
     {
       "tarefa": "Jornal (5h55)",
-      "resultado": "ok"
+      "resultado": "nao_rodou"
     },
     {
       "tarefa": "Pauta (7h20)",
@@ -64,5 +59,7 @@
       "resultado": "ok"
     }
   ],
-  "alertas": []
+  "alertas": [
+    "Jornal (5h55) de ontem: não rodou (detalhe no estado, no privado)"
+  ]
 }
