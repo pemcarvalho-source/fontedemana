@@ -2,7 +2,7 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-18T00:08:36-03:00",
+  "gerado": "2026-12-18T07:48:56-03:00",
   "data": "2026-12-18",
   "postar": [
     {
@@ -31,6 +31,11 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "peca": "Topdeck do Dia com link"
+    },
+    {
       "hora": "19:00",
       "rede": "Reels",
       "peca": "Vídeo original: Chama o Juiz #11: uma planeswalker pode ser…"
@@ -42,13 +47,15 @@
     }
   ],
   "gravar": [],
-  "aprovar": [],
+  "aprovar": [
+    "PR 4 do site: Painel: aceita qualquer formato de data no commit da edição"
+  ],
   "responder": 0,
   "prazos": 0,
   "execucoes": [
     {
       "tarefa": "Jornal (5h55)",
-      "resultado": "nao_rodou"
+      "resultado": "ok"
     },
     {
       "tarefa": "Pauta (7h20)",
@@ -59,7 +66,5 @@
       "resultado": "ok"
     }
   ],
-  "alertas": [
-    "Jornal (5h55) de ontem: não rodou (detalhe no estado, no privado)"
-  ]
+  "alertas": []
 }
