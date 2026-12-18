@@ -137,7 +137,13 @@ function registra(fase, nomeTarefa, principais, extras, opc = {}) {
 }
 // jornal (5h55): edição e kit da véspera
 {
-  const ed = commitQue(new RegExp('^Edição (\\d+) de (' + ONTEM + '|' + dma(ONTEM).replace(/\//g, '\\/') + ')'));
+  // o assunto muda de formato ("Edição 72 de 2026-12-16", "Edição 69 de 13/12/2026", "Edição 73 de 17 de dezembro de 2026"):
+  // vale o commit "Edição N" da véspera, conferido pela data dentro do data/edN.js
+  const ed = commits.filter(c => /^Edição \d+\b/.test(c.assunto)).find(c => {
+    const f = path.join(SITE, 'data', 'ed' + c.assunto.match(/^Edição (\d+)/)[1] + '.js');
+    const m = existe(f) ? fs.readFileSync(f, 'utf8').match(/"date":\s*"(\d{4}-\d{2}-\d{2})"/) : null;
+    return !m || m[1] === ONTEM;
+  }) || null;
   const n = ed ? ed.assunto.match(/^Edição (\d+)/)[1] : null;
   const kit = n ? commitQue(new RegExp('^Kit de Redes da edição ' + n + '\\b')) : null;
   registra('jornal', 'Fonte de Mana diário', [evCommit(ed, 'Edição N de ' + ONTEM)].concat(n ? [evArquivo('data/ed' + n + '.js')] : []),
