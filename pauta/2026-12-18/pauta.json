@@ -70,11 +70,11 @@
    "hora": "11:30",
    "rede": "TikTok",
    "titulo": "Chama o Juiz #11, a Grist como comandante",
-   "oQue": "Quiz de regra: Essence Scatter anula a Grist? A resposta explica por que essa planeswalker pode ser comandante. Acabamento Picsart pendente, sai junto com a narração.",
+   "oQue": "Quiz de regra: Essence Scatter anula a Grist? A resposta explica por que essa planeswalker pode ser comandante.",
    "arquivos": [
     {
-     "nome": "Vídeo do TikTok (mudo, até chegar a narração)",
-     "url": "https://fontedemana.com.br/pauta/2026-12-18/tiktok/tiktok-mudo.mp4"
+     "nome": "Vídeo do TikTok narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-18/tiktok/tiktok-narrado.mp4"
     }
    ],
    "textos": [
@@ -90,8 +90,7 @@
    "passos": [
     "Poste com som em alta da biblioteca do TikTok, entre 15% e 20% do volume.",
     "Voz própria não precisa de rótulo de IA.",
-    "Fixe o comentário.",
-    "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+    "Fixe o comentário."
    ]
   }
  ]

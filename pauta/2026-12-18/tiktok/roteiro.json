@@ -5,7 +5,7 @@
  "item": null,
  "arte": "pauta/2026-12-18/tiktok/arte.jpg",
  "carta": "pauta/2026-12-18/tiktok/carta.jpg",
- "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
+ "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2, showcase)",
  "fx": null,
  "legenda": "Commander: uma planeswalker pode ser comandante? A Grist explica, e tem quiz.\n\nVocê conjura a Grist e alguém responde com Essence Scatter, que só anula mágica de criatura. Funciona?\n\nA) Sim, anula\nB) Não, ela é planeswalker\nC) Só se ela for a comandante\n\nA resposta está no vídeo, com a regra. Era a dúvida que ficou na terça, quando vocês escolheram inseto e a Grist virou a comandante do meu próximo deck.\n\nFontes: ruling oficial da Grist (Scryfall) e Regras Abrangentes (903.3). Mais regra explicada sem juridiquês em fontedemana.com.br\n\nNa sua opinião, é regra justa ou brecha?\n\n#grist #commander #mtg",
  "comentario": "Planeswalker no comando pela porta dos fundos: regra justa ou brecha? Toda sexta tem um Chama o Juiz novo. fontedemana.com.br",
@@ -54,7 +54,7 @@
    "sub": "Fora do campo de batalha, a Grist também é uma criatura Inseto 1/1.",
    "fonte": "Ruling oficial da Grist, no Scryfall",
    "arte": "pauta/2026-12-18/tiktok/arte-3.jpg",
-   "credito": "Arte: Grist, the Hunger Tide, Victor Adame Minguez (Modern Horizons 2)",
+   "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2, showcase)",
    "narracao": "Letra A. Fora do campo, a Grist também é criatura, um inseto um barra um.",
    "segundos": 6.2
   },
@@ -90,5 +90,6 @@
    "narracao": "E aí, regra justa ou brecha?",
    "segundos": 2.8
   }
- ]
+ ],
+ "rostoGravado": true
 }

@@ -6,7 +6,7 @@
   "cartas": ["Grist, the Hunger Tide", "Essence Scatter", "Negate", "Wrath of God", "Chord of Calling", "Duress", "Teferi, Temporal Archmage"],
   "fx": null,
   "carrossel": {
-    "capa": {"cor": "G", "chip": "Chama o Juiz #11", "kicker": "O caso da Grist", "titulo": "Uma planeswalker pode ser <b>comandante</b>?", "sub": "A Grist comanda mais de <b>5 mil decks</b>, e a carta não diz que pode. Como assim?", "arte": "pauta/2026-12-18/tiktok/arte.jpg", "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi"},
+    "capa": {"cor": "G", "chip": "Chama o Juiz #11", "kicker": "O caso da Grist", "titulo": "Uma planeswalker pode ser <b>comandante</b>?", "sub": "A Grist comanda mais de <b>5 mil decks</b>, e a carta não diz que pode. Como assim?", "arte": "pauta/2026-12-18/tiktok/arte.jpg", "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (showcase)"},
     "cartoes": [
       {"cor": "U", "titulo": "Essence Scatter na sua Grist", "itens": [
         {"cor": "U", "html": "<b>A)</b> Anula, sim"},
