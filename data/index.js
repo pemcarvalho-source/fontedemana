@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Princess Irulan Corrino",
   "Griselbrand",
   "Craterhoof Behemoth",
   "Necropotence",
@@ -72,6 +73,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 74,
+   "date": "2026-12-18",
+   "dateLabel": "Sexta-feira, 18 de dezembro de 2026",
+   "head": "Secret Lair de Duna chega hoje às lojas, e as oito lendas já valem 76% a mais que o drop",
+   "biome": "A"
+  },
   {
    "n": 73,
    "date": "2026-12-17",
@@ -280,13 +288,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-11-18",
    "dateLabel": "Quarta, 18 de novembro de 2026",
    "head": "Site do Secret Lair recebeu código malicioso no dia em que abriu a venda do Extra Life",
-   "biome": "U"
-  },
-  {
-   "n": 43,
-   "date": "2026-11-17",
-   "dateLabel": "Terça, 17 de novembro de 2026",
-   "head": "Verhey confirma mais uma atualização do Commander em 2026, com o Rhystic Study no radar",
    "biome": "U"
   }
  ]
