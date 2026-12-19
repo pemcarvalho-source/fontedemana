@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-20",
+ "pilar": "todamesa",
+ "tema": "Toda mesa tem um #6: o que monta combo e explica por 5 minutos",
+ "item": "O que monta combo e explica por 5 minutos",
+ "arte": "pauta/2026-12-20/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-20/tiktok/carta.jpg",
+ "credito": "Arte: Isochron Scepter, Mark Harrison",
+ "fx": null,
+ "legenda": "Toda mesa de Commander tem um que monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\nA carta preferida dele: Isochron Scepter com Dramatic Reversal, a dupla que vira mana infinita com 3 de mana em artefatos. Está em mais de 111 mil decks no EDHREC (Commander Spellbook, dez 2026).\n\nDica de mesa: mostra as cartas, faz o loop uma vez e diz quantas vezes vai repetir e onde termina. É o atalho das regras, e o combo leva 30 segundos.\n\nMais em fontedemana.com.br\n\n#isochronscepter #commander #mtg",
+ "comentario": "Quem é esse na sua mesa: o que explica cada passo do loop ou o que já diz \"mana infinita, ganhei\"? Série Toda mesa tem um, aqui na Fonte de Mana.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "R",
+   "chip": "Toda mesa #6",
+   "kicker": "Toda mesa de Commander tem um",
+   "titulo": "O que explica o combo por 5 minutos",
+   "sub": "Você conhece. Talvez você seja.",
+   "narracao": "Toda mesa tem um que explica o combo por cinco minutos.",
+   "gravar": "Com um punhado de cartas na mão, espalha na mesa animado, dedo levantado tipo \"calma, é rapidinho\", e olha para a câmera",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "O que ele sempre diz",
+   "titulo": "\"Calma, é rapidinho.\"",
+   "sub": "\"Isso desvira aquilo, que gera mana, que paga isso...\"",
+   "narracao": "Calma, é rapidinho. Isso desvira aquilo, que gera mana, que paga isso...",
+   "arte": "pauta/2026-12-20/tiktok/arte-3.jpg",
+   "credito": "Arte: Dramatic Reversal, Eric Deschamps",
+   "segundos": 5
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "Cinco minutos depois",
+   "titulo": "\"Alguém responde?\"",
+   "sub": "\"Não? Então eu repito umas 400 vezes.\"",
+   "narracao": "Alguém responde? Não? Então repito umas quatrocentas vezes.",
+   "segundos": 3.6
+  },
+  {
+   "tipo": "carta",
+   "cor": "U",
+   "chip": "A carta dele",
+   "kicker": "Em mais de 111 mil decks no EDHREC",
+   "carta": "pauta/2026-12-20/tiktok/carta-1.jpg",
+   "titulo": "Isochron Scepter",
+   "sub": "Com Dramatic Reversal dentro, desvira tudo: mana infinita",
+   "fonte": "Commander Spellbook, dez 2026",
+   "narracao": "A carta dele: Isochron Scepter com Dramatic Reversal. Mana infinita.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "Dica de mesa",
+   "titulo": "Faz uma vez e diz quantas vezes repete",
+   "narracao": "Dica: mostra as cartas, faz o loop uma vez e diz quantas vezes repete.",
+   "gravar": "Mostra o cetro e a mágica na mão, faz o gesto de \"uma vez\" com o dedo, tom de conselho de amigo",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Toda mesa tem um",
+   "titulo": "Quem é esse na sua mesa?",
+   "destaque": "@fontedemana",
+   "narracao": "Quem é esse na sua mesa?",
+   "segundos": 2.8
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "data": "2026-12-20",
+  "pilar": "todamesa",
+  "item": "O que monta combo e explica por 5 minutos",
+  "tema": "Toda mesa tem um #6: o que monta combo e explica por 5 minutos",
+  "cartas": ["Isochron Scepter", "Dramatic Reversal"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "R", "chip": "Toda mesa tem um #6", "kicker": "Toda mesa de Commander tem um", "titulo": "O que explica o combo por <b>5 minutos</b>",
+             "sub": "As frases dele, a carta que ele adora e a dica para o combo levar <b>30 segundos</b>.",
+             "arte": "pauta/2026-12-20/tiktok/arte.jpg", "credito": "Arte: Isochron Scepter, Mark Harrison"},
+    "cartoes": [
+      {"cor": "R", "titulo": "O que ele sempre diz",
+       "itens": [
+         {"cor": "R", "html": "\"Calma, é <b>rapidinho</b>.\" Não é."},
+         {"cor": "R", "html": "\"Isso desvira aquilo, que gera mana, que paga isso, que desvira aquilo...\""},
+         {"cor": "R", "html": "\"Alguém responde? Não? Então repito umas <b>400 vezes</b>.\""}
+       ],
+       "nota": {"rotulo": "Enquanto isso", "texto": "metade da mesa já foi pegar água e a outra metade abriu o celular."},
+       "fonte": "Fonte: Fonte de Mana, observação de mesa"},
+      {"cor": "U", "titulo": "A carta que ele adora", "carta": "pauta/2026-12-20/original/carta-1.jpg",
+       "itens": [
+         {"cor": "U", "html": "<b>Isochron Scepter</b> guarda uma mágica instantânea barata e deixa lançar uma cópia de graça, pagando 2."},
+         {"cor": "U", "html": "Com <b>Dramatic Reversal</b> dentro e 3 de mana em artefatos, cada cópia desvira tudo: mana infinita."}
+       ],
+       "fonte": "Fonte: Commander Spellbook e Scryfall, dez 2026"},
+      {"cor": "U", "titulo": "O combo é infinito", "carta": "pauta/2026-12-20/original/carta-2.jpg",
+       "itens": [
+         {"cor": "U", "html": "A dupla aparece em mais de <b>111 mil decks</b> no EDHREC."},
+         {"cor": "U", "html": "O combo é infinito. <b>A paciência da mesa, não.</b>"}
+       ],
+       "fonte": "Fonte: Commander Spellbook (contagem do EDHREC), dez 2026"},
+      {"cor": "G", "titulo": "Dica de mesa: o atalho",
+       "itens": [
+         {"cor": "G", "html": "Mostra as duas cartas e faz o loop <b>uma vez</b>, devagar."},
+         {"cor": "G", "html": "Diz quantas vezes vai repetir e onde para: \"faço 50 vezes e fico com 50 de mana\"."},
+         {"cor": "G", "html": "Quem quiser responder diz em que ponto para. O resto pula direto para o fim."}
+       ],
+       "nota": {"rotulo": "É regra", "texto": "atalho está nas Regras Abrangentes e no guia de torneios da Wizards (MTR 4.2)."},
+       "fonte": "Fonte: Regras Abrangentes (Taking Shortcuts) e MTR 4.2"}
+    ],
+    "cta": {"pergunta": "<b>Quem é esse</b> na sua mesa?", "quando": "O que explica cada passo ou o que já pula para o fim?", "salvar": "Salva para lembrar do atalho na próxima vez que montar um combo."}
+  },
+  "legenda": "Toda mesa de Commander tem um que monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\nToda mesa tem um #6. As frases que ele sempre diz, a carta de Magic que ele adora (Isochron Scepter com Dramatic Reversal, mana infinita) e a dica para o combo levar 30 segundos.\n\nA dupla está em mais de 111 mil decks no EDHREC. A dica vem das regras de atalho: mostra o loop uma vez, diz quantas vezes repete e onde termina.\n\nFontes: Commander Spellbook, Scryfall, Regras Abrangentes e MTR 4.2.\nMais em fontedemana.com.br\n\nNa sua mesa, quem monta combo explica tudo ou já pula para o fim?\n\n#isochronscepter #commander #mtg",
+  "threads": {"texto": "Isochron Scepter com Dramatic Reversal está em mais de 111 mil decks de Commander no EDHREC. Ou seja: muita mesa já ouviu \"calma, é rapidinho\" seguido de 5 minutos de explicação.\n\nTem quem prefira ver cada passo do loop, para entender e procurar a resposta. E tem quem ache que basta mostrar uma vez, dizer quantas vezes repete e pular para o fim.\n\nNa sua mesa, combo se explica inteiro ou se mostra uma vez e pronto?", "obs": "Enquete: Explica inteiro / Mostra uma vez e pula"},
+  "enquete": {"pergunta": "Combo na mesa: explica tudo ou pula pro fim?", "opcoes": ["Explica cada passo", "Mostra uma vez e pula"]}
+}

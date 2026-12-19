@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-20",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "gravacao",
+      "dia": "2026-12-19",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Toda mesa tem um #6: o que monta combo e explica por 5 minutos. Você aparece nas cenas 1 e 5 (imitando o tipo e dando a dica); nas outras, só a voz.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (referência)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-20/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 4 s",
+          "tela": "O que explica o combo por 5 minutos",
+          "fala": "Toda mesa tem um que explica o combo por cinco minutos.",
+          "como": "Rosto: Com um punhado de cartas na mão, espalha na mesa animado, dedo levantado tipo \"calma, é rapidinho\", e olha para a câmera"
+        },
+        {
+          "cena": "Cena 2, só a voz, uns 5 s",
+          "tela": "\"Calma, é rapidinho.\" \"Isso desvira aquilo, que gera mana, que paga isso...\"",
+          "fala": "Calma, é rapidinho. Isso desvira aquilo, que gera mana, que paga isso...",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 4 s",
+          "tela": "\"Alguém responde?\" \"Não? Então eu repito umas 400 vezes.\"",
+          "fala": "Alguém responde? Não? Então repito umas quatrocentas vezes.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, só a voz, uns 5 s",
+          "tela": "Isochron Scepter: Com Dramatic Reversal dentro, desvira tudo: mana infinita",
+          "fala": "A carta dele: Isochron Scepter com Dramatic Reversal. Mana infinita.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 5, rosto, uns 5 s",
+          "tela": "Faz uma vez e diz quantas vezes repete",
+          "fala": "Dica: mostra as cartas, faz o loop uma vez e diz quantas vezes repete.",
+          "como": "Rosto: Mostra o cetro e a mágica na mão, faz o gesto de \"uma vez\" com o dedo, tom de conselho de amigo"
+        },
+        {
+          "cena": "Cena 6, só a voz, uns 2 s",
+          "tela": "Quem é esse na sua mesa?",
+          "fala": "Quem é esse na sua mesa?",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        }
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
+        "Para as cenas 1 e 5, tenha à mão umas cartas (se tiver, um Isochron Scepter ou qualquer artefato e uma mágica azul).",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-20\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Toda mesa tem um #6, o que explica o combo",
+      "oQue": "Vídeo do Toda mesa tem um sobre quem monta combo e explica por 5 minutos, com Isochron Scepter e a dica do atalho.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok",
+          "url": "https://fontedemana.com.br/pauta/2026-12-20/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Toda mesa de Commander tem um que monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\nA carta preferida dele: Isochron Scepter com Dramatic Reversal, a dupla que vira mana infinita com 3 de mana em artefatos. Está em mais de 111 mil decks no EDHREC (Commander Spellbook, dez 2026).\n\nDica de mesa: mostra as cartas, faz o loop uma vez e diz quantas vezes vai repetir e onde termina. É o atalho das regras, e o combo leva 30 segundos.\n\nMais em fontedemana.com.br\n\n#isochronscepter #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Quem é esse na sua mesa: o que explica cada passo do loop ou o que já diz \"mana infinita, ganhei\"? Série Toda mesa tem um, aqui na Fonte de Mana."
+        }
+      ],
+      "passos": [
+        "Postar com som em alta entre 15% e 20% pela biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixar o comentário.",
+        "Se os vídeos da gravação não chegarem, postar o vídeo mudo com música em alta."
+      ]
+    }
+  ]
+}
