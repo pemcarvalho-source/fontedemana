@@ -42,9 +42,9 @@
      "fala": "Em 2016, banida no Modern depois de dois Pro Tours. Voltou só em 2024."
     },
     {
-     "cena": "Cena 6, uns 5 s",
-     "tela": "Em 32 mil decks. A minha veio assinada pela Marina Banker na LigaFest",
-     "fala": "No Commander, 32 mil decks. A minha veio assinada pela Marina Banker."
+     "cena": "Cena 6, uns 6 s",
+     "tela": "Assinada pela Marina Banker. Peguei a assinatura dela na LigaFest",
+     "fala": "No Commander, 32 mil decks. A minha tem a assinatura da Marina, que peguei na LigaFest."
     }
    ],
    "passos": [
@@ -62,14 +62,14 @@
    "oQue": "A carta banida no Modern por ganhar demais que nunca saiu do Commander, com o combo na mesa e a cópia assinada pela Marina Banker.",
    "arquivos": [
     {
-     "nome": "Vídeo do TikTok",
-     "url": "https://fontedemana.com.br/pauta/2026-12-19/tiktok/tiktok-mudo.mp4"
+     "nome": "Vídeo narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-19/tiktok/tiktok-narrado.mp4"
     }
    ],
    "textos": [
     {
      "rotulo": "Legenda",
-     "texto": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi. Encantada no Deceiver Exarch ou na Pestermite, faz fichas infinitas com ímpeto.\nBanida no Modern em janeiro de 2016, voltou em dezembro de 2024. No Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), assinada por ela na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/2024), EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n#splintertwin #commander #mtg"
+     "texto": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi. Encantada no Deceiver Exarch ou na Pestermite, faz fichas infinitas com ímpeto.\nBanida no Modern em janeiro de 2016, voltou em dezembro de 2024. No Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), e eu peguei a assinatura dela na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/2024), EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n#splintertwin #commander #mtg"
     },
     {
      "rotulo": "Comentário fixado",
@@ -80,8 +80,7 @@
     "Poste com som em alta entre 15% e 20%, escolhido na biblioteca do TikTok.",
     "Voz própria não precisa de rótulo de IA.",
     "Marque @marinabankr na legenda ou no vídeo.",
-    "Fixe o comentário.",
-    "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+    "Fixe o comentário."
    ]
   }
  ]

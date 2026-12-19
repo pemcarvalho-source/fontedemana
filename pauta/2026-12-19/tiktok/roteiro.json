@@ -7,7 +7,7 @@
  "carta": "pauta/2026-12-19/tiktok/carta.jpg",
  "credito": "Arte: Splinter Twin, Marina Banker (Special Guests)",
  "fx": null,
- "legenda": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi. Encantada no Deceiver Exarch ou na Pestermite, faz fichas infinitas com ímpeto.\nBanida no Modern em janeiro de 2016, voltou em dezembro de 2024. No Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), assinada por ela na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/2024), EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n#splintertwin #commander #mtg",
+ "legenda": "Splinter Twin, a carta de Magic banida por ganhar demais. Você joga ela no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010, em Rise of the Eldrazi. Encantada no Deceiver Exarch ou na Pestermite, faz fichas infinitas com ímpeto.\nBanida no Modern em janeiro de 2016, voltou em dezembro de 2024. No Commander, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr), e eu peguei a assinatura dela na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/2024), EDHREC, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n#splintertwin #commander #mtg",
  "comentario": "Você joga a Splinter Twin? Em qual comandante: Kiki-Jiki, Krenko ou outro? Toda semana tem uma carta nova na série História de uma carta.",
  "cenas": [
   {
@@ -63,16 +63,17 @@
    "segundos": 5.8
   },
   {
-   "tipo": "texto",
+   "tipo": "carta",
    "cor": "M",
-   "kicker": "No Commander",
-   "titulo": "Em 32 mil decks",
-   "sub": "A minha veio assinada pela Marina Banker na LigaFest",
-   "rodape": "Você joga? Em qual comandante?",
-   "narracao": "No Commander, 32 mil decks. A minha veio assinada pela Marina Banker.",
-   "arte": "pauta/2026-12-19/tiktok/arte-6.jpg",
-   "credito": "Foto: Fonte de Mana. Arte: Marina Banker",
-   "segundos": 5
+   "chip": "Assinada",
+   "kicker": "Em 32 mil decks no Commander",
+   "carta": "pauta/2026-12-19/tiktok/carta-6.jpg",
+   "titulo": "Assinada pela Marina Banker",
+   "sub": "Peguei a assinatura dela na LigaFest",
+   "fonte": "Foto: Fonte de Mana. Decks: EDHREC, dez 2026",
+   "narracao": "No Commander, 32 mil decks. A minha tem a assinatura da Marina, que peguei na LigaFest.",
+   "segundos": 6.5
   }
- ]
+ ],
+ "rostoGravado": false
 }
