@@ -2,13 +2,13 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-18T07:48:56-03:00",
-  "data": "2026-12-18",
+  "gerado": "2026-12-19T00:11:58-03:00",
+  "data": "2026-12-19",
   "postar": [
     {
       "hora": "10:30",
       "rede": "Threads",
-      "peca": "Debate: Chama o Juiz #11: uma planeswalker pode ser comandante? O…"
+      "peca": "Debate: História de uma carta #6: Splinter Twin, banida no Modern e…"
     },
     {
       "hora": "10:45",
@@ -18,12 +18,12 @@
     {
       "hora": "11:30",
       "rede": "TikTok",
-      "peca": "Chama o Juiz #11, a Grist como comandante"
+      "peca": "História de uma carta #6, Splinter Twin"
     },
     {
       "hora": "12:00",
       "rede": "Instagram feed",
-      "peca": "Chama o Juiz #11: uma planeswalker pode ser comandante? O caso da…"
+      "peca": "História de uma carta #6: Splinter Twin, banida no Modern e livre no…"
     },
     {
       "hora": "12:00",
@@ -31,14 +31,9 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
-      "hora": "15:00",
-      "rede": "Instagram Stories",
-      "peca": "Topdeck do Dia com link"
-    },
-    {
-      "hora": "19:00",
+      "hora": "21:00",
       "rede": "Reels",
-      "peca": "Vídeo original: Chama o Juiz #11: uma planeswalker pode ser…"
+      "peca": "Vídeo original: História de uma carta #6: Splinter Twin, banida no…"
     },
     {
       "hora": "21:30",
@@ -47,9 +42,7 @@
     }
   ],
   "gravar": [],
-  "aprovar": [
-    "PR 4 do site: Painel: aceita qualquer formato de data no commit da edição"
-  ],
+  "aprovar": [],
   "responder": 0,
   "prazos": 0,
   "execucoes": [
