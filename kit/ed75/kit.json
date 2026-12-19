@@ -1,0 +1,151 @@
+{
+ "n": 75,
+ "data": "19 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "titulo": "Sábado calmo, Kaalia no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. A carta do dia é a <b>3ª comandante mais montada da semana</b> e põe Anjos, Demônios e Dragões no ataque.",
+   "credito": "Arte: Meditate, Susan Van Camp"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {
+      "cor": "A",
+      "html": "<b>23 dez</b>: últimos dias dos precons de <i>Warhammer 40.000</i> e <i>Fallout</i> na loja do Magic Online."
+     },
+     {
+      "cor": "W",
+      "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 286,28) em lacrado."
+     },
+     {
+      "cor": "G",
+      "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."
+     },
+     {
+      "cor": "B",
+      "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."
+     }
+    ],
+    "fonte": "Fontes: Wizards, WPN e MTGO. Reais: PTAX de 17 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Kaalia of the Vast",
+   "habilidades": [
+    {
+     "rotulo": "Atalho de mana",
+     "texto": "Ataca e coloca um Anjo, Demônio ou Dragão da mão na mesa, sem pagar o custo."
+    },
+    {
+     "rotulo": "Entra batendo",
+     "texto": "A criatura já entra virada e atacando o mesmo oponente da Kaalia."
+    },
+    {
+     "rotulo": "Griselbrand liberado",
+     "texto": "O Demônio de oito manas, liberado em 14 dez, entra pela porta dela."
+    }
+   ],
+   "extra": "Em <b>41.636 decks</b> no EDHREC, 9ª comandante mais montada. US$ 5,44 (R$ 31,15) no Scryfall. Reais: PTAX de 17 dez",
+   "credito": "Ilustração de Michael Komarck"
+  },
+  "ban": {
+   "numero": "79",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {
+    "cor": "A",
+    "data": "23 dez",
+    "texto": "Warhammer e Fallout saem do MTGO"
+   },
+   {
+    "cor": "W",
+    "data": "8 jan",
+    "texto": "Sol Ring foil nas lojas do Brasil"
+   },
+   {
+    "cor": "W",
+    "data": "9 e 10 jan",
+    "texto": "Spotlight de Star Trek"
+   },
+   {
+    "cor": "G",
+    "data": "5 fev",
+    "texto": "Nauctis chega às lojas"
+   },
+   {
+    "cor": "B",
+    "data": "8 mar",
+    "texto": "Próxima atualização do Commander"
+   }
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Sábado calmo, Kaalia no Topdeck",
+   "pilulas": [
+    "Sem fato novo",
+    "3ª da semana",
+    "Kaalia of the Vast"
+   ]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "23 dez: Warhammer 40.000 e Fallout saem da loja do Magic Online.",
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards, WPN e MTGO"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Kaalia of the Vast</b> ataca e traz um bicho grande da mão.",
+    "Anjo, Demônio ou Dragão, já entrando virado e atacando.",
+    "São 2.340 decks novos com ela nesta semana no EDHREC."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic que coloca Anjos, Demônios e Dragões direto no ataque, e a agenda das próximas semanas: sábado calmo, sem fato novo confirmado.\n\nEm 23 de dezembro os precons de Warhammer 40.000 e Fallout saem da loja do Magic Online. Em 8 de janeiro chega ao Brasil o Sol Ring foil de brinde para quem gastar US$ 50,00 (R$ 286,28) em lacrado. Em 5 de fevereiro Nauctis chega às lojas com quatro precons de Commander, e em 8 de março sai a próxima atualização do Commander.\n\nNo Topdeck do Dia, Kaalia of the Vast. Toda vez que ela ataca um oponente, você pode colocar um Anjo, Demônio ou Dragão da mão na mesa, virado e atacando, sem pagar nada. É a 3ª comandante mais montada da semana no EDHREC, com 2.340 decks novos, e o Griselbrand, um Demônio, saiu da lista de banidas em 14 de dezembro. Está em 41.636 decks como comandante e sai a US$ 5,44 (R$ 31,15) no Scryfall.\n\nPega no pulo: a criatura entra atacando, mas não foi declarada como atacante. Gatilho de \"toda vez que atacar\" dela não dispara naquele combate.\n\nQual bicho você colocaria primeiro com a Kaalia?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Meditate, Susan Van Camp. Topdeck: Kaalia of the Vast, Michael Komarck.\n\nValores em reais pela cotação de 17 dez (Banco Central, PTAX).\n\n#kaalia #commander #mtg",
+  "legendaVideo": "Commander e Magic num sábado calmo: nenhum fato novo confirmado, e a agenda segue com Nauctis em 5 de fevereiro e a atualização do Commander em 8 de março.\n\nNo Topdeck, Kaalia of the Vast, que ataca e coloca um Anjo, Demônio ou Dragão da mão direto no combate. É a 3ª comandante mais montada da semana no EDHREC.\n\nNa sua mesa, quem segura melhor um deck de Kaalia: remoção ou bloqueador voador?\n\nTudo em fontedemana.com.br\n\n#kaalia #commander #mtg",
+  "threadsPost": "Sábado calmo no Commander, sem fato novo confirmado. No Topdeck, Kaalia of the Vast: ela ataca e coloca um Anjo, Demônio ou Dragão da mão direto no combate, sem pagar o custo. É a 3ª comandante mais montada da semana no EDHREC, com 2.340 decks novos, e o Griselbrand, liberado em 14 de dezembro, é Demônio. Sai a US$ 5,44 (R$ 31,15). Que bicho você bota primeiro? fontedemana.com.br\n\nValores em reais pela cotação de 17 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Sábado calmo no Commander, sem fato novo confirmado. O Secret Lair de Duna nas lojas, os preços depois da atualização de 14 de dezembro e a série Planeswalker seguem sem novidade.",
+   "Na agenda: em 23 de dezembro os precons de Warhammer 40.000 e Fallout saem da loja do Magic Online. Em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.",
+   "No Topdeck do Dia, Kaalia of the Vast, de Commander 2011. Toda vez que ela ataca um oponente, você pode colocar um Anjo, Demônio ou Dragão da mão na mesa, virado e atacando. É a 3ª comandante mais montada da semana no EDHREC.",
+   "Pega no pulo: a criatura entra atacando, mas não foi declarada como atacante, então gatilho de \"toda vez que atacar\" dela não dispara. Kaalia está em 41.636 decks como comandante e sai a US$ 5,44 (R$ 31,15) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 17 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "2.340 decks novos de Kaalia of the Vast em uma semana no EDHREC, a 3ª comandante mais montada. Ela coloca Anjo, Demônio ou Dragão da mão direto no ataque, e o Griselbrand voltou a ser legal. Para mim, deck de Kaalia ainda é o primeiro alvo da mesa. Você mata a Kaalia na hora ou espera ela atacar?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Dia sem fato novo confirmado de Commander. A edição sai só com agenda e Topdeck.",
+  "storyPergunta": "Qual bicho você colocaria primeiro com a Kaalia?",
+  "enquete": {
+   "pergunta": "Kaalia na mesa: você mata na hora?",
+   "opcoes": [
+    "Mato na hora",
+    "Espero ela atacar"
+   ]
+  }
+ }
+}
