@@ -1,0 +1,103 @@
+{
+ "n": 76,
+ "data": "20 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "W",
+   "titulo": "Domingo calmo, Ghostly Prison no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. A carta do dia cobra <b>2 manas por atacante</b> de quem quiser bater em você.",
+   "credito": "Arte: Angelsong, Sal Villagran"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "A", "html": "<b>Hoje</b>: último dia do promo <i>Doctor Doom</i> na estreia de <i>Avengers: Doomsday</i>, só nos EUA."},
+     {"cor": "A", "html": "<b>23 dez</b>: últimos dias dos precons de <i>Warhammer 40.000</i> e <i>Fallout</i> na loja do Magic Online."},
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 284,04) em lacrado."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."}
+    ],
+    "fonte": "Fontes: Wizards, WPN e MTGO. Reais: PTAX de 18 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Ghostly Prison",
+   "habilidades": [
+    {"rotulo": "Pedágio por atacante", "texto": "Cada criatura que vier para cima de você custa 2 manas ao dono dela."},
+    {"rotulo": "Só protege você", "texto": "Não cobre seus planeswalkers. Os oponentes continuam livres para se bater."},
+    {"rotulo": "Mana que não volta", "texto": "Quem paga o pedágio chega na segunda fase principal com menos mana."}
+   ],
+   "extra": "Em <b>609 mil decks</b> no EDHREC, 12% dos que podem jogar. US$ 7,39 (R$ 41,98) no Scryfall. Reais: PTAX de 18 dez",
+   "credito": "Ilustração de Lars Grant-West"
+  },
+  "ban": {
+   "numero": "78",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "A", "data": "20 dez", "texto": "Último dia do promo Doctor Doom"},
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Domingo calmo, Ghostly Prison no Topdeck",
+   "pilulas": ["Sem fato novo", "2 manas por atacante", "Ghostly Prison"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "23 dez: Warhammer 40.000 e Fallout saem da loja do Magic Online.",
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards, WPN e MTGO"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Ghostly Prison</b> cobra 2 manas por atacante.",
+    "Atacar você com cinco fichas sai por 10 manas.",
+    "Está em 609 mil decks no EDHREC."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic que cobra pedágio de quem quer te atacar, e a agenda das próximas semanas: domingo calmo, sem fato novo confirmado.\n\nHoje é o último dia do promo Doctor Doom na estreia de Avengers: Doomsday, só nos EUA. Em 23 de dezembro os precons de Warhammer 40.000 e Fallout saem da loja do Magic Online. Em 8 de janeiro chega ao Brasil o Sol Ring foil de brinde para quem gastar US$ 50,00 (R$ 284,04) em lacrado. Em 5 de fevereiro Nauctis chega às lojas com quatro precons de Commander, e em 8 de março sai a próxima atualização do Commander.\n\nNo Topdeck do Dia, Ghostly Prison. Cada criatura que ataca você custa 2 manas ao dono dela, então atacar com cinco fichas sai por 10 manas. Está em 609 mil decks no EDHREC, 12% dos que podem jogar, e sai a US$ 7,39 (R$ 41,98) no Scryfall, na versão original de Champions of Kamigawa.\n\nPega no pulo: o pedágio se paga na declaração de ataque. Criatura que entra atacando, como as da Kaalia, não foi declarada e passa sem pagar.\n\nNa sua mesa, Ghostly Prison é proteção justa ou carta que só empurra o ataque para os outros?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Angelsong, Sal Villagran. Topdeck: Ghostly Prison, Lars Grant-West.\n\nValores em reais pela cotação de 18 dez (Banco Central, PTAX).\n\n#ghostlyprison #commander #mtg",
+  "legendaVideo": "Commander e Magic num domingo calmo: nenhum fato novo confirmado, e a agenda segue com Nauctis em 5 de fevereiro e a atualização do Commander em 8 de março.\n\nNo Topdeck, Ghostly Prison, que cobra 2 manas por criatura que ataca você. Está em 609 mil decks no EDHREC.\n\nNa sua mesa, você paga o pedágio ou vai atacar outro jogador?\n\nTudo em fontedemana.com.br\n\n#ghostlyprison #commander #mtg",
+  "threadsPost": "Domingo calmo no Commander, sem fato novo confirmado. No Topdeck, Ghostly Prison: cada criatura que ataca você custa 2 manas ao dono dela, então cinco fichas saem por 10 manas. Está em 609 mil decks no EDHREC e sai a US$ 7,39 (R$ 41,98) no Scryfall. Na sua mesa, você paga o pedágio ou vai bater em outro? fontedemana.com.br\n\nValores em reais pela cotação de 18 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Domingo calmo no Commander, sem fato novo confirmado. Os preços depois da atualização de 14 de dezembro, o Secret Lair de Duna nas lojas e a série Planeswalker seguem sem novidade.",
+   "Na agenda: hoje é o último dia do promo Doctor Doom na estreia de Avengers: Doomsday, só nos EUA. Em 23 de dezembro Warhammer 40.000 e Fallout saem da loja do Magic Online. Em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 5 de fevereiro chega Nauctis.",
+   "No Topdeck do Dia, Ghostly Prison, de Champions of Kamigawa. Cada criatura que ataca você custa 2 manas ao dono dela. Não cobre seus planeswalkers, e os oponentes continuam livres para se bater.",
+   "Pega no pulo: o pedágio se paga na declaração de ataque, então criatura que entra atacando passa sem pagar. Ghostly Prison está em 609 mil decks no EDHREC e sai a US$ 7,39 (R$ 41,98) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 18 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Ghostly Prison está em 609 mil decks no EDHREC. Cada atacante custa 2 manas, e a mesa acaba batendo em outro jogador. Uns acham proteção justa, outros acham que só empurra o problema para o vizinho. Na sua mesa, quando aparece uma Ghostly Prison, você paga o pedágio ou muda de alvo?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Dia sem fato novo confirmado de Commander. A edição sai só com agenda e Topdeck.",
+  "storyPergunta": "Ghostly Prison na mesa: você paga ou muda de alvo?",
+  "enquete": {
+   "pergunta": "Ghostly Prison na mesa. O que você faz?",
+   "opcoes": ["Pago o pedágio", "Ataco outro"]
+  }
+ }
+}
