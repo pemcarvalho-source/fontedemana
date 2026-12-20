@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-17-tiktok@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #11\, personagens de Star Wars de comandante
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #11: personagens de Star Wars que a ge
@@ -83,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -110,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-feed@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #11: personagens de Star Wars que a gen
@@ -165,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -189,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -213,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-reels@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261217T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #11: personagens de Star Wars q
@@ -267,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-comentarios@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -289,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-tiktok@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Chama o Juiz #11\, a Grist como comandante
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #11: uma planeswalker pode ser 
@@ -355,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -382,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-feed@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #11: uma planeswalker pode ser c
@@ -431,7 +431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -455,7 +455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -480,7 +480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-reels@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261218T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #11: uma planeswalker po
@@ -526,7 +526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-comentarios@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -548,7 +548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-tiktok@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: História de uma carta #6\, Splinter Twin
@@ -586,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: História de uma carta #6: Splinter Twin\, b
@@ -613,7 +613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -640,7 +640,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-feed@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: História de uma carta #6: Splinter Twin\, ba
@@ -689,7 +689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -713,7 +713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261219T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -738,7 +738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-reels@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261220T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: História de uma carta #6: Splinter T
@@ -785,7 +785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-comentarios@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261220T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -806,88 +806,258 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fdm-2026-12-20-gravacao@fontedemana.com.br
-DTSTAMP:20261220T094143Z
-DTSTART:20261219T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar o vídeo de amanhã (você aparece)
-DESCRIPTION:Toda mesa tem um #6: o que monta combo e explica por 5 minutos.
-  Você aparece nas cenas 1 e 5 (imitando o tipo e dando a dica)\; nas outr
- as\, só a voz.\n\nArquivos:\n- Vídeo mudo (referência): https://fontede
- mana.com.br/pauta/2026-12-20/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravaç
- ão:\nCena 1\, rosto\, uns 4 s\nNa tela: O que explica o combo por 5 minut
- os\nComo gravar: Rosto: Com um punhado de cartas na mão\, espalha na mesa
-  animado\, dedo levantado tipo "calma\, é rapidinho"\, e olha para a câm
- era\nFala: Toda mesa tem um que explica o combo por cinco minutos.\n\nCena
-  2\, só a voz\, uns 5 s\nNa tela: "Calma\, é rapidinho." "Isso desvira a
- quilo\, que gera mana\, que paga isso..."\nComo gravar: Só a voz: pode gr
- avar em vídeo ou áudio\nFala: Calma\, é rapidinho. Isso desvira aquilo\
- , que gera mana\, que paga isso...\n\nCena 3\, só a voz\, uns 4 s\nNa tel
- a: "Alguém responde?" "Não? Então eu repito umas 400 vezes."\nComo grav
- ar: Só a voz: pode gravar em vídeo ou áudio\nFala: Alguém responde? N
- ão? Então repito umas quatrocentas vezes.\n\nCena 4\, só a voz\, uns 5 
- s\nNa tela: Isochron Scepter: Com Dramatic Reversal dentro\, desvira tudo:
-  mana infinita\nComo gravar: Só a voz: pode gravar em vídeo ou áudio\nF
- ala: A carta dele: Isochron Scepter com Dramatic Reversal. Mana infinita.\
- n\nCena 5\, rosto\, uns 5 s\nNa tela: Faz uma vez e diz quantas vezes repe
- te\nComo gravar: Rosto: Mostra o cetro e a mágica na mão\, faz o gesto d
- e "uma vez" com o dedo\, tom de conselho de amigo\nFala: Dica: mostra as c
- artas\, faz o loop uma vez e diz quantas vezes repete.\n\nCena 6\, só a v
- oz\, uns 2 s\nNa tela: Quem é esse na sua mesa?\nComo gravar: Só a voz: 
- pode gravar em vídeo ou áudio\nFala: Quem é esse na sua mesa?\n\n\nPass
- o a passo:\n1. Celular na vertical\, câmera da frente\, na altura dos olh
- os\, a um braço de distância.\n2. Rosto no meio da tela\, com um palmo d
- e espaço acima da cabeça: o título entra no alto\, acima dela.\n3. Luz 
- de frente (de frente para a janela) e fundo arrumado\; a estante de cartas
-  é ótima.\n4. Desligue o Vídeo HDR (Ajustes\, Câmera\, Gravar Vídeo) 
- para as cores não lavarem.\n5. Um vídeo por cena\, falando para a câmer
- a\, com meio segundo de silêncio antes e depois\; nomeie cena_1\, cena_2.
- .. e mande todos juntos.\n6. Nas cenas sem rosto\, só a voz conta: pode g
- ravar em vídeo ou só o áudio.\n7. Para as cenas 1 e 5\, tenha à mão u
- mas cartas (se tiver\, um Isochron Scepter ou qualquer artefato e uma mág
- ica azul).\n8. Mande os vídeos ao Claude no projeto MGT strategy (pode se
- r respondendo à mensagem desta tarefa) dizendo "vídeos do TikTok de 2026
- -12-20".\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-20/#g
- ravacao
-URL:https://fontedemana.com.br/pauta/2026-12-20/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar o vídeo de amanhã (você aparece)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-20-tiktok@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261220T143000Z
 DURATION:PT15M
-SUMMARY:11:30 TikTok: TikTok: Toda mesa tem um #6\, o que explica o combo
+SUMMARY:11:30 TikTok: Toda mesa tem um #6\, o que explica o combo
 DESCRIPTION:Vídeo do Toda mesa tem um sobre quem monta combo e explica por
   5 minutos\, com Isochron Scepter e a dica do atalho.\n\nArquivos:\n- Víd
- eo narrado: https://fontedemana.com.br/pauta/2026-12-20/tiktok/tiktok-narr
- ado.mp4\n\nLegenda:\nToda mesa de Commander tem um que monta combo e expli
- ca por 5 minutos. Quem é esse na sua mesa?\n\nA carta preferida dele: Iso
- chron Scepter com Dramatic Reversal\, a dupla que vira mana infinita com 3
-  de mana em artefatos. Está em mais de 111 mil decks no EDHREC (Commander
-  Spellbook\, dez 2026).\n\nDica de mesa: mostra as cartas\, faz o loop uma
-  vez e diz quantas vezes vai repetir e onde termina. É o atalho das regra
- s\, e o combo leva 30 segundos.\n\nMais em fontedemana.com.br\n\n#isochron
- scepter #commander #mtg\n\nComentário fixado:\nQuem é esse na sua mesa: 
- o que explica cada passo do loop ou o que já diz "mana infinita\, ganhei"
- ? Série Toda mesa tem um\, aqui na Fonte de Mana.\n\nPasso a passo:\n1. P
- ostar com som em alta entre 15% e 20% pela biblioteca do TikTok.\n2. Voz p
- rópria não precisa de rótulo de IA.\n3. Fixar o comentário.\n\nPauta c
- ompleta: https://fontedemana.com.br/pauta/2026-12-20/#tiktok
+ eo do TikTok narrado: https://fontedemana.com.br/pauta/2026-12-20/tiktok/t
+ iktok-narrado.mp4\n\nLegenda:\nToda mesa de Commander tem um que monta com
+ bo e explica por 5 minutos. Quem é esse na sua mesa?\n\nA carta preferida
+  dele: Isochron Scepter com Dramatic Reversal\, a dupla que vira mana infi
+ nita com 3 de mana em artefatos. Está em mais de 111 mil decks no EDHREC 
+ (Commander Spellbook\, dez 2026).\n\nDica de mesa: mostra as cartas\, faz 
+ o loop uma vez e diz quantas vezes vai repetir e onde termina. É o atalho
+  das regras\, e o combo leva 30 segundos.\n\nMais em fontedemana.com.br\n\
+ n#isochronscepter #commander #mtg\n\nComentário fixado:\nQuem é esse na 
+ sua mesa: o que explica cada passo do loop ou o que já diz "mana infinita
+ \, ganhei"? Série Toda mesa tem um\, aqui na Fonte de Mana.\n\nÁudio:\nE
+ stilo: Cômico leve: trapalhada simpática\, pizzicato ou ukulele\, sem le
+ tra.\nRitmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, crescen
+ do leve na carta e fim junto com a pergunta final.\nVolume: Volume baixo\,
+  uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pess
+ oal pode usar música em alta. Para impulsionar\, use a biblioteca de mús
+ ica comercial.\nBusque por: quirky\, playful\, funny\n\nPasso a passo:\n1.
+  Postar com som em alta entre 15% e 20% pela biblioteca do TikTok.\n2. Voz
+  própria não precisa de rótulo de IA.\n3. Fixar o comentário.\n\nPauta
+  completa: https://fontedemana.com.br/pauta/2026-12-20/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-20/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TikTok: TikTok: Toda mesa tem um #6\, o que explica o combo
+DESCRIPTION:TikTok: Toda mesa tem um #6\, o que explica o combo
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-threads-manha@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261220T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Toda mesa tem um #6: o que monta combo e exp
+ lica por 5 minutos
+DESCRIPTION:Post de debate do conteúdo original de hoje (Toda mesa tem um)
+  para puxar conversa.\n\nPost:\nIsochron Scepter com Dramatic Reversal est
+ á em mais de 111 mil decks de Commander no EDHREC. Ou seja: muita mesa j
+ á ouviu "calma\, é rapidinho" seguido de 5 minutos de explicação.\n\nT
+ em quem prefira ver cada passo do loop\, para entender e procurar a respos
+ ta. E tem quem ache que basta mostrar uma vez\, dizer quantas vezes repete
+  e pular para o fim.\n\nNa sua mesa\, combo se explica inteiro ou se mostr
+ a uma vez e pronto?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2
+ . Dica: Enquete: Explica inteiro / Mostra uma vez e pula\n3. Toque em Adic
+ ionar tópico e escolha MTG.\n4. Publique e responda quem comentar na prim
+ eira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-20/
+ #threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-20/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Toda mesa tem um #6: o que monta combo e expli
+ ca por 5 minutos
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-threads-conversa@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261220T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-20/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-20/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-feed@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261220T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Toda mesa tem um #6: o que monta combo e expl
+ ica por 5 minutos
+DESCRIPTION:Carrossel original de 6 imagens (Toda mesa tem um): Toda mesa t
+ em um #6: o que monta combo e explica por 5 minutos. Feito para salvar e c
+ ompartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedemana.com.br/pau
+ ta/2026-12-20/original/carrossel-01.jpg\n- Imagem 2 de 6: https://fontedem
+ ana.com.br/pauta/2026-12-20/original/carrossel-02.jpg\n- Imagem 3 de 6: ht
+ tps://fontedemana.com.br/pauta/2026-12-20/original/carrossel-03.jpg\n- Ima
+ gem 4 de 6: https://fontedemana.com.br/pauta/2026-12-20/original/carrossel
+ -04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/2026-12-20/orig
+ inal/carrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.com.br/pauta/2
+ 026-12-20/original/carrossel-06.jpg\n\nLegenda:\nToda mesa de Commander te
+ m um que monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\
+ nToda mesa tem um #6. As frases que ele sempre diz\, a carta de Magic que 
+ ele adora (Isochron Scepter com Dramatic Reversal\, mana infinita) e a dic
+ a para o combo levar 30 segundos.\n\nA dupla está em mais de 111 mil deck
+ s no EDHREC. A dica vem das regras de atalho: mostra o loop uma vez\, diz 
+ quantas vezes repete e onde termina.\n\nFontes: Commander Spellbook\, Scry
+ fall\, Regras Abrangentes e MTR 4.2.\nMais em fontedemana.com.br\n\nNa sua
+  mesa\, quem monta combo explica tudo ou já pula para o fim?\n\n#commande
+ r #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan 
+ Content Policy. Not approved/endorsed by Wizards. Portions of the material
+ s used are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n
+ \nÁudio:\nEstilo: Cômico leve: trapalhada simpática\, pizzicato ou ukul
+ ele\, sem letra.\nRitmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constan
+ te\, crescendo leve na carta e fim junto com a pergunta final.\nVolume: Vo
+ lume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música
+ \, só aparece o que a conta profissional pode usar. Se a faixa não apare
+ cer\, use a aba Royalty free.\nBusque por: quirky\, playful\, funny\n\nPas
+ so a passo:\n1. No Instagram\, toque em + e escolha Post.\n2. Selecione as
+  6 imagens na ordem\, da 1 à 6.\n3. Toque em Adicionar música e escolha 
+ uma em alta que combine com o tema.\n4. Cole a Legenda e publique.\n\nPaut
+ a completa: https://fontedemana.com.br/pauta/2026-12-20/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-20/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Toda mesa tem um #6: o que monta combo e explic
+ a por 5 minutos
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261220T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Combo 
+ na mesa: explica tudo ou pula pro fim? com Explica cada passo e Mostra uma
+  vez e pula.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/p
+ auta/2026-12-20/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-20/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-stories-tarde@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261220T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Ghostly Prison no Topdeck do Dia e o stic
+ ker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: http
+ s://fontedemana.com.br/kit/ed76/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambie
+ nte suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nP
+ onto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem c
+ obrir a voz.\nOnde: Sticker de Música\, só o que a conta profissional po
+ de usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: l
+ ofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e pos
+ te no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o 
+ texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-20/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-20/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-reels@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261220T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #6: o que monta comb
+ o e explica por…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 20/tiktok/tiktok-narrado.mp4\n\nLegenda:\nToda mesa de Commander tem um qu
+ e monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\nA cart
+ a preferida dele: Isochron Scepter com Dramatic Reversal\, a dupla que vir
+ a mana infinita com 3 de mana em artefatos. Está em mais de 111 mil decks
+  no EDHREC (Commander Spellbook\, dez 2026).\n\nDica de mesa: mostra as ca
+ rtas\, faz o loop uma vez e diz quantas vezes vai repetir e onde termina. 
+ É o atalho das regras\, e o combo leva 30 segundos.\n\nMais em fontedeman
+ a.com.br\n\n#isochronscepter #commander #mtg\n\nFonte de Mana is unofficia
+ l Fan Content permitted under the Fan Content Policy. Not approved/endorse
+ d by Wizards. Portions of the materials used are property of Wizards of th
+ e Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQuem é esse 
+ na sua mesa: o que explica cada passo do loop ou o que já diz "mana infin
+ ita\, ganhei"? Série Toda mesa tem um\, aqui na Fonte de Mana.\n\nÁudio:
+ \nEstilo: Cômico leve: trapalhada simpática\, pizzicato ou ukulele\, sem
+  letra.\nRitmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, cres
+ cendo leve na carta e fim junto com a pergunta final.\nVolume: Volume baix
+ o\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty free 
+ (Sound Collection). Música em alta impede impulsionar.\nBusque por: quirk
+ y\, playful\, funny\n\nPasso a passo:\n1. No Instagram\, toque em + e esco
+ lha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salvo do TikTok (o 
+ Instagram derruba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Ro
+ yalty free (Sound Collection) e ponha uma música com volume baixo (uns 10
+ %)\, sem cobrir a voz. Não use música em alta: Reel com música licencia
+ da não pode ser impulsionado.\n4. Na capa\, use o primeiro quadro\, o do 
+ gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentário e responda q
+ uem comentar na primeira hora.\n\nPauta completa: https://fontedemana.com.
+ br/pauta/2026-12-20/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-20/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Toda mesa tem um #6: o que monta combo 
+ e explica por…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-20-comentarios@fontedemana.com.br
+DTSTAMP:20261220T102206Z
+DTSTART:20261221T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-20/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-20/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -909,7 +1079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -945,7 +1115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -966,7 +1136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -986,7 +1156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1004,7 +1174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1035,7 +1205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1061,7 +1231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -1080,7 +1250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1117,7 +1287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -1143,7 +1313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1164,7 +1334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1195,7 +1365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261220T094143Z
+DTSTAMP:20261220T102206Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
