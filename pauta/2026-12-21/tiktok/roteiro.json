@@ -11,16 +11,15 @@
  "comentario": "Se valesse no Commander, qual você jogaria? Fruitcake Elemental, Gifts Given ou Feldon's Candy Cane? Toda semana tem História de uma carta aqui.",
  "cenas": [
   {
-   "tipo": "gancho",
+   "tipo": "rosto",
    "cor": "G",
    "chip": "História #7",
    "kicker": "Especial de Natal",
    "titulo": "A carta de Natal que você não pode jogar",
    "sub": "Todo dezembro, há 20 anos, a Wizards cria uma",
-   "narracao": "Todo Natal a Wizards cria uma carta que você não pode jogar no Commander.",
-   "arte": "pauta/2026-12-21/tiktok/arte-1.jpg",
-   "credito": "Arte: Feldon's Candy Cane, Chuck Lukacs (Holiday 2026)",
-   "segundos": 5.8
+   "caixa": "topo",
+   "narracao": "É isso aí, pessoal, chegou mais um Natal e, como em todo Natal, a Wizards lança uma carta. É uma carta comemorativa, mas que não pode ser jogada no Commander.",
+   "gravar": "Você olhando para a câmera, com a decoração de Natal atrás, abrindo o tema"
   },
   {
    "tipo": "carta",
@@ -30,7 +29,7 @@
    "valor": "R$ 1.299,00",
    "sub": "Bolo indestrutível que te dá 7 de dano",
    "fonte": "LigaMagic, dez 2026",
-   "narracao": "A primeira, de 2006: um bolo indestrutível que te dá 7 de dano.",
+   "narracao": "A primeira é de 2006, um bolo indestrutível que te dá 7 de dano.",
    "segundos": 5.4
   },
   {
@@ -41,7 +40,7 @@
    "valor": "R$ 2.799,00",
    "sub": "O Gifts Ungiven ao contrário: busca no deck do oponente",
    "fonte": "LigaMagic, dez 2026",
-   "narracao": "Em 2007, Gifts Given. Na LigaMagic, custa uns 2.800 reais.",
+   "narracao": "Em 2007, uma mágica instantânea chamada Gifts Given. Na LigaMagic, uns 2.800 reais.",
    "segundos": 4.3
   },
   {
@@ -49,10 +48,20 @@
    "cor": "M",
    "kicker": "2026, a deste ano",
    "carta": "pauta/2026-12-21/tiktok/carta-3.jpg",
-   "sub": "Carta sai do cemitério, vem comida. E pode ser bala!",
+   "sub": "Homenagem à Feldon's Cane, de 1994",
    "fonte": "Wizards e Scryfall, dez 2026",
-   "narracao": "A de 2026 homenageia a Feldon's Cane. O token de comida pode ser bala.",
+   "narracao": "A de 2026 homenageia a Feldon's Cane.",
    "segundos": 5.8
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "A piada da carta",
+   "titulo": "Token de comida que você come de verdade",
+   "sub": "Carta saiu do cemitério, vem comida. E pode ser bala!",
+   "narracao": "Gera um token de comida que você sacrifica comendo ele. Uma piada, obviamente.",
+   "arte": "pauta/2026-12-21/tiktok/arte.jpg",
+   "credito": "Arte: Feldon's Candy Cane, Chuck Lukacs (Holiday 2026)"
   },
   {
    "tipo": "texto",
@@ -60,10 +69,11 @@
    "kicker": "Por que não vale",
    "titulo": "Presente de funcionário, loja e parceiro",
    "sub": "Borda prateada até 2021, selo de bolota desde 2022",
-   "narracao": "É presente para lojas e parceiros, com borda prateada ou bolota. Fora do Commander.",
+   "narracao": "Essas cartas são presentes para lojas e parceiros. Vêm com uma borda prateada ou uma bolota. Portanto, você não vai achar em nenhuma busca de Commander.",
    "arte": "pauta/2026-12-21/tiktok/arte-5.jpg",
    "credito": "Arte: Cheer, Alexandr Leskinen (Holiday 2025)",
-   "segundos": 5.8
+   "segundos": 5.8,
+   "rodape": "Por isso nenhuma busca de Commander acha essas cartas"
   },
   {
    "tipo": "cta",
@@ -71,8 +81,9 @@
    "kicker": "Se valesse no Commander",
    "titulo": "Qual você jogaria?",
    "destaque": "@fontedemana",
-   "narracao": "Se valesse, qual você jogaria?",
+   "narracao": "E aí, se valesse, qual você jogaria no seu deck?",
    "segundos": 2.5
   }
- ]
+ ],
+ "rostoGravado": true
 }
