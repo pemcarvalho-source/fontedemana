@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-27",
+  "fx": null,
+  "avisos": [
+    {
+      "id": "stories-semente",
+      "hora": "18:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories: a enquete da Grist e a pergunta da semana",
+      "oQue": "Começa a série \"o deck que vocês escolheram\" e a semente da semana (experimento de formato aprovado em 20/12). Dois Stories: a enquete que decide o caminho do deck da Grist (capítulo 1 sai na quarta, 30/12) e uma caixinha de pergunta.",
+      "textos": [
+        {
+          "rotulo": "Story 1 (enquete)",
+          "texto": "O deck da Grist vai por qual caminho? Vocês decidem. Opções: Reanimação / Exército de insetos"
+        },
+        {
+          "rotulo": "Story 2 (caixinha)",
+          "texto": "Que carta de Commander você queria entender melhor?"
+        }
+      ],
+      "passos": [
+        "Story 1: foto da sua Grist (a de Modern Horizons 2) e o sticker de Enquete com as duas opções.",
+        "Story 2: fundo escuro e o sticker de Pergunta.",
+        "Na segunda (28/12) de manhã, mande ao Claude o print do resultado da enquete e das respostas."
+      ]
+    }
+  ]
+}

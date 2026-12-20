@@ -169,6 +169,17 @@ if (!SO_PUB) {
       }
       if (a.cuidado) out.push('  Cuidado: ' + a.cuidado);
     }
+    /* experimento de formato (plano.json > experimento, aprovado pelo Paulo em 20/12/2026): regras do dia na janela */
+    const ex = plano.experimento;
+    if (ex && DATA >= ex.de && DATA <= ex.ate) {
+      const diaSem = NOMES[new Date(ms(DATA)).getUTCDay()];
+      const regras = (ex.itens || []).filter(it => (it.diasSemana || []).includes(diaSem) || (it.pilares || []).includes(p.id));
+      out.push(`EXPERIMENTO DE FORMATO (${ex.de} a ${ex.ate}, avaliação em ${ex.avaliacao}): ${regras.length ? 'regras que valem neste dia abaixo.' : 'nada específico neste dia.'}`);
+      regras.forEach(it => out.push(`  [${it.id}] ${it.regra}`));
+      if (regras.some(it => it.id === 'trial-reels')) out.push('  Formatos de Trial Reel, na ordem: ' + (ex.trialFormatos || []).map((t, k) => (k + 1) + ') ' + t).join(' | '));
+      if (regras.some(it => it.id === 'semente-semanal') && (ex.gristEnquetes || {})[DATA]) out.push('  Enquete da série da Grist neste domingo: ' + ex.gristEnquetes[DATA]);
+      if (regras.some(it => it.id === 'todamesa-elenco')) out.push('  Lore do elenco até agora: ' + ((ex.todamesaLore || []).join(' | ') || 'nenhum episódio ainda'));
+    }
     if (p.def.formato) out.push('Formato: ' + p.def.formato + ' (detalhes e exemplos em tools/conteudo/FORMATOS.md)');
     // regra de engajamento pode ser texto ou {texto, desde, ate} (vale só na janela)
     const engaj = (plano.engajamento || []).map(e => typeof e === 'string' ? e : (e && e.texto && (!e.desde || DATA >= e.desde) && (!e.ate || DATA <= e.ate) ? e.texto : null)).filter(Boolean);

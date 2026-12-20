@@ -241,3 +241,12 @@ Uma linha por referência. A análise completa de cada lote fica no projeto MGT 
 | 15 out | Stories de mtgbrasilofc, moxvault.tcg, magicfinderapp, the_dianatavares | Repost de seguidor, visita à loja, "qual loja vocês indicam?", "Tinder MTG" das cores | sem número visível | Ideias de Stories para a Rota das Lojas |
 | 16 out | manafloodedbr (carrossel, 8 telas) | Review de precon com nota própria e faixa: plano, melhores cartas, pontos fortes e fracos, custo médio de mana, frase de tensão, "comente X ou Y"; arte gerada por IA (com rótulo) e música no carrossel | recém-postado | Nota da Mesa (ideia), comentário de uma palavra, dado duro, frase de tensão |
 | 22 nov | cassiusmarsh (carrossel, 10 telas) | "The most underrated +1/+1 counter cards in Commander": capa com o título por cima da primeira carta, depois uma carta inteira por tela, sem texto; a explicação fica na legenda | 634 curtidas, 4 comentários, 224 envios (post de 12 nov) | Carta cheia, série por mecânica (Lado B e Lado A) |
+
+## Experimento de formato (28/12/2026 a 26/1/2027, avaliação em 27/1/2027)
+Aprovado pelo Paulo em 20/12/2026, a partir do artigo do Instagram Creators sobre a Kitty Lever ("construa um mundo, não um post"; grave na velocidade da ideia; Stories como semente) e da tela de Trial Reels do Instagram. As regras do dia aparecem no `contexto.cjs` como **EXPERIMENTO DE FORMATO** (fonte: `plano.json` > `experimento`):
+- **Trial Reels** às terças e sábados: o Paulo grava e posta no mesmo dia, sem roteiro fechado; só não seguidores veem; compara-se Trial com Trial; o vencedor pode ir ao perfil e virar candidato a anúncio. Nunca com conteúdo já publicado.
+- **Roteiro em tópicos** na Treta, no Debate, no Termômetro e no Toda mesa tem um: tópicos na fala do aviso de gravação, a primeira gravação boa vale. Fatos, preços e regras seguem conferidos.
+- **Toda mesa tem um com elenco fixo** (O Combeiro, O Leitor, O Político, O Arqueólogo), um episódio por domingo na janela, com o lore registrado em `experimento.todamesaLore`.
+- **Série da Grist, "o deck que vocês escolheram"**: um capítulo por quarta (30/12, 6/1, 13/1, 20/1), cada um decidido por uma enquete dos Stories do domingo anterior.
+- **Semente da semana**: caixinha de pergunta nos Stories de domingo; uma resposta vira tema de um pilar da semana seguinte.
+Ao fim, cada mudança fica ou volta ao formato anterior pela decisão do Paulo na avaliação (critérios em `experimento.mede` e `experimento.reverte`; números só no projeto privado).

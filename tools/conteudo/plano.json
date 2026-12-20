@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-13 v5.24",
+  "versao": "2026-12-20 v5.25",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -93,6 +93,7 @@
     ]
   },
 
+  "experimento": {"de": "2026-12-28", "ate": "2027-01-26", "avaliacao": "2027-01-27", "nota": "Experimento de formato aprovado pelo Paulo em 20/12/2026 (6h33), a partir do artigo do Instagram Creators sobre a Kitty Lever e da tela de Trial Reels; vale de 28/12/2026 a 26/1/2027, com avaliação em 27/1/2027 (doc claude/aprendizados-criadores-trial-reels.md no projeto). Números da linha de base e da avaliação ficam só no projeto (privado), nunca aqui.", "itens": [{"id": "trial-reels", "diasSemana": ["ter", "sab"], "regra": "Laboratório de Trial Reels: na pauta deste dia entra o aviso extra id \"trial-reel\", rede Gravação, hora 18:00, titulo \"Trial Reel: gravar e postar hoje\". O Paulo grava na hora, sem roteiro fechado, e posta como Trial Reel às 20:30 (opção Trial no Instagram; só não seguidores veem). Escolha o próximo formato livre de experimento.trialFormatos (na ordem, sem repetir na janela) e escreva no aviso: a ideia em uma frase, a carta ou o tema (confira no Scryfall), 3 ou 4 tópicos curtos no campo fala (\"Tópicos: ...\") e no como \"fale do seu jeito; vale a primeira gravação boa\", e os passos: celular na vertical, até 30 s, música da aba Royalty free, legenda curta sem pedir comentário, não compartilhar no perfil antes de 72 h. Nunca use um Trial com tema ou vídeo já publicado: o Instagram corta o alcance."}, {"id": "roteiro-topicos", "pilares": ["treta", "debate", "termometro", "todamesa"], "regra": "Roteiro em tópicos: no aviso de gravação deste pilar, cada cena de rosto leva em fala \"Tópicos: \" + 2 ou 3 pontos curtos, e em como \"fale do seu jeito; vale a primeira gravação boa\". No roteiro.json a fala continua uma frase-guia curta (o tiktok.cjs usa para o vídeo mudo); na narração vale o que o Paulo disser. Fatos, preços e regras citados continuam conferidos e com fonte, e o Debate continua sem tomar lado."}, {"id": "todamesa-elenco", "pilares": ["todamesa"], "regra": "Toda mesa tem um com elenco fixo (série): o Paulo faz os personagens, um em foco por episódio e os outros reagindo, sempre os mesmos, com um detalhe visual cada um (boné, óculos, caneca, dado). Elenco: O Combeiro (sempre tem um combo infinito para mostrar), O Leitor (pede para ler toda carta em voz alta), O Político (faz acordo com a mesa toda e trai no fim) e O Arqueólogo (só joga carta dos anos 90 e conta a história de cada uma). Heightening: cada episódio leva uma regra do personagem um passo além do anterior (se o Combeiro tem combo para tudo, o que mais é verdade sobre ele?). Guarde em experimento.todamesaLore o que cada episódio acrescentou e leia antes de escrever o próximo. Termina com a carta real que o personagem adora e uma dica de mesa, como o pilar já pede."}, {"id": "semente-semanal", "diasSemana": ["dom"], "regra": "Semente da semana: na pauta deste dia entra o aviso extra id \"stories-semente\", rede Instagram Stories, hora 18:00, titulo \"Stories: a pergunta da semana\", com uma caixinha de pergunta sobre Commander (ex.: \"Que carta você queria entender melhor?\", \"Qual tipo de jogador falta no Toda mesa tem um?\") e, quando a série da Grist pedir, a enquete do capítulo seguinte (experimento.gristEnquetes). Passos: na segunda de manhã, mandar ao Claude o print das respostas. Uma resposta vira o tema de um pilar da semana seguinte (troca registrada em plano.json > trocas com motivo \"semente da semana\")."}], "trialFormatos": ["Improviso: uma carta que eu amo e quase ninguém joga (20 s, só o Paulo e a carta)", "Para quem nunca jogou: o que é Commander em 30 segundos", "Quanto você acha que vale? Uma carta da coleção do Paulo, o palpite dele e o preço real no fim (LigaMagic do dia)", "Mesa vista de cima: o turno 1 perfeito de um deck do Paulo, só mãos e cartas", "Mito ou verdade de regra: uma frase que todo mundo diz na mesa e a regra de verdade (Regras Abrangentes)", "Bastidor: como sai uma peça da Fonte de Mana, da notícia ao vídeo", "Desafio: o que dá para montar com R$ 100 para um comandante (LigaMagic do dia)", "Humor rápido: o que cada cor de mana diz quando perde", "Reação: a carta mais estranha que o Paulo tem no fichário"], "gristEnquetes": {"2026-12-27": "Enquete: o deck da Grist vai por qual caminho? Opções: Reanimação / Exército de insetos.", "2027-01-03": "Enquete: a carta-chave do deck. Duas cartas que combinam com o caminho escolhido em 27/12 (EDHREC da Grist, conferidas no Scryfall).", "2027-01-10": "Enquete: o nome do deck. Três nomes curtos em português ligados ao caminho e à carta-chave.", "2027-01-17": "Enquete: na primeira partida, o que vocês querem ver? Opções: O deck ganhando rápido / A jogada mais absurda."}, "todamesaLore": [], "mede": "Avaliação em 27/1/2027 (tarefa agendada): janela 28/12 a 26/1 contra os 30 dias anteriores (28/11 a 27/12), no orgânico (tirando o que foi impulsionado). Geral: seguidores ganhos por dia, mediana de views dos Reels, views de não seguidores, seguidores por mil views, salvamentos e compartilhamentos por Reel. Por mudança: Trial Reels entre si (views de não seguidores em 72 h, seguidores, saída nos 3 s) e os vencedores; capítulos da Grist contra a mediana dos Reels; episódios do Toda mesa contra os Toda mesa anteriores; pilares em tópicos contra as mesmas peças com fala pronta; semente (respostas por semana e o desempenho das peças que vieram dela).", "reverte": "Uma mudança volta ao formato anterior se as peças dela ficarem abaixo da mediana dos 30 dias anteriores em views e em seguidores por mil views, ou se o custo de tempo do Paulo não compensar; se o ritmo geral de seguidores orgânicos cair mais de 20% sem causa externa (feriado, anúncio, evento), revisar tudo. Nada volta sem o Paulo decidir na avaliação."},
   "testes": [
     {"id": "tiktok-18h", "de": "2026-11-02", "ate": "2026-11-08", "hora": {"tiktok": "18:00"}, "mede": "Visualizações do TikTok nas primeiras 24 h, contra a mediana da semana anterior às 11:30."},
     {"id": "reel-teste", "dias": ["2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-10"], "hora": "18:40", "nota": "De 3 a 6/11 o Reel de teste também é o Reel extra da meta de seguidores de novembro (11 Reels na semana C): mais uma chance por dia de chegar a quem não segue, ao custo de um áudio a mais (cena_1b). Em 3/11 (Dicionário com o Paulo), o gancho B é de texto, então o teste compara com rosto e sem rosto.", "mede": "Views em 72 h do Reel de teste (só não seguidores, gancho B) contra as views de não seguidores do Reels normal do mesmo dia (print do Insights do Reel). Sai antes do Reels das 19:00 porque o Instagram corta o alcance de Reel de teste com conteúdo já postado. Gancho B que ganhar vira o molde de gancho."},
@@ -597,6 +598,98 @@
         "Foto: a Splinter Twin assinada pela Marina Banker está na pasta ligafest da Picsart (IMG_5269) e no Reel de 13/12."
       ],
       "cuidado": "Crédito à Marina Banker e marcação @marinabankr. Valor só com fonte e data (LigaMagic no dia)."
+    },
+    {
+      "dia": "2026-12-30",
+      "pilar": "deck",
+      "rosto": true,
+      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 1, no lugar do pilar de quarta.",
+      "tema": "O deck que vocês escolheram, capítulo 1: o caminho do deck da Grist (resultado da enquete dos Stories de 27/12: Reanimação ou Exército de insetos)",
+      "material": [
+        "Resultado da enquete: o Paulo manda o print na segunda 28/12; sem print, pergunte a ele antes de escrever.",
+        "Grist (Scryfall): fora do campo é criatura Inseto 1/1, por isso pode ser comandante; +1 cria Inseto 1/1 e mói 1 (repete se moer Inseto); −2 sacrifica uma criatura para destruir criatura ou planeswalker; −5 cada oponente perde vida igual às criaturas no seu cemitério.",
+        "Reanimação: o +1 enche o cemitério e o −5 conta as criaturas de lá. Exército de insetos: cada Inseto moído vira outro token e mais lealdade."
+      ],
+      "sugestao": "Rosto na cena 1 com o resultado (\"Vocês escolheram...\"), 2 ou 3 cenas do que isso muda no deck, e rosto no fim com a próxima enquete (domingo nos Stories).",
+      "cuidado": "Roteiro em tópicos nas cenas de rosto. Arte: a Grist de Modern Horizons 2 (Yongjae Choi)."
+    },
+    {
+      "dia": "2027-01-06",
+      "pilar": "deck",
+      "rosto": true,
+      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 2.",
+      "tema": "O deck que vocês escolheram, capítulo 2: a carta-chave (resultado da enquete de 3/1)",
+      "material": [
+        "As duas cartas da enquete e o resultado: o Paulo manda o print na segunda 4/1.",
+        "Mostre como a carta-chave conversa com a Grist (uma jogada, na mesa vista de cima, se for combo)."
+      ],
+      "cuidado": "Conferir a carta no Scryfall e o preço na LigaMagic do dia, se citar preço."
+    },
+    {
+      "dia": "2027-01-13",
+      "pilar": "deck",
+      "rosto": true,
+      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 3.",
+      "tema": "O deck que vocês escolheram, capítulo 3: o nome do deck e o que falta comprar (resultado da enquete de 10/1)",
+      "material": [
+        "Nome vencedor: o Paulo manda o print na segunda 11/1.",
+        "Lista do que falta: o Paulo confirma o que já tem; preço na LigaMagic do dia, em reais."
+      ]
+    },
+    {
+      "dia": "2027-01-20",
+      "pilar": "deck",
+      "rosto": true,
+      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 4 (último da janela).",
+      "tema": "O deck que vocês escolheram, capítulo 4: o deck pronto e como ele joga (ou, se ainda não estiver pronto, o que já chegou)",
+      "material": [
+        "Decklist: o Paulo manda quando montar. A enquete de 17/1 decide o que a primeira partida vai mostrar."
+      ],
+      "sugestao": "Formato Deck em 40 segundos (até 45 s): o comandante, o plano em 3 passos e a jogada que ganha."
+    },
+    {
+      "dia": "2027-01-03",
+      "pilar": "todamesa",
+      "rosto": true,
+      "motivo": "Toda mesa tem um com elenco fixo (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026): episódios toda semana na janela, para dar amostra à avaliação. Episódio no lugar do pilar de domingo.",
+      "tema": "Toda mesa tem um, episódio 1, O Combeiro (elenco fixo em plano.json > experimento)",
+      "material": [
+        "Leia experimento.todamesaLore antes de escrever e acrescente o que este episódio criou."
+      ],
+      "cuidado": "Roteiro em tópicos; o Paulo atua os personagens."
+    },
+    {
+      "dia": "2027-01-10",
+      "pilar": "todamesa",
+      "rosto": true,
+      "motivo": "Toda mesa tem um com elenco fixo (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026): episódios toda semana na janela, para dar amostra à avaliação. Episódio no lugar do pilar de domingo.",
+      "tema": "Toda mesa tem um, episódio 2, O Leitor (elenco fixo em plano.json > experimento)",
+      "material": [
+        "Leia experimento.todamesaLore antes de escrever e acrescente o que este episódio criou."
+      ],
+      "cuidado": "Roteiro em tópicos; o Paulo atua os personagens."
+    },
+    {
+      "dia": "2027-01-17",
+      "pilar": "todamesa",
+      "rosto": true,
+      "motivo": "Toda mesa tem um com elenco fixo (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026): episódios toda semana na janela, para dar amostra à avaliação. Episódio no lugar do pilar de domingo.",
+      "tema": "Toda mesa tem um, episódio 3, O Político (elenco fixo em plano.json > experimento)",
+      "material": [
+        "Leia experimento.todamesaLore antes de escrever e acrescente o que este episódio criou."
+      ],
+      "cuidado": "Roteiro em tópicos; o Paulo atua os personagens."
+    },
+    {
+      "dia": "2027-01-24",
+      "pilar": "todamesa",
+      "rosto": true,
+      "motivo": "Toda mesa tem um com elenco fixo (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026): episódios toda semana na janela, para dar amostra à avaliação. Domingo que já era do Toda mesa.",
+      "tema": "Toda mesa tem um, episódio 4, O Arqueólogo (elenco fixo em plano.json > experimento)",
+      "material": [
+        "Leia experimento.todamesaLore antes de escrever e acrescente o que este episódio criou."
+      ],
+      "cuidado": "Roteiro em tópicos; o Paulo atua os personagens."
     },
     {
       "dia": "2026-11-25",
