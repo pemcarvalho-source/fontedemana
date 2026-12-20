@@ -176,6 +176,7 @@ if (!SO_PUB) {
       const regras = (ex.itens || []).filter(it => (it.diasSemana || []).includes(diaSem) || (it.pilares || []).includes(p.id));
       out.push(`EXPERIMENTO DE FORMATO (${ex.de} a ${ex.ate}, avaliação em ${ex.avaliacao}): ${regras.length ? 'regras que valem neste dia abaixo.' : 'nada específico neste dia.'}`);
       regras.forEach(it => out.push(`  [${it.id}] ${it.regra}`));
+      if (regras.some(it => it.id === 'trial-reels') && (ex.trialPautados || {})[DATA]) { const tp = ex.trialPautados[DATA]; out.push('  TRIAL REEL DESTE DIA JÁ DEFINIDO (use no lugar da fila de formatos; a fila não anda): ' + tp.ideia + '. ' + tp.pedido + ' Fonte: ' + tp.fonte + ' Tópicos: ' + tp.topicos.join(' | ') + ' Pergunta no fim: ' + tp.pergunta + ' Cuidado: ' + tp.cuidado); }
       if (regras.some(it => it.id === 'trial-reels')) out.push('  Formatos de Trial Reel, na ordem: ' + (ex.trialFormatos || []).map((t, k) => (k + 1) + ') ' + t).join(' | '));
       if (regras.some(it => it.id === 'semente-semanal') && (ex.gristEnquetes || {})[DATA]) out.push('  Enquete da série da Grist neste domingo: ' + ex.gristEnquetes[DATA]);
       if (regras.some(it => it.id === 'todamesa-elenco')) out.push('  Lore do elenco até agora: ' + ((ex.todamesaLore || []).join(' | ') || 'nenhum episódio ainda'));
