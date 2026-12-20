@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Ghostly Prison",
   "Kaalia of the Vast",
   "Princess Irulan Corrino",
   "Griselbrand",
@@ -74,6 +75,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 76,
+   "date": "2026-12-20",
+   "dateLabel": "Domingo, 20 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "W"
+  },
   {
    "n": 75,
    "date": "2026-12-19",
@@ -282,13 +290,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-11-20",
    "dateLabel": "Sexta, 20 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
-   "biome": "G"
-  },
-  {
-   "n": 45,
-   "date": "2026-11-19",
-   "dateLabel": "Quinta, 19 de novembro de 2026",
-   "head": "Secret Lair de Duna é oficial, com oito comandantes novos e venda em 30 de novembro",
    "biome": "G"
   }
  ]
