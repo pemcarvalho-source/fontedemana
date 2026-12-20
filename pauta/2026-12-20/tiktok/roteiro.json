@@ -19,7 +19,8 @@
    "sub": "Você conhece. Talvez você seja.",
    "narracao": "Toda mesa tem um que explica o combo por cinco minutos.",
    "gravar": "Com um punhado de cartas na mão, espalha na mesa animado, dedo levantado tipo \"calma, é rapidinho\", e olha para a câmera",
-   "segundos": 4.7
+   "segundos": 4.7,
+   "caixa": "baixo"
   },
   {
    "tipo": "texto",
@@ -60,7 +61,8 @@
    "titulo": "Faz uma vez e diz quantas vezes repete",
    "narracao": "Dica: mostra as cartas, faz o loop uma vez e diz quantas vezes repete.",
    "gravar": "Mostra o cetro e a mágica na mão, faz o gesto de \"uma vez\" com o dedo, tom de conselho de amigo",
-   "segundos": 5.8
+   "segundos": 5.8,
+   "caixa": "baixo"
   },
   {
    "tipo": "cta",
@@ -71,5 +73,6 @@
    "narracao": "Quem é esse na sua mesa?",
    "segundos": 2.8
   }
- ]
+ ],
+ "rostoGravado": true
 }
