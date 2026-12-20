@@ -1,6 +1,6 @@
 {
   "data": "2026-12-21",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 18 dez (Banco Central, PTAX).",
   "avisos": [
     {
       "id": "natal-stories",
@@ -57,6 +57,86 @@
         "Grave a abertura num vídeo só, sem cortar; as cenas 1 e 5 podem ser vídeos separados.",
         "Depois, uma foto de todas as 15 cartas espalhadas na mesa.",
         "Mande tudo na conversa com o Claude até a noite de 22/12."
+      ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-20",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "História de uma carta #7, especial de Natal: as cartas de Natal da Wizards, do Fruitcake Elemental de 2006 à Feldon's Candy Cane de 2026. Seis falas curtas, uns 30 s no total.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (para conferir o tempo)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 5 s",
+          "tela": "Especial de Natal A carta de Natal que você não pode jogar Todo dezembro, há 20 anos, a Wizards cria uma",
+          "fala": "Todo Natal a Wizards cria uma carta que você não pode jogar no Commander."
+        },
+        {
+          "cena": "Cena 2, uns 4 s",
+          "tela": "2006, a primeira Bolo indestrutível que te dá 7 de dano US$ 199,01 (R$ 1.130,52)",
+          "fala": "A primeira, de 2006: um bolo indestrutível que te dá 7 de dano."
+        },
+        {
+          "cena": "Cena 3, uns 5 s",
+          "tela": "2007, a mais cara O Gifts Ungiven ao contrário: busca no deck do oponente US$ 398,15 (R$ 2.261,77)",
+          "fala": "Em 2007, Gifts Given. A foil passa de 398 dólares, uns 2.260 reais."
+        },
+        {
+          "cena": "Cena 4, uns 5 s",
+          "tela": "2026, a deste ano Carta sai do cemitério, vem comida. E pode ser bala!",
+          "fala": "A de 2026 homenageia a Feldon's Cane. O token de comida pode ser bala."
+        },
+        {
+          "cena": "Cena 5, uns 6 s",
+          "tela": "Por que não vale Presente de funcionário, loja e parceiro Borda prateada até 2021, selo de bolota desde 2022",
+          "fala": "É presente para lojas e parceiros, com borda prateada ou bolota. Fora do Commander."
+        },
+        {
+          "cena": "Cena 6, uns 2 s",
+          "tela": "Se valesse no Commander Qual você jogaria?",
+          "fala": "Se valesse, qual você jogaria?"
+        }
+      ],
+      "passos": [
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Nomeie os áudios cena_1, cena_2, até cena_6.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-21\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: a carta de Natal que você não pode jogar",
+      "oQue": "História de uma carta #7, especial de Natal: as cartas de Natal da Wizards, de 2006 a 2026, e por que nenhuma vale no Commander.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic de Natal: todo ano a Wizards cria uma que você não pode jogar no Commander. Começou em 2006 com o Fruitcake Elemental, a de 2007 (Gifts Given) é a mais cara no Scryfall e a de 2026 é a Feldon's Candy Cane, em que o token de comida pode ser bala de verdade.\n\nSe valesse no Commander, qual você jogaria? Fruitcake, Gifts Given ou a Candy Cane?\n\nFontes: Wizards, mtg.wiki e Scryfall. Mais em fontedemana.com.br\nReais pela cotação de 18 dez (Banco Central, PTAX). Valor de mercado não é valor de venda.\n\n#natal #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Se valesse no Commander, qual você jogaria? Fruitcake Elemental, Gifts Given ou Feldon's Candy Cane? Toda semana tem História de uma carta aqui."
+        }
+      ],
+      "passos": [
+        "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixe o comentário logo depois de postar.",
+        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
       ]
     }
   ]

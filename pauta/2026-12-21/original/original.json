@@ -1,0 +1,121 @@
+{
+  "data": "2026-12-21",
+  "pilar": "todamesa",
+  "item": "O que faz acordo com todo mundo",
+  "tema": "Toda mesa tem um #7: o que faz acordo com todo mundo (e dá presente)",
+  "cartas": [
+    "Dawn's Truce",
+    "Perch Protection"
+  ],
+  "fx": "Valores em reais pela cotação de 18 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {
+      "cor": "W",
+      "chip": "Toda mesa tem um #7",
+      "kicker": "Especial de Natal",
+      "titulo": "O que faz <b>acordo</b> com todo mundo",
+      "sub": "Ele distribui presente na mesa inteira. Em troca, só pede uma coisa: <b>ninguém ataca ele</b>.",
+      "arte": "pauta/2026-12-21/original/arte.jpg",
+      "credito": "Arte: Dawn's Truce, Justin Gerard"
+    },
+    "cartoes": [
+      {
+        "cor": "W",
+        "titulo": "O que ele sempre diz",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "“Não me ataca que eu te ajudo depois.”"
+          },
+          {
+            "cor": "W",
+            "html": "“Eu só tenho terreno, sério.”"
+          },
+          {
+            "cor": "W",
+            "html": "“Bate nele, que eu fico quieto.”"
+          }
+        ],
+        "nota": {
+          "rotulo": "Resultado",
+          "texto": "ninguém olha para ele até sobrar só ele na mesa"
+        },
+        "fonte": "Fonte: as mesas de Commander da Fonte de Mana"
+      },
+      {
+        "cor": "W",
+        "titulo": "A carta que ele adora",
+        "carta": "pauta/2026-12-21/original/carta-1.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "<b>Dawn's Truce</b>: ele dá um presente, o oponente compra uma carta."
+          },
+          {
+            "cor": "W",
+            "html": "Em troca, tudo dele fica com hexproof e indestrutível no turno. US$ 9,39 (R$ 53,34)."
+          }
+        ],
+        "fx": "Reais pela cotação de 18 dez (Banco Central, PTAX).",
+        "fonte": "Fonte: Scryfall, dez 2026"
+      },
+      {
+        "cor": "W",
+        "titulo": "O presente mais caro",
+        "carta": "pauta/2026-12-21/original/carta-2.jpg",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "<b>Perch Protection</b>: ele dá um <b>turno extra</b> para um oponente."
+          },
+          {
+            "cor": "W",
+            "html": "Em troca, ganha quatro pássaros e proteção contra tudo até o turno dele."
+          }
+        ],
+        "fonte": "Fonte: Scryfall, dez 2026"
+      },
+      {
+        "cor": "W",
+        "titulo": "Dica de mesa",
+        "itens": [
+          {
+            "cor": "W",
+            "html": "Acordo se faz <b>em voz alta</b>, para a mesa toda ouvir."
+          },
+          {
+            "cor": "W",
+            "html": "Acordo bom tem prazo: “até o meu próximo turno”."
+          },
+          {
+            "cor": "W",
+            "html": "Combinou? Cumpra. Sua palavra vale para a próxima partida também."
+          }
+        ],
+        "nota": {
+          "rotulo": "No fim",
+          "texto": "presente de Natal é bom, mas alguém vai ter que atacar ele um dia"
+        },
+        "fonte": "Fonte: Fonte de Mana, etiqueta de mesa"
+      }
+    ],
+    "cta": {
+      "pergunta": "Quem é <b>esse</b> na sua mesa?",
+      "quando": "Natal é época de presente, até no Commander",
+      "salvar": "Salve para lembrar da dica na próxima noite de Commander"
+    }
+  },
+  "legenda": "Commander tem sempre aquele jogador que faz acordo com todo mundo. Quem é esse na sua mesa?\n\nEspecial de Natal do Toda mesa tem um: ele distribui presente para a mesa inteira e só pede uma coisa em troca, que ninguém ataque ele. As cartas preferidas dele usam o presente (gift) de Bloomburrow: Dawn's Truce dá uma carta ao oponente e deixa tudo dele protegido no turno, e Perch Protection chega a dar um turno extra.\n\nDica de mesa: acordo em voz alta, com prazo, e cumprido.\n\nFonte: Scryfall. Mais em fontedemana.com.br\n\nVocê é o que faz acordo ou o que cobra o acordo?\n\n#natal #commander #mtg",
+  "threads": {
+    "texto": "Acordo no Commander divide a mesa.\n\nTem quem ache que faz parte do jogo: prometer não atacar, dar presente (Dawn's Truce dá uma carta ao oponente) e negociar a sobrevivência.\n\nE tem quem ache que acordo é politicagem que trava a partida e protege quem não joga.\n\nNa sua mesa, acordo vale ou é só conversa?",
+    "obs": "Enquete: Acordo vale / Só conversa / Depende de quem promete"
+  },
+  "enquete": {
+    "pergunta": "Acordo no Commander: você cumpre?",
+    "opcoes": [
+      "Sempre cumpro",
+      "Até ser vantagem",
+      "Nunca faço acordo"
+    ]
+  }
+}

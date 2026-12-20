@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-21",
+ "pilar": "historia",
+ "tema": "História de uma carta #7: as cartas de Natal da Wizards, de 2006 a 2026",
+ "item": null,
+ "arte": "pauta/2026-12-21/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-21/tiktok/carta.jpg",
+ "credito": "Arte: Feldon's Candy Cane, Chuck Lukacs",
+ "fx": "Reais pela cotação de 18 dez (Banco Central, PTAX)",
+ "legenda": "Carta de Magic de Natal: todo ano a Wizards cria uma que você não pode jogar no Commander. Começou em 2006 com o Fruitcake Elemental, a de 2007 (Gifts Given) é a mais cara no Scryfall e a de 2026 é a Feldon's Candy Cane, em que o token de comida pode ser bala de verdade.\n\nSe valesse no Commander, qual você jogaria? Fruitcake, Gifts Given ou a Candy Cane?\n\nFontes: Wizards, mtg.wiki e Scryfall. Mais em fontedemana.com.br\nReais pela cotação de 18 dez (Banco Central, PTAX). Valor de mercado não é valor de venda.\n\n#natal #commander #mtg",
+ "comentario": "Se valesse no Commander, qual você jogaria? Fruitcake Elemental, Gifts Given ou Feldon's Candy Cane? Toda semana tem História de uma carta aqui.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "G",
+   "chip": "História #7",
+   "kicker": "Especial de Natal",
+   "titulo": "A carta de Natal que você não pode jogar",
+   "sub": "Todo dezembro, há 20 anos, a Wizards cria uma",
+   "narracao": "Todo Natal a Wizards cria uma carta que você não pode jogar no Commander.",
+   "arte": "pauta/2026-12-21/tiktok/arte-1.jpg",
+   "credito": "Arte: Feldon's Candy Cane, Chuck Lukacs (Holiday 2026)",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "kicker": "2006, a primeira",
+   "carta": "pauta/2026-12-21/tiktok/carta-1.jpg",
+   "valor": "US$ 199,01",
+   "real": "(R$ 1.130,52)",
+   "sub": "Bolo indestrutível que te dá 7 de dano",
+   "fonte": "Scryfall, foil, dez 2026",
+   "narracao": "A primeira, de 2006: um bolo indestrutível que te dá 7 de dano.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "U",
+   "kicker": "2007, a mais cara",
+   "carta": "pauta/2026-12-21/tiktok/carta-2.jpg",
+   "valor": "US$ 398,15",
+   "real": "(R$ 2.261,77)",
+   "sub": "O Gifts Ungiven ao contrário: busca no deck do oponente",
+   "fonte": "Scryfall, foil, dez 2026",
+   "narracao": "Em 2007, Gifts Given. A foil passa de 398 dólares, uns 2.260 reais.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "M",
+   "kicker": "2026, a deste ano",
+   "carta": "pauta/2026-12-21/tiktok/carta-3.jpg",
+   "sub": "Carta sai do cemitério, vem comida. E pode ser bala!",
+   "fonte": "Wizards e Scryfall, dez 2026",
+   "narracao": "A de 2026 homenageia a Feldon's Cane. O token de comida pode ser bala.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "Por que não vale",
+   "titulo": "Presente de funcionário, loja e parceiro",
+   "sub": "Borda prateada até 2021, selo de bolota desde 2022",
+   "narracao": "É presente para lojas e parceiros, com borda prateada ou bolota. Fora do Commander.",
+   "arte": "pauta/2026-12-21/tiktok/arte-5.jpg",
+   "credito": "Arte: Cheer, Alexandr Leskinen (Holiday 2025)",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Se valesse no Commander",
+   "titulo": "Qual você jogaria?",
+   "destaque": "@fontedemana",
+   "narracao": "Se valesse, qual você jogaria?",
+   "segundos": 2.5
+  }
+ ]
+}

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-17-tiktok@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #11\, personagens de Star Wars de comandante
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #11: personagens de Star Wars que a ge
@@ -83,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -110,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-feed@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #11: personagens de Star Wars que a gen
@@ -165,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -189,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -213,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-reels@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261217T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #11: personagens de Star Wars q
@@ -267,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-17-comentarios@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -289,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-tiktok@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Chama o Juiz #11\, a Grist como comandante
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #11: uma planeswalker pode ser 
@@ -355,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -382,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-feed@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #11: uma planeswalker pode ser c
@@ -431,7 +431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -455,7 +455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -480,7 +480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-reels@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261218T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #11: uma planeswalker po
@@ -526,7 +526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-18-comentarios@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -548,7 +548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-tiktok@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: História de uma carta #6\, Splinter Twin
@@ -586,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: História de uma carta #6: Splinter Twin\, b
@@ -613,7 +613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -640,7 +640,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-feed@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: História de uma carta #6: Splinter Twin\, ba
@@ -689,7 +689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -713,7 +713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261219T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -738,7 +738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-reels@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: História de uma carta #6: Splinter T
@@ -785,7 +785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-19-comentarios@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -807,7 +807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-tiktok@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Toda mesa tem um #6\, o que explica o combo
@@ -842,7 +842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-threads-manha@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #6: o que monta combo e exp
@@ -869,7 +869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-threads-conversa@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -896,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-feed@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #6: o que monta combo e expl
@@ -942,7 +942,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -966,7 +966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-stories-tarde@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -990,7 +990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-reels@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261220T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #6: o que monta comb
@@ -1035,7 +1035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-comentarios@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261221T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1057,7 +1057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -1079,7 +1079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -1114,8 +1114,79 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-21-gravacao@fontedemana.com.br
+DTSTAMP:20261220T212548Z
+DTSTART:20261220T221500Z
+DURATION:PT15M
+SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
+DESCRIPTION:História de uma carta #7\, especial de Natal: as cartas de Nat
+ al da Wizards\, do Fruitcake Elemental de 2006 à Feldon's Candy Cane de 2
+ 026. Seis falas curtas\, uns 30 s no total.\n\nArquivos:\n- Vídeo mudo (p
+ ara conferir o tempo): https://fontedemana.com.br/pauta/2026-12-21/tiktok/
+ tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, uns 5 s\nNa tela: Espe
+ cial de Natal A carta de Natal que você não pode jogar Todo dezembro\, h
+ á 20 anos\, a Wizards cria uma\nFala: Todo Natal a Wizards cria uma carta
+  que você não pode jogar no Commander.\n\nCena 2\, uns 4 s\nNa tela: 200
+ 6\, a primeira Bolo indestrutível que te dá 7 de dano US$ 199\,01 (R$ 1.
+ 130\,52)\nFala: A primeira\, de 2006: um bolo indestrutível que te dá 7 
+ de dano.\n\nCena 3\, uns 5 s\nNa tela: 2007\, a mais cara O Gifts Ungiven 
+ ao contrário: busca no deck do oponente US$ 398\,15 (R$ 2.261\,77)\nFala:
+  Em 2007\, Gifts Given. A foil passa de 398 dólares\, uns 2.260 reais.\n\
+ nCena 4\, uns 5 s\nNa tela: 2026\, a deste ano Carta sai do cemitério\, v
+ em comida. E pode ser bala!\nFala: A de 2026 homenageia a Feldon's Cane. O
+  token de comida pode ser bala.\n\nCena 5\, uns 6 s\nNa tela: Por que não
+  vale Presente de funcionário\, loja e parceiro Borda prateada até 2021\
+ , selo de bolota desde 2022\nFala: É presente para lojas e parceiros\, co
+ m borda prateada ou bolota. Fora do Commander.\n\nCena 6\, uns 2 s\nNa tel
+ a: Se valesse no Commander Qual você jogaria?\nFala: Se valesse\, qual vo
+ cê jogaria?\n\n\nPasso a passo:\n1. Grave um áudio por cena no Gravador 
+ do iPhone\, num lugar silencioso\, com o celular a um palmo da boca.\n2. N
+ omeie os áudios cena_1\, cena_2\, até cena_6.\n3. Mande os áudios ao Cl
+ aude no projeto MGT strategy (pode ser respondendo à mensagem desta taref
+ a) dizendo "áudios do TikTok de 2026-12-21".\n\nValores em reais pela cot
+ ação de 18 dez (Banco Central\, PTAX).\n\nPauta completa: https://fonted
+ emana.com.br/pauta/2026-12-21/#gravacao
+URL:https://fontedemana.com.br/pauta/2026-12-21/#gravacao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gravação: Gravar a narração do TikTok de amanhã
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-21-tiktok@fontedemana.com.br
+DTSTAMP:20261220T212548Z
+DTSTART:20261221T143000Z
+DURATION:PT15M
+SUMMARY:11:30 TikTok: TikTok: a carta de Natal que você não pode jogar
+DESCRIPTION:História de uma carta #7\, especial de Natal: as cartas de Nat
+ al da Wizards\, de 2006 a 2026\, e por que nenhuma vale no Commander.\n\nA
+ rquivos:\n- Vídeo do TikTok: https://fontedemana.com.br/pauta/2026-12-21/
+ tiktok/tiktok-mudo.mp4\n\nLegenda:\nCarta de Magic de Natal: todo ano a Wi
+ zards cria uma que você não pode jogar no Commander. Começou em 2006 co
+ m o Fruitcake Elemental\, a de 2007 (Gifts Given) é a mais cara no Scryfa
+ ll e a de 2026 é a Feldon's Candy Cane\, em que o token de comida pode se
+ r bala de verdade.\n\nSe valesse no Commander\, qual você jogaria? Fruitc
+ ake\, Gifts Given ou a Candy Cane?\n\nFontes: Wizards\, mtg.wiki e Scryfal
+ l. Mais em fontedemana.com.br\nReais pela cotação de 18 dez (Banco Centr
+ al\, PTAX). Valor de mercado não é valor de venda.\n\n#natal #commander 
+ #mtg\n\nComentário fixado:\nSe valesse no Commander\, qual você jogaria?
+  Fruitcake Elemental\, Gifts Given ou Feldon's Candy Cane? Toda semana tem
+  História de uma carta aqui.\n\nPasso a passo:\n1. Poste com um som em al
+ ta da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz própria 
+ não precisa de rótulo de IA.\n3. Fixe o comentário logo depois de posta
+ r.\n4. Se os áudios não chegarem\, poste o vídeo mudo com música em al
+ ta.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-21/#tiktok
+URL:https://fontedemana.com.br/pauta/2026-12-21/#tiktok
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok: TikTok: a carta de Natal que você não pode jogar
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -1136,7 +1207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1156,7 +1227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1174,7 +1245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1205,7 +1276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1231,7 +1302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -1250,7 +1321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1287,7 +1358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -1313,7 +1384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1334,7 +1405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1365,7 +1436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261220T102206Z
+DTSTAMP:20261220T212548Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
