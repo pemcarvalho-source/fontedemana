@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-20 v5.25",
+  "versao": "2026-12-20 v5.26",
   "comentario": "Plano editorial da Fonte de Mana. Lido por tools/conteudo/contexto.cjs (tarefa da noite), tools/pauta/manha.cjs (tarefa da manhã) e tools/pauta/tiktok.cjs (molde do vídeo). A explicação completa está em tools/conteudo/ESTRATEGIA.md, os formatos (com as referências que inspiraram cada um) em tools/conteudo/FORMATOS.md e a revisão semanal em tools/conteudo/REVISAO.md. Ciclo de 3 semanas: a letra da semana é ciclo.semanas[(semana ISO + ciclo.deslocamento) % 3]. Datas comemorativas em datas: de e ate como MM-DD (todo ano) ou AAAA-MM-DD (só aquele ano); no dia, pilarNoDia troca o pilar do calendário. Os blocos video, reels, threads, legenda, audio, conversa, rosto e isca valem para datas a partir de desde (antes disso, tudo segue como na v4). plantao: eventos com dia marcado para a fase plantao do orquestrador; o tools/conteudo/plantao.cjs mostra o do dia com --qual. testes: de e ate (ou dias) em AAAA-MM-DD; hora troca o horário da grade nesses dias.",
 
   "ciclo": {"semanas": ["A", "B", "C"], "deslocamento": 2, "nota": "Semana ISO 42 (12 a 18 out 2026) = C a partir de sexta 16, 43 = A, 44 = B, 45 = C. Semana C traz os formatos novos de 15 out."},
@@ -93,7 +93,7 @@
     ]
   },
 
-  "experimento": {"de": "2026-12-28", "ate": "2027-01-26", "avaliacao": "2027-01-27", "nota": "Experimento de formato aprovado pelo Paulo em 20/12/2026 (6h33), a partir do artigo do Instagram Creators sobre a Kitty Lever e da tela de Trial Reels; vale de 28/12/2026 a 26/1/2027, com avaliação em 27/1/2027 (doc claude/aprendizados-criadores-trial-reels.md no projeto). Números da linha de base e da avaliação ficam só no projeto (privado), nunca aqui.", "itens": [{"id": "trial-reels", "diasSemana": ["ter", "sab"], "regra": "Laboratório de Trial Reels: na pauta deste dia entra o aviso extra id \"trial-reel\", rede Gravação, hora 18:00, titulo \"Trial Reel: gravar e postar hoje\". O Paulo grava na hora, sem roteiro fechado, e posta como Trial Reel às 20:30 (opção Trial no Instagram; só não seguidores veem). Escolha o próximo formato livre de experimento.trialFormatos (na ordem, sem repetir na janela) e escreva no aviso: a ideia em uma frase, a carta ou o tema (confira no Scryfall), 3 ou 4 tópicos curtos no campo fala (\"Tópicos: ...\") e no como \"fale do seu jeito; vale a primeira gravação boa\", e os passos: celular na vertical, até 30 s, música da aba Royalty free, legenda curta sem pedir comentário, não compartilhar no perfil antes de 72 h. Nunca use um Trial com tema ou vídeo já publicado: o Instagram corta o alcance."}, {"id": "roteiro-topicos", "pilares": ["treta", "debate", "termometro", "todamesa"], "regra": "Roteiro em tópicos: no aviso de gravação deste pilar, cada cena de rosto leva em fala \"Tópicos: \" + 2 ou 3 pontos curtos, e em como \"fale do seu jeito; vale a primeira gravação boa\". No roteiro.json a fala continua uma frase-guia curta (o tiktok.cjs usa para o vídeo mudo); na narração vale o que o Paulo disser. Fatos, preços e regras citados continuam conferidos e com fonte, e o Debate continua sem tomar lado."}, {"id": "todamesa-elenco", "pilares": ["todamesa"], "regra": "Toda mesa tem um com elenco fixo (série): o Paulo faz os personagens, um em foco por episódio e os outros reagindo, sempre os mesmos, com um detalhe visual cada um (boné, óculos, caneca, dado). Elenco: O Combeiro (sempre tem um combo infinito para mostrar), O Leitor (pede para ler toda carta em voz alta), O Político (faz acordo com a mesa toda e trai no fim) e O Arqueólogo (só joga carta dos anos 90 e conta a história de cada uma). Heightening: cada episódio leva uma regra do personagem um passo além do anterior (se o Combeiro tem combo para tudo, o que mais é verdade sobre ele?). Guarde em experimento.todamesaLore o que cada episódio acrescentou e leia antes de escrever o próximo. Termina com a carta real que o personagem adora e uma dica de mesa, como o pilar já pede."}, {"id": "semente-semanal", "diasSemana": ["dom"], "regra": "Semente da semana: na pauta deste dia entra o aviso extra id \"stories-semente\", rede Instagram Stories, hora 18:00, titulo \"Stories: a pergunta da semana\", com uma caixinha de pergunta sobre Commander (ex.: \"Que carta você queria entender melhor?\", \"Qual tipo de jogador falta no Toda mesa tem um?\") e, quando a série da Grist pedir, a enquete do capítulo seguinte (experimento.gristEnquetes). Passos: na segunda de manhã, mandar ao Claude o print das respostas. Uma resposta vira o tema de um pilar da semana seguinte (troca registrada em plano.json > trocas com motivo \"semente da semana\")."}], "trialFormatos": ["Improviso: uma carta que eu amo e quase ninguém joga (20 s, só o Paulo e a carta)", "Para quem nunca jogou: o que é Commander em 30 segundos", "Quanto você acha que vale? Uma carta da coleção do Paulo, o palpite dele e o preço real no fim (LigaMagic do dia)", "Mesa vista de cima: o turno 1 perfeito de um deck do Paulo, só mãos e cartas", "Mito ou verdade de regra: uma frase que todo mundo diz na mesa e a regra de verdade (Regras Abrangentes)", "Bastidor: como sai uma peça da Fonte de Mana, da notícia ao vídeo", "Desafio: o que dá para montar com R$ 100 para um comandante (LigaMagic do dia)", "Humor rápido: o que cada cor de mana diz quando perde", "Reação: a carta mais estranha que o Paulo tem no fichário"], "gristEnquetes": {"2026-12-27": "Enquete: o deck da Grist vai por qual caminho? Opções: Reanimação / Exército de insetos.", "2027-01-03": "Enquete: a carta-chave do deck. Duas cartas que combinam com o caminho escolhido em 27/12 (EDHREC da Grist, conferidas no Scryfall).", "2027-01-10": "Enquete: o nome do deck. Três nomes curtos em português ligados ao caminho e à carta-chave.", "2027-01-17": "Enquete: na primeira partida, o que vocês querem ver? Opções: O deck ganhando rápido / A jogada mais absurda."}, "todamesaLore": [], "mede": "Avaliação em 27/1/2027 (tarefa agendada): janela 28/12 a 26/1 contra os 30 dias anteriores (28/11 a 27/12), no orgânico (tirando o que foi impulsionado). Geral: seguidores ganhos por dia, mediana de views dos Reels, views de não seguidores, seguidores por mil views, salvamentos e compartilhamentos por Reel. Por mudança: Trial Reels entre si (views de não seguidores em 72 h, seguidores, saída nos 3 s) e os vencedores; capítulos da Grist contra a mediana dos Reels; episódios do Toda mesa contra os Toda mesa anteriores; pilares em tópicos contra as mesmas peças com fala pronta; semente (respostas por semana e o desempenho das peças que vieram dela).", "reverte": "Uma mudança volta ao formato anterior se as peças dela ficarem abaixo da mediana dos 30 dias anteriores em views e em seguidores por mil views, ou se o custo de tempo do Paulo não compensar; se o ritmo geral de seguidores orgânicos cair mais de 20% sem causa externa (feriado, anúncio, evento), revisar tudo. Nada volta sem o Paulo decidir na avaliação."},
+  "experimento": {"de": "2026-12-28", "ate": "2027-01-26", "avaliacao": "2027-01-27", "nota": "Experimento de formato aprovado pelo Paulo em 20/12/2026 (6h33), a partir do artigo do Instagram Creators sobre a Kitty Lever e da tela de Trial Reels; vale de 28/12/2026 a 26/1/2027, com avaliação em 27/1/2027 (doc claude/aprendizados-criadores-trial-reels.md no projeto). Números da linha de base e da avaliação ficam só no projeto (privado), nunca aqui. Ajuste do Paulo em 20/12 (6h40): a série da Grist conta a construção do deck que ele já montou (decklist, mecânica e cartas definidas), sem enquete.", "itens": [{"id": "trial-reels", "diasSemana": ["ter", "sab"], "regra": "Laboratório de Trial Reels: na pauta deste dia entra o aviso extra id \"trial-reel\", rede Gravação, hora 18:00, titulo \"Trial Reel: gravar e postar hoje\". O Paulo grava na hora, sem roteiro fechado, e posta como Trial Reel às 20:30 (opção Trial no Instagram; só não seguidores veem). Escolha o próximo formato livre de experimento.trialFormatos (na ordem, sem repetir na janela) e escreva no aviso: a ideia em uma frase, a carta ou o tema (confira no Scryfall), 3 ou 4 tópicos curtos no campo fala (\"Tópicos: ...\") e no como \"fale do seu jeito; vale a primeira gravação boa\", e os passos: celular na vertical, até 30 s, música da aba Royalty free, legenda curta sem pedir comentário, não compartilhar no perfil antes de 72 h. Nunca use um Trial com tema ou vídeo já publicado: o Instagram corta o alcance."}, {"id": "roteiro-topicos", "pilares": ["treta", "debate", "termometro", "todamesa"], "regra": "Roteiro em tópicos: no aviso de gravação deste pilar, cada cena de rosto leva em fala \"Tópicos: \" + 2 ou 3 pontos curtos, e em como \"fale do seu jeito; vale a primeira gravação boa\". No roteiro.json a fala continua uma frase-guia curta (o tiktok.cjs usa para o vídeo mudo); na narração vale o que o Paulo disser. Fatos, preços e regras citados continuam conferidos e com fonte, e o Debate continua sem tomar lado."}, {"id": "todamesa-elenco", "pilares": ["todamesa"], "regra": "Toda mesa tem um com elenco fixo (série): o Paulo faz os personagens, um em foco por episódio e os outros reagindo, sempre os mesmos, com um detalhe visual cada um (boné, óculos, caneca, dado). Elenco: O Combeiro (sempre tem um combo infinito para mostrar), O Leitor (pede para ler toda carta em voz alta), O Político (faz acordo com a mesa toda e trai no fim) e O Arqueólogo (só joga carta dos anos 90 e conta a história de cada uma). Heightening: cada episódio leva uma regra do personagem um passo além do anterior (se o Combeiro tem combo para tudo, o que mais é verdade sobre ele?). Guarde em experimento.todamesaLore o que cada episódio acrescentou e leia antes de escrever o próximo. Termina com a carta real que o personagem adora e uma dica de mesa, como o pilar já pede."}, {"id": "semente-semanal", "diasSemana": ["dom"], "regra": "Semente da semana: na pauta deste dia entra o aviso extra id \"stories-semente\", rede Instagram Stories, hora 18:00, titulo \"Stories: a pergunta da semana\", com uma caixinha de pergunta sobre Commander (ex.: \"Que carta você queria entender melhor?\", \"Qual tipo de jogador falta no Toda mesa tem um?\"). Passos: na segunda de manhã, mandar ao Claude o print das respostas. Uma resposta vira o tema de um pilar da semana seguinte (troca registrada em plano.json > trocas com motivo \"semente da semana\")."}], "trialFormatos": ["Improviso: uma carta que eu amo e quase ninguém joga (20 s, só o Paulo e a carta)", "Para quem nunca jogou: o que é Commander em 30 segundos", "Quanto você acha que vale? Uma carta da coleção do Paulo, o palpite dele e o preço real no fim (LigaMagic do dia)", "Mesa vista de cima: o turno 1 perfeito de um deck do Paulo, só mãos e cartas", "Mito ou verdade de regra: uma frase que todo mundo diz na mesa e a regra de verdade (Regras Abrangentes)", "Bastidor: como sai uma peça da Fonte de Mana, da notícia ao vídeo", "Desafio: o que dá para montar com R$ 100 para um comandante (LigaMagic do dia)", "Humor rápido: o que cada cor de mana diz quando perde", "Reação: a carta mais estranha que o Paulo tem no fichário"], "todamesaLore": [], "mede": "Avaliação em 27/1/2027 (tarefa agendada): janela 28/12 a 26/1 contra os 30 dias anteriores (28/11 a 27/12), no orgânico (tirando o que foi impulsionado). Geral: seguidores ganhos por dia, mediana de views dos Reels, views de não seguidores, seguidores por mil views, salvamentos e compartilhamentos por Reel. Por mudança: Trial Reels entre si (views de não seguidores em 72 h, seguidores, saída nos 3 s) e os vencedores; capítulos da Grist contra a mediana dos Reels; episódios do Toda mesa contra os Toda mesa anteriores; pilares em tópicos contra as mesmas peças com fala pronta; semente (respostas por semana e o desempenho das peças que vieram dela).", "reverte": "Uma mudança volta ao formato anterior se as peças dela ficarem abaixo da mediana dos 30 dias anteriores em views e em seguidores por mil views, ou se o custo de tempo do Paulo não compensar; se o ritmo geral de seguidores orgânicos cair mais de 20% sem causa externa (feriado, anúncio, evento), revisar tudo. Nada volta sem o Paulo decidir na avaliação."},
   "testes": [
     {"id": "tiktok-18h", "de": "2026-11-02", "ate": "2026-11-08", "hora": {"tiktok": "18:00"}, "mede": "Visualizações do TikTok nas primeiras 24 h, contra a mediana da semana anterior às 11:30."},
     {"id": "reel-teste", "dias": ["2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-10"], "hora": "18:40", "nota": "De 3 a 6/11 o Reel de teste também é o Reel extra da meta de seguidores de novembro (11 Reels na semana C): mais uma chance por dia de chegar a quem não segue, ao custo de um áudio a mais (cena_1b). Em 3/11 (Dicionário com o Paulo), o gancho B é de texto, então o teste compara com rosto e sem rosto.", "mede": "Views em 72 h do Reel de teste (só não seguidores, gancho B) contra as views de não seguidores do Reels normal do mesmo dia (print do Insights do Reel). Sai antes do Reels das 19:00 porque o Instagram corta o alcance de Reel de teste com conteúdo já postado. Gancho B que ganhar vira o molde de gancho."},
@@ -603,25 +603,23 @@
       "dia": "2026-12-30",
       "pilar": "deck",
       "rosto": true,
-      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 1, no lugar do pilar de quarta.",
-      "tema": "O deck que vocês escolheram, capítulo 1: o caminho do deck da Grist (resultado da enquete dos Stories de 27/12: Reanimação ou Exército de insetos)",
+      "motivo": "Série \"o deck da Grist\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026; ajuste dele às 6h40: o deck já está definido, então a série conta a história da construção, sem enquete). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). A decklist e as cartas vêm do Paulo; sem a lista, peça a ele antes de escrever. Capítulo 1, no lugar do pilar de quarta.",
+      "tema": "O deck da Grist, capítulo 1: por que a Grist e qual é o plano do deck (a mecânica que o Paulo escolheu)",
       "material": [
-        "Resultado da enquete: o Paulo manda o print na segunda 28/12; sem print, pergunte a ele antes de escrever.",
         "Grist (Scryfall): fora do campo é criatura Inseto 1/1, por isso pode ser comandante; +1 cria Inseto 1/1 e mói 1 (repete se moer Inseto); −2 sacrifica uma criatura para destruir criatura ou planeswalker; −5 cada oponente perde vida igual às criaturas no seu cemitério.",
-        "Reanimação: o +1 enche o cemitério e o −5 conta as criaturas de lá. Exército de insetos: cada Inseto moído vira outro token e mais lealdade."
+        "Liga com a votação dos 1.000: vocês escolheram inseto, a Grist venceu, e o deck nasceu daí."
       ],
-      "sugestao": "Rosto na cena 1 com o resultado (\"Vocês escolheram...\"), 2 ou 3 cenas do que isso muda no deck, e rosto no fim com a próxima enquete (domingo nos Stories).",
+      "sugestao": "Rosto na cena 1 (\"Vocês escolheram inseto. Este é o deck que eu montei com ela.\"), 2 ou 3 cenas do plano do deck e rosto no fim com o que vem no capítulo 2.",
       "cuidado": "Roteiro em tópicos nas cenas de rosto. Arte: a Grist de Modern Horizons 2 (Yongjae Choi)."
     },
     {
       "dia": "2027-01-06",
       "pilar": "deck",
       "rosto": true,
-      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 2.",
-      "tema": "O deck que vocês escolheram, capítulo 2: a carta-chave (resultado da enquete de 3/1)",
+      "motivo": "Série \"o deck da Grist\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026; ajuste dele às 6h40: o deck já está definido, então a série conta a história da construção, sem enquete). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). A decklist e as cartas vêm do Paulo; sem a lista, peça a ele antes de escrever.",
+      "tema": "O deck da Grist, capítulo 2: as cartas-chave do deck e o que cada uma faz com a Grist",
       "material": [
-        "As duas cartas da enquete e o resultado: o Paulo manda o print na segunda 4/1.",
-        "Mostre como a carta-chave conversa com a Grist (uma jogada, na mesa vista de cima, se for combo)."
+        "Três a cinco cartas da decklist do Paulo, cada uma com a jogada que faz com a Grist; combo na mesa vista de cima, se houver."
       ],
       "cuidado": "Conferir a carta no Scryfall e o preço na LigaMagic do dia, se citar preço."
     },
@@ -629,21 +627,20 @@
       "dia": "2027-01-13",
       "pilar": "deck",
       "rosto": true,
-      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 3.",
-      "tema": "O deck que vocês escolheram, capítulo 3: o nome do deck e o que falta comprar (resultado da enquete de 10/1)",
+      "motivo": "Série \"o deck da Grist\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026; ajuste dele às 6h40: o deck já está definido, então a série conta a história da construção, sem enquete). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). A decklist e as cartas vêm do Paulo; sem a lista, peça a ele antes de escrever.",
+      "tema": "O deck da Grist, capítulo 3: montando o deck de verdade, o que já tinha, o que comprou e quanto custou",
       "material": [
-        "Nome vencedor: o Paulo manda o print na segunda 11/1.",
-        "Lista do que falta: o Paulo confirma o que já tem; preço na LigaMagic do dia, em reais."
+        "O Paulo confirma o que já tinha e o que comprou; preço na LigaMagic do dia, em reais."
       ]
     },
     {
       "dia": "2027-01-20",
       "pilar": "deck",
       "rosto": true,
-      "motivo": "Série \"o deck que vocês escolheram\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). Capítulo 4 (último da janela).",
-      "tema": "O deck que vocês escolheram, capítulo 4: o deck pronto e como ele joga (ou, se ainda não estiver pronto, o que já chegou)",
+      "motivo": "Série \"o deck da Grist\" (experimento de formato de 28/12/2026 a 26/1/2027, aprovado pelo Paulo em 20/12/2026; ajuste dele às 6h40: o deck já está definido, então a série conta a história da construção, sem enquete). Deck de Commander multiplayer do Paulo com a Grist, the Hunger Tide (a cópia dele é a de Modern Horizons 2: imagens da carta dele usam essa versão). A decklist e as cartas vêm do Paulo; sem a lista, peça a ele antes de escrever.",
+      "tema": "O deck da Grist, capítulo 4: o deck pronto e como ele joga",
       "material": [
-        "Decklist: o Paulo manda quando montar. A enquete de 17/1 decide o que a primeira partida vai mostrar."
+        "Decklist final do Paulo; o plano em 3 passos e a jogada que ganha."
       ],
       "sugestao": "Formato Deck em 40 segundos (até 45 s): o comandante, o plano em 3 passos e a jogada que ganha."
     },
@@ -690,6 +687,56 @@
         "Leia experimento.todamesaLore antes de escrever e acrescente o que este episódio criou."
       ],
       "cuidado": "Roteiro em tópicos; o Paulo atua os personagens."
+    },
+    {
+      "dia": "2027-01-05",
+      "pilar": "lore",
+      "motivo": "Aquecimento de Nauctis: The Sunken Realm (lançamento 5/2/2027, pré-lançamento 29/1 a 4/2; história oficial começa em 4/1). Pedido do Paulo em 20/12/2026 (6h40): construir o lore e a referência à coleção antes da estreia, com o tema esquentando até fevereiro; plano em claude/nauctis-aquecimento-janeiro-plano.md (projeto). FATO só com anúncio da Wizards ou duas fontes; a mecânica e o texto da Abyssal Lotus: conferir no Scryfall ou na galeria oficial antes de citar; \"sem criaturas voadoras\" é RUMOR até a galeria. No lugar do Dicionário de terça (a fila anda uma semana).",
+      "tema": "Nauctis em 1 minuto: o plano debaixo d'água, os cinco deuses-baleia e o ser que está acordando",
+      "material": [
+        "História oficial no DailyMTG a partir de 4/1/2027 (use o primeiro capítulo).",
+        "Setting (Wizards, First Look de 13/11/2026; Card Kingdom, 17/12/2026): plano todo submerso, sem terra firme; impérios de tritões com fortalezas na superfície onde se respira; cinco deuses-baleia guardam as correntes e a magia com os \"godsongs\"; dois reinos submersos em conflito quando um ser que dorme há eras começa a acordar."
+      ],
+      "cuidado": "Só arte oficial (Scryfall ou galeria da Wizards), com crédito."
+    },
+    {
+      "dia": "2027-01-07",
+      "pilar": "top5",
+      "motivo": "Aquecimento de Nauctis: The Sunken Realm (lançamento 5/2/2027, pré-lançamento 29/1 a 4/2; história oficial começa em 4/1). Pedido do Paulo em 20/12/2026 (6h40): construir o lore e a referência à coleção antes da estreia, com o tema esquentando até fevereiro; plano em claude/nauctis-aquecimento-janeiro-plano.md (projeto). FATO só com anúncio da Wizards ou duas fontes; a mecânica e o texto da Abyssal Lotus: conferir no Scryfall ou na galeria oficial antes de citar; \"sem criaturas voadoras\" é RUMOR até a galeria.",
+      "tema": "As Lotus de Magic, da Black Lotus à Abyssal Lotus",
+      "material": [
+        "Gancho: a carta mais cara da LigaFest (Reel de 14/12) era uma Black Lotus da edição de 30 anos, que nem pode ser jogada; a Abyssal Lotus de Nauctis pode.",
+        "Abyssal Lotus: carta-destaque de Nauctis, versão submarina da Black Lotus (ICv2; Spell Armory); a versão textless raised foil só sai em Collector Booster (SSBCrack). Conferir texto e mecânica antes.",
+        "Outras Lotus para a lista (conferir no Scryfall e se são legais no Commander): Black Lotus (proibida no Commander), Lotus Petal, Gilded Lotus, Lotus Bloom, Lotus Field, Jeweled Lotus (proibida no Commander desde 2024; confira)."
+      ]
+    },
+    {
+      "dia": "2027-01-16",
+      "pilar": "qualentra",
+      "motivo": "Aquecimento de Nauctis: The Sunken Realm (lançamento 5/2/2027, pré-lançamento 29/1 a 4/2; história oficial começa em 4/1). Pedido do Paulo em 20/12/2026 (6h40): construir o lore e a referência à coleção antes da estreia, com o tema esquentando até fevereiro; plano em claude/nauctis-aquecimento-janeiro-plano.md (projeto). FATO só com anúncio da Wizards ou duas fontes; a mecânica e o texto da Abyssal Lotus: conferir no Scryfall ou na galeria oficial antes de citar; \"sem criaturas voadoras\" é RUMOR até a galeria. Só se os comandantes dos precons já tiverem sido mostrados até 14/1; senão, avise o Paulo e o tema vai para 23/1.",
+      "tema": "Os 4 decks de Commander de Nauctis: qual combina com você?",
+      "material": [
+        "Decks (Wizards, First Look; várias lojas): Merfolk Regiment, Terrors of the Abyss, Blood in the Water e Seal the Deal, US$ 49,99 cada. Cores pelo vazamento de 12/11 (Sussurro de 13/11): Terrors of the Abyss azul, preto e verde; Blood in the Water azul e vermelho; Merfolk Regiment branco, azul e verde; Seal the Deal vermelho e branco. Confirmar cores e comandantes na Wizards."
+      ]
+    },
+    {
+      "dia": "2027-01-25",
+      "pilar": "debate",
+      "motivo": "Aquecimento de Nauctis: The Sunken Realm (lançamento 5/2/2027, pré-lançamento 29/1 a 4/2; história oficial começa em 4/1). Pedido do Paulo em 20/12/2026 (6h40): construir o lore e a referência à coleção antes da estreia, com o tema esquentando até fevereiro; plano em claude/nauctis-aquecimento-janeiro-plano.md (projeto). FATO só com anúncio da Wizards ou duas fontes; a mecânica e o texto da Abyssal Lotus: conferir no Scryfall ou na galeria oficial antes de citar; \"sem criaturas voadoras\" é RUMOR até a galeria. No lugar da História de segunda (o Debate de domingo 24/1 é episódio do Toda mesa).",
+      "tema": "God Pack: 1 em 1.000 boosters. Vale caçar?",
+      "material": [
+        "God Packs (Wizards; SSBCrack, Hype Gamer Gear): cerca de 1 em 1.000 Play Boosters e 1 em 300 Collector Boosters; só raras, míticas e arte alternativa, com uma carta comemorativa; vão continuar nas próximas coleções."
+      ],
+      "cuidado": "Debate sem tomar lado."
+    },
+    {
+      "dia": "2027-01-30",
+      "pilar": "qualentra",
+      "motivo": "Aquecimento de Nauctis: The Sunken Realm (lançamento 5/2/2027, pré-lançamento 29/1 a 4/2; história oficial começa em 4/1). Pedido do Paulo em 20/12/2026 (6h40): construir o lore e a referência à coleção antes da estreia, com o tema esquentando até fevereiro; plano em claude/nauctis-aquecimento-janeiro-plano.md (projeto). FATO só com anúncio da Wizards ou duas fontes; a mecânica e o texto da Abyssal Lotus: conferir no Scryfall ou na galeria oficial antes de citar; \"sem criaturas voadoras\" é RUMOR até a galeria. Na semana do pré-lançamento, quando o tema está mais quente. Só com a galeria completa publicada; senão, avise o Paulo.",
+      "tema": "As cartas de Nauctis que vão entrar nos decks de Commander",
+      "material": [
+        "Galeria completa (Wizards) e as primeiras listas de EDHREC; preço na LigaMagic do dia, se citar."
+      ]
     },
     {
       "dia": "2026-11-25",
