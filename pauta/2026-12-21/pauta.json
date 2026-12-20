@@ -80,13 +80,13 @@
         },
         {
           "cena": "Cena 2, uns 4 s",
-          "tela": "2006, a primeira Bolo indestrutível que te dá 7 de dano US$ 199,01 (R$ 1.130,52)",
+          "tela": "2006, a primeira Bolo indestrutível que te dá 7 de dano R$ 1.299,00 (LigaMagic)",
           "fala": "A primeira, de 2006: um bolo indestrutível que te dá 7 de dano."
         },
         {
           "cena": "Cena 3, uns 5 s",
-          "tela": "2007, a mais cara O Gifts Ungiven ao contrário: busca no deck do oponente US$ 398,15 (R$ 2.261,77)",
-          "fala": "Em 2007, Gifts Given. A foil passa de 398 dólares, uns 2.260 reais."
+          "tela": "2007, a mais cara O Gifts Ungiven ao contrário: busca no deck do oponente R$ 2.799,00 (LigaMagic)",
+          "fala": "Em 2007, Gifts Given. Na LigaMagic, custa uns 2.800 reais."
         },
         {
           "cena": "Cena 4, uns 5 s",
@@ -125,7 +125,7 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Carta de Magic de Natal: todo ano a Wizards cria uma que você não pode jogar no Commander. Começou em 2006 com o Fruitcake Elemental, a de 2007 (Gifts Given) é a mais cara no Scryfall e a de 2026 é a Feldon's Candy Cane, em que o token de comida pode ser bala de verdade.\n\nSe valesse no Commander, qual você jogaria? Fruitcake, Gifts Given ou a Candy Cane?\n\nFontes: Wizards, mtg.wiki e Scryfall. Mais em fontedemana.com.br\nReais pela cotação de 18 dez (Banco Central, PTAX). Valor de mercado não é valor de venda.\n\n#natal #commander #mtg"
+          "texto": "Carta de Magic de Natal: todo ano a Wizards cria uma que você não pode jogar no Commander. Começou em 2006 com o Fruitcake Elemental, a de 2007 (Gifts Given) é a mais cara e sai por R$ 2.799,00 na LigaMagic e a de 2026 é a Feldon's Candy Cane, em que o token de comida pode ser bala de verdade.\n\nSe valesse no Commander, qual você jogaria? Fruitcake, Gifts Given ou a Candy Cane?\n\nFontes: Wizards, mtg.wiki, Scryfall e LigaMagic. Mais em fontedemana.com.br\nValor de mercado não é valor de venda.\n\n#natal #commander #mtg"
         },
         {
           "rotulo": "Comentário fixado",
