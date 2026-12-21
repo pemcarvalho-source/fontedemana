@@ -1,0 +1,58 @@
+{
+  "data": "2026-12-22",
+  "pilar": "dicionario",
+  "item": null,
+  "tema": "Dicionário do Commander #14: o que é gift, o presente para o oponente",
+  "cartas": ["Into the Flood Maw", "Starfall Invocation", "Long River's Pull"],
+  "fx": "Valores em reais pela cotação de 18 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Dicionário #14", "kicker": "Especial de Natal",
+             "titulo": "\"Toma, um <b>presente</b> pra você\"",
+             "sub": "No Commander, essa frase tem nome: <b>gift</b>. E quase todo mundo erra a parte mais importante.",
+             "arte": "pauta/2026-12-22/tiktok/arte.jpg", "credito": "Arte: Into the Flood Maw, Danny Schwartz (Bloomburrow)"},
+    "cartoes": [
+      {"cor": "G", "titulo": "O que é gift",
+       "itens": [
+         {"cor": "G", "html": "Ao conjurar a mágica, você pode <b>escolher um oponente</b>. É um custo extra, e é opcional."},
+         {"cor": "G", "html": "Ele ganha o presente <b>antes</b> do resto do efeito."},
+         {"cor": "G", "html": "Em troca, a sua mágica fica <b>mais forte</b>."}
+       ],
+       "nota": {"rotulo": "Desde", "texto": "Bloomburrow, em 2024. São 27 cartas, e 25 valem no Commander."},
+       "fonte": "Fonte: Regras Abrangentes 702.174 e Scryfall"},
+      {"cor": "G", "titulo": "Os 6 presentes",
+       "itens": [
+         {"cor": "G", "html": "<b>Carta, comida ou tesouro</b>: o oponente compra uma carta ou cria a ficha."},
+         {"cor": "U", "html": "<b>Peixe 1/1</b>: a ficha entra virada, então não bloqueia de cara."},
+         {"cor": "R", "html": "<b>Polvo 8/8 ou turno extra</b>: só nos decks prontos de Commander de Bloomburrow."}
+       ],
+       "fonte": "Fonte: rulings de Bloomburrow, Scryfall"},
+      {"cor": "U", "titulo": "Sem presente e com presente", "carta": "pauta/2026-12-22/original/carta-1.jpg",
+       "itens": [
+         {"cor": "U", "html": "<b>Sem presente</b>: uma criatura de um oponente volta para a mão."},
+         {"cor": "U", "html": "<b>Com o peixe</b>: volta qualquer permanente que não seja terreno. Está em <b>mais de 225 mil decks</b>."}
+       ],
+       "fx": "US$ 2,71 (R$ 15,39) pela cotação de 18 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"},
+      {"cor": "W", "titulo": "O presente que salva o seu lado", "carta": "pauta/2026-12-22/original/carta-2.jpg",
+       "itens": [
+         {"cor": "W", "html": "<b>Sem presente</b>: destrói todas as criaturas."},
+         {"cor": "W", "html": "<b>Dando uma carta</b>: uma criatura sua que morreu nessa limpeza volta para o campo."}
+       ],
+       "fx": "US$ 0,90 (R$ 5,11) pela cotação de 18 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "R", "titulo": "Os 2 erros mais comuns",
+       "itens": [
+         {"cor": "R", "html": "<b>Anularam a mágica?</b> O presente não chega. Ele só vem quando a mágica resolve."},
+         {"cor": "U", "html": "<b>O presente vai para um, o alvo pode ser de outro.</b> Escolher o oponente não é mirar nele."}
+       ],
+       "nota": {"rotulo": "Na mesa", "texto": "dê o peixe para quem está perdendo e devolva o comandante de quem está ganhando."},
+       "fonte": "Fonte: Regras Abrangentes 702.174 e rulings, Scryfall"}
+    ],
+    "cta": {"pergunta": "Você daria um <b>presente</b> ao oponente para a sua mágica ficar mais forte?",
+            "quando": "Daria sempre, só se valer muito ou nunca?",
+            "salvar": "Salve para mostrar na mesa quando alguém oferecer um presente"}
+  },
+  "legenda": "Carta de Magic no Commander: você sabe o que é gift, o presente para o oponente?\n\nEspecial de Natal do Dicionário do Commander #14. Gift (presentear) chegou em Bloomburrow, em 2024. Ao conjurar a mágica, você escolhe um oponente, ele ganha um presente (carta, comida, tesouro, peixe e até turno extra) e a sua mágica fica mais forte. Into the Flood Maw, em mais de 225 mil decks no EDHREC, devolve qualquer permanente que não seja terreno quando você dá o peixe. Starfall Invocation limpa a mesa e, com o presente, traz uma criatura sua de volta.\n\nOs dois erros mais comuns: se anularem a mágica, o presente não chega; e o presente vai para um oponente, mas o alvo pode ser de outro.\n\nVocê daria um presente ao oponente? Sempre, só se valer muito ou nunca?\n\nFontes: Regras Abrangentes 702.174, rulings do Scryfall e EDHREC. Mais em fontedemana.com.br\n\n#gift #commander #mtg",
+  "threads": {"texto": "Dar carta de presente pro oponente no Commander divide a mesa.\n\nTem quem ache jogada de mestre: um peixinho 1/1 pra quem está perdendo e o comandante de quem está ganhando volta pra mão.\n\nE tem quem ache que presente pro oponente sempre volta pra te morder. A carta que você deu hoje é a resposta que ele tem amanhã.\n\nNa sua mesa, você já deu presente pro oponente e se arrependeu?", "obs": "Se quiser enquete: Dou sempre, Só se valer muito, Nunca dou"},
+  "enquete": {"pergunta": "Você daria um presente ao oponente para a sua mágica ficar mais forte?", "opcoes": ["Daria", "Nunca"]}
+}

@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-22",
+ "pilar": "dicionario",
+ "tema": "Dicionário do Commander #14: o que é gift, o presente para o oponente",
+ "item": null,
+ "arte": "pauta/2026-12-22/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-22/tiktok/carta.jpg",
+ "credito": "Arte: Into the Flood Maw, Danny Schwartz (Bloomburrow)",
+ "fx": "Reais pela cotação de 18 dez (Banco Central, PTAX)",
+ "legenda": "Carta de Magic com presente para o oponente: você sabe o que é gift no Commander?\n\nEspecial de Natal do Dicionário do Commander. Gift (presentear) é a palavra-chave de Bloomburrow: ao conjurar, você escolhe um oponente, ele ganha um presente e a sua mágica fica mais forte. Into the Flood Maw dá um peixe 1/1 e devolve qualquer permanente que não seja terreno. O erro mais comum: se anularem a mágica, ninguém ganha nada.\n\nVocê daria um presente ao oponente para a sua mágica ficar mais forte?\n\nFontes: Regras Abrangentes 702.174, rulings do Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 18 dez (Banco Central, PTAX).\n\n#gift #commander #mtg",
+ "comentario": "Você daria um presente ao oponente para a sua mágica ficar mais forte? Ou presente é só no Natal? Toda terça tem um termo novo do Dicionário do Commander.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Dicionário #14",
+   "kicker": "Dicionário de Natal",
+   "titulo": "\"Toma, um presente pra você\"",
+   "sub": "Na mesa de Commander, isso quer dizer alguma coisa",
+   "narracao": "Toma, um presente pra você. Sabe o que isso quer dizer?",
+   "gravar": "Estende uma carta virada para baixo para a câmera, como quem oferece um presente, com cara de quem está tramando alguma coisa.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "texto",
+   "cor": "G",
+   "kicker": "Gift, o presente de Bloomburrow",
+   "titulo": "Você dá, a mágica fica mais forte",
+   "sub": "Ao conjurar, você escolhe um oponente. Ele ganha o presente primeiro",
+   "rodape": "Carta, comida, tesouro, peixe e até turno extra",
+   "narracao": "É gift: você dá algo a um oponente e a sua mágica fica mais forte.",
+   "arte": "pauta/2026-12-22/tiktok/arte-2.jpg",
+   "credito": "Arte: Starfall Invocation, Rob Rey (Bloomburrow)",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "carta",
+   "cor": "U",
+   "chip": "Exemplo",
+   "kicker": "Em mais de 225 mil decks",
+   "carta": "pauta/2026-12-22/tiktok/carta-1.jpg",
+   "valor": "US$ 2,71",
+   "real": "(R$ 15,39)",
+   "sub": "Com o peixe, volta qualquer permanente sem ser terreno",
+   "fonte": "EDHREC e Scryfall, dez 2026",
+   "narracao": "Sem presente, volta uma criatura. Com um peixe de presente, volta tudo que não for terreno.",
+   "segundos": 6.5
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "O truque do Commander",
+   "titulo": "O presente vai para um, o alvo é outro",
+   "sub": "O peixe vai para quem está perdendo, o comandante que volta é de quem está ganhando",
+   "narracao": "O truque: o peixe vai para um oponente, e o alvo pode ser de outro.",
+   "arte": "pauta/2026-12-22/tiktok/arte-4.jpg",
+   "credito": "Arte: Into the Flood Maw, Danny Schwartz (Bloomburrow)",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "O erro mais comum",
+   "titulo": "Anularam? Ninguém ganha presente",
+   "sub": "O presente só chega quando a mágica resolve, antes do resto do efeito",
+   "narracao": "Erro comum: anularam a mágica, o presente não chega.",
+   "arte": "pauta/2026-12-22/tiktok/arte-5.jpg",
+   "credito": "Arte: Long River's Pull, Raph Lomotan (Bloomburrow)",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "E na sua mesa?",
+   "titulo": "Daria presente ao oponente?",
+   "sub": "Daria ou nunca?",
+   "narracao": "E você, daria presente pro oponente?",
+   "gravar": "Segura a carta na mão, olha para ela, depois para a câmera e encolhe os ombros com um sorriso.",
+   "segundos": 2.8
+  }
+ ]
+}

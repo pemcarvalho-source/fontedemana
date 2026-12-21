@@ -18,6 +18,97 @@
         "Sticker de Enquete com Daria e Nunca.",
         "Fundo: a arte de uma carta com Gift do Dicionário do dia."
       ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-21",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar o vídeo de amanhã (você aparece)",
+      "oQue": "Dicionário do Commander #14, especial de Natal: gift, o presente para o oponente. Você aparece na cena 1 e na cena 6; nas outras, só a voz.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (referência)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-22/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, rosto, uns 5 s",
+          "tela": "Toma, um presente pra você",
+          "fala": "Toma, um presente pra você. Sabe o que isso quer dizer?",
+          "como": "Rosto: Estende uma carta virada para baixo para a câmera, como quem oferece um presente, com cara de quem está tramando alguma coisa."
+        },
+        {
+          "cena": "Cena 2, só a voz, uns 6 s",
+          "tela": "Você dá, a mágica fica mais forte",
+          "fala": "É gift: você dá algo a um oponente e a sua mágica fica mais forte.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 3, só a voz, uns 6 s",
+          "tela": "Into the Flood Maw: Com o peixe, volta qualquer permanente sem ser terreno",
+          "fala": "Sem presente, volta uma criatura. Com um peixe de presente, volta tudo que não for terreno.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 4, só a voz, uns 6 s",
+          "tela": "O presente vai para um, o alvo é outro",
+          "fala": "O truque: o peixe vai para um oponente, e o alvo pode ser de outro.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 5, só a voz, uns 4 s",
+          "tela": "Anularam? Ninguém ganha presente",
+          "fala": "Erro comum: anularam a mágica, o presente não chega.",
+          "como": "Só a voz: pode gravar em vídeo ou áudio"
+        },
+        {
+          "cena": "Cena 6, rosto, uns 3 s",
+          "tela": "Daria presente ao oponente?",
+          "fala": "E você, daria presente pro oponente?",
+          "como": "Rosto: Segura a carta na mão, olha para ela, depois para a câmera e encolhe os ombros com um sorriso."
+        }
+      ],
+      "passos": [
+        "Celular na vertical, câmera da frente, na altura dos olhos, a um braço de distância.",
+        "Rosto no meio da tela, com um palmo de espaço acima da cabeça: o título entra no alto, acima dela.",
+        "Luz de frente (de frente para a janela) e fundo arrumado; a estante de cartas é ótima.",
+        "Desligue o Vídeo HDR (Ajustes, Câmera, Gravar Vídeo) para as cores não lavarem.",
+        "Um vídeo por cena, falando para a câmera, com meio segundo de silêncio antes e depois; nomeie cena_1, cena_2... e mande todos juntos.",
+        "Nas cenas sem rosto, só a voz conta: pode gravar em vídeo ou só o áudio.",
+        "Tenha uma carta qualquer na mão para as cenas 1 e 6 (vale uma de Bloomburrow, se tiver).",
+        "Mande os vídeos ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"vídeos do TikTok de 2026-12-22\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Dicionário #14, o que é gift",
+      "oQue": "Dicionário do Commander de Natal: gift, o presente que você dá ao oponente para a sua mágica ficar mais forte, com Into the Flood Maw de exemplo e o erro mais comum.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok",
+          "url": "https://fontedemana.com.br/pauta/2026-12-22/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic com presente para o oponente: você sabe o que é gift no Commander?\n\nEspecial de Natal do Dicionário do Commander. Gift (presentear) é a palavra-chave de Bloomburrow: ao conjurar, você escolhe um oponente, ele ganha um presente e a sua mágica fica mais forte. Into the Flood Maw dá um peixe 1/1 e devolve qualquer permanente que não seja terreno. O erro mais comum: se anularem a mágica, ninguém ganha nada.\n\nVocê daria um presente ao oponente para a sua mágica ficar mais forte?\n\nFontes: Regras Abrangentes 702.174, rulings do Scryfall e EDHREC. Mais em fontedemana.com.br\nReais pela cotação de 18 dez (Banco Central, PTAX).\n\n#gift #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você daria um presente ao oponente para a sua mágica ficar mais forte? Ou presente é só no Natal? Toda terça tem um termo novo do Dicionário do Commander."
+        }
+      ],
+      "passos": [
+        "Postar com som em alta entre 15% e 20% de volume, escolhido na biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixar o comentário logo depois de postar.",
+        "Se os vídeos da gravação não chegarem, postar o vídeo mudo com música em alta."
+      ]
     }
   ]
 }
