@@ -19,7 +19,8 @@
    "sub": "Todo dezembro, há 20 anos, a Wizards cria uma",
    "caixa": "topo",
    "narracao": "É isso aí, pessoal, chegou mais um Natal e, como em todo Natal, a Wizards lança uma carta. É uma carta comemorativa, mas que não pode ser jogada no Commander.",
-   "gravar": "Você olhando para a câmera, com a decoração de Natal atrás, abrindo o tema"
+   "gravar": "Você olhando para a câmera, com a decoração de Natal atrás, abrindo o tema",
+   "segundos": 11.7
   },
   {
    "tipo": "carta",
@@ -30,7 +31,7 @@
    "sub": "Bolo indestrutível que te dá 7 de dano",
    "fonte": "LigaMagic, dez 2026",
    "narracao": "A primeira é de 2006, um bolo indestrutível que te dá 7 de dano.",
-   "segundos": 5.4
+   "segundos": 5.8
   },
   {
    "tipo": "carta",
@@ -38,10 +39,10 @@
    "kicker": "2007, a mais cara",
    "carta": "pauta/2026-12-21/tiktok/carta-2.jpg",
    "valor": "R$ 2.799,00",
-   "sub": "O Gifts Ungiven ao contrário: busca no deck do oponente",
+   "sub": "Gifts Given: você busca 4 cartas no deck do oponente",
    "fonte": "LigaMagic, dez 2026",
    "narracao": "Em 2007, uma mágica instantânea chamada Gifts Given. Na LigaMagic, uns 2.800 reais.",
-   "segundos": 4.3
+   "segundos": 5.4
   },
   {
    "tipo": "carta",
@@ -51,7 +52,7 @@
    "sub": "Homenagem à Feldon's Cane, de 1994",
    "fonte": "Wizards e Scryfall, dez 2026",
    "narracao": "A de 2026 homenageia a Feldon's Cane.",
-   "segundos": 5.8
+   "segundos": 3.2
   },
   {
    "tipo": "texto",
@@ -61,7 +62,8 @@
    "sub": "Carta saiu do cemitério, vem comida. E pode ser bala!",
    "narracao": "Gera um token de comida que você sacrifica comendo ele. Uma piada, obviamente.",
    "arte": "pauta/2026-12-21/tiktok/arte.jpg",
-   "credito": "Arte: Feldon's Candy Cane, Chuck Lukacs (Holiday 2026)"
+   "credito": "Arte: Feldon's Candy Cane, Chuck Lukacs (Holiday 2026)",
+   "segundos": 5.4
   },
   {
    "tipo": "texto",
@@ -72,7 +74,7 @@
    "narracao": "Essas cartas são presentes para lojas e parceiros. Vêm com uma borda prateada ou uma bolota. Portanto, você não vai achar em nenhuma busca de Commander.",
    "arte": "pauta/2026-12-21/tiktok/arte-5.jpg",
    "credito": "Arte: Cheer, Alexandr Leskinen (Holiday 2025)",
-   "segundos": 5.8,
+   "segundos": 10.2,
    "rodape": "Por isso nenhuma busca de Commander acha essas cartas"
   },
   {
@@ -82,7 +84,7 @@
    "titulo": "Qual você jogaria?",
    "destaque": "@fontedemana",
    "narracao": "E aí, se valesse, qual você jogaria no seu deck?",
-   "segundos": 2.5
+   "segundos": 4.3
   }
  ],
  "rostoGravado": true
