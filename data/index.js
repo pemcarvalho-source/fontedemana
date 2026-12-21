@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Generous Gift",
   "Ghostly Prison",
   "Kaalia of the Vast",
   "Princess Irulan Corrino",
@@ -75,6 +76,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 77,
+   "date": "2026-12-21",
+   "dateLabel": "Segunda-feira, 21 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "U"
+  },
   {
    "n": 76,
    "date": "2026-12-20",
@@ -282,13 +290,6 @@ window.MANA_POOL_INDEX = {
    "n": 47,
    "date": "2026-11-21",
    "dateLabel": "Sábado, 21 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "G"
-  },
-  {
-   "n": 46,
-   "date": "2026-11-20",
-   "dateLabel": "Sexta, 20 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "G"
   }
