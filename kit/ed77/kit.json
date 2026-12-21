@@ -1,0 +1,102 @@
+{
+ "n": 77,
+ "data": "21 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "titulo": "Semana do Natal, Generous Gift no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. O presente do dia destrói <b>qualquer permanente</b> e deixa um Elefante 3/3 no lugar.",
+   "credito": "Arte: Snowfall, Phil Foglio"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "A", "html": "<b>23 dez</b>: últimos dias dos precons de <i>Warhammer 40.000</i> e <i>Fallout</i> na loja do Magic Online."},
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 284,04) em lacrado."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards, WPN e MTGO. Reais: PTAX de 18 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Generous Gift",
+   "habilidades": [
+    {"rotulo": "Remove qualquer coisa", "texto": "Criatura, artefato, encantamento, planeswalker e até terreno, por três manas."},
+    {"rotulo": "Velocidade de resposta", "texto": "É instantânea: use no fim do turno do oponente ou em resposta a uma ativação."},
+    {"rotulo": "O presente do elefante", "texto": "O dono da permanente destruída ganha uma ficha de Elefante 3/3."}
+   ],
+   "extra": "Em <b>1,02 milhão de decks</b> no EDHREC, 20% dos que podem jogar. US$ 1,60 (R$ 9,09) no Scryfall. Reais: PTAX de 18 dez",
+   "credito": "Ilustração de Kev Walker"
+  },
+  "ban": {
+   "numero": "77",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Semana do Natal, Generous Gift no Topdeck",
+   "pilulas": ["Sem fato novo", "Presente de Natal", "Generous Gift"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "23 dez: Warhammer 40.000 e Fallout saem da loja do Magic Online.",
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards, WPN e MTGO"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Generous Gift</b> destrói qualquer permanente.",
+    "O oponente ganha um Elefante 3/3 de presente.",
+    "Está em 1,02 milhão de decks no EDHREC."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic que é presente de Natal e remoção ao mesmo tempo, e a agenda das próximas semanas: segunda calma, sem fato novo confirmado.\n\nEm 23 de dezembro os precons de Warhammer 40.000 e Fallout saem da loja do Magic Online. Em 8 de janeiro chega ao Brasil o Sol Ring foil de brinde para quem gastar US$ 50,00 (R$ 284,04) em lacrado. Em 5 de fevereiro Nauctis chega às lojas com quatro precons de Commander, e em 8 de março sai a próxima atualização do Commander.\n\nNo Topdeck do Dia, Generous Gift. Por três manas, destrói qualquer permanente: criatura, artefato, encantamento, planeswalker ou terreno. Em troca, o dono dela ganha uma ficha de Elefante 3/3. Está em 1,02 milhão de decks no EDHREC, 20% dos que podem jogar, e sai a US$ 1,60 (R$ 9,09) no Scryfall, na versão original de Modern Horizons.\n\nPega no pulo: se o alvo sair da mesa antes de ela resolver, ninguém ganha o elefante. Se o alvo for indestrutível e ficar, o elefante vem mesmo assim.\n\nNa sua mesa, um elefante 3/3 é preço justo para tirar a melhor peça do oponente?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Snowfall, Phil Foglio. Topdeck: Generous Gift, Kev Walker.\n\nValores em reais pela cotação de 18 dez (Banco Central, PTAX).\n\n#generousgift #commander #mtg",
+  "legendaVideo": "Commander e Magic na semana do Natal: nenhum fato novo confirmado, e a agenda segue com Nauctis em 5 de fevereiro e a atualização do Commander em 8 de março.\n\nNo Topdeck, Generous Gift, que destrói qualquer permanente e deixa um Elefante 3/3 de presente para o oponente. Está em 1,02 milhão de decks no EDHREC.\n\nQual foi a peça mais cara que você já tirou da mesa com uma remoção dessas?\n\nTudo em fontedemana.com.br\n\n#generousgift #commander #mtg",
+  "threadsPost": "Semana do Natal e segunda calma no Commander, sem fato novo confirmado. No Topdeck, Generous Gift: por três manas destrói qualquer permanente, e o dono ganha um Elefante 3/3 de presente. Está em 1,02 milhão de decks no EDHREC e sai a US$ 1,60 (R$ 9,09) no Scryfall. Na sua mesa, o elefante é preço justo? fontedemana.com.br\n\nValores em reais pela cotação de 18 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Segunda calma no Commander, sem fato novo confirmado. A atualização de 14 de dezembro, os preços, o Secret Lair de Duna nas lojas e a série Planeswalker seguem sem novidade.",
+   "Na agenda: em 23 de dezembro Warhammer 40.000 e Fallout saem da loja do Magic Online. Em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.",
+   "No Topdeck da semana do Natal, Generous Gift, de Modern Horizons. Por três manas, destrói qualquer permanente, até terreno. O dono dela ganha uma ficha de Elefante 3/3 de presente.",
+   "Pega no pulo: se o alvo sair da mesa antes de ela resolver, ninguém ganha o elefante. Generous Gift está em 1,02 milhão de decks no EDHREC e sai a US$ 1,60 (R$ 9,09) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 18 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Generous Gift está em 1,02 milhão de decks no EDHREC. Ela tira qualquer coisa da mesa, mas deixa um Elefante 3/3 com o oponente. Uns acham o melhor negócio do branco, outros dizem que o elefante volta para morder. Na sua mesa, qual foi a peça mais cara que você já trocou por um elefante?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Dia sem fato novo confirmado de Commander. A edição sai só com agenda e Topdeck.",
+  "storyPergunta": "Generous Gift: qual peça você já trocou por um elefante?",
+  "enquete": {
+   "pergunta": "Elefante 3/3 para tirar a melhor peça do oponente?",
+   "opcoes": ["Preço justo", "Caro demais"]
+  }
+ }
+}
