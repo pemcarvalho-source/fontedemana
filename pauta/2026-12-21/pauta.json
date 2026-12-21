@@ -1,6 +1,8 @@
 {
   "data": "2026-12-21",
-  "fx": "Valores em reais pela cotação de 18 dez (Banco Central, PTAX).",
+  "fx": "Valores em reais pela cotação de 18 dez, US$ 1 = R$ 5,6807 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "natal-stories",
@@ -60,65 +62,14 @@
       ]
     },
     {
-      "id": "gravacao",
-      "dia": "2026-12-20",
-      "hora": "19:15",
-      "rede": "Gravação",
-      "titulo": "Gravar a narração do TikTok de amanhã",
-      "oQue": "História de uma carta #7, especial de Natal: as cartas de Natal da Wizards, do Fruitcake Elemental de 2006 à Feldon's Candy Cane de 2026. Seis falas curtas, uns 30 s no total.",
-      "arquivos": [
-        {
-          "nome": "Vídeo mudo (para conferir o tempo)",
-          "url": "https://fontedemana.com.br/pauta/2026-12-21/tiktok/tiktok-mudo.mp4"
-        }
-      ],
-      "roteiro": [
-        {
-          "cena": "Cena 1, uns 5 s",
-          "tela": "Especial de Natal A carta de Natal que você não pode jogar Todo dezembro, há 20 anos, a Wizards cria uma",
-          "fala": "Todo Natal a Wizards cria uma carta que você não pode jogar no Commander."
-        },
-        {
-          "cena": "Cena 2, uns 4 s",
-          "tela": "2006, a primeira Bolo indestrutível que te dá 7 de dano R$ 1.299,00 (LigaMagic)",
-          "fala": "A primeira, de 2006: um bolo indestrutível que te dá 7 de dano."
-        },
-        {
-          "cena": "Cena 3, uns 5 s",
-          "tela": "2007, a mais cara Gifts Given: você busca 4 cartas no deck do oponente R$ 2.799,00 (LigaMagic)",
-          "fala": "Em 2007, Gifts Given. Na LigaMagic, custa uns 2.800 reais."
-        },
-        {
-          "cena": "Cena 4, uns 5 s",
-          "tela": "2026, a deste ano Carta sai do cemitério, vem comida. E pode ser bala!",
-          "fala": "A de 2026 homenageia a Feldon's Cane. O token de comida pode ser bala."
-        },
-        {
-          "cena": "Cena 5, uns 6 s",
-          "tela": "Por que não vale Presente de funcionário, loja e parceiro Borda prateada até 2021, selo de bolota desde 2022",
-          "fala": "É presente para lojas e parceiros, com borda prateada ou bolota. Fora do Commander."
-        },
-        {
-          "cena": "Cena 6, uns 2 s",
-          "tela": "Se valesse no Commander Qual você jogaria?",
-          "fala": "Se valesse, qual você jogaria?"
-        }
-      ],
-      "passos": [
-        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
-        "Nomeie os áudios cena_1, cena_2, até cena_6.",
-        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-21\"."
-      ]
-    },
-    {
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "TikTok: a carta de Natal que você não pode jogar",
+      "titulo": "a carta de Natal que você não pode jogar",
       "oQue": "História de uma carta #7, especial de Natal: as cartas de Natal da Wizards, de 2006 a 2026, e por que nenhuma vale no Commander.",
       "arquivos": [
         {
-          "nome": "Vídeo do TikTok (narrado)",
+          "nome": "Vídeo do TikTok narrado",
           "url": "https://fontedemana.com.br/pauta/2026-12-21/tiktok/tiktok-narrado.mp4"
         }
       ],
@@ -136,6 +87,217 @@
         "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
         "Voz própria não precisa de rótulo de IA.",
         "Fixe o comentário logo depois de postar."
+      ],
+      "audio": {
+        "estilo": "Documental curioso: piano e cordas suaves, clima de descoberta.",
+        "ritmo": "Lento a moderado, uns 70 a 90 BPM",
+        "ponto": "Deixe a música crescer de leve quando a carta aparece e feche junto com a pergunta final.",
+        "busca": [
+          "documentary",
+          "curious piano",
+          "storytelling"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Toda mesa tem um #7: o que faz acordo com todo mundo (e dá…",
+      "oQue": "Post de debate do conteúdo original de hoje (Toda mesa tem um) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Acordo no Commander divide a mesa.\n\nTem quem ache que faz parte do jogo: prometer não atacar, dar presente (Dawn's Truce dá uma carta ao oponente) e negociar a sobrevivência.\n\nE tem quem ache que acordo é politicagem que trava a partida e protege quem não joga.\n\nNa sua mesa, acordo vale ou é só conversa?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete: Acordo vale / Só conversa / Depende de quem promete",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Toda mesa tem um #7: o que faz acordo com todo mundo (e dá presente)",
+      "origem": "original:2026-12-21",
+      "oQue": "Carrossel original de 6 imagens (Toda mesa tem um): Toda mesa tem um #7: o que faz acordo com todo mundo (e dá presente). Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 6",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/original/carrossel-06.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander tem sempre aquele jogador que faz acordo com todo mundo. Quem é esse na sua mesa?\n\nEspecial de Natal do Toda mesa tem um: ele distribui presente para a mesa inteira e só pede uma coisa em troca, que ninguém ataque ele. As cartas preferidas dele usam o presente (gift) de Bloomburrow: Dawn's Truce dá uma carta ao oponente e deixa tudo dele protegido no turno, e Perch Protection chega a dar um turno extra.\n\nDica de mesa: acordo em voz alta, com prazo, e cumprido.\n\nFonte: Scryfall. Mais em fontedemana.com.br\n\nVocê é o que faz acordo ou o que cobra o acordo?\n\n#natal #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 6 imagens na ordem, da 1 à 6.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Documental curioso: piano e cordas suaves, clima de descoberta.",
+        "ritmo": "Lento a moderado, uns 70 a 90 BPM",
+        "ponto": "Deixe a música crescer de leve quando a carta aparece e feche junto com a pergunta final.",
+        "busca": [
+          "documentary",
+          "curious piano",
+          "storytelling"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Acordo no Commander: você cumpre? com Sempre cumpro, Até ser vantagem e Nunca faço acordo.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Generous Gift no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed77/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: História de uma carta #7: as cartas de Natal da…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-21/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic de Natal: todo ano a Wizards cria uma que você não pode jogar no Commander. Começou em 2006 com o Fruitcake Elemental, a de 2007 (Gifts Given) é a mais cara e sai por R$ 2.799,00 na LigaMagic e a de 2026 é a Feldon's Candy Cane, em que o token de comida pode ser bala de verdade.\n\nSe valesse no Commander, qual você jogaria? Fruitcake, Gifts Given ou a Candy Cane?\n\nFontes: Wizards, mtg.wiki, Scryfall e LigaMagic. Mais em fontedemana.com.br\nValor de mercado não é valor de venda.\n\n#natal #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Se valesse no Commander, qual você jogaria? Fruitcake Elemental, Gifts Given ou Feldon's Candy Cane? Toda semana tem História de uma carta aqui."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Documental curioso: piano e cordas suaves, clima de descoberta.",
+        "ritmo": "Lento a moderado, uns 70 a 90 BPM",
+        "ponto": "Deixe a música crescer de leve quando a carta aparece e feche junto com a pergunta final.",
+        "busca": [
+          "documentary",
+          "curious piano",
+          "storytelling"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]
