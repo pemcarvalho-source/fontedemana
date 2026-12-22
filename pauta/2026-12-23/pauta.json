@@ -87,6 +87,23 @@
         "Fixar o comentário logo depois de postar.",
         "Se os áudios não chegarem, postar o vídeo mudo com música em alta."
       ]
+    },
+    {
+      "id": "natal-stories",
+      "hora": "13:00",
+      "rede": "Instagram Stories",
+      "titulo": "Stories de Natal: amigo secreto de Magic",
+      "oQue": "Semana de Natal (pedido do Paulo em 7/12): um Stories de engajamento por dia, de 21 a 25/12, ligado ao conteúdo do dia.",
+      "textos": [
+        {
+          "rotulo": "Caixa de perguntas",
+          "texto": "Amigo secreto de Magic: que carta você daria de presente?"
+        }
+      ],
+      "passos": [
+        "Sticker de Caixa de perguntas com o texto.",
+        "Nos dias seguintes, reposte as melhores respostas (sem expor quem pedir para não aparecer)."
+      ]
     }
   ]
 }
