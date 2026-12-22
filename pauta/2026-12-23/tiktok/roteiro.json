@@ -1,0 +1,97 @@
+{
+ "data": "2026-12-23",
+ "pilar": "deck",
+ "tema": "Deck em 40 segundos de Natal: Marwyn e os elfos ajudantes vencem em três passos",
+ "item": null,
+ "arte": "pauta/2026-12-23/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-23/tiktok/carta.jpg",
+ "credito": "Arte: Marwyn, the Nurturer, Chris Rahn (Dominaria)",
+ "fx": "Reais pela cotação de 21 dez (Banco Central, PTAX)",
+ "legenda": "Deck de Commander de Natal: a Marwyn e os elfos ajudantes do Papai Noel vencem em três passos. Que carta você colocaria nesse deck?\n\nBracket 3 (4 com o Umbral Mantle, que vira combo com ela). Lista média do EDHREC: uns US$ 620 (R$ 3.517,58) pela impressão mais barata de cada carta no Scryfall.\n\n1. Elfo de mana no turno 1 e Marwyn no turno 2.\n2. Cada elfo que entra põe +1 nela, e ela gera mana igual à força.\n3. Overwhelming Stampede: todo mundo ganha atropelar e +X, com X igual à força da Marwyn.\n\nFontes: EDHREC (lista média, dez 2026), Scryfall e Commander Spellbook. Reais pela cotação de 21 dez (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#marwyn #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Que carta você colocaria no deck da Marwyn: Beast Whisperer, Elvish Warmaster ou Ezuri, Renegade Leader? Deck em 40 segundos, a série dos comandantes explicados em três passos.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "G",
+   "chip": "Natal",
+   "kicker": "Deck em 40 segundos",
+   "titulo": "Os elfos do Noel vencem em 3 passos",
+   "sub": "Marwyn, a elfa 1/1 que gera <b>oito manas</b>",
+   "narracao": "Os ajudantes do Papai Noel no Commander: a Marwyn e os elfos vencem em três passos.",
+   "segundos": 6.5
+  },
+  {
+   "tipo": "texto",
+   "cor": "A",
+   "kicker": "A lista média no EDHREC",
+   "titulo": "Bracket 3 e US$ 620 (R$ 3.517,58)",
+   "sub": "Mais de 8 mil decks. Com o Umbral Mantle vira combo e sobe para o 4.",
+   "rodape": "Impressão mais barata de cada carta. Fontes: EDHREC e Scryfall",
+   "arte": "pauta/2026-12-23/tiktok/arte-2.jpg",
+   "credito": "Arte: Umbral Mantle, Richard Sardinha (Shadowmoor)",
+   "narracao": "Bracket três, mais de oito mil decks no EDHREC, e a lista média sai por uns 620 dólares, uns 3.500 reais.",
+   "segundos": 8.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "Passo 1",
+   "kicker": "Início",
+   "carta": "pauta/2026-12-23/tiktok/carta-1.jpg",
+   "titulo": "Elvish Mystic",
+   "valor": "US$ 0,46",
+   "real": "(R$ 2,61)",
+   "sub": "Elfo de mana no turno 1, Marwyn no turno 2",
+   "narracao": "Passo um: elfo de mana no turno um. Com ele, a Marwyn já desce no turno dois.",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "Passo 2",
+   "kicker": "Meio",
+   "carta": "pauta/2026-12-23/tiktok/carta-2.jpg",
+   "titulo": "Marwyn, the Nurturer",
+   "valor": "US$ 4,51",
+   "real": "(R$ 25,60)",
+   "sub": "Cada elfo que entra: +1 nela. Ela gera mana igual à força",
+   "narracao": "Passo dois: cada elfo que entra põe um marcador nela, e ela gera mana igual à força dela.",
+   "segundos": 7.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "Passo 2",
+   "kicker": "Meio",
+   "carta": "pauta/2026-12-23/tiktok/carta-3.jpg",
+   "titulo": "Elvish Archdruid",
+   "valor": "US$ 0,50",
+   "real": "(R$ 2,84)",
+   "sub": "+1 em todo elfo, inclusive na Marwyn",
+   "narracao": "O Archdruid dá mais um em todo elfo, inclusive nela. Seis elfos depois dela, e ela gera oito manas.",
+   "segundos": 7.6
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "chip": "Passo 3",
+   "kicker": "Como vence",
+   "carta": "pauta/2026-12-23/tiktok/carta-4.jpg",
+   "titulo": "Overwhelming Stampede",
+   "valor": "US$ 1,35",
+   "real": "(R$ 7,66)",
+   "sub": "Todo mundo com atropelar e +X, X é a força da Marwyn",
+   "narracao": "Passo três: Overwhelming Stampede. Marwyn com força oito, e todo elfo ganha mais oito e atropelar.",
+   "segundos": 6.5
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Todo dia no Instagram",
+   "titulo": "Que carta você colocaria?",
+   "destaque": "@fontedemana",
+   "narracao": "Que carta você colocaria nesse deck?",
+   "segundos": 2.8
+  }
+ ]
+}

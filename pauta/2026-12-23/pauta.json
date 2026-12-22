@@ -1,22 +1,91 @@
 {
   "data": "2026-12-23",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 21 dez (Banco Central, PTAX).",
   "avisos": [
     {
-      "id": "natal-stories",
-      "hora": "13:00",
-      "rede": "Instagram Stories",
-      "titulo": "Stories de Natal: amigo secreto de Magic",
-      "oQue": "Semana de Natal (pedido do Paulo em 7/12): um Stories de engajamento por dia, de 21 a 25/12, ligado ao conteúdo do dia.",
-      "textos": [
+      "id": "gravacao",
+      "dia": "2026-12-22",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "Deck em 40 segundos de Natal: a Marwyn e os elfos ajudantes do Papai Noel vencem em três passos. Sete cenas, só a voz.",
+      "arquivos": [
         {
-          "rotulo": "Caixa de perguntas",
-          "texto": "Amigo secreto de Magic: que carta você daria de presente?"
+          "nome": "Vídeo mudo (referência)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-23/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 6 s",
+          "tela": "Os elfos do Noel vencem em 3 passos",
+          "fala": "Os ajudantes do Papai Noel no Commander: a Marwyn e os elfos vencem em três passos."
+        },
+        {
+          "cena": "Cena 2, uns 7 s",
+          "tela": "Bracket 3 e US$ 620 (R$ 3.517,58)",
+          "fala": "Bracket três, mais de oito mil decks no EDHREC, e a lista média sai por uns 620 dólares, uns 3.500 reais."
+        },
+        {
+          "cena": "Cena 3, uns 5 s",
+          "tela": "Elvish Mystic: Elfo de mana no turno 1, Marwyn no turno 2",
+          "fala": "Passo um: elfo de mana no turno um. Com ele, a Marwyn já desce no turno dois."
+        },
+        {
+          "cena": "Cena 4, uns 6 s",
+          "tela": "Marwyn, the Nurturer: Cada elfo que entra: +1 nela. Ela gera mana igual à força",
+          "fala": "Passo dois: cada elfo que entra põe um marcador nela, e ela gera mana igual à força dela."
+        },
+        {
+          "cena": "Cena 5, uns 7 s",
+          "tela": "Elvish Archdruid: +1 em todo elfo, inclusive na Marwyn",
+          "fala": "O Archdruid dá mais um em todo elfo, inclusive nela. Seis elfos depois dela, e ela gera oito manas."
+        },
+        {
+          "cena": "Cena 6, uns 7 s",
+          "tela": "Overwhelming Stampede: Todo mundo com atropelar e +X, X é a força da Marwyn",
+          "fala": "Passo três: Overwhelming Stampede. Marwyn com força oito, e todo elfo ganha mais oito e atropelar."
+        },
+        {
+          "cena": "Cena 7, uns 3 s",
+          "tela": "Que carta você colocaria?",
+          "fala": "Que carta você colocaria nesse deck?"
         }
       ],
       "passos": [
-        "Sticker de Caixa de perguntas com o texto.",
-        "Nos dias seguintes, reposte as melhores respostas (sem expor quem pedir para não aparecer)."
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Meio segundo de silêncio antes e depois de cada fala.",
+        "Nomeie os áudios cena_1, cena_2... até cena_7.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-23\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Deck em 40 s de Natal: Marwyn e os elfos",
+      "oQue": "Deck em 40 segundos de Natal: a Marwyn, the Nurturer e os elfos ajudantes do Papai Noel vencem em três passos, com bracket e preço da lista média.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok (mudo)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-23/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck de Commander de Natal: a Marwyn e os elfos ajudantes do Papai Noel vencem em três passos. Que carta você colocaria nesse deck?\n\nBracket 3 (4 com o Umbral Mantle, que vira combo com ela). Lista média do EDHREC: uns US$ 620 (R$ 3.517,58) pela impressão mais barata de cada carta no Scryfall.\n\n1. Elfo de mana no turno 1 e Marwyn no turno 2.\n2. Cada elfo que entra põe +1 nela, e ela gera mana igual à força.\n3. Overwhelming Stampede: todo mundo ganha atropelar e +X, com X igual à força da Marwyn.\n\nFontes: EDHREC (lista média, dez 2026), Scryfall e Commander Spellbook. Reais pela cotação de 21 dez (Banco Central, PTAX). Mais em fontedemana.com.br\n\n#marwyn #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Que carta você colocaria no deck da Marwyn: Beast Whisperer, Elvish Warmaster ou Ezuri, Renegade Leader? Deck em 40 segundos, a série dos comandantes explicados em três passos."
+        }
+      ],
+      "passos": [
+        "Postar com som em alta entre 15% e 20% de volume, escolhido na biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixar o comentário logo depois de postar.",
+        "Se os áudios não chegarem, postar o vídeo mudo com música em alta."
       ]
     }
   ]

@@ -1,0 +1,52 @@
+{
+  "data": "2026-12-23",
+  "pilar": "deck",
+  "item": null,
+  "tema": "Deck em 40 segundos de Natal: Marwyn e os elfos ajudantes vencem em três passos",
+  "cartas": ["Marwyn, the Nurturer", "Elvish Mystic", "Elvish Archdruid", "Overwhelming Stampede", "Umbral Mantle", "Worldly Tutor"],
+  "fx": "Valores em reais pela cotação de 21 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Deck em 40 s de Natal", "kicker": "Os ajudantes do Papai Noel", "titulo": "Marwyn e os elfos vencem em <b>3 passos</b>",
+             "sub": "Uma elfa 1/1 de 3 manas que vira <b>oito manas</b> e dá mais oito para todo elfo. Bracket 3, lista média de uns US$ 620 (R$ 3.517,58).",
+             "arte": "pauta/2026-12-23/tiktok/arte.jpg", "credito": "Arte: Marwyn, the Nurturer, Chris Rahn (Dominaria)"},
+    "cartoes": [
+      {"cor": "A", "titulo": "Bracket e preço",
+       "itens": [
+         {"cor": "A", "html": "Lista média no EDHREC, com <b>mais de 8 mil decks</b>: uns <b>US$ 620 (R$ 3.517,58)</b>, pela impressão mais barata de cada carta."},
+         {"cor": "G", "html": "<b>Bracket 3</b>: o único Game Changer da lista é o Worldly Tutor."},
+         {"cor": "B", "html": "Com o <b>Umbral Mantle</b> equipado nela, vira mana infinita. Aí é <b>bracket 4</b>."}
+       ],
+       "nota": {"rotulo": "A tensão", "texto": "a comandante é 1/1. Quem faz ela crescer são os outros elfos."},
+       "fx": "Reais pela cotação de 21 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: EDHREC, Scryfall e Commander Spellbook, dez 2026"},
+      {"cor": "G", "titulo": "Passo 1: início", "carta": "pauta/2026-12-23/original/carta-1.jpg",
+       "itens": [
+         {"cor": "G", "html": "<b>Elvish Mystic</b> no turno 1: um elfo que vira mana."},
+         {"cor": "A", "html": "No turno 2 a Marwyn já desce. US$ 0,46 (R$ 2,61)."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "G", "titulo": "Passo 2: meio", "carta": "pauta/2026-12-23/original/carta-2.jpg",
+       "itens": [
+         {"cor": "G", "html": "Cada elfo que entra depois dela põe <b>um marcador +1/+1</b> na Marwyn."},
+         {"cor": "A", "html": "Virar a Marwyn gera mana verde <b>igual à força dela</b>. US$ 4,51 (R$ 25,60)."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "G", "titulo": "Passo 2: a mana explode", "carta": "pauta/2026-12-23/original/carta-3.jpg",
+       "itens": [
+         {"cor": "G", "html": "<b>Elvish Archdruid</b> dá +1/+1 aos outros elfos, inclusive à Marwyn."},
+         {"cor": "A", "html": "Seis elfos depois dela e o Archdruid: força 8, <b>oito manas</b>. US$ 0,50 (R$ 2,84)."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"},
+      {"cor": "R", "titulo": "Passo 3: como vence", "carta": "pauta/2026-12-23/original/carta-4.jpg",
+       "itens": [
+         {"cor": "R", "html": "<b>Overwhelming Stampede</b>: todos ganham atropelar e +X, com X igual à maior força."},
+         {"cor": "A", "html": "Marwyn com força 8: <b>cada elfo +8</b>. US$ 1,35 (R$ 7,66)."}
+       ],
+       "fonte": "Fonte: Scryfall, dez 2026"}
+    ],
+    "cta": {"pergunta": "Que carta você colocaria no deck da <b>Marwyn</b>?", "quando": "Beast Whisperer, Elvish Warmaster ou Ezuri?", "salvar": "Salve para montar a oficina dos elfos no Natal"}
+  },
+  "legenda": "Deck de Commander de Natal: a Marwyn e os elfos ajudantes do Papai Noel vencem em três passos. Que carta você colocaria nesse deck?\n\nBracket 3 (o único Game Changer é o Worldly Tutor; com o Umbral Mantle vira combo de mana infinita e sobe para o 4).\nLista média no EDHREC: uns US$ 620 (R$ 3.517,58) pela impressão mais barata de cada carta.\n\n1. Início: Elvish Mystic no turno 1 e Marwyn no turno 2.\n2. Meio: cada elfo que entra põe +1/+1 nela, e ela gera mana igual à força. O Elvish Archdruid ainda dá +1 em todo elfo.\n3. Como vence: Overwhelming Stampede, e todo elfo ganha atropelar e +X, com X igual à força da Marwyn.\n\nFontes: EDHREC (lista média), Scryfall (cartas e preços) e Commander Spellbook (combo). Valores em reais pela cotação de 21 dez (Banco Central, PTAX).\n\nTodo dia tem Magic em fontedemana.com.br\n\n#marwyn #commander #mtg",
+  "threads": {"texto": "Uma elfa 1/1 de 3 manas que chega a gerar oito manas sozinha. Essa é a Marwyn, the Nurturer: cada elfo que entra põe +1/+1 nela, e ela vira mana igual à força. Deck de elfos divide a mesa: tem quem ache o deck mais divertido de jogar, com a mesa enchendo de ajudantes, e tem quem ache o mais chato de enfrentar, porque o turno do elfo nunca acaba. Na sua mesa, deck de elfos é festa de Natal ou o turno que não termina?", "obs": "Enquete: festa de Natal ou turno que não termina?"},
+  "enquete": {"pergunta": "Deck de elfos na mesa é:", "opcoes": ["Festa de Natal", "Turno que não acaba"]}
+}
