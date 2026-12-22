@@ -1,0 +1,103 @@
+{
+ "n": 78,
+ "data": "22 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "A",
+   "titulo": "Semana do Natal, a elfa Selvala no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. A ajudante do dia transforma a <b>maior criatura da mesa</b> em mana de qualquer cor.",
+   "credito": "Arte: Temple Bell, Mark Tedin"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "A", "html": "<b>23 dez</b>: último dia dos precons de <i>Warhammer 40.000</i> e <i>Fallout</i> na loja do Magic Online."},
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,80) em lacrado."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards, WPN e MTGO. Reais: PTAX de 21 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Selvala, Heart of the Wilds",
+   "habilidades": [
+    {"rotulo": "Mana pelo tamanho", "texto": "Uma mana verde e ela vira: ganha mana igual ao poder da sua maior criatura."},
+    {"rotulo": "Compra para o maior", "texto": "Entrou a maior criatura da mesa? Quem a controla pode comprar um card."},
+    {"rotulo": "Corpo de defesa", "texto": "Uma 2/3 por três manas, que segura criaturas pequenas no começo."}
+   ],
+   "extra": "Comandante de <b>6.625 decks</b> no EDHREC e de 1.029 combos no Commander Spellbook. US$ 6,18 (R$ 35,08) no Scryfall. Reais: PTAX de 21 dez",
+   "credito": "Ilustração de Tyler Jacobson"
+  },
+  "ban": {
+   "numero": "76",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": "RUMOR: segundo distribuidores, a reimpressão dos precons de Warhammer 40.000 teria ficado para 2027. A Wizards nunca confirmou."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Semana do Natal, a elfa Selvala no Topdeck",
+   "pilulas": ["Sem fato novo", "Elfa ajudante", "Selvala"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "23 dez: Warhammer 40.000 e Fallout saem da loja do Magic Online.",
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards, WPN e MTGO"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Selvala</b> transforma sua maior criatura em mana.",
+    "Com um 6/6 na mesa, uma mana verde vira seis.",
+    "Comanda 6.625 decks no EDHREC."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": "Rumor: reimpressão de Warhammer 40.000 só em 2027? Nada confirmado."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, a elfa de Magic que trabalha mais que ajudante de Papai Noel, e a agenda das próximas semanas: terça calma, sem fato novo confirmado.\n\nAmanhã, 23 de dezembro, é o último dia dos precons de Warhammer 40.000 e Fallout na loja do Magic Online. Em 8 de janeiro chega ao Brasil o Sol Ring foil de brinde para quem gastar US$ 50,00 (R$ 283,80) em lacrado. Em 5 de fevereiro Nauctis chega às lojas com quatro precons de Commander, e em 8 de março sai a próxima atualização do Commander.\n\nNo Topdeck do Dia, Selvala, Heart of the Wilds. Por uma mana verde, ela vira e gera mana igual ao poder da sua maior criatura: com um 6/6 na mesa, uma mana vira seis, de qualquer cor. Comanda 6.625 decks no EDHREC, mais da metade no bracket 4, e sai a US$ 6,18 (R$ 35,08) no Scryfall.\n\nPega no pulo: a habilidade de mana usa o símbolo de virar, então ela não gera mana no turno em que entra.\n\nVocê jogaria a Selvala de comandante ou nas 99 de um deck verde?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Temple Bell, Mark Tedin. Topdeck: Selvala, Heart of the Wilds, Tyler Jacobson.\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX).\n\n#selvala #commander #mtg",
+  "legendaVideo": "Commander e Magic na semana do Natal: nenhum fato novo confirmado, e a agenda segue com Nauctis em 5 de fevereiro e a atualização do Commander em 8 de março.\n\nNo Topdeck, a elfa Selvala, Heart of the Wilds, que transforma sua maior criatura em mana. Comanda 6.625 decks no EDHREC.\n\nQual foi a maior criatura que você já baixou com mana de rampa verde?\n\nTudo em fontedemana.com.br\n\n#selvala #commander #mtg",
+  "threadsPost": "Semana do Natal e terça calma no Commander, sem fato novo confirmado. No Topdeck, a elfa Selvala, Heart of the Wilds: por uma mana verde, gera mana igual ao poder da sua maior criatura. Comanda 6.625 decks no EDHREC e sai a US$ 6,18 (R$ 35,08) no Scryfall. Você jogaria ela de comandante ou nas 99? fontedemana.com.br\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Terça calma no Commander, sem fato novo confirmado. A atualização de 14 de dezembro, os vazamentos de Nauctis, o Secret Lair de Duna e a série Planeswalker seguem sem novidade.",
+   "Na agenda: amanhã, 23 de dezembro, é o último dia de Warhammer 40.000 e Fallout na loja do Magic Online. Em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.",
+   "Nos sussurros, dois boatos sem confirmação: segundo distribuidores, a reimpressão dos precons de Warhammer 40.000 teria ficado para 2027, e um Bojuka Bog com nome do filme Labirinto teria saído de bônus num Secret Lair.",
+   "No Topdeck da semana do Natal, a elfa Selvala, Heart of the Wilds. Uma mana verde vira mana igual ao poder da sua maior criatura. Comanda 6.625 decks no EDHREC e aparece em 1.029 combos no Commander Spellbook.",
+   "Pega no pulo: ela não gera mana no turno em que entra, porque a habilidade usa o símbolo de virar. Selvala sai a US$ 6,18 (R$ 35,08) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Selvala comanda 6.625 decks no EDHREC, e mais da metade está no bracket 4. Uns acham que rampa verde desse tamanho é o jeito mais justo de jogar Commander, outros dizem que é só um combo esperando acontecer. Na sua mesa, qual foi a maior criatura que você já baixou no turno 4?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Dia sem fato novo confirmado de Commander. A edição sai com agenda, dois rumores e o Topdeck.",
+  "storyPergunta": "Selvala: comandante ou nas 99?",
+  "enquete": {
+   "pergunta": "Selvala, Heart of the Wilds: onde ela joga melhor?",
+   "opcoes": ["De comandante", "Nas 99"]
+  }
+ }
+}
