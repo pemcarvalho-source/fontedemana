@@ -1,0 +1,38 @@
+{
+  "data": "2026-12-24",
+  "pilar": "lore",
+  "item": null,
+  "tema": "Se Hogwarts fosse Strixhaven: as 4 casas nas faculdades do Magic, e uma sobra",
+  "cartas": ["The Biblioplex", "Lorehold Command", "Quandrix Command", "Silverquill Command", "Witherbloom Command", "Prismari Command", "Velomachus Lorehold", "Tanazir Quandrix", "Shadrix Silverquill", "Beledros Witherbloom", "Galazeth Prismari"],
+  "fx": "Valores em reais pela cotação de 21 dez, US$ 1 = R$ 5,6759 (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "M", "chip": "Lore em 1 minuto #2", "kicker": "Amanhã estreia Harry Potter", "titulo": "E se Hogwarts fosse <b>Strixhaven</b>?", "sub": "As 4 casas nas faculdades de magia do Magic, cada uma com seu dragão comandante. E <b>uma faculdade sobra</b>.", "arte": "pauta/2026-12-24/tiktok/arte.jpg", "credito": "Arte: The Biblioplex, Piotr Dura (Strixhaven)"},
+    "cartoes": [
+      {"cor": "R", "titulo": "Grifinória é Lorehold", "carta": "pauta/2026-12-24/original/carta-1.jpg",
+       "itens": [{"cor": "R", "html": "<b>Vermelho e branco.</b> Arqueólogos que vão atrás da história, com estátuas que guardam espíritos."},
+                 {"cor": "W", "html": "Comandante: <b>Velomachus Lorehold</b>, que ataca e lança mágica do topo de graça. US$ 0,68 (R$ 3,86)."}],
+       "fonte": "Fonte: Wizards e Scryfall, dez 2026"},
+      {"cor": "U", "titulo": "Corvinal é Quandrix", "carta": "pauta/2026-12-24/original/carta-2.jpg",
+       "itens": [{"cor": "G", "html": "<b>Verde e azul.</b> A faculdade da matemática da natureza, com fractais de mascote."},
+                 {"cor": "U", "html": "Comandante: <b>Tanazir Quandrix</b>, que dobra marcadores +1/+1. US$ 0,64 (R$ 3,63)."}],
+       "fonte": "Fonte: Wizards e Scryfall, dez 2026"},
+      {"cor": "B", "titulo": "Sonserina é Silverquill", "carta": "pauta/2026-12-24/original/carta-3.jpg",
+       "itens": [{"cor": "W", "html": "<b>Branco e preto.</b> Magia das palavras, do poema ao insulto, com sombras de tinta voando."},
+                 {"cor": "B", "html": "Comandante: <b>Shadrix Silverquill</b>, que dá presente para um e castigo para outro. US$ 1,23 (R$ 6,98)."}],
+       "fonte": "Fonte: Wizards e Scryfall, dez 2026"},
+      {"cor": "G", "titulo": "Lufa-Lufa é Witherbloom", "carta": "pauta/2026-12-24/original/carta-4.jpg",
+       "itens": [{"cor": "B", "html": "<b>Preto e verde.</b> Plantas e poções num pântano, com pestes de bicho de estimação."},
+                 {"cor": "G", "html": "Comandante: <b>Beledros Witherbloom</b>, uma peste por manutenção. US$ 3,20 (R$ 18,16)."}],
+       "fonte": "Fonte: Wizards e Scryfall, dez 2026"},
+      {"cor": "M", "titulo": "E sobrou a Prismari", "carta": "pauta/2026-12-24/original/carta-5.jpg",
+       "itens": [{"cor": "U", "html": "<b>Azul e vermelho.</b> Os artistas que fazem dos elementos a sua obra."},
+                 {"cor": "R", "html": "Os cinco dragões fundadores somam <b>US$ 7,36 (R$ 41,77)</b>. Leitura das casas da Fonte de Mana, não oficial."}],
+       "fx": "Valores em reais pela cotação de 21 dez (Banco Central, PTAX).",
+       "fonte": "Fonte: Wizards e Scryfall, dez 2026"}
+    ],
+    "cta": {"pergunta": "Em que casa você coloca a <b>Prismari</b>?", "quando": "Grifinória, Corvinal, Sonserina ou Lufa-Lufa", "salvar": "Salve para montar o deck da sua casa no Commander"}
+  },
+  "legenda": "Commander e Harry Potter: se Hogwarts fosse Strixhaven, a escola de magia do Magic, em que faculdade cairia cada casa?\n\nA série estreia amanhã, 25 de dezembro, às 5h na HBO Max. A gente juntou as quatro casas com as cinco faculdades de Strixhaven, cada uma de duas cores e com o seu dragão fundador, que é comandante.\n\nGrifinória é Lorehold (vermelho e branco), Corvinal é Quandrix (verde e azul), Sonserina é Silverquill (branco e preto) e Lufa-Lufa é Witherbloom (preto e verde). A associação é leitura da Fonte de Mana, não é oficial.\n\nE sobrou a Prismari, azul e vermelho. Em que casa você coloca? E qual é a sua faculdade?\n\nOs cinco dragões somam US$ 7,36 (R$ 41,77). Valores em reais pela cotação de 21 dez (Banco Central, PTAX).\n\nFontes: Planeswalker's Guide to Strixhaven (Wizards) e Scryfall. Mais em fontedemana.com.br\n\n#strixhaven #commander #mtg",
+  "threads": {"texto": "Os cinco dragões que fundaram Strixhaven, a escola de magia do Magic, custam juntos US$ 7,36 (R$ 41,77) e todos são comandantes.\n\nAmanhã estreia Harry Potter e a gente fez a conta: Grifinória é Lorehold, Corvinal é Quandrix, Sonserina é Silverquill e Lufa-Lufa é Witherbloom.\n\nSobrou a Prismari, azul e vermelho. Pra você ela é Grifinória pela coragem ou Corvinal pela criatividade? E na sua mesa, qual faculdade ganha?", "obs": "Enquete com as quatro casas para a Prismari"},
+  "enquete": {"pergunta": "Qual é a sua faculdade de Strixhaven?", "opcoes": ["Lorehold", "Quandrix", "Silverquill", "Witherbloom"]}
+}

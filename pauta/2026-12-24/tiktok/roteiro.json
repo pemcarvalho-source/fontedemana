@@ -1,0 +1,88 @@
+{
+ "data": "2026-12-24",
+ "pilar": "lore",
+ "tema": "Se Hogwarts fosse Strixhaven: as 4 casas nas faculdades do Magic, e uma sobra",
+ "item": null,
+ "arte": "pauta/2026-12-24/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-24/tiktok/carta.jpg",
+ "credito": "Arte: The Biblioplex, Piotr Dura (Strixhaven)",
+ "fx": null,
+ "legenda": "Commander e Harry Potter: e se Hogwarts fosse Strixhaven, a escola de magia do Magic? A série estreia amanhã, 25 de dezembro, às 5h na HBO Max, e a gente botou as quatro casas nas cinco faculdades de Strixhaven. Grifinória é Lorehold, Corvinal é Quandrix, Sonserina é Silverquill e Lufa-Lufa é Witherbloom. A associação é leitura da Fonte de Mana, não é oficial. E sobrou a Prismari, azul e vermelho: em que casa você coloca? Cada faculdade tem um dragão fundador que é comandante de duas cores. Fontes: Planeswalker's Guide to Strixhaven (Wizards) e Scryfall. Mais em fontedemana.com.br\n\n#strixhaven #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Prismari, azul e vermelho: Grifinória, Corvinal, Sonserina ou Lufa-Lufa? E qual é a sua faculdade de Strixhaven? Lore em 1 minuto é a série das histórias do Multiverso.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "M",
+   "chip": "Lore em 1 min #2",
+   "kicker": "Amanhã estreia Harry Potter",
+   "titulo": "E se Hogwarts fosse Strixhaven?",
+   "sub": "As 4 casas nas faculdades de magia do Magic, e uma sobra",
+   "narracao": "Amanhã estreia Harry Potter. E se Hogwarts fosse Strixhaven?",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "A escola de magia do Magic",
+   "titulo": "Cinco faculdades, duas cores cada",
+   "sub": "Fundada por cinco dragões, há uns 700 anos. A divisão das casas é leitura nossa, não oficial",
+   "narracao": "Strixhaven é a escola de magia do Magic, com cinco faculdades.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "Grifinória",
+   "titulo": "Lorehold, vermelho e branco",
+   "sub": "Arqueólogos aventureiros e estátuas com espírito. Comandante: Velomachus Lorehold",
+   "narracao": "Grifinória é Lorehold: vermelho e branco, coragem e história.",
+   "arte": "pauta/2026-12-24/tiktok/arte-3.jpg",
+   "credito": "Arte: Lorehold Command, Jason Rainville (Strixhaven)",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "Corvinal",
+   "titulo": "Quandrix, verde e azul",
+   "sub": "Matemática da natureza e fractais. Comandante: Tanazir Quandrix",
+   "narracao": "Corvinal é Quandrix: verde e azul, matemática vira magia.",
+   "arte": "pauta/2026-12-24/tiktok/arte-4.jpg",
+   "credito": "Arte: Quandrix Command, Viktor Titov (Strixhaven)",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "Sonserina",
+   "titulo": "Silverquill, branco e preto",
+   "sub": "Magia das palavras e sombras de tinta. Comandante: Shadrix Silverquill",
+   "narracao": "Sonserina é Silverquill: branco e preto, palavra afiada.",
+   "arte": "pauta/2026-12-24/tiktok/arte-5.jpg",
+   "credito": "Arte: Silverquill Command, Bryan Sola (Strixhaven)",
+   "segundos": 3.6
+  },
+  {
+   "tipo": "texto",
+   "cor": "G",
+   "kicker": "Lufa-Lufa",
+   "titulo": "Witherbloom, preto e verde",
+   "sub": "Plantas, poções e pestes de estimação. Comandante: Beledros Witherbloom",
+   "narracao": "Lufa-Lufa é Witherbloom: preto e verde, plantas e poções.",
+   "arte": "pauta/2026-12-24/tiktok/arte-6.jpg",
+   "credito": "Arte: Witherbloom Command, Dmitry Burmak (Strixhaven)",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "E sobrou uma",
+   "titulo": "Prismari, azul e vermelho",
+   "sub": "Os artistas dos elementos. Grifinória, Corvinal, Sonserina ou Lufa-Lufa?",
+   "narracao": "Sobrou a Prismari, azul e vermelho. Qual casa ela seria?",
+   "arte": "pauta/2026-12-24/tiktok/arte-7.jpg",
+   "credito": "Arte: Prismari Command, Johannes Voss (Strixhaven)",
+   "segundos": 4.3
+  }
+ ]
+}
