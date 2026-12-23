@@ -8,267 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-19-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261219T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: História de uma carta #6\, Splinter Twin
-DESCRIPTION:A carta banida no Modern por ganhar demais que nunca saiu do Co
- mmander\, com o combo na mesa e a cópia assinada pela Marina Banker.\n\nA
- rquivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/202
- 6-12-19/tiktok/tiktok-narrado.mp4\n\nLegenda:\nSplinter Twin\, a carta de 
- Magic banida por ganhar demais. Você joga ela no seu deck de Commander? E
- m qual comandante?\n\nSaiu em 2010\, em Rise of the Eldrazi. Encantada no 
- Deceiver Exarch ou na Pestermite\, faz fichas infinitas com ímpeto.\nBani
- da no Modern em janeiro de 2016\, voltou em dezembro de 2024. No Commander
- \, nunca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é
-  a versão da Marina Banker (@marinabankr)\, e eu peguei a assinatura dela
-  na LigaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/1
- 2/2024)\, EDHREC\, Commander Spellbook e Scryfall.\nMais em fontedemana.co
- m.br\n\n#splintertwin #commander #mtg\n\nComentário fixado:\nVocê joga a
-  Splinter Twin? Em qual comandante: Kiki-Jiki\, Krenko ou outro? Toda sema
- na tem uma carta nova na série História de uma carta.\n\nÁudio:\nEstilo
- : Documental curioso: piano e cordas suaves\, clima de descoberta.\nRitmo:
-  Lento a moderado\, uns 70 a 90 BPM\nPonto: Deixe a música crescer de lev
- e quando a carta aparece e feche junto com a pergunta final.\nVolume: Volu
- me baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: 
- conta pessoal pode usar música em alta. Para impulsionar\, use a bibliote
- ca de música comercial.\nBusque por: documentary\, curious piano\, storyt
- elling\n\nPasso a passo:\n1. Poste com som em alta entre 15% e 20%\, escol
- hido na biblioteca do TikTok.\n2. Voz própria não precisa de rótulo de 
- IA.\n3. Marque @marinabankr na legenda ou no vídeo.\n4. Fixe o comentári
- o.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-19/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-19/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: História de uma carta #6\, Splinter Twin
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-threads-manha@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261219T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: História de uma carta #6: Splinter Twin\, b
- anida no Modern e…
-DESCRIPTION:Post de debate do conteúdo original de hoje (História de uma 
- carta) para puxar conversa.\n\nPost:\nSplinter Twin ficou oito anos banida
-  no Modern. No Commander\, nunca saiu da mesa e está em 32 mil decks no E
- DHREC.\n\nDuas cartas\, Twin e Deceiver Exarch\, e a partida acaba com fic
- has infinitas.\n\nTem quem diga que combo de duas cartas é jogada justa\,
-  porque a mesa tem três pessoas para responder. E tem quem ache que pede 
- conversa antes da partida.\n\nNa sua mesa\, combo de duas cartas é jogo n
- ormal ou precisa de aviso?\n\nPasso a passo:\n1. Abra o Threads e cole o P
- ost.\n2. Dica: Enquete: jogo normal ou precisa de aviso\n3. Toque em Adici
- onar tópico e escolha MTG.\n4. Publique e responda quem comentar na prime
- ira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-19/#
- threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-19/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: História de uma carta #6: Splinter Twin\, ban
- ida no Modern e…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-threads-conversa@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261219T134500Z
-DURATION:PT15M
-SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-19/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-19/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-feed@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261219T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: História de uma carta #6: Splinter Twin\, ba
- nida no Modern e livre no…
-DESCRIPTION:Carrossel original de 6 imagens (História de uma carta): Hist
- ória de uma carta #6: Splinter Twin\, banida no Modern e livre no Command
- er. Feito para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: https
- ://fontedemana.com.br/pauta/2026-12-19/original/carrossel-01.jpg\n- Imagem
-  2 de 6: https://fontedemana.com.br/pauta/2026-12-19/original/carrossel-02
- .jpg\n- Imagem 3 de 6: https://fontedemana.com.br/pauta/2026-12-19/origina
- l/carrossel-03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2026
- -12-19/original/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com
- .br/pauta/2026-12-19/original/carrossel-05.jpg\n- Imagem 6 de 6: https://f
- ontedemana.com.br/pauta/2026-12-19/original/carrossel-06.jpg\n\nLegenda:\n
- Splinter Twin\, a carta de Magic banida por ganhar demais. Você joga ela 
- no seu deck de Commander? Em qual comandante?\n\nSaiu em 2010\, em Rise of
-  the Eldrazi\, com arte de Goran Josic.\nNa Deceiver Exarch ou na Pestermi
- te\, vira combo de duas cartas: fichas infinitas com ímpeto.\nBanida no M
- odern em 18/1/2016\, depois de vencer 2 dos 4 Pro Tours de Modern. Liberad
- a em 16/12/2024.\nNo Commander\, nunca foi banida e está em mais de 32 mi
- l decks no EDHREC.\nA minha é a versão da Marina Banker (@marinabankr)\,
-  assinada por ela na LigaFest.\n\nFontes: anúncios de banidas da Wizards\
- , EDHREC\, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\n\n
- Qual comandante leva a sua Twin?\n\n#splintertwin #commander #mtg\n\nFonte
-  de Mana is unofficial Fan Content permitted under the Fan Content Policy.
-  Not approved/endorsed by Wizards. Portions of the materials used are prop
- erty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEsti
- lo: Documental curioso: piano e cordas suaves\, clima de descoberta.\nRitm
- o: Lento a moderado\, uns 70 a 90 BPM\nPonto: Deixe a música crescer de l
- eve quando a carta aparece e feche junto com a pergunta final.\nVolume: Vo
- lume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música
- \, só aparece o que a conta profissional pode usar. Se a faixa não apare
- cer\, use a aba Royalty free.\nBusque por: documentary\, curious piano\, s
- torytelling\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Post
- .\n2. Selecione as 6 imagens na ordem\, da 1 à 6.\n3. Toque em Adicionar 
- música e escolha uma em alta que combine com o tema.\n4. Cole a Legenda e
-  publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-19/
- #feed
-URL:https://fontedemana.com.br/pauta/2026-12-19/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: História de uma carta #6: Splinter Twin\, bani
- da no Modern e livre no…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261219T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Combo 
- de duas cartas na sua mesa? com Jogo normal e Precisa de aviso.\n3. Publiq
- ue.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-19/#storie
- s-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-19/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-stories-tarde@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261219T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Kaalia of the Vast no Topdeck do Dia e o 
- sticker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: 
- https://fontedemana.com.br/kit/ed75/carrossel-03.jpg\n\nÁudio:\nEstilo: A
- mbiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BP
- M\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, s
- em cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profissiona
- l pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque po
- r: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e
-  poste no Story.\n2. Adicione o sticker de Link para fontedemana.com.br co
- m o texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n
- \nPauta completa: https://fontedemana.com.br/pauta/2026-12-19/#stories-tar
- de
-URL:https://fontedemana.com.br/pauta/2026-12-19/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-reels@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261220T000000Z
-DURATION:PT15M
-SUMMARY:21:00 Reels: Vídeo original: História de uma carta #6: Splinter T
- win\, banida no…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 19/tiktok/tiktok-narrado.mp4\n\nLegenda:\nSplinter Twin\, a carta de Magic
-  banida por ganhar demais. Você joga ela no seu deck de Commander? Em qua
- l comandante?\n\nSaiu em 2010\, em Rise of the Eldrazi. Encantada no Decei
- ver Exarch ou na Pestermite\, faz fichas infinitas com ímpeto.\nBanida no
-  Modern em janeiro de 2016\, voltou em dezembro de 2024. No Commander\, nu
- nca foi banida e está em mais de 32 mil decks no EDHREC.\nA minha é a ve
- rsão da Marina Banker (@marinabankr)\, e eu peguei a assinatura dela na L
- igaFest.\n\nFontes: anúncios de banidas da Wizards (18/1/2016 e 16/12/202
- 4)\, EDHREC\, Commander Spellbook e Scryfall.\nMais em fontedemana.com.br\
- n\n#splintertwin #commander #mtg\n\nFonte de Mana is unofficial Fan Conten
- t permitted under the Fan Content Policy. Not approved/endorsed by Wizards
- . Portions of the materials used are property of Wizards of the Coast. ©W
- izards of the Coast LLC.\n\nComentário fixado:\nVocê joga a Splinter Twi
- n? Em qual comandante: Kiki-Jiki\, Krenko ou outro? Toda semana tem uma ca
- rta nova na série História de uma carta.\n\nÁudio:\nEstilo: Documental 
- curioso: piano e cordas suaves\, clima de descoberta.\nRitmo: Lento a mode
- rado\, uns 70 a 90 BPM\nPonto: Deixe a música crescer de leve quando a ca
- rta aparece e feche junto com a pergunta final.\nVolume: Volume baixo\, un
- s 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound
-  Collection). Música em alta impede impulsionar.\nBusque por: documentary
- \, curious piano\, storytelling\n\nPasso a passo:\n1. No Instagram\, toque
-  em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salvo d
- o TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áudio\, a
- bra a aba Royalty free (Sound Collection) e ponha uma música com volume b
- aixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel com mús
- ica licenciada não pode ser impulsionado.\n4. Na capa\, use o primeiro qu
- adro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentário 
- e responda quem comentar na primeira hora.\n\nPauta completa: https://font
- edemana.com.br/pauta/2026-12-19/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-19/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: História de uma carta #6: Splinter Twi
- n\, banida no…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-19-comentarios@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261220T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-19/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-19/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-20-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Toda mesa tem um #6\, o que explica o combo
@@ -303,7 +44,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-threads-manha@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #6: o que monta combo e exp
@@ -330,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-threads-conversa@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -357,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-feed@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #6: o que monta combo e expl
@@ -403,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -427,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-stories-tarde@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -451,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-reels@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261220T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #6: o que monta comb
@@ -496,7 +237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-20-comentarios@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -518,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -540,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -576,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a carta de Natal que você não pode jogar
@@ -613,7 +354,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-threads-manha@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #7: o que faz acordo com to
@@ -638,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-threads-conversa@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -665,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-feed@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #7: o que faz acordo com tod
@@ -712,7 +453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -736,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-stories-tarde@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -760,7 +501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-reels@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261221T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #7: as cartas 
@@ -806,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-comentarios@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -828,7 +569,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -849,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Dicionário #14\, o que é gift
@@ -888,7 +629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-threads-manha@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #14: o que é gift\
@@ -915,7 +656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-threads-conversa@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -942,7 +683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-feed@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #14: o que é gift\,
@@ -993,7 +734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1017,7 +758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-stories-tarde@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1042,7 +783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-reels@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261222T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #14: o que 
@@ -1089,7 +830,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-comentarios@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261223T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1110,49 +851,8 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fdm-2026-12-23-gravacao@fontedemana.com.br
-DTSTAMP:20261223T014512Z
-DTSTART:20261222T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
-DESCRIPTION:Deck em 40 segundos de Natal: a Marwyn e os elfos ajudantes do 
- Papai Noel vencem em três passos. Sete cenas\, só a voz.\n\nArquivos:\n-
-  Vídeo mudo (referência): https://fontedemana.com.br/pauta/2026-12-23/ti
- ktok/tiktok-mudo.mp4\n\nRoteiro de gravação:\nCena 1\, uns 6 s\nNa tela:
-  Os elfos do Noel vencem em 3 passos\nFala: Os ajudantes do Papai Noel no 
- Commander: a Marwyn e os elfos vencem em três passos.\n\nCena 2\, uns 7 s
- \nNa tela: Bracket 3 e US$ 620 (R$ 3.517\,58)\nFala: Bracket três\, mais 
- de oito mil decks no EDHREC\, e a lista média sai por uns 620 dólares\, 
- uns 3.500 reais.\n\nCena 3\, uns 5 s\nNa tela: Elvish Mystic: Elfo de mana
-  no turno 1\, Marwyn no turno 2\nFala: Passo um: elfo de mana no turno um.
-  Com ele\, a Marwyn já desce no turno dois.\n\nCena 4\, uns 6 s\nNa tela:
-  Marwyn\, the Nurturer: Cada elfo que entra: +1 nela. Ela gera mana igual 
- à força\nFala: Passo dois: cada elfo que entra põe um marcador nela\, e
-  ela gera mana igual à força dela.\n\nCena 5\, uns 7 s\nNa tela: Elvish 
- Archdruid: +1 em todo elfo\, inclusive na Marwyn\nFala: O Archdruid dá ma
- is um em todo elfo\, inclusive nela. Seis elfos depois dela\, e ela gera o
- ito manas.\n\nCena 6\, uns 7 s\nNa tela: Overwhelming Stampede: Todo mundo
-  com atropelar e +X\, X é a força da Marwyn\nFala: Passo três: Overwhel
- ming Stampede. Marwyn com força oito\, e todo elfo ganha mais oito e atro
- pelar.\n\nCena 7\, uns 3 s\nNa tela: Que carta você colocaria?\nFala: Que
-  carta você colocaria nesse deck?\n\n\nPasso a passo:\n1. Grave um áudio
-  por cena no Gravador do iPhone\, num lugar silencioso\, com o celular a u
- m palmo da boca.\n2. Meio segundo de silêncio antes e depois de cada fala
- .\n3. Nomeie os áudios cena_1\, cena_2... até cena_7.\n4. Mande os áudi
- os ao Claude no projeto MGT strategy (pode ser respondendo à mensagem des
- ta tarefa) dizendo "áudios do TikTok de 2026-12-23".\n\nValores em reais 
- pela cotação de 21 dez (Banco Central\, PTAX).\n\nPauta completa: https:
- //fontedemana.com.br/pauta/2026-12-23/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-23/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar a narração do TikTok de amanhã
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-23-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261223T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Deck em 40 s de Natal: Marwyn e os elfos
@@ -1175,11 +875,18 @@ DESCRIPTION:Deck em 40 segundos de Natal: a Marwyn\, the Nurturer e os elfo
  izards of the Coast LLC.\n\nComentário fixado:\nQue carta você colocaria
   no deck da Marwyn: Beast Whisperer\, Elvish Warmaster ou Ezuri\, Renegade
   Leader? Deck em 40 segundos\, a série dos comandantes explicados em trê
- s passos.\n\nPasso a passo:\n1. Postar com som em alta entre 15% e 20% de 
- volume\, escolhido na biblioteca do TikTok.\n2. Voz própria não precisa 
- de rótulo de IA.\n3. Fixar o comentário logo depois de postar.\n\nValore
- s em reais pela cotação de 21 dez (Banco Central\, PTAX).\n\nPauta compl
- eta: https://fontedemana.com.br/pauta/2026-12-23/#tiktok
+ s passos.\n\nÁudio:\nEstilo: Energético de estratégia: eletrônico ou r
+ ock instrumental\, com sensação de plano em andamento.\nRitmo: Rápido\,
+  uns 110 a 125 BPM\nPonto: Entre mais forte quando o deck mostra como venc
+ e.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblio
+ teca do TikTok: conta pessoal pode usar música em alta. Para impulsionar\
+ , use a biblioteca de música comercial.\nBusque por: energetic\, instrume
+ ntal rock\, motivational\n\nPasso a passo:\n1. Postar com som em alta entr
+ e 15% e 20% de volume\, escolhido na biblioteca do TikTok.\n2. Voz própri
+ a não precisa de rótulo de IA.\n3. Fixar o comentário logo depois de po
+ star.\n\nValores em reais pela cotação de 21 dez\, US$ 1 = R$ 5\,6759 (B
+ anco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/
+ 2026-12-23/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-23/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1189,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -1208,8 +915,266 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-23-threads-manha@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Deck em 40 segundos de Natal: Marwyn e os el
+ fos ajudantes…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Deck em 40 segund
+ os) para puxar conversa.\n\nPost:\nUma elfa 1/1 de 3 manas que chega a ger
+ ar oito manas sozinha. Essa é a Marwyn\, the Nurturer: cada elfo que entr
+ a põe +1/+1 nela\, e ela vira mana igual à força. Deck de elfos divide 
+ a mesa: tem quem ache o deck mais divertido de jogar\, com a mesa enchendo
+  de ajudantes\, e tem quem ache o mais chato de enfrentar\, porque o turno
+  do elfo nunca acaba. Na sua mesa\, deck de elfos é festa de Natal ou o t
+ urno que não termina?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.
+ \n2. Dica: Enquete: festa de Natal ou turno que não termina?\n3. Toque em
+  Adicionar tópico e escolha MTG.\n4. Publique e responda quem comentar na
+  primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-1
+ 2-23/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-23/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Deck em 40 segundos de Natal: Marwyn e os elfo
+ s ajudantes…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-threads-conversa@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-23/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-23/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-feed@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Deck em 40 segundos de Natal: Marwyn e os elf
+ os ajudantes vencem em…
+DESCRIPTION:Carrossel original de 7 imagens (Deck em 40 segundos): Deck em 
+ 40 segundos de Natal: Marwyn e os elfos ajudantes vencem em três passos. 
+ Feito para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https://f
+ ontedemana.com.br/pauta/2026-12-23/original/carrossel-01.jpg\n- Imagem 2 d
+ e 7: https://fontedemana.com.br/pauta/2026-12-23/original/carrossel-02.jpg
+ \n- Imagem 3 de 7: https://fontedemana.com.br/pauta/2026-12-23/original/ca
+ rrossel-03.jpg\n- Imagem 4 de 7: https://fontedemana.com.br/pauta/2026-12-
+ 23/original/carrossel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com.br/
+ pauta/2026-12-23/original/carrossel-05.jpg\n- Imagem 6 de 7: https://fonte
+ demana.com.br/pauta/2026-12-23/original/carrossel-06.jpg\n- Imagem 7 de 7:
+  https://fontedemana.com.br/pauta/2026-12-23/original/carrossel-07.jpg\n\n
+ Legenda:\nDeck de Commander de Natal: a Marwyn e os elfos ajudantes do Pap
+ ai Noel vencem em três passos. Que carta você colocaria nesse deck?\n\nB
+ racket 3 (o único Game Changer é o Worldly Tutor\; com o Umbral Mantle v
+ ira combo de mana infinita e sobe para o 4).\nLista média no EDHREC: uns 
+ US$ 620 (R$ 3.517\,58) pela impressão mais barata de cada carta.\n\n1. In
+ ício: Elvish Mystic no turno 1 e Marwyn no turno 2.\n2. Meio: cada elfo q
+ ue entra põe +1/+1 nela\, e ela gera mana igual à força. O Elvish Archd
+ ruid ainda dá +1 em todo elfo.\n3. Como vence: Overwhelming Stampede\, e 
+ todo elfo ganha atropelar e +X\, com X igual à força da Marwyn.\n\nFonte
+ s: EDHREC (lista média)\, Scryfall (cartas e preços) e Commander Spellbo
+ ok (combo). Valores em reais pela cotação de 21 dez (Banco Central\, PTA
+ X).\n\nTodo dia tem Magic em fontedemana.com.br\n\n#marwyn #commander #mtg
+ \n\nFonte de Mana is unofficial Fan Content permitted under the Fan Conten
+ t Policy. Not approved/endorsed by Wizards. Portions of the materials used
+  are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁud
+ io:\nEstilo: Energético de estratégia: eletrônico ou rock instrumental\
+ , com sensação de plano em andamento.\nRitmo: Rápido\, uns 110 a 125 BP
+ M\nPonto: Entre mais forte quando o deck mostra como vence.\nVolume: Volum
+ e baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, 
+ só aparece o que a conta profissional pode usar. Se a faixa não aparecer
+ \, use a aba Royalty free.\nBusque por: energetic\, instrumental rock\, mo
+ tivational\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Post.
+ \n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque em Adicionar m
+ úsica e escolha uma em alta que combine com o tema.\n4. Cole a Legenda e 
+ publique.\n\nValores em reais pela cotação de 21 dez\, US$ 1 = R$ 5\,675
+ 9 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pa
+ uta/2026-12-23/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-23/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Deck em 40 segundos de Natal: Marwyn e os elfos
+  ajudantes vencem em…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Deck d
+ e elfos na mesa é: com Festa de Natal e Turno que não acaba.\n3. Publiqu
+ e.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-23/#stories
+ -meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-23/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-stories-tarde@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Gifts Ungiven no Topdeck do Dia e o stick
+ er de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https
+ ://fontedemana.com.br/kit/ed79/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambien
+ te suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPo
+ nto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
+ brir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pod
+ e usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lo
+ fi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e post
+ e no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o t
+ exto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPau
+ ta completa: https://fontedemana.com.br/pauta/2026-12-23/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-23/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-reels@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Deck em 40 segundos de Natal: Marwyn 
+ e os elfos…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 23/tiktok/tiktok-narrado.mp4\n\nLegenda:\nDeck de Commander de Natal: a Ma
+ rwyn e os elfos ajudantes do Papai Noel vencem em três passos. Que carta 
+ você colocaria nesse deck?\n\nBracket 3 (4 com o Umbral Mantle\, que vira
+  combo com ela). Lista média do EDHREC: uns US$ 620 (R$ 3.517\,58) pela i
+ mpressão mais barata de cada carta no Scryfall.\n\n1. Elfo de mana no tur
+ no 1 e Marwyn no turno 2.\n2. Cada elfo que entra põe +1 nela\, e ela ger
+ a mana igual à força.\n3. Overwhelming Stampede: todo mundo ganha atrope
+ lar e +X\, com X igual à força da Marwyn.\n\nFontes: EDHREC (lista médi
+ a\, dez 2026)\, Scryfall e Commander Spellbook. Reais pela cotação de 21
+  dez (Banco Central\, PTAX). Mais em fontedemana.com.br\n\n#marwyn #comman
+ der #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fa
+ n Content Policy. Not approved/endorsed by Wizards. Portions of the materi
+ als used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+ \n\nComentário fixado:\nQue carta você colocaria no deck da Marwyn: Beas
+ t Whisperer\, Elvish Warmaster ou Ezuri\, Renegade Leader? Deck em 40 segu
+ ndos\, a série dos comandantes explicados em três passos.\n\nÁudio:\nEs
+ tilo: Energético de estratégia: eletrônico ou rock instrumental\, com s
+ ensação de plano em andamento.\nRitmo: Rápido\, uns 110 a 125 BPM\nPont
+ o: Entre mais forte quando o deck mostra como vence.\nVolume: Volume baixo
+ \, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty free (
+ Sound Collection). Música em alta impede impulsionar.\nBusque por: energe
+ tic\, instrumental rock\, motivational\n\nPasso a passo:\n1. No Instagram\
+ , toque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o 
+ salvo do TikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áu
+ dio\, abra a aba Royalty free (Sound Collection) e ponha uma música com v
+ olume baixo (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel c
+ om música licenciada não pode ser impulsionado.\n4. Na capa\, use o prim
+ eiro quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comen
+ tário e responda quem comentar na primeira hora.\n\nValores em reais pela
+  cotação de 21 dez\, US$ 1 = R$ 5\,6759 (Banco Central\, PTAX).\n\nPauta
+  completa: https://fontedemana.com.br/pauta/2026-12-23/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-23/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Deck em 40 segundos de Natal: Marwyn e 
+ os elfos…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-stories-parceria@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261223T210000Z
+DURATION:PT15M
+SUMMARY:18:00 Instagram Stories: Publi MagicFinder: mantém ou mulligan?
+DESCRIPTION:Enquete com uma mão inicial do simulador e\, no story seguinte
+ \, a avaliação da IA do app (com créditos). É publicidade (link de ind
+ icação com comissão): Publi visível no primeiro story. Um por semana\,
+  para não cansar quem segue.\n\nLink de indicação:\nhttps://www.magicfi
+ nder.app/planos?cupom=CCHVX88T&ref=CCHVX88T\n\nÁudio:\nEstilo: Ambiente s
+ uave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPonto:
+  Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir
+  a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode us
+ ar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lofi c
+ alm\, soft ambient\, chill\n\nPasso a passo:\n1. No simulador de mão inic
+ ial\, gere uma mão do Corte Carmesim e tire print\, sem a avaliação.\n2
+ . Story 1: o print com Publi e o sticker de Enquete: Mantém ou mulligan? 
+ Story 2: o print da avaliação da IA.\n3. Escreva Publi no alto do primei
+ ro story\, visível sem tocar em nada\, e ative o rótulo de parceria paga
+  se o Instagram oferecer.\n4. No último story\, sticker de Link com o lin
+ k de indicação (copie abaixo) e o texto Testar o MagicFinder.\n5. Se apa
+ recer recurso de IA\, escreva na tela que gasta crédito\; scanner\, cole
+ ção e decks podem ser chamados de grátis.\n6. Publique.\n\nPauta comple
+ ta: https://fontedemana.com.br/pauta/2026-12-23/#stories-parceria
+URL:https://fontedemana.com.br/pauta/2026-12-23/#stories-parceria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Publi MagicFinder: mantém ou mulligan?
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-23-comentarios@fontedemana.com.br
+DTSTAMP:20261223T102053Z
+DTSTART:20261224T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-23/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-23/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1227,7 +1192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1258,7 +1223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1284,7 +1249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -1303,7 +1268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1340,7 +1305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -1366,7 +1331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1387,7 +1352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1418,7 +1383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261223T014512Z
+DTSTAMP:20261223T102053Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
