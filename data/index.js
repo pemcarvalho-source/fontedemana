@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Gifts Ungiven",
   "Selvala, Heart of the Wilds",
   "Generous Gift",
   "Ghostly Prison",
@@ -77,6 +78,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 79,
+   "date": "2026-12-23",
+   "dateLabel": "Quarta-feira, 23 de dezembro de 2026",
+   "head": "Doctor Doom do cinema já vale quase quatro vezes o do precon",
+   "biome": "M"
+  },
   {
    "n": 78,
    "date": "2026-12-22",
@@ -286,13 +294,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Segunda-feira, 23 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "W"
-  },
-  {
-   "n": 48,
-   "date": "2026-11-22",
-   "dateLabel": "Domingo, 22 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "G"
   }
  ]
 };
