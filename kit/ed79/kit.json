@@ -1,0 +1,100 @@
+{
+ "n": 79,
+ "data": "23 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "A",
+   "titulo": "Doctor Doom do cinema já vale 4x o do precon",
+   "sub": "Brinde da estreia de <i>Avengers: Doomsday</i> nos EUA sai por <b>cerca de US$ 20,00 (R$ 113,52)</b>. A versão do precon está em US$ 5,30 (R$ 30,08).",
+   "credito": "Arte: Doctor Doom, King of Latveria, Nathaniel Himawan"
+  },
+  "cartoes": [
+   {
+    "cor": "A",
+    "titulo": "O Doom de brinde do cinema",
+    "linhas": [
+     {"nome": "Doom do cinema", "valor": "US$ 20", "sub": "cerca de R$ 113,52", "porque": "brinde da Regal na estreia de Avengers: Doomsday"},
+     {"nome": "Doom do precon", "valor": "US$ 5,30", "sub": "R$ 30,08 no Scryfall", "porque": "mesmo texto, sem a arte nova de Jorge Molina"}
+    ],
+    "nota": {"rotulo": "No seu bolso", "texto": "para jogar, o do precon resolve. O do cinema só chega ao Brasil pela segunda mão."},
+    "fonte": "Fontes: Draftsim, Wargamer e Scryfall. Reais: PTAX de 21 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Gifts Ungiven",
+   "habilidades": [
+    {"rotulo": "Quatro na vitrine", "texto": "Busca até quatro cards de nomes diferentes no grimório e mostra para a mesa."},
+    {"rotulo": "O oponente escolhe", "texto": "Ele manda dois para o seu cemitério. Os outros vão para a sua mão."},
+    {"rotulo": "Truque do cemitério", "texto": "Busque só dois e os dois vão direto para o cemitério, prontos para reanimar."}
+   ],
+   "extra": "Em <b>118.514 decks</b> no EDHREC e em 39% dos decks de Noctis. US$ 9,41 (R$ 53,41) no Scryfall. Reais: PTAX de 21 dez",
+   "credito": "Ilustração de D. Alexander Gregory"
+  },
+  "ban": {
+   "numero": "75",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "A", "data": "23 dez", "texto": "Warhammer e Fallout saem do MTGO"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Doctor Doom do cinema já vale 4x o do precon",
+   "pilulas": ["Avengers: Doomsday", "Brinde nos EUA", "Arte nova"]
+  },
+  "cena2": {
+   "rotulo": "No bolso",
+   "cor": "A",
+   "titulo": "Doom do cinema contra o do precon",
+   "linhas": [
+    {"nome": "Doom do cinema", "numero": 20, "prefixo": "US$ ", "sufixo": "", "sub": "cerca de R$ 113,52"},
+    {"nome": "Doom do precon", "numero": 5, "prefixo": "US$ ", "sufixo": ",30", "sub": "R$ 30,08 no Scryfall"}
+   ],
+   "fonte": "Draftsim e Scryfall. Reais: PTAX de 21 dez"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Gifts Ungiven</b>: você busca quatro, o oponente escolhe dois.",
+    "Busque só dois e os dois vão direto para o cemitério.",
+    "Está em 118.514 decks no EDHREC."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander, carta de Magic e cinema: o Doctor Doom de brinde da estreia de Avengers: Doomsday já vale quase quatro vezes o do precon.\n\nA rede Regal deu a carta, com arte nova de Jorge Molina, em cerca de 400 cinemas dos EUA, nas sessões Infinity Vision e para quem é do programa de fidelidade. Cinco dias depois, ela sai por cerca de US$ 20,00 (R$ 113,52), segundo o Draftsim. A versão do precon de Marvel Super Heroes está em US$ 5,30 (R$ 30,08) no Scryfall, com o mesmo texto.\n\nNo Topdeck de Natal, o presente que você não escolhe: Gifts Ungiven. Você busca até quatro cards, e o oponente manda dois para o seu cemitério. Está em 118.514 decks no EDHREC e em 39% dos decks de Noctis. Sai a US$ 9,41 (R$ 53,41) no Scryfall.\n\nPega no pulo: se você revelar só dois cards, os dois vão para o cemitério e nada vem para a mão.\n\nVocê pagaria pela versão do cinema ou joga com o Doom do precon?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Doctor Doom, King of Latveria, Nathaniel Himawan. Topdeck: Gifts Ungiven, D. Alexander Gregory.\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX).\n\n#doctordoom #commander #mtg",
+  "legendaVideo": "Commander e Magic no cinema: o Doctor Doom de brinde da estreia de Avengers: Doomsday nos EUA já sai por cerca de US$ 20,00 (R$ 113,52), quase quatro vezes o do precon.\n\nNo Topdeck de Natal, Gifts Ungiven, o tutor em que o oponente escolhe o que vai para o seu cemitério.\n\nQual carta você já pagou caro só pela arte?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX).\n\n#doctordoom #commander #mtg",
+  "threadsPost": "O Doctor Doom de brinde da estreia de Avengers: Doomsday, dado pela Regal em cerca de 400 cinemas dos EUA, já sai por cerca de US$ 20,00 (R$ 113,52), segundo o Draftsim. A versão do precon, com o mesmo texto, está em US$ 5,30 (R$ 30,08) no Scryfall. Você pagaria pela arte nova? fontedemana.com.br\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "O Doctor Doom, King of Latveria de brinde do cinema já vale quase quatro vezes o do precon. A Regal deu a carta na estreia de Avengers: Doomsday, em cerca de 400 cinemas dos EUA, nas sessões Infinity Vision.",
+   "A arte nova é de Jorge Molina e mostra o Doom com os Doombots num fundo art déco. Segundo o Draftsim, ela sai por cerca de US$ 20,00 (R$ 113,52). A do precon de Marvel Super Heroes está em US$ 5,30 (R$ 30,08) no Scryfall.",
+   "Na agenda: hoje é o último dia de Warhammer 40.000 e Fallout na loja do Magic Online. Em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, e em 5 de fevereiro chega Nauctis.",
+   "No Topdeck de Natal, Gifts Ungiven: você busca até quatro cards, e o oponente manda dois para o seu cemitério. Está em 118.514 decks no EDHREC e sai a US$ 9,41 (R$ 53,41) no Scryfall. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 21 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "US$ 20 por um Doctor Doom que tem o mesmo texto do de US$ 5,30 do precon. Uns dizem que carta de brinde de cinema é coleção, não jogo, outros põem a arte bonita no deck sem pensar duas vezes. Qual foi a carta mais cara que você comprou só pela arte?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "A Notícia Lendária é variação de preço de um brinde de cinema, não anúncio oficial que muda a mesa do Commander.",
+  "storyPergunta": "Você pagaria mais por uma carta só pela arte?",
+  "enquete": {
+   "pergunta": "Doctor Doom: versão do cinema ou do precon?",
+   "opcoes": ["Do cinema", "Do precon"]
+  }
+ }
+}
