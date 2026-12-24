@@ -1,6 +1,8 @@
 {
   "data": "2026-12-24",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 23 dez, US$ 1 = R$ 5,6568 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "natal-stories",
@@ -19,71 +21,14 @@
       ]
     },
     {
-      "id": "gravacao",
-      "dia": "2026-12-23",
-      "hora": "19:15",
-      "rede": "Gravação",
-      "titulo": "Gravar a narração do TikTok de amanhã",
-      "oQue": "Lore em 1 minuto #2: se Hogwarts fosse Strixhaven. Sete falas curtas, só a voz, uns 29 s no total. Grave hoje para o vídeo sair narrado amanhã.",
-      "arquivos": [
-        {
-          "nome": "Vídeo mudo (para ver o ritmo)",
-          "url": "https://fontedemana.com.br/pauta/2026-12-24/tiktok/tiktok-mudo.mp4"
-        }
-      ],
-      "roteiro": [
-        {
-          "cena": "Cena 1, uns 4 s",
-          "tela": "Amanhã estreia Harry Potter: E se Hogwarts fosse Strixhaven?. As 4 casas nas faculdades de magia do Magic, e uma sobra",
-          "fala": "Amanhã estreia Harry Potter. E se Hogwarts fosse Strixhaven?"
-        },
-        {
-          "cena": "Cena 2, uns 5 s",
-          "tela": "A escola de magia do Magic: Cinco faculdades, duas cores cada. Fundada por cinco dragões, há uns 700 anos. A divisão das casas é leitura nossa, não oficial",
-          "fala": "Strixhaven é a escola de magia do Magic, com cinco faculdades."
-        },
-        {
-          "cena": "Cena 3, uns 4 s",
-          "tela": "Grifinória: Lorehold, vermelho e branco. Arqueólogos aventureiros e estátuas com espírito. Comandante: Velomachus Lorehold",
-          "fala": "Grifinória é Lorehold: vermelho e branco, coragem e história."
-        },
-        {
-          "cena": "Cena 4, uns 4 s",
-          "tela": "Corvinal: Quandrix, verde e azul. Matemática da natureza e fractais. Comandante: Tanazir Quandrix",
-          "fala": "Corvinal é Quandrix: verde e azul, matemática vira magia."
-        },
-        {
-          "cena": "Cena 5, uns 4 s",
-          "tela": "Sonserina: Silverquill, branco e preto. Magia das palavras e sombras de tinta. Comandante: Shadrix Silverquill",
-          "fala": "Sonserina é Silverquill: branco e preto, palavra afiada."
-        },
-        {
-          "cena": "Cena 6, uns 4 s",
-          "tela": "Lufa-Lufa: Witherbloom, preto e verde. Plantas, poções e pestes de estimação. Comandante: Beledros Witherbloom",
-          "fala": "Lufa-Lufa é Witherbloom: preto e verde, plantas e poções."
-        },
-        {
-          "cena": "Cena 7, uns 4 s",
-          "tela": "E sobrou uma: Prismari, azul e vermelho. Os artistas dos elementos. Grifinória, Corvinal, Sonserina ou Lufa-Lufa?",
-          "fala": "Sobrou a Prismari, azul e vermelho. Qual casa ela seria?"
-        }
-      ],
-      "passos": [
-        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
-        "Fale no ritmo de conversa de mesa; Lorehold, Quandrix, Silverquill, Witherbloom e Prismari com calma, para não engolir os nomes.",
-        "Nomeie os áudios cena_1, cena_2 e assim por diante, até cena_7.",
-        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo áudios do TikTok de 2026-12-24."
-      ]
-    },
-    {
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "TikTok: se Hogwarts fosse Strixhaven",
+      "titulo": "se Hogwarts fosse Strixhaven",
       "oQue": "Véspera da estreia de Harry Potter na HBO Max: as quatro casas nas faculdades de Strixhaven, e a Prismari sobrando para a galera decidir.",
       "arquivos": [
         {
-          "nome": "Vídeo narrado do TikTok",
+          "nome": "Vídeo do TikTok narrado",
           "url": "https://fontedemana.com.br/pauta/2026-12-24/tiktok/tiktok-narrado.mp4"
         }
       ],
@@ -101,6 +46,221 @@
         "Poste com um som em alta da biblioteca do TikTok, com o volume da música entre 15% e 20%.",
         "Voz própria não precisa de rótulo de conteúdo de IA.",
         "Fixe o comentário logo depois de postar."
+      ],
+      "audio": {
+        "estilo": "Épico de fantasia: cordas e coral suave, clima de lenda.",
+        "ritmo": "Lento, uns 60 a 80 BPM",
+        "ponto": "Suba um pouco na virada da história, quando o personagem entra em ação.",
+        "busca": [
+          "epic fantasy",
+          "cinematic",
+          "legend"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Se Hogwarts fosse Strixhaven: as 4 casas nas faculdades do…",
+      "oQue": "Post de debate do conteúdo original de hoje (Lore em 1 minuto) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Os cinco dragões que fundaram Strixhaven, a escola de magia do Magic, custam juntos US$ 7,36 (R$ 41,77) e todos são comandantes.\n\nAmanhã estreia Harry Potter e a gente fez a conta: Grifinória é Lorehold, Corvinal é Quandrix, Sonserina é Silverquill e Lufa-Lufa é Witherbloom.\n\nSobrou a Prismari, azul e vermelho. Pra você ela é Grifinória pela coragem ou Corvinal pela criatividade? E na sua mesa, qual faculdade ganha?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete com as quatro casas para a Prismari",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Lore em 1 minuto: Se Hogwarts fosse Strixhaven: as 4 casas nas…",
+      "origem": "original:2026-12-24",
+      "oQue": "Carrossel original de 7 imagens (Lore em 1 minuto): Se Hogwarts fosse Strixhaven: as 4 casas nas faculdades do Magic, e uma sobra. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-07.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander e Harry Potter: se Hogwarts fosse Strixhaven, a escola de magia do Magic, em que faculdade cairia cada casa?\n\nA série estreia amanhã, 25 de dezembro, às 5h na HBO Max. A gente juntou as quatro casas com as cinco faculdades de Strixhaven, cada uma de duas cores e com o seu dragão fundador, que é comandante.\n\nGrifinória é Lorehold (vermelho e branco), Corvinal é Quandrix (verde e azul), Sonserina é Silverquill (branco e preto) e Lufa-Lufa é Witherbloom (preto e verde). A associação é leitura da Fonte de Mana, não é oficial.\n\nE sobrou a Prismari, azul e vermelho. Em que casa você coloca? E qual é a sua faculdade?\n\nOs cinco dragões somam US$ 7,36 (R$ 41,77). Valores em reais pela cotação de 21 dez (Banco Central, PTAX).\n\nFontes: Planeswalker's Guide to Strixhaven (Wizards) e Scryfall. Mais em fontedemana.com.br\n\n#strixhaven #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Épico de fantasia: cordas e coral suave, clima de lenda.",
+        "ritmo": "Lento, uns 60 a 80 BPM",
+        "ponto": "Suba um pouco na virada da história, quando o personagem entra em ação.",
+        "busca": [
+          "epic fantasy",
+          "cinematic",
+          "legend"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Qual é a sua faculdade de Strixhaven? com Lorehold, Quandrix, Silverquill e Witherbloom.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Candelabra of Tawnos no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed80/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Se Hogwarts fosse Strixhaven: as 4 casas nas…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-24/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander e Harry Potter: e se Hogwarts fosse Strixhaven, a escola de magia do Magic? A série estreia amanhã, 25 de dezembro, às 5h na HBO Max, e a gente botou as quatro casas nas cinco faculdades de Strixhaven. Grifinória é Lorehold, Corvinal é Quandrix, Sonserina é Silverquill e Lufa-Lufa é Witherbloom. A associação é leitura da Fonte de Mana, não é oficial. E sobrou a Prismari, azul e vermelho: em que casa você coloca? Cada faculdade tem um dragão fundador que é comandante de duas cores. Fontes: Planeswalker's Guide to Strixhaven (Wizards) e Scryfall. Mais em fontedemana.com.br\n\n#strixhaven #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Prismari, azul e vermelho: Grifinória, Corvinal, Sonserina ou Lufa-Lufa? E qual é a sua faculdade de Strixhaven? Lore em 1 minuto é a série das histórias do Multiverso."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Épico de fantasia: cordas e coral suave, clima de lenda.",
+        "ritmo": "Lento, uns 60 a 80 BPM",
+        "ponto": "Suba um pouco na virada da história, quando o personagem entra em ação.",
+        "busca": [
+          "epic fantasy",
+          "cinematic",
+          "legend"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]

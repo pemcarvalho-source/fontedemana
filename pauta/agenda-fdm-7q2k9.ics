@@ -8,258 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-20-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: Toda mesa tem um #6\, o que explica o combo
-DESCRIPTION:Vídeo do Toda mesa tem um sobre quem monta combo e explica por
-  5 minutos\, com Isochron Scepter e a dica do atalho.\n\nArquivos:\n- Víd
- eo do TikTok narrado: https://fontedemana.com.br/pauta/2026-12-20/tiktok/t
- iktok-narrado.mp4\n\nLegenda:\nToda mesa de Commander tem um que monta com
- bo e explica por 5 minutos. Quem é esse na sua mesa?\n\nA carta preferida
-  dele: Isochron Scepter com Dramatic Reversal\, a dupla que vira mana infi
- nita com 3 de mana em artefatos. Está em mais de 111 mil decks no EDHREC 
- (Commander Spellbook\, dez 2026).\n\nDica de mesa: mostra as cartas\, faz 
- o loop uma vez e diz quantas vezes vai repetir e onde termina. É o atalho
-  das regras\, e o combo leva 30 segundos.\n\nMais em fontedemana.com.br\n\
- n#isochronscepter #commander #mtg\n\nComentário fixado:\nQuem é esse na 
- sua mesa: o que explica cada passo do loop ou o que já diz "mana infinita
- \, ganhei"? Série Toda mesa tem um\, aqui na Fonte de Mana.\n\nÁudio:\nE
- stilo: Cômico leve: trapalhada simpática\, pizzicato ou ukulele\, sem le
- tra.\nRitmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, crescen
- do leve na carta e fim junto com a pergunta final.\nVolume: Volume baixo\,
-  uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pess
- oal pode usar música em alta. Para impulsionar\, use a biblioteca de mús
- ica comercial.\nBusque por: quirky\, playful\, funny\n\nPasso a passo:\n1.
-  Postar com som em alta entre 15% e 20% pela biblioteca do TikTok.\n2. Voz
-  própria não precisa de rótulo de IA.\n3. Fixar o comentário.\n\nPauta
-  completa: https://fontedemana.com.br/pauta/2026-12-20/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-20/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: Toda mesa tem um #6\, o que explica o combo
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-threads-manha@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Toda mesa tem um #6: o que monta combo e exp
- lica por 5 minutos
-DESCRIPTION:Post de debate do conteúdo original de hoje (Toda mesa tem um)
-  para puxar conversa.\n\nPost:\nIsochron Scepter com Dramatic Reversal est
- á em mais de 111 mil decks de Commander no EDHREC. Ou seja: muita mesa j
- á ouviu "calma\, é rapidinho" seguido de 5 minutos de explicação.\n\nT
- em quem prefira ver cada passo do loop\, para entender e procurar a respos
- ta. E tem quem ache que basta mostrar uma vez\, dizer quantas vezes repete
-  e pular para o fim.\n\nNa sua mesa\, combo se explica inteiro ou se mostr
- a uma vez e pronto?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2
- . Dica: Enquete: Explica inteiro / Mostra uma vez e pula\n3. Toque em Adic
- ionar tópico e escolha MTG.\n4. Publique e responda quem comentar na prim
- eira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-20/
- #threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-20/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Toda mesa tem um #6: o que monta combo e expli
- ca por 5 minutos
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-threads-conversa@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T134500Z
-DURATION:PT15M
-SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-20/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-20/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-feed@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Toda mesa tem um #6: o que monta combo e expl
- ica por 5 minutos
-DESCRIPTION:Carrossel original de 6 imagens (Toda mesa tem um): Toda mesa t
- em um #6: o que monta combo e explica por 5 minutos. Feito para salvar e c
- ompartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedemana.com.br/pau
- ta/2026-12-20/original/carrossel-01.jpg\n- Imagem 2 de 6: https://fontedem
- ana.com.br/pauta/2026-12-20/original/carrossel-02.jpg\n- Imagem 3 de 6: ht
- tps://fontedemana.com.br/pauta/2026-12-20/original/carrossel-03.jpg\n- Ima
- gem 4 de 6: https://fontedemana.com.br/pauta/2026-12-20/original/carrossel
- -04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/2026-12-20/orig
- inal/carrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.com.br/pauta/2
- 026-12-20/original/carrossel-06.jpg\n\nLegenda:\nToda mesa de Commander te
- m um que monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\
- nToda mesa tem um #6. As frases que ele sempre diz\, a carta de Magic que 
- ele adora (Isochron Scepter com Dramatic Reversal\, mana infinita) e a dic
- a para o combo levar 30 segundos.\n\nA dupla está em mais de 111 mil deck
- s no EDHREC. A dica vem das regras de atalho: mostra o loop uma vez\, diz 
- quantas vezes repete e onde termina.\n\nFontes: Commander Spellbook\, Scry
- fall\, Regras Abrangentes e MTR 4.2.\nMais em fontedemana.com.br\n\nNa sua
-  mesa\, quem monta combo explica tudo ou já pula para o fim?\n\n#commande
- r #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan 
- Content Policy. Not approved/endorsed by Wizards. Portions of the material
- s used are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n
- \nÁudio:\nEstilo: Cômico leve: trapalhada simpática\, pizzicato ou ukul
- ele\, sem letra.\nRitmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constan
- te\, crescendo leve na carta e fim junto com a pergunta final.\nVolume: Vo
- lume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música
- \, só aparece o que a conta profissional pode usar. Se a faixa não apare
- cer\, use a aba Royalty free.\nBusque por: quirky\, playful\, funny\n\nPas
- so a passo:\n1. No Instagram\, toque em + e escolha Post.\n2. Selecione as
-  6 imagens na ordem\, da 1 à 6.\n3. Toque em Adicionar música e escolha 
- uma em alta que combine com o tema.\n4. Cole a Legenda e publique.\n\nPaut
- a completa: https://fontedemana.com.br/pauta/2026-12-20/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-20/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Toda mesa tem um #6: o que monta combo e explic
- a por 5 minutos
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Combo 
- na mesa: explica tudo ou pula pro fim? com Explica cada passo e Mostra uma
-  vez e pula.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/p
- auta/2026-12-20/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-20/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-stories-tarde@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Ghostly Prison no Topdeck do Dia e o stic
- ker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: http
- s://fontedemana.com.br/kit/ed76/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambie
- nte suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nP
- onto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem c
- obrir a voz.\nOnde: Sticker de Música\, só o que a conta profissional po
- de usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: l
- ofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e pos
- te no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o 
- texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-20/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-12-20/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-reels@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261220T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Toda mesa tem um #6: o que monta comb
- o e explica por…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 20/tiktok/tiktok-narrado.mp4\n\nLegenda:\nToda mesa de Commander tem um qu
- e monta combo e explica por 5 minutos. Quem é esse na sua mesa?\n\nA cart
- a preferida dele: Isochron Scepter com Dramatic Reversal\, a dupla que vir
- a mana infinita com 3 de mana em artefatos. Está em mais de 111 mil decks
-  no EDHREC (Commander Spellbook\, dez 2026).\n\nDica de mesa: mostra as ca
- rtas\, faz o loop uma vez e diz quantas vezes vai repetir e onde termina. 
- É o atalho das regras\, e o combo leva 30 segundos.\n\nMais em fontedeman
- a.com.br\n\n#isochronscepter #commander #mtg\n\nFonte de Mana is unofficia
- l Fan Content permitted under the Fan Content Policy. Not approved/endorse
- d by Wizards. Portions of the materials used are property of Wizards of th
- e Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQuem é esse 
- na sua mesa: o que explica cada passo do loop ou o que já diz "mana infin
- ita\, ganhei"? Série Toda mesa tem um\, aqui na Fonte de Mana.\n\nÁudio:
- \nEstilo: Cômico leve: trapalhada simpática\, pizzicato ou ukulele\, sem
-  letra.\nRitmo: Moderado\, uns 100 a 110 BPM\nPonto: Base constante\, cres
- cendo leve na carta e fim junto com a pergunta final.\nVolume: Volume baix
- o\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty free 
- (Sound Collection). Música em alta impede impulsionar.\nBusque por: quirk
- y\, playful\, funny\n\nPasso a passo:\n1. No Instagram\, toque em + e esco
- lha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salvo do TikTok (o 
- Instagram derruba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Ro
- yalty free (Sound Collection) e ponha uma música com volume baixo (uns 10
- %)\, sem cobrir a voz. Não use música em alta: Reel com música licencia
- da não pode ser impulsionado.\n4. Na capa\, use o primeiro quadro\, o do 
- gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentário e responda q
- uem comentar na primeira hora.\n\nPauta completa: https://fontedemana.com.
- br/pauta/2026-12-20/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-20/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Toda mesa tem um #6: o que monta combo 
- e explica por…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-20-comentarios@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261221T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-20/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-20/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-stories@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta de Natal que nã
@@ -281,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-natal-booster-gravar@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Gravar a abertura do Collector Booster de Marvel 
@@ -317,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: a carta de Natal que você não pode jogar
@@ -354,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-threads-manha@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #7: o que faz acordo com to
@@ -379,7 +129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-threads-conversa@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -406,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-feed@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #7: o que faz acordo com tod
@@ -453,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -477,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-stories-tarde@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -501,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-reels@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261221T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: História de uma carta #7: as cartas 
@@ -547,7 +297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-21-comentarios@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -569,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-natal-stories@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: você daria um presente 
@@ -590,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Dicionário #14\, o que é gift
@@ -629,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-threads-manha@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #14: o que é gift\
@@ -656,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-threads-conversa@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -683,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-feed@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #14: o que é gift\,
@@ -734,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -758,7 +508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-stories-tarde@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -783,7 +533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-reels@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261222T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #14: o que 
@@ -830,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-22-comentarios@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -852,7 +602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Deck em 40 s de Natal: Marwyn e os elfos
@@ -896,7 +646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -916,7 +666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-threads-manha@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck em 40 segundos de Natal: Marwyn e os el
@@ -943,7 +693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-threads-conversa@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -970,7 +720,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-feed@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos de Natal: Marwyn e os elf
@@ -1023,7 +773,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1047,7 +797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-stories-tarde@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1071,7 +821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-reels@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Deck em 40 segundos de Natal: Marwyn 
@@ -1120,7 +870,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-stories-parceria@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261223T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: mantém ou mulligan?
@@ -1152,7 +902,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-comentarios@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261224T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1174,7 +924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -1191,60 +941,14 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fdm-2026-12-24-gravacao@fontedemana.com.br
-DTSTAMP:20261224T011926Z
-DTSTART:20261223T221500Z
-DURATION:PT15M
-SUMMARY:19:15 Gravação: Gravar a narração do TikTok de amanhã
-DESCRIPTION:Lore em 1 minuto #2: se Hogwarts fosse Strixhaven. Sete falas c
- urtas\, só a voz\, uns 29 s no total. Grave hoje para o vídeo sair narra
- do amanhã.\n\nArquivos:\n- Vídeo mudo (para ver o ritmo): https://fonted
- emana.com.br/pauta/2026-12-24/tiktok/tiktok-mudo.mp4\n\nRoteiro de gravaç
- ão:\nCena 1\, uns 4 s\nNa tela: Amanhã estreia Harry Potter: E se Hogwar
- ts fosse Strixhaven?. As 4 casas nas faculdades de magia do Magic\, e uma 
- sobra\nFala: Amanhã estreia Harry Potter. E se Hogwarts fosse Strixhaven?
- \n\nCena 2\, uns 5 s\nNa tela: A escola de magia do Magic: Cinco faculdade
- s\, duas cores cada. Fundada por cinco dragões\, há uns 700 anos. A divi
- são das casas é leitura nossa\, não oficial\nFala: Strixhaven é a esco
- la de magia do Magic\, com cinco faculdades.\n\nCena 3\, uns 4 s\nNa tela:
-  Grifinória: Lorehold\, vermelho e branco. Arqueólogos aventureiros e es
- tátuas com espírito. Comandante: Velomachus Lorehold\nFala: Grifinória 
- é Lorehold: vermelho e branco\, coragem e história.\n\nCena 4\, uns 4 s\
- nNa tela: Corvinal: Quandrix\, verde e azul. Matemática da natureza e fra
- ctais. Comandante: Tanazir Quandrix\nFala: Corvinal é Quandrix: verde e a
- zul\, matemática vira magia.\n\nCena 5\, uns 4 s\nNa tela: Sonserina: Sil
- verquill\, branco e preto. Magia das palavras e sombras de tinta. Comandan
- te: Shadrix Silverquill\nFala: Sonserina é Silverquill: branco e preto\, 
- palavra afiada.\n\nCena 6\, uns 4 s\nNa tela: Lufa-Lufa: Witherbloom\, pre
- to e verde. Plantas\, poções e pestes de estimação. Comandante: Beledr
- os Witherbloom\nFala: Lufa-Lufa é Witherbloom: preto e verde\, plantas e 
- poções.\n\nCena 7\, uns 4 s\nNa tela: E sobrou uma: Prismari\, azul e ve
- rmelho. Os artistas dos elementos. Grifinória\, Corvinal\, Sonserina ou L
- ufa-Lufa?\nFala: Sobrou a Prismari\, azul e vermelho. Qual casa ela seria?
- \n\n\nPasso a passo:\n1. Grave um áudio por cena no Gravador do iPhone\, 
- num lugar silencioso\, com o celular a um palmo da boca.\n2. Fale no ritmo
-  de conversa de mesa\; Lorehold\, Quandrix\, Silverquill\, Witherbloom e P
- rismari com calma\, para não engolir os nomes.\n3. Nomeie os áudios cena
- _1\, cena_2 e assim por diante\, até cena_7.\n4. Mande os áudios ao Clau
- de no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa)
-  dizendo áudios do TikTok de 2026-12-24.\n\nPauta completa: https://fonte
- demana.com.br/pauta/2026-12-24/#gravacao
-URL:https://fontedemana.com.br/pauta/2026-12-24/#gravacao
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar a narração do TikTok de amanhã
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-24-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261224T143000Z
 DURATION:PT15M
-SUMMARY:11:30 TikTok: TikTok: se Hogwarts fosse Strixhaven
+SUMMARY:11:30 TikTok: se Hogwarts fosse Strixhaven
 DESCRIPTION:Véspera da estreia de Harry Potter na HBO Max: as quatro casas
   nas faculdades de Strixhaven\, e a Prismari sobrando para a galera decidi
- r.\n\nArquivos:\n- Vídeo narrado do TikTok: https://fontedemana.com.br/pa
+ r.\n\nArquivos:\n- Vídeo do TikTok narrado: https://fontedemana.com.br/pa
  uta/2026-12-24/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander e Harry Po
  tter: e se Hogwarts fosse Strixhaven\, a escola de magia do Magic? A séri
  e estreia amanhã\, 25 de dezembro\, às 5h na HBO Max\, e a gente botou a
@@ -1260,20 +964,252 @@ DESCRIPTION:Véspera da estreia de Harry Potter na HBO Max: as quatro casas
  ards of the Coast LLC.\n\nComentário fixado:\nPrismari\, azul e vermelho:
   Grifinória\, Corvinal\, Sonserina ou Lufa-Lufa? E qual é a sua faculdad
  e de Strixhaven? Lore em 1 minuto é a série das histórias do Multiverso
- .\n\nPasso a passo:\n1. Poste com um som em alta da biblioteca do TikTok\,
-  com o volume da música entre 15% e 20%.\n2. Voz própria não precisa de
-  rótulo de conteúdo de IA.\n3. Fixe o comentário logo depois de postar.
- \n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-24/#tiktok
+ .\n\nÁudio:\nEstilo: Épico de fantasia: cordas e coral suave\, clima de 
+ lenda.\nRitmo: Lento\, uns 60 a 80 BPM\nPonto: Suba um pouco na virada da 
+ história\, quando o personagem entra em ação.\nVolume: Volume baixo\, u
+ ns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoa
+ l pode usar música em alta. Para impulsionar\, use a biblioteca de músic
+ a comercial.\nBusque por: epic fantasy\, cinematic\, legend\n\nPasso a pas
+ so:\n1. Poste com um som em alta da biblioteca do TikTok\, com o volume da
+  música entre 15% e 20%.\n2. Voz própria não precisa de rótulo de cont
+ eúdo de IA.\n3. Fixe o comentário logo depois de postar.\n\nPauta comple
+ ta: https://fontedemana.com.br/pauta/2026-12-24/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-24/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TikTok: TikTok: se Hogwarts fosse Strixhaven
+DESCRIPTION:TikTok: se Hogwarts fosse Strixhaven
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-threads-manha@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261224T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Se Hogwarts fosse Strixhaven: as 4 casas nas
+  faculdades do…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Lore em 1 minuto)
+  para puxar conversa.\n\nPost:\nOs cinco dragões que fundaram Strixhaven\
+ , a escola de magia do Magic\, custam juntos US$ 7\,36 (R$ 41\,77) e todos
+  são comandantes.\n\nAmanhã estreia Harry Potter e a gente fez a conta: 
+ Grifinória é Lorehold\, Corvinal é Quandrix\, Sonserina é Silverquill 
+ e Lufa-Lufa é Witherbloom.\n\nSobrou a Prismari\, azul e vermelho. Pra vo
+ cê ela é Grifinória pela coragem ou Corvinal pela criatividade? E na su
+ a mesa\, qual faculdade ganha?\n\nPasso a passo:\n1. Abra o Threads e cole
+  o Post.\n2. Dica: Enquete com as quatro casas para a Prismari\n3. Toque e
+ m Adicionar tópico e escolha MTG.\n4. Publique e responda quem comentar n
+ a primeira hora.\n\nValores em reais pela cotação de 23 dez\, US$ 1 = R$
+  5\,6568 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.co
+ m.br/pauta/2026-12-24/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-24/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Se Hogwarts fosse Strixhaven: as 4 casas nas f
+ aculdades do…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-threads-conversa@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261224T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-24/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-24/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-feed@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261224T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Se Hogwarts fosse Strixhave
+ n: as 4 casas nas…
+DESCRIPTION:Carrossel original de 7 imagens (Lore em 1 minuto): Se Hogwarts
+  fosse Strixhaven: as 4 casas nas faculdades do Magic\, e uma sobra. Feito
+  para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https://fonted
+ emana.com.br/pauta/2026-12-24/original/carrossel-01.jpg\n- Imagem 2 de 7: 
+ https://fontedemana.com.br/pauta/2026-12-24/original/carrossel-02.jpg\n- I
+ magem 3 de 7: https://fontedemana.com.br/pauta/2026-12-24/original/carross
+ el-03.jpg\n- Imagem 4 de 7: https://fontedemana.com.br/pauta/2026-12-24/or
+ iginal/carrossel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com.br/pauta
+ /2026-12-24/original/carrossel-05.jpg\n- Imagem 6 de 7: https://fontedeman
+ a.com.br/pauta/2026-12-24/original/carrossel-06.jpg\n- Imagem 7 de 7: http
+ s://fontedemana.com.br/pauta/2026-12-24/original/carrossel-07.jpg\n\nLegen
+ da:\nCommander e Harry Potter: se Hogwarts fosse Strixhaven\, a escola de 
+ magia do Magic\, em que faculdade cairia cada casa?\n\nA série estreia am
+ anhã\, 25 de dezembro\, às 5h na HBO Max. A gente juntou as quatro casas
+  com as cinco faculdades de Strixhaven\, cada uma de duas cores e com o se
+ u dragão fundador\, que é comandante.\n\nGrifinória é Lorehold (vermel
+ ho e branco)\, Corvinal é Quandrix (verde e azul)\, Sonserina é Silverqu
+ ill (branco e preto) e Lufa-Lufa é Witherbloom (preto e verde). A associa
+ ção é leitura da Fonte de Mana\, não é oficial.\n\nE sobrou a Prismar
+ i\, azul e vermelho. Em que casa você coloca? E qual é a sua faculdade?\
+ n\nOs cinco dragões somam US$ 7\,36 (R$ 41\,77). Valores em reais pela co
+ tação de 21 dez (Banco Central\, PTAX).\n\nFontes: Planeswalker's Guide 
+ to Strixhaven (Wizards) e Scryfall. Mais em fontedemana.com.br\n\n#strixha
+ ven #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted u
+ nder the Fan Content Policy. Not approved/endorsed by Wizards. Portions of
+  the materials used are property of Wizards of the Coast. ©Wizards of the
+  Coast LLC.\n\nÁudio:\nEstilo: Épico de fantasia: cordas e coral suave\,
+  clima de lenda.\nRitmo: Lento\, uns 60 a 80 BPM\nPonto: Suba um pouco na 
+ virada da história\, quando o personagem entra em ação.\nVolume: Volume
+  baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, s
+ ó aparece o que a conta profissional pode usar. Se a faixa não aparecer\
+ , use a aba Royalty free.\nBusque por: epic fantasy\, cinematic\, legend\n
+ \nPasso a passo:\n1. No Instagram\, toque em + e escolha Post.\n2. Selecio
+ ne as 7 imagens na ordem\, da 1 à 7.\n3. Toque em Adicionar música e esc
+ olha uma em alta que combine com o tema.\n4. Cole a Legenda e publique.\n\
+ nValores em reais pela cotação de 23 dez\, US$ 1 = R$ 5\,6568 (Banco Cen
+ tral\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-
+ 24/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-24/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Lore em 1 minuto: Se Hogwarts fosse Strixhaven:
+  as 4 casas nas…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261224T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Qual 
+ é a sua faculdade de Strixhaven? com Lorehold\, Quandrix\, Silverquill e 
+ Witherbloom.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/p
+ auta/2026-12-24/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-24/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-stories-tarde@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261224T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Candelabra of Tawnos no Topdeck do Dia e 
+ o sticker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia
+ : https://fontedemana.com.br/kit/ed80/carrossel-03.jpg\n\nÁudio:\nEstilo:
+  Ambiente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 
+ BPM\nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\,
+  sem cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profissio
+ nal pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque 
+ por: lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem
+  e poste no Story.\n2. Adicione o sticker de Link para fontedemana.com.br 
+ com o texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.
+ \n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-24/#stories-t
+ arde
+URL:https://fontedemana.com.br/pauta/2026-12-24/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-reels@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261224T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Se Hogwarts fosse Strixhaven: as 4 ca
+ sas nas…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 24/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander e Harry Potter: e se H
+ ogwarts fosse Strixhaven\, a escola de magia do Magic? A série estreia am
+ anhã\, 25 de dezembro\, às 5h na HBO Max\, e a gente botou as quatro cas
+ as nas cinco faculdades de Strixhaven. Grifinória é Lorehold\, Corvinal 
+ é Quandrix\, Sonserina é Silverquill e Lufa-Lufa é Witherbloom. A assoc
+ iação é leitura da Fonte de Mana\, não é oficial. E sobrou a Prismari
+ \, azul e vermelho: em que casa você coloca? Cada faculdade tem um dragã
+ o fundador que é comandante de duas cores. Fontes: Planeswalker's Guide t
+ o Strixhaven (Wizards) e Scryfall. Mais em fontedemana.com.br\n\n#strixhav
+ en #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted un
+ der the Fan Content Policy. Not approved/endorsed by Wizards. Portions of 
+ the materials used are property of Wizards of the Coast. ©Wizards of the 
+ Coast LLC.\n\nComentário fixado:\nPrismari\, azul e vermelho: Grifinória
+ \, Corvinal\, Sonserina ou Lufa-Lufa? E qual é a sua faculdade de Strixha
+ ven? Lore em 1 minuto é a série das histórias do Multiverso.\n\nÁudio:
+ \nEstilo: Épico de fantasia: cordas e coral suave\, clima de lenda.\nRitm
+ o: Lento\, uns 60 a 80 BPM\nPonto: Suba um pouco na virada da história\, 
+ quando o personagem entra em ação.\nVolume: Volume baixo\, uns 10% a 20%
+ \, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection
+ ). Música em alta impede impulsionar.\nBusque por: epic fantasy\, cinemat
+ ic\, legend\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel
+ .\n2. Escolha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagra
+ m derruba vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty fr
+ ee (Sound Collection) e ponha uma música com volume baixo (uns 10%)\, sem
+  cobrir a voz. Não use música em alta: Reel com música licenciada não 
+ pode ser impulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\
+ n5. Cole a Legenda e publique.\n6. Fixe o comentário e responda quem come
+ ntar na primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta
+ /2026-12-24/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-24/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Se Hogwarts fosse Strixhaven: as 4 casa
+ s nas…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-24-comentarios@fontedemana.com.br
+DTSTAMP:20261224T102113Z
+DTSTART:20261225T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-24/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-24/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -1314,7 +1250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -1349,7 +1285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -1368,7 +1304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-gravacao@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261224T005000Z
 DURATION:PT15M
 SUMMARY:21:50 Gravação: Gravar o vídeo de Natal (você aparece)
@@ -1419,7 +1355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261225T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: TikTok: Top 5 cartas de Natal
@@ -1453,7 +1389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1490,7 +1426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -1516,7 +1452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1537,7 +1473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1568,7 +1504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261224T011926Z
+DTSTAMP:20261224T102113Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
