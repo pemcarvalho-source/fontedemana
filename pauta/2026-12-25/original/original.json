@@ -1,0 +1,37 @@
+{
+  "data": "2026-12-25",
+  "pilar": "top5",
+  "item": null,
+  "tema": "Top 5 de Natal no Commander: elfo, rena, urso da neve, presente e estrela",
+  "cartas": ["Spirit of the Aldergard", "Chromatic Star", "Burnished Hart", "Dawn's Truce", "Reclamation Sage"],
+  "fx": "Valores em reais pela cotação de 21 dez, US$ 1 = R$ 5,6759 (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Top 5 #12", "kicker": "Top 5 de Natal", "titulo": "<b>5 cartas de Natal</b> pro seu Commander", "sub": "O elfo, a rena, o urso da neve, o presente e a estrela. <b>Quatro custam menos de US$ 0,35 (R$ 1,99).</b>", "arte": "pauta/2026-12-25/tiktok/arte.jpg", "credito": "Arte: Spirit of the Aldergard, Lars Grant-West (Kaldheim)"},
+    "cartoes": [
+      {"cor": "G", "cheia": true, "titulo": "5. O urso da neve", "carta": "pauta/2026-12-25/original/carta-1.jpg",
+       "itens": [{"cor": "G", "html": "<b>12,5 mil decks</b> no EDHREC. US$ 0,23 (R$ 1,31)."},
+                 {"cor": "G", "html": "Busca terreno nevado e ganha força com cada neve sua."}],
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"},
+      {"cor": "M", "cheia": true, "titulo": "4. A estrela", "carta": "pauta/2026-12-25/original/carta-2.jpg",
+       "itens": [{"cor": "M", "html": "<b>63 mil decks</b> no EDHREC. US$ 0,29 (R$ 1,65)."},
+                 {"cor": "M", "html": "Vira mana de qualquer cor e compra uma carta quando sai."}],
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"},
+      {"cor": "A", "cheia": true, "titulo": "3. A rena", "carta": "pauta/2026-12-25/original/carta-3.jpg",
+       "itens": [{"cor": "A", "html": "<b>266 mil decks</b> no EDHREC. US$ 0,33 (R$ 1,87)."},
+                 {"cor": "A", "html": "Se sacrifica e põe dois terrenos básicos na mesa."}],
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"},
+      {"cor": "W", "cheia": true, "titulo": "2. O presente", "carta": "pauta/2026-12-25/original/carta-4.jpg",
+       "itens": [{"cor": "W", "html": "<b>328 mil decks</b> no EDHREC. US$ 9,00 (R$ 51,08)."},
+                 {"cor": "W", "html": "Protege tudo seu. Dando o presente, nada seu é destruído."}],
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"},
+      {"cor": "G", "cheia": true, "titulo": "1. O elfo ajudante", "carta": "pauta/2026-12-25/original/carta-5.jpg",
+       "itens": [{"cor": "G", "html": "<b>350 mil decks</b> no EDHREC. US$ 0,26 (R$ 1,48)."},
+                 {"cor": "G", "html": "Entra e destrói um artefato ou encantamento."}],
+       "fonte": "Fonte: EDHREC e Scryfall, dez 2026"}
+    ],
+    "cta": {"pergunta": "Qual entra no <b>seu deck</b> de Natal?", "quando": "Urso, estrela, rena, presente ou elfo", "salvar": "Salve pra lembrar na hora de montar o deck"}
+  },
+  "legenda": "Top 5 cartas de Natal pro seu deck de Commander: qual entra no seu?\n\nO elfo, a rena, o urso da neve, o presente e a estrela, na ordem do número de decks no EDHREC. Quatro das cinco custam menos de US$ 0,35 (R$ 1,99).\n\n5. Spirit of the Aldergard, o urso da neve\n4. Chromatic Star, a estrela\n3. Burnished Hart, a rena\n2. Dawn's Truce, o presente\n1. Reclamation Sage, o elfo\n\nFaltou alguma? Qual seria a sua número 1?\n\nPreços do Scryfall, em reais pela cotação de 21 dez (Banco Central, PTAX). Valor de mercado não é valor de venda. Fontes: EDHREC e Scryfall. Mais em fontedemana.com.br\n\nFeliz Natal pra sua mesa!\n\n#natal #commander #mtg",
+  "threads": {"texto": "Montei um Top 5 de Natal pro Commander e quatro das cinco cartas custam menos de US$ 0,35 (R$ 1,99).\n\nO elfo (Reclamation Sage), a rena (Burnished Hart), o urso da neve (Spirit of the Aldergard), a estrela (Chromatic Star) e o presente (Dawn's Truce), o único caro, a US$ 9 (R$ 51,08).\n\nTem gente que diz que carta de troco não muda partida. Tem gente que vive delas. Na sua mesa, qual carta barata já decidiu um jogo?", "obs": null},
+  "enquete": {"pergunta": "Qual carta de Natal entra no seu deck?", "opcoes": ["Urso da neve", "Rena", "Presente", "Elfo"]}
+}

@@ -1,0 +1,99 @@
+{
+ "data": "2026-12-25",
+ "pilar": "top5",
+ "tema": "Top 5 de Natal no Commander: elfo, rena, urso da neve, presente e estrela",
+ "item": null,
+ "arte": "pauta/2026-12-25/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-25/tiktok/carta.jpg",
+ "credito": "Arte: Spirit of the Aldergard, Lars Grant-West (Kaldheim)",
+ "fx": "Reais pela cotação de 21 dez (Banco Central, PTAX)",
+ "legenda": "Top 5 cartas de Natal pro seu deck de Commander: qual entra no seu? O elfo, a rena, o urso da neve, o presente e a estrela, cada um com o que faz na mesa. Quatro das cinco custam menos de US$ 0,35 (R$ 1,99).\n\n5. Spirit of the Aldergard, o urso da neve\n4. Chromatic Star, a estrela\n3. Burnished Hart, a rena\n2. Dawn's Truce, o presente\n1. Reclamation Sage, o elfo\n\nOrdem pelo número de decks no EDHREC. Preços do Scryfall, em reais pela cotação de 21 dez (Banco Central, PTAX). Valor de mercado não é valor de venda. Mais em fontedemana.com.br\n\nFeliz Natal pra sua mesa!\n\n#natal #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Urso, estrela, rena, presente ou elfo: qual entra no seu deck? E qual carta de Natal faltou? Top 5 é a série dos rankings de cartas.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Top 5 #12",
+   "kicker": "Top 5 de Natal",
+   "titulo": "Cinco cartas de Natal",
+   "sub": "Elfo, rena, urso, presente e estrela, e quatro de troco",
+   "narracao": "Cinco cartas de Natal pro Commander, e quatro são de troco.",
+   "gravar": "Segure uma carta de Magic perto do rosto e fale o gancho sorrindo; gorro de Natal se tiver",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "Número 5",
+   "kicker": "O urso da neve",
+   "carta": "pauta/2026-12-25/tiktok/carta-1.jpg",
+   "valor": "US$ 0,23",
+   "real": "(R$ 1,31)",
+   "sub": "Busca terreno nevado e cresce com cada neve sua",
+   "fonte": "12,5 mil decks no EDHREC, preço do Scryfall",
+   "narracao": "Cinco: o urso da neve busca terreno nevado e cresce.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "M",
+   "chip": "Número 4",
+   "kicker": "A estrela",
+   "carta": "pauta/2026-12-25/tiktok/carta-2.jpg",
+   "valor": "US$ 0,29",
+   "real": "(R$ 1,65)",
+   "sub": "Vira mana de qualquer cor e ainda compra carta",
+   "fonte": "63 mil decks no EDHREC, preço do Scryfall",
+   "narracao": "Quatro: a estrela vira qualquer cor e compra carta.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "carta",
+   "cor": "A",
+   "chip": "Número 3",
+   "kicker": "A rena",
+   "carta": "pauta/2026-12-25/tiktok/carta-3.jpg",
+   "valor": "US$ 0,33",
+   "real": "(R$ 1,87)",
+   "sub": "Se sacrifica e põe dois terrenos básicos na mesa",
+   "fonte": "266 mil decks no EDHREC, preço do Scryfall",
+   "narracao": "Três: a rena se sacrifica e te dá dois terrenos.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "chip": "Número 2",
+   "kicker": "O presente",
+   "carta": "pauta/2026-12-25/tiktok/carta-4.jpg",
+   "valor": "US$ 9,00",
+   "real": "(R$ 51,08)",
+   "sub": "Protege tudo seu. Com o presente, nada é destruído",
+   "fonte": "328 mil decks no EDHREC, preço do Scryfall",
+   "narracao": "Dois: o presente protege tudo seu, e o oponente compra.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "chip": "Número 1",
+   "kicker": "O elfo ajudante",
+   "carta": "pauta/2026-12-25/tiktok/carta-5.jpg",
+   "valor": "US$ 0,26",
+   "real": "(R$ 1,48)",
+   "sub": "Entra e destrói um artefato ou encantamento",
+   "fonte": "350 mil decks no EDHREC, preço do Scryfall",
+   "narracao": "E o número um, o elfo: entra e destrói artefato ou encantamento.",
+   "segundos": 5
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "Feliz Natal pra sua mesa",
+   "titulo": "Qual entra no seu deck?",
+   "sub": "Urso, estrela, rena, presente ou elfo",
+   "narracao": "Qual entra no seu deck?",
+   "segundos": 2.5
+  }
+ ]
+}
