@@ -6,8 +6,8 @@
  "arte": "pauta/2026-12-25/tiktok/arte.jpg",
  "carta": "pauta/2026-12-25/tiktok/carta.jpg",
  "credito": "Arte: Spirit of the Aldergard, Lars Grant-West (Kaldheim)",
- "fx": "Stroke of Midnight em reais pela cotação de 21 dez (Banco Central, PTAX)",
- "legenda": "Top 5 cartas de Natal pro seu deck de Commander: qual entra no seu? O urso da neve, a estrela, a rena, o elfo ajudante e o presente da meia-noite, na ordem do número de decks no EDHREC.\n\n5. Spirit of the Aldergard, o urso da neve: R$ 0,66\n4. Chromatic Star, a estrela: R$ 3,01\n3. Burnished Hart, a rena: R$ 0,69\n2. Reclamation Sage, o elfo: R$ 1,01\n1. Stroke of Midnight, o presente da meia-noite: US$ 0,29 (R$ 1,65)\n\nPreços da LigaMagic em 23/12; Stroke of Midnight pelo Scryfall, em reais pela cotação de 21 dez (Banco Central, PTAX). Valor de mercado não é valor de venda. Mais em fontedemana.com.br\n\nFeliz Natal pra sua mesa!\n\n#natal #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "fx": null,
+ "legenda": "Top 5 cartas de Natal pro seu deck de Commander: qual entra no seu? O urso da neve, a estrela, a rena, o elfo ajudante e o presente da meia-noite, na ordem do número de decks no EDHREC.\n\n5. Spirit of the Aldergard, o urso da neve: R$ 0,66\n4. Chromatic Star, a estrela: R$ 3,01\n3. Burnished Hart, a rena: R$ 0,69\n2. Reclamation Sage, o elfo: R$ 1,01\n1. Stroke of Midnight, o presente da meia-noite: R$ 2,64\n\nPreços da LigaMagic em 23/12. Valor de mercado não é valor de venda. Mais em fontedemana.com.br\n\nFeliz Natal pra sua mesa!\n\n#natal #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
  "comentario": "Urso, estrela, rena, elfo ou meia-noite: qual entra no seu deck? E qual carta de Natal faltou? Top 5 é a série dos rankings de cartas.",
  "cenas": [
   {
@@ -75,10 +75,9 @@
    "chip": "Número 1",
    "kicker": "O presente da meia-noite",
    "carta": "pauta/2026-12-25/tiktok/carta-5.jpg",
-   "valor": "US$ 0,29",
-   "real": "(R$ 1,65)",
+   "valor": "R$ 2,64",
    "sub": "Destrói o que não for terreno e dá um humano 1/1",
-   "fonte": "515 mil decks no EDHREC, preço do Scryfall",
+   "fonte": "515 mil decks no EDHREC, preço LigaMagic",
    "narracao": "E o número um, o presente da meia-noite: destrói o que não for terreno e dá um humano de consolo.",
    "segundos": 8
   },
