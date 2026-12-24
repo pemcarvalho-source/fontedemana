@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Candelabra of Tawnos",
   "Gifts Ungiven",
   "Selvala, Heart of the Wilds",
   "Generous Gift",
@@ -78,6 +79,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 80,
+   "date": "2026-12-24",
+   "dateLabel": "Quinta-feira, 24 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "W"
+  },
   {
    "n": 79,
    "date": "2026-12-23",
@@ -285,13 +293,6 @@ window.MANA_POOL_INDEX = {
    "n": 50,
    "date": "2026-11-24",
    "dateLabel": "Terça-feira, 24 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "W"
-  },
-  {
-   "n": 49,
-   "date": "2026-11-23",
-   "dateLabel": "Segunda-feira, 23 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "W"
   }
