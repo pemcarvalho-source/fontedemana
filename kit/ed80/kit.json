@@ -1,0 +1,102 @@
+{
+ "n": 80,
+ "data": "24 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Véspera de Natal, as velas no Topdeck",
+   "sub": "Nada novo confirmado no Commander hoje. O presente do dia é <b>Candelabra of Tawnos</b>, nunca reimpresso e cotado a US$ 2.749,99 (R$ 15.556,14).",
+   "credito": "Arte: Winter's Night, Rob Alexander"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 282,84) em lacrado."},
+     {"cor": "W", "html": "<b>9 e 10 jan</b>: Spotlight de Star Trek em Minneapolis e Lille, o primeiro com CommandFest."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 23 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Candelabra of Tawnos",
+   "habilidades": [
+    {"rotulo": "Desvira terrenos", "texto": "Você paga X e vira o candelabro para desvirar X terrenos."},
+    {"rotulo": "O lucro vem do terreno", "texto": "Com Gaea's Cradle e cinco criaturas, você paga uma mana e ganha cinco."},
+    {"rotulo": "Mana infinita", "texto": "Com Toph, the First Metalbender e Mana Vault, vira mana sem fim."}
+   ],
+   "extra": "Reserved List, de 1994. Em <b>25.769 decks</b> no EDHREC e em 164 combos. US$ 2.749,99 (R$ 15.556,14) no Scryfall. Reais: PTAX de 23 dez",
+   "credito": "Ilustração de Douglas Shuler"
+  },
+  "ban": {
+   "numero": "74",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "W", "data": "9 e 10 jan", "texto": "Spotlight de Star Trek com CommandFest"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Véspera de Natal, as velas no Topdeck",
+   "pilulas": ["Sem fato novo", "Reserved List", "Candelabra"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "9 e 10 jan: Spotlight de Star Trek, o primeiro com CommandFest.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Candelabra of Tawnos</b> desvira terrenos por uma mana.",
+    "Com Gaea's Cradle, uma mana vira cinco.",
+    "Nunca reimpresso: US$ 2.749,99 no Scryfall."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic de Natal: na véspera, o Topdeck acende as velas do Candelabra of Tawnos.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e o presente do dia. O candelabro custa uma mana e desvira terrenos: você paga X para desvirar X terrenos. Com básicos, fica no zero a zero. Com Gaea's Cradle e cinco criaturas, uma mana vira cinco. Com Toph, the First Metalbender e Mana Vault, vira mana infinita.\n\nÉ de Antiquities, de 1994, e está na Reserved List, então nunca foi reimpresso em papel. Sai por US$ 2.749,99 (R$ 15.556,14) no Scryfall, está em 25.769 decks no EDHREC e em 164 combos no Commander Spellbook.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.\n\nQual carta da Reserved List você mais queria ganhar de Natal?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Winter's Night, Rob Alexander. Topdeck: Candelabra of Tawnos, Douglas Shuler.\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX).\n\n#natal #commander #mtg",
+  "legendaVideo": "Commander na véspera de Natal: sem fato novo confirmado hoje, o Topdeck acende as velas do Candelabra of Tawnos, um artefato de uma mana que nunca foi reimpresso e sai por US$ 2.749,99 (R$ 15.556,14) no Scryfall.\n\nCom Gaea's Cradle, uma mana vira cinco.\n\nVocê já viu um Candelabra de verdade numa mesa de Commander?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX).\n\n#natal #commander #mtg",
+  "threadsPost": "Candelabra of Tawnos custa uma mana, desvira terrenos e sai por US$ 2.749,99 (R$ 15.556,14) no Scryfall. É de 1994, da Reserved List, e nunca voltou em papel. Com Gaea's Cradle, uma mana vira cinco. Na véspera de Natal sem notícia nova de Commander, é o Topdeck do dia. Você jogaria com uma carta desse preço? fontedemana.com.br\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Véspera de Natal sem fato novo confirmado de Commander. A atualização de 14 de dezembro, os precons de Nauctis, o Doctor Doom do cinema e a série Planeswalker seguem sem novidade.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 9 e 10 de janeiro tem Spotlight de Star Trek, o primeiro com CommandFest. Em 5 de fevereiro chega Nauctis.",
+   "No Topdeck, as velas do Candelabra of Tawnos: você paga X para desvirar X terrenos. O lucro vem de terreno que dá mais de uma mana, como Gaea's Cradle, Serra's Sanctum e Lotus Field.",
+   "É da Reserved List e nunca foi reimpresso em papel. Sai por US$ 2.749,99 (R$ 15.556,14) no Scryfall e está em 25.769 decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "US$ 2.749,99 por um artefato de uma mana que só desvira terrenos. Tem quem diga que carta da Reserved List não deveria sair do fichário, e tem quem jogue com ela na mesa de toda semana. Qual foi a carta mais cara que você já viu numa mesa de Commander?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Véspera de Natal sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Qual carta de Magic você queria ganhar de Natal?",
+  "enquete": {
+   "pergunta": "Candelabra of Tawnos: jogar ou guardar no fichário?",
+   "opcoes": ["Jogar", "Guardar"]
+  }
+ }
+}
