@@ -2,13 +2,18 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-24T00:11:51-03:00",
-  "data": "2026-12-24",
+  "gerado": "2026-12-25T00:12:40-03:00",
+  "data": "2026-12-25",
   "postar": [
+    {
+      "hora": "10:00",
+      "rede": "Reels",
+      "peca": "Extra de Natal: abrindo o Collector Booster de Marvel Super Heroes"
+    },
     {
       "hora": "10:30",
       "rede": "Threads",
-      "peca": "Debate: Se Hogwarts fosse Strixhaven: as 4 casas nas faculdades do…"
+      "peca": "Debate: Top 5 de Natal no Commander: urso, estrela, rena, elfo e a…"
     },
     {
       "hora": "10:45",
@@ -18,12 +23,17 @@
     {
       "hora": "11:30",
       "rede": "TikTok",
-      "peca": "se Hogwarts fosse Strixhaven"
+      "peca": "Top 5 cartas de Natal"
+    },
+    {
+      "hora": "12:00",
+      "rede": "TikTok",
+      "peca": "Extra de Natal: abrindo o Collector Booster no TikTok"
     },
     {
       "hora": "12:00",
       "rede": "Instagram feed",
-      "peca": "Lore em 1 minuto: Se Hogwarts fosse Strixhaven: as 4 casas nas…"
+      "peca": "Top 5 de Natal no Commander: urso, estrela, rena, elfo e a meia-noite"
     },
     {
       "hora": "12:00",
@@ -33,12 +43,12 @@
     {
       "hora": "13:00",
       "rede": "Instagram Stories",
-      "peca": "Stories de Natal: vai ter Magic na ceia?"
+      "peca": "Stories de Natal: a carta que você ganhou"
     },
     {
       "hora": "19:00",
       "rede": "Reels",
-      "peca": "Vídeo original: Se Hogwarts fosse Strixhaven: as 4 casas nas…"
+      "peca": "Vídeo original: Top 5 de Natal no Commander: urso, estrela, rena…"
     },
     {
       "hora": "21:30",
@@ -61,7 +71,7 @@
     },
     {
       "tarefa": "Noite (18h21)",
-      "resultado": "ok"
+      "resultado": "parcial"
     }
   ],
   "alertas": []
