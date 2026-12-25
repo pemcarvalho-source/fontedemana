@@ -1,6 +1,6 @@
 {
   "data": "2026-12-26",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 23 dez (Banco Central, PTAX).",
   "avisos": [
     {
       "id": "fra-booster-gravar",
@@ -40,6 +40,87 @@
         "Grave a abertura num vídeo só, sem cortar; as cenas 1 e 5 podem ser vídeos separados.",
         "Depois, uma foto de todas as 15 cartas espalhadas na mesa.",
         "Mande tudo na conversa com o Claude até a noite de 22/12."
+      ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-25",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do vídeo de amanhã (Reels)",
+      "oQue": "Radar DC500: o Cloud, Midgar Mercenary, comandante de 2 manas que vence 58,6% no DC500. O vídeo é do Reels das 19:00 (o Radar DC500 não vai para o TikTok). Seis cenas, só a voz, uns 28 s no total.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (Reels de amanhã)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 5 s",
+          "tela": "Duas manas e 58,6% de vitória",
+          "fala": "O comandante que mais vence no DC500 custa duas manas: 58,6% de vitória."
+        },
+        {
+          "cena": "Cena 2, uns 5 s",
+          "tela": "Cloud, Midgar Mercenary: Busca um equipamento e dobra os gatilhos dele",
+          "fala": "Ele busca um equipamento e, equipado, cada gatilho acontece duas vezes."
+        },
+        {
+          "cena": "Cena 3, uns 4 s",
+          "tela": "A peça que dobra: Cada golpe do Cloud põe 4 marcadores, não 2",
+          "fala": "Com a Jitte, cada golpe põe quatro marcadores, não dois."
+        },
+        {
+          "cena": "Cena 4, uns 5 s",
+          "tela": "O motor de cartas: Compra carta e, com 3 artefatos, equipar custa 0",
+          "fala": "O Paladin compra carta a cada equipamento e deixa equipar de graça."
+        },
+        {
+          "cena": "Cena 5, uns 4 s",
+          "tela": "80,5% contra o Zurgo",
+          "fala": "Vence 80,5% contra o Zurgo e 74,4% contra o Deadpool."
+        },
+        {
+          "cena": "Cena 6, uns 4 s",
+          "tela": "A sua loja joga DC500?",
+          "fala": "Na sua loja, o Cloud é o deck a bater?"
+        }
+      ],
+      "passos": [
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Fale como na mesa, sem pressa: meio segundo de silêncio antes e depois de cada fala.",
+        "Nomeie os áudios cena_1, cena_2, até cena_6.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-26\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Vídeo do Radar DC500: o Cloud no DC500",
+      "oQue": "Vídeo original do dia (Radar DC500). A pauta da manhã tira este pilar do TikTok; o mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander com teto de R$ 500: o Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500. Dá para bater nele?\n\nSão 590 listas registradas, 110 títulos e 58,6% de vitória em 1.180 partidas. Ele custa duas manas, busca um equipamento quando entra e, equipado, faz os gatilhos dele e do equipamento acontecerem duas vezes. Com a Umezawa's Jitte, cada golpe põe quatro marcadores em vez de dois.\n\nA sua loja joga DC500? O Cloud é o deck a bater ou motivo para pedir ban?\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Reais pela cotação de 23 dez (Banco Central, PTAX).\nfontedemana.com.br\n\n#cloud #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "A sua loja joga DC500? Cloud é o deck a bater ou já passou da hora do ban? Todo sábado tem Radar DC500."
+        }
+      ],
+      "passos": [
+        "Poste com som em alta entre 15% e 20% pela biblioteca do TikTok.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixe o comentário logo depois de postar.",
+        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
       ]
     }
   ]

@@ -1,0 +1,84 @@
+{
+ "data": "2026-12-26",
+ "pilar": "dc500",
+ "tema": "Cloud, o comandante de 2 manas que vence 58,6% no DC500",
+ "item": null,
+ "arte": "pauta/2026-12-26/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-26/tiktok/carta.jpg",
+ "credito": "Arte: Cloud, Midgar Mercenary, Kazto Furuya (Final Fantasy)",
+ "fx": "Reais pela cotação de 23 dez (Banco Central, PTAX)",
+ "legenda": "Commander com teto de R$ 500: o Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500. Dá para bater nele?\n\nSão 590 listas registradas, 110 títulos e 58,6% de vitória em 1.180 partidas. Ele custa duas manas, busca um equipamento quando entra e, equipado, faz os gatilhos dele e do equipamento acontecerem duas vezes. Com a Umezawa's Jitte, cada golpe põe quatro marcadores em vez de dois.\n\nA sua loja joga DC500? O Cloud é o deck a bater ou motivo para pedir ban?\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Reais pela cotação de 23 dez (Banco Central, PTAX).\nfontedemana.com.br\n\n#cloud #commander #mtg",
+ "comentario": "A sua loja joga DC500? Cloud é o deck a bater ou já passou da hora do ban? Todo sábado tem Radar DC500.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "W",
+   "chip": "Radar DC500",
+   "kicker": "Duel Commander 500",
+   "titulo": "Duas manas e 58,6% de vitória",
+   "sub": "Cloud, Midgar Mercenary, o comandante que mais vence no DC500",
+   "narracao": "O comandante que mais vence no DC500 custa duas manas: 58,6% de vitória.",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "chip": "O comandante",
+   "kicker": "Cloud, Midgar Mercenary",
+   "carta": "pauta/2026-12-26/tiktok/carta-1.jpg",
+   "valor": "US$ 24,11",
+   "real": "(R$ 136,39)",
+   "sub": "Busca um equipamento e dobra os gatilhos dele",
+   "fonte": "Scryfall, dez 2026",
+   "narracao": "Ele busca um equipamento e, equipado, cada gatilho acontece duas vezes.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "chip": "Em 99% das listas",
+   "kicker": "A peça que dobra",
+   "carta": "pauta/2026-12-26/tiktok/carta-2.jpg",
+   "valor": "US$ 18,03",
+   "real": "(R$ 101,99)",
+   "sub": "Cada golpe do Cloud põe 4 marcadores, não 2",
+   "fonte": "MTGDC500 e Scryfall, dez 2026",
+   "narracao": "Com a Jitte, cada golpe põe quatro marcadores, não dois.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "W",
+   "chip": "Em 99% das listas",
+   "kicker": "O motor de cartas",
+   "carta": "pauta/2026-12-26/tiktok/carta-3.jpg",
+   "valor": "US$ 1,91",
+   "real": "(R$ 10,80)",
+   "sub": "Compra carta e, com 3 artefatos, equipar custa 0",
+   "fonte": "MTGDC500 e Scryfall, dez 2026",
+   "narracao": "O Paladin compra carta a cada equipamento e deixa equipar de graça.",
+   "segundos": 5
+  },
+  {
+   "tipo": "texto",
+   "cor": "W",
+   "kicker": "Contra os rivais",
+   "titulo": "80,5% contra o Zurgo",
+   "sub": "74,4% contra o Deadpool, em 43 partidas",
+   "rodape": "Fonte: MTGDC500, dez 2026",
+   "narracao": "Vence 80,5% contra o Zurgo e 74,4% contra o Deadpool.",
+   "arte": "pauta/2026-12-26/tiktok/arte-5.jpg",
+   "credito": "Arte: Zurgo Bellstriker, Jason Rainville (Dragons of Tarkir)",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "Todo sábado tem Radar DC500",
+   "titulo": "A sua loja joga DC500?",
+   "destaque": "@fontedemana",
+   "narracao": "Na sua loja, o Cloud é o deck a bater?",
+   "segundos": 4.3
+  }
+ ]
+}

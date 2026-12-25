@@ -1,0 +1,34 @@
+{
+  "data": "2026-12-26",
+  "pilar": "dc500",
+  "item": null,
+  "tema": "Cloud, o comandante de 2 manas que vence 58,6% no DC500",
+  "cartas": ["Cloud, Midgar Mercenary", "Umezawa's Jitte", "Puresteel Paladin", "Cid, Freeflier Pilot", "Helitrooper", "Doomed Traveler", "Zurgo Bellstriker"],
+  "fx": "Valores em reais pela cotação de 23 dez (Banco Central, PTAX).",
+  "carrossel": {
+    "capa": {"cor": "W", "chip": "Radar DC500", "kicker": "Duel Commander 500", "titulo": "O comandante que mais vence no <b>DC500</b>", "sub": "Custa duas manas e ganha <b>58,6%</b> das partidas. Por que o Cloud é o deck a bater?", "arte": "pauta/2026-12-26/tiktok/arte.jpg", "credito": "Arte: Cloud, Midgar Mercenary, Kazto Furuya"},
+    "cartoes": [
+      {"cor": "W", "titulo": "O comandante", "carta": "pauta/2026-12-26/original/carta-1.jpg",
+       "itens": [{"cor": "W", "html": "Entra e <b>busca um equipamento</b> no deck. Custa só duas manas brancas."}, {"cor": "W", "html": "Equipado, cada gatilho dele e do equipamento <b>acontece duas vezes</b>. US$ 24,11 (R$ 136,39)."}],
+       "fonte": "Fonte: Scryfall e MTGDC500, dez 2026"},
+      {"cor": "W", "titulo": "A peça que dobra", "carta": "pauta/2026-12-26/original/carta-2.jpg",
+       "itens": [{"cor": "W", "html": "Umezawa's Jitte, em <b>99%</b> das listas. Cada golpe com dano põe 2 marcadores."}, {"cor": "W", "html": "No Cloud, o gatilho dobra: <b>4 marcadores</b> por golpe, para crescer, matar ou ganhar vida."}],
+       "fonte": "Fonte: MTGDC500 e Scryfall, dez 2026"},
+      {"cor": "W", "titulo": "O motor de cartas", "carta": "pauta/2026-12-26/original/carta-3.jpg",
+       "itens": [{"cor": "W", "html": "Puresteel Paladin, em <b>99%</b> das listas. Equipamento entrou, você pode comprar uma carta."}, {"cor": "W", "html": "Com 3 artefatos na mesa, <b>equipar custa 0</b>. US$ 1,91 (R$ 10,80)."}],
+       "fonte": "Fonte: MTGDC500 e Scryfall, dez 2026"},
+      {"cor": "W", "titulo": "As peças baratas",
+       "itens": [{"cor": "W", "html": "<b>Cid, Freeflier Pilot</b> (98%): equipamento custa 1 a menos e volta do cemitério."}, {"cor": "W", "html": "<b>Helitrooper</b> (98%): voa e equipar nele custa 2 a menos."}, {"cor": "W", "html": "<b>Doomed Traveler</b> (94%): morreu, deixa um espírito voador para carregar o equipamento."}],
+       "nota": {"rotulo": "No bolso", "texto": "as três juntas saem por menos de US$ 1 (R$ 5,66) no Scryfall."},
+       "fonte": "Fonte: MTGDC500 e Scryfall, dez 2026"},
+      {"cor": "W", "titulo": "Contra os rivais",
+       "itens": [{"cor": "W", "html": "<b>80,5%</b> de vitória contra o Zurgo, em 41 partidas."}, {"cor": "W", "html": "<b>74,4%</b> contra o Deadpool, em 43 partidas."}, {"cor": "W", "html": "<b>590 listas</b> e 110 títulos: é o comandante mais jogado do formato."}],
+       "nota": {"rotulo": "Cuidado", "texto": "amostras de 40 partidas mostram tendência, não certeza."},
+       "fonte": "Fonte: MTGDC500, dez 2026"}
+    ],
+    "cta": {"pergunta": "A sua loja joga DC500? <b>Cloud é o deck a bater ou hora do ban?</b>", "quando": "Todo sábado tem Radar DC500", "salvar": "Salve para montar ou para saber o que esperar do outro lado da mesa"}
+  },
+  "legenda": "Commander com teto de R$ 500: o Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500. Dá para bater nele?\n\nNo site oficial do formato, são 590 listas, 110 títulos e 58,6% de vitória em 1.180 partidas. Ele custa duas manas, busca um equipamento quando entra e, equipado, faz cada gatilho dele e do equipamento acontecer duas vezes. Com a Umezawa's Jitte, cada golpe põe quatro marcadores em vez de dois. O Puresteel Paladin compra carta e, com três artefatos, deixa equipar de graça.\n\nNo carrossel: o comandante, as três peças que aparecem em quase toda lista e como ele vai contra o Zurgo e o Deadpool.\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Valores em reais pela cotação de 23 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\nA sua loja joga DC500? O Cloud é o deck a bater ou já passou da hora do ban?\n\n#cloud #commander #mtg",
+  "threads": {"texto": "58,6% de vitória em 1.180 partidas. O Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500, e custa duas manas.\n\nTem quem diga que é só o deck mais bem construído do formato, com Jitte e Puresteel Paladin em 99% das listas. Tem quem ache que já passou da hora do ban, como aconteceu com o Spider-Man 2099.\n\nNa sua mesa de DC500, o Cloud é o desafio que deixa o formato bom ou o motivo para você nem sentar?", "obs": "Se der, enquete: deck a bater ou hora do ban"},
+  "enquete": {"pergunta": "O Cloud no DC500 é...", "opcoes": ["O deck a bater", "Hora do ban"]}
+}
