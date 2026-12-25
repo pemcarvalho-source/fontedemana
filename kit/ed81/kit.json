@@ -1,0 +1,102 @@
+{
+ "n": 81,
+ "data": "25 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Natal com a rena do Commander",
+   "sub": "Nada novo confirmado no Commander hoje. O presente do dia é <b>Burnished Hart</b>, o cervo que deixa dois terrenos, por US$ 0,21 (R$ 1,19).",
+   "credito": "Arte: Spirit of the Aldergard, Lars Grant-West"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 282,84) em lacrado."},
+     {"cor": "W", "html": "<b>9 e 10 jan</b>: Spotlight de Star Trek em Minneapolis e Lille, o primeiro com CommandFest."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 23 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Burnished Hart",
+   "habilidades": [
+    {"rotulo": "Dois terrenos de presente", "texto": "Paga três, sacrifica o cervo e busca até dois básicos, que entram virados."},
+    {"rotulo": "Cabe em qualquer deck", "texto": "É incolor: ramp para deck sem verde, como mono-azul ou mono-preto."},
+    {"rotulo": "Morre e volta", "texto": "Com Ashnod the Uncaring ou Rendmaw, Creaking Nest, ele volta e busca de novo."}
+   ],
+   "extra": "Incomum de Theros, de 2013, reimpressa em quase todo ano de precons. Em <b>266.249 decks</b> no EDHREC. US$ 0,21 (R$ 1,19) no Scryfall. Reais: PTAX de 23 dez",
+   "credito": "Ilustração de Yeong-Hao Han"
+  },
+  "ban": {
+   "numero": "73",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "W", "data": "9 e 10 jan", "texto": "Spotlight de Star Trek com CommandFest"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Natal com a rena do Commander",
+   "pilulas": ["Sem fato novo", "Ramp incolor", "Burnished Hart"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "9 e 10 jan: Spotlight de Star Trek, o primeiro com CommandFest.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Burnished Hart</b> vira dois terrenos básicos.",
+    "Incolor, entra em qualquer deck de Commander.",
+    "Está em 266.249 decks e custa US$ 0,21."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic de Natal: no dia 25, o Topdeck traz a rena do formato, Burnished Hart.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e o presente do dia. O Cervo Brunido é um alce de artefato de três manas. Você paga mais três, sacrifica ele e busca até dois terrenos básicos, que entram virados. Como é incolor, serve de ramp em deck sem verde, como mono-azul e mono-preto. Com Ashnod the Uncaring ou Rendmaw, Creaking Nest, ele morre, volta e busca de novo.\n\nÉ incomum de Theros, de 2013, e voltou em quase todo ano de precons. Sai por US$ 0,21 (R$ 1,19) no Scryfall e está em 266.249 decks no EDHREC.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.\n\nQual carta barata nunca sai dos seus decks de Commander?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Spirit of the Aldergard, Lars Grant-West. Topdeck: Burnished Hart, Yeong-Hao Han.\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX).\n\n#natal #commander #mtg",
+  "legendaVideo": "Commander no Natal: sem fato novo confirmado hoje, o Topdeck traz Burnished Hart, o cervo de artefato que vira dois terrenos básicos e cabe em qualquer deck, por US$ 0,21 (R$ 1,19) no Scryfall.\n\nEstá em 266.249 decks no EDHREC.\n\nVocê ainda joga com o Cervo Brunido ou trocou por outro ramp?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX).\n\n#natal #commander #mtg",
+  "threadsPost": "Burnished Hart custa US$ 0,21 (R$ 1,19) no Scryfall e está em 266.249 decks no EDHREC. É o alce de artefato que se sacrifica para buscar dois terrenos básicos, a rena do Commander. Incolor, entra até em deck mono-azul. No Natal sem notícia nova de Commander, é o Topdeck do dia. Ele ainda tem lugar no seu deck? fontedemana.com.br\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Dia de Natal sem fato novo confirmado de Commander. A atualização de 14 de dezembro, os precons de Nauctis, o Sol Ring do Love Your Local Game Store e a série Planeswalker seguem sem novidade.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 9 e 10 de janeiro tem Spotlight de Star Trek, o primeiro com CommandFest. Em 5 de fevereiro chega Nauctis.",
+   "No Topdeck, a rena do Commander: Burnished Hart. Paga três, sacrifica o cervo e busca até dois básicos, que entram virados. Como é incolor, é ramp para deck sem verde.",
+   "Incomum de Theros, de 2013, reimpressa em quase todo ano de precons. Sai por US$ 0,21 (R$ 1,19) no Scryfall e está em 266.249 decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 23 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "US$ 0,21 e está em 266.249 decks. Tem quem diga que Burnished Hart é lento demais, seis manas para dois terrenos virados, e tem quem não monte deck sem verde sem ele. Qual ramp barato você nunca tira dos seus decks?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Dia de Natal sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Qual carta de Magic você ganhou ou queria ganhar de Natal?",
+  "enquete": {
+   "pergunta": "Burnished Hart ainda tem lugar no seu deck?",
+   "opcoes": ["Tem sim", "Já troquei"]
+  }
+ }
+}
