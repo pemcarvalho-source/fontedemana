@@ -1,0 +1,102 @@
+{
+ "n": 82,
+ "data": "26 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Dia de trocar o presente no Commander",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck é <b>Chaos Warp</b>, a remoção vermelha que troca qualquer permanente, por US$ 1,54 (R$ 8,74).",
+   "credito": "Arte: Respite, Rebecca Guay"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,90) em lacrado."},
+     {"cor": "W", "html": "<b>9 e 10 jan</b>: Spotlight de Star Trek em Minneapolis e Lille, o primeiro com CommandFest."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 24 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Chaos Warp",
+   "habilidades": [
+    {"rotulo": "Tira qualquer permanente", "texto": "Criatura, artefato, encantamento, planeswalker ou terreno vai para o grimório."},
+    {"rotulo": "Passa por indestrutível", "texto": "Não destrói nem vai para o cemitério, então indestrutível não salva."},
+    {"rotulo": "O preço da troca", "texto": "O dono revela o topo do grimório e, se for permanente, coloca no campo."}
+   ],
+   "extra": "Rara do primeiro Commander, de 2011, com 58 impressões. Em <b>1,49 milhão de decks</b> no EDHREC. US$ 1,54 (R$ 8,74) no Scryfall. Reais: PTAX de 24 dez",
+   "credito": "Ilustração de Trevor Claxton"
+  },
+  "ban": {
+   "numero": "72",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "W", "data": "9 e 10 jan", "texto": "Spotlight de Star Trek com CommandFest"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Dia de trocar o presente no Commander",
+   "pilulas": ["Sem fato novo", "Remoção vermelha", "Chaos Warp"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "9 e 10 jan: Spotlight de Star Trek, o primeiro com CommandFest.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Chaos Warp</b> embaralha qualquer permanente no grimório.",
+    "O dono revela o topo e pode ganhar outra no lugar.",
+    "Está em 1,49 milhão de decks e custa US$ 1,54."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para o dia de trocar presente: no 26 de dezembro, o Topdeck é Chaos Warp.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e a carta do dia. Chaos Warp é uma mágica instantânea vermelha de três manas. O dono da permanente alvo embaralha ela no grimório e revela o topo. Se for uma permanente, ela entra no lugar. Serve contra criatura, artefato, encantamento, planeswalker e terreno, e passa por indestrutível, porque nada é destruído.\n\nÉ a resposta mais usada do vermelho para encantamento. O risco é a troca: o oponente pode revelar outra permanente boa. E se o alvo for comandante, o dono pode levá-lo para a zona de comando.\n\nÉ rara do primeiro Commander, de 2011, com 58 impressões. Sai por US$ 1,54 (R$ 8,74) no Scryfall e está em 1,49 milhão de decks no EDHREC.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.\n\nVocê joga Chaos Warp ou acha a troca arriscada demais?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Respite, Rebecca Guay. Topdeck: Chaos Warp, Trevor Claxton.\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#chaoswarp #commander #mtg",
+  "legendaVideo": "Commander no dia de trocar presente: sem fato novo confirmado hoje, o Topdeck traz Chaos Warp, a remoção vermelha que embaralha qualquer permanente no grimório do dono, por US$ 1,54 (R$ 8,74) no Scryfall.\n\nEstá em 1,49 milhão de decks no EDHREC.\n\nQual foi a pior troca que o Chaos Warp já te deu na mesa?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#chaoswarp #commander #mtg",
+  "threadsPost": "Chaos Warp está em 1,49 milhão de decks no EDHREC e custa US$ 1,54 (R$ 8,74) no Scryfall. A remoção vermelha embaralha qualquer permanente no grimório do dono, que revela o topo e, se for permanente, coloca no campo. No dia de trocar presente e sem notícia nova de Commander, é o Topdeck do dia. Já tomou uma troca ruim com ela? fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Dia seguinte ao Natal sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem sem novidade.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 9 e 10 de janeiro tem Spotlight de Star Trek, o primeiro com CommandFest. Em 5 de fevereiro chega Nauctis.",
+   "No Topdeck, a troca de presente do vermelho: Chaos Warp. O dono da permanente alvo embaralha ela no grimório e revela o topo. Se for permanente, entra no lugar. Passa por indestrutível.",
+   "Rara do primeiro Commander, de 2011, com 58 impressões. Sai por US$ 1,54 (R$ 8,74) no Scryfall e está em 1,49 milhão de decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Chaos Warp está em 1,49 milhão de decks. Tem quem diga que dar uma carta do topo para o oponente é arriscado demais, e tem quem não monte vermelho sem ela. Qual foi a pior troca que ela já te deu na mesa?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Dia seguinte ao Natal sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Qual carta de Magic você trocaria depois do Natal?",
+  "enquete": {
+   "pergunta": "Chaos Warp vale a troca?",
+   "opcoes": ["Vale sim", "Arriscado demais"]
+  }
+ }
+}
