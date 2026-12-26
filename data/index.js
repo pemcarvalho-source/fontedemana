@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Chaos Warp",
   "Burnished Hart",
   "Candelabra of Tawnos",
   "Gifts Ungiven",
@@ -80,6 +81,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 82,
+   "date": "2026-12-26",
+   "dateLabel": "Sábado, 26 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "G"
+  },
   {
    "n": 81,
    "date": "2026-12-25",
@@ -289,13 +297,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Quinta-feira, 26 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "G"
-  },
-  {
-   "n": 51,
-   "date": "2026-11-25",
-   "dateLabel": "Quarta-feira, 25 de novembro de 2026",
-   "head": "Wizards processa a PrintMTG por cartas falsas e pede indenização milionária",
-   "biome": "U"
   }
  ]
 };
