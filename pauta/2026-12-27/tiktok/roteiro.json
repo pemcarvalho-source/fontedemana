@@ -1,34 +1,33 @@
 {
  "data": "2026-12-27",
  "pilar": "bolsa",
- "tema": "Kenessos, Priest of Thassa quadruplica com Nauctis e já recua",
+ "tema": "Kenessos, Priest of Thassa: de R$ 20 a R$ 143 na LigaMagic com Nauctis",
  "item": null,
  "arte": "pauta/2026-12-27/tiktok/arte.jpg",
  "carta": "pauta/2026-12-27/tiktok/carta.jpg",
  "credito": "Arte: Kenessos, Priest of Thassa, Joshua Raphael (Jumpstart 2022)",
  "fx": "Reais pela cotação de 24 dez (Banco Central, PTAX)",
- "legenda": "Carta de Magic no Commander que mais que quadruplicou: Kenessos, Priest of Thassa. Você compra agora ou espera cair?\n\nNo fim de outubro ela custava uns US$ 8 (R$ 45,42). Com Nauctis, a coleção dos monstros do mar, passou de US$ 36 (R$ 204,40) e hoje está em US$ 28,81 (R$ 163,58) no Scryfall. Só tem uma impressão, de 2022, e é comandante de 6.249 decks no EDHREC.\n\nReais pela cotação de 24 dez (Banco Central, PTAX). Fontes: Scryfall, EDHREC, MTGGoldfish, MTG Rocks e Draftsim. Isso não é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#kenessos #commander #mtg",
- "comentario": "Você compra a Kenessos agora, a US$ 28,81 (R$ 163,58), ou espera as listas oficiais de Nauctis? Toda semana tem uma carta nova na Bolsa de Mana.",
+ "legenda": "Carta de Magic do Commander que ficou sete vezes mais cara no Brasil: Kenessos, Priest of Thassa. Você compra agora ou espera cair?\n\nNa LigaMagic, o menor preço ficou na casa dos R$ 20 até outubro e chegou a R$ 143,03 em dezembro. Lá fora ela foi de uns US$ 8 (R$ 45,42) a mais de US$ 36 (R$ 204,40) e hoje já recua para US$ 28,81 (R$ 163,58) no Scryfall. O motivo é Nauctis, a coleção dos monstros do mar, e a única impressão dela, de 2022.\n\nReais pela cotação de 24 dez (Banco Central, PTAX). Fontes: LigaMagic, Scryfall, EDHREC, MTGGoldfish, MTG Rocks e Draftsim. Não é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#kenessos #commander #mtg",
+ "comentario": "Kenessos a R$ 143 na LigaMagic: você compra agora ou espera cair, já que lá fora ela recua? Toda semana tem uma carta nova na Bolsa de Mana.",
  "cenas": [
   {
    "tipo": "gancho",
    "cor": "A",
    "chip": "Bolsa de Mana",
    "kicker": "Kenessos, Priest of Thassa",
-   "titulo": "Mais de 4 vezes mais cara em dois meses",
-   "sub": "De US$ 8 (R$ 45,42) para US$ 36 (R$ 204,40), e agora começou a cair",
-   "narracao": "De 8 a 36 dólares em dois meses. E agora essa carta começou a cair.",
-   "segundos": 6.2
+   "titulo": "De R$ 20 para R$ 143 em dois meses",
+   "sub": "Menor preço na LigaMagic. Lá fora, ela já começou a cair",
+   "narracao": "Aqui, essa carta foi de 20 para 143 reais em dois meses. Lá fora, já está caindo.",
+   "segundos": 6.9
   },
   {
    "tipo": "carta",
    "cor": "U",
    "kicker": "O que ela faz",
    "carta": "pauta/2026-12-27/tiktok/carta-1.jpg",
-   "valor": "US$ 28,81",
-   "real": "(R$ 163,58)",
+   "valor": "R$ 143,03",
    "sub": "Serpente ou kraken do topo entra de graça",
-   "fonte": "Scryfall, 26 dez 2026",
+   "fonte": "LigaMagic, menor preço, dez 2026",
    "narracao": "Por quatro manas, ela olha o topo. Serpente ou kraken entra direto na mesa.",
    "segundos": 5.8
   },
@@ -57,10 +56,10 @@
    "tipo": "texto",
    "cor": "R",
    "kicker": "Compra agora ou espera cair?",
-   "titulo": "Pra jogar, a lista de Nauctis decide",
-   "sub": "Se ela vier num precon, o preço despenca",
-   "narracao": "Uma reimpressão em Nauctis derruba esse preço. Você compra agora ou espera?",
-   "segundos": 5
+   "titulo": "Lá fora já recua, aqui ainda não",
+   "sub": "E se ela vier num precon de Nauctis, o preço despenca",
+   "narracao": "Lá fora o preço já recua, aqui ainda não. Você compra agora ou espera cair?",
+   "segundos": 6.2
   }
  ]
 }

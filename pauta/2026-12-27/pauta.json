@@ -31,7 +31,7 @@
       "hora": "19:15",
       "rede": "Gravação",
       "titulo": "Gravar a narração do TikTok de amanhã",
-      "oQue": "Bolsa de Mana: Kenessos, Priest of Thassa foi de uns US$ 8 (R$ 45,42) a mais de US$ 36 (R$ 204,40) com Nauctis e já recua. Cinco falas curtas, uns 28 s no total.",
+      "oQue": "Bolsa de Mana: Kenessos, Priest of Thassa foi de uns R$ 20 a R$ 143,03 na LigaMagic com Nauctis, e lá fora já recua. Cinco falas curtas, uns 30 s no total.",
       "arquivos": [
         {
           "nome": "Vídeo mudo (tiktok-mudo.mp4)",
@@ -40,29 +40,29 @@
       ],
       "roteiro": [
         {
-          "cena": "Cena 1, uns 5 s",
-          "tela": "Kenessos, Priest of Thassa Mais de 4 vezes mais cara em dois meses De US$ 8 (R$ 45,42) para US$ 36 (R$ 204,40), e agora começou a cair",
-          "fala": "De 8 a 36 dólares em dois meses. E agora essa carta começou a cair."
+          "cena": "Cena 1, uns 7 s",
+          "tela": "Kenessos, Priest of Thassa De R$ 20 para R$ 143 em dois meses Menor preço na LigaMagic. Lá fora, ela já começou a cair",
+          "fala": "Aqui, essa carta foi de 20 para 143 reais em dois meses. Lá fora, já está caindo."
         },
         {
           "cena": "Cena 2, uns 6 s",
-          "tela": "O que ela faz Serpente ou kraken do topo entra de graça US$ 28,81 (R$ 163,58)",
+          "tela": "O que ela faz Serpente ou kraken do topo entra de graça R$ 143,03",
           "fala": "Por quatro manas, ela olha o topo. Serpente ou kraken entra direto na mesa."
         },
         {
-          "cena": "Cena 3, uns 4 s",
+          "cena": "Cena 3, uns 5 s",
           "tela": "Na mesa Koma, Cosmos Serpent Uma serpente de 7 manas entrando por 4",
           "fala": "É uma Koma de sete manas entrando em campo por quatro."
         },
         {
-          "cena": "Cena 4, uns 5 s",
+          "cena": "Cena 4, uns 6 s",
           "tela": "Por que subiu Nauctis vem cheia de monstros do mar E a Kenessos só foi impressa uma vez, em 2022",
           "fala": "Nauctis traz monstros do mar, e ela só foi impressa uma vez, em 2022."
         },
         {
           "cena": "Cena 5, uns 6 s",
-          "tela": "Compra agora ou espera cair? Pra jogar, a lista de Nauctis decide Se ela vier num precon, o preço despenca",
-          "fala": "Uma reimpressão em Nauctis derruba esse preço. Você compra agora ou espera?"
+          "tela": "Compra agora ou espera cair? Lá fora já recua, aqui ainda não E se ela vier num precon de Nauctis, o preço despenca",
+          "fala": "Lá fora o preço já recua, aqui ainda não. Você compra agora ou espera cair?"
         }
       ],
       "passos": [
@@ -76,8 +76,8 @@
       "id": "tiktok",
       "hora": "11:30",
       "rede": "TikTok",
-      "titulo": "TikTok: Kenessos mais de 4 vezes mais cara com Nauctis",
-      "oQue": "Bolsa de Mana: a carta de duas manas que foi de US$ 8 (R$ 45,42) a mais de US$ 36 (R$ 204,40) com Nauctis e hoje está em US$ 28,81 (R$ 163,58).",
+      "titulo": "TikTok: Kenessos de R$ 20 a R$ 143 na LigaMagic",
+      "oQue": "Bolsa de Mana: a carta de duas manas que foi de uns R$ 20 a R$ 143,03 na LigaMagic com Nauctis, enquanto lá fora já recua para US$ 28,81 (R$ 163,58).",
       "arquivos": [
         {
           "nome": "Vídeo (tiktok-mudo.mp4)",
@@ -87,11 +87,11 @@
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Carta de Magic no Commander que mais que quadruplicou: Kenessos, Priest of Thassa. Você compra agora ou espera cair?\n\nNo fim de outubro ela custava uns US$ 8 (R$ 45,42). Com Nauctis, a coleção dos monstros do mar, passou de US$ 36 (R$ 204,40) e hoje está em US$ 28,81 (R$ 163,58) no Scryfall. Só tem uma impressão, de 2022, e é comandante de 6.249 decks no EDHREC.\n\nReais pela cotação de 24 dez (Banco Central, PTAX). Fontes: Scryfall, EDHREC, MTGGoldfish, MTG Rocks e Draftsim. Isso não é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#kenessos #commander #mtg"
+          "texto": "Carta de Magic do Commander que ficou sete vezes mais cara no Brasil: Kenessos, Priest of Thassa. Você compra agora ou espera cair?\n\nNa LigaMagic, o menor preço ficou na casa dos R$ 20 até outubro e chegou a R$ 143,03 em dezembro. Lá fora ela foi de uns US$ 8 (R$ 45,42) a mais de US$ 36 (R$ 204,40) e hoje já recua para US$ 28,81 (R$ 163,58) no Scryfall. O motivo é Nauctis, a coleção dos monstros do mar, e a única impressão dela, de 2022.\n\nReais pela cotação de 24 dez (Banco Central, PTAX). Fontes: LigaMagic, Scryfall, EDHREC, MTGGoldfish, MTG Rocks e Draftsim. Não é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#kenessos #commander #mtg"
         },
         {
           "rotulo": "Comentário fixado",
-          "texto": "Você compra a Kenessos agora, a US$ 28,81 (R$ 163,58), ou espera as listas oficiais de Nauctis? Toda semana tem uma carta nova na Bolsa de Mana."
+          "texto": "Kenessos a R$ 143 na LigaMagic: você compra agora ou espera cair, já que lá fora ela recua? Toda semana tem uma carta nova na Bolsa de Mana."
         }
       ],
       "passos": [
