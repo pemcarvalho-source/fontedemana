@@ -1,0 +1,66 @@
+{
+ "data": "2026-12-27",
+ "pilar": "bolsa",
+ "tema": "Kenessos, Priest of Thassa quadruplica com Nauctis e já recua",
+ "item": null,
+ "arte": "pauta/2026-12-27/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-27/tiktok/carta.jpg",
+ "credito": "Arte: Kenessos, Priest of Thassa, Joshua Raphael (Jumpstart 2022)",
+ "fx": "Reais pela cotação de 24 dez (Banco Central, PTAX)",
+ "legenda": "Carta de Magic no Commander que mais que quadruplicou: Kenessos, Priest of Thassa. Você compra agora ou espera cair?\n\nNo fim de outubro ela custava uns US$ 8 (R$ 45,42). Com Nauctis, a coleção dos monstros do mar, passou de US$ 36 (R$ 204,40) e hoje está em US$ 28,81 (R$ 163,58) no Scryfall. Só tem uma impressão, de 2022, e é comandante de 6.249 decks no EDHREC.\n\nReais pela cotação de 24 dez (Banco Central, PTAX). Fontes: Scryfall, EDHREC, MTGGoldfish, MTG Rocks e Draftsim. Isso não é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#kenessos #commander #mtg",
+ "comentario": "Você compra a Kenessos agora, a US$ 28,81 (R$ 163,58), ou espera as listas oficiais de Nauctis? Toda semana tem uma carta nova na Bolsa de Mana.",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "cor": "A",
+   "chip": "Bolsa de Mana",
+   "kicker": "Kenessos, Priest of Thassa",
+   "titulo": "Mais de 4 vezes mais cara em dois meses",
+   "sub": "De US$ 8 (R$ 45,42) para US$ 36 (R$ 204,40), e agora começou a cair",
+   "narracao": "De 8 a 36 dólares em dois meses. E agora essa carta começou a cair.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "carta",
+   "cor": "U",
+   "kicker": "O que ela faz",
+   "carta": "pauta/2026-12-27/tiktok/carta-1.jpg",
+   "valor": "US$ 28,81",
+   "real": "(R$ 163,58)",
+   "sub": "Serpente ou kraken do topo entra de graça",
+   "fonte": "Scryfall, 26 dez 2026",
+   "narracao": "Por quatro manas, ela olha o topo. Serpente ou kraken entra direto na mesa.",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "kicker": "Na mesa",
+   "carta": "pauta/2026-12-27/tiktok/carta-2.jpg",
+   "titulo": "Koma, Cosmos Serpent",
+   "sub": "Uma serpente de 7 manas entrando por 4",
+   "narracao": "É uma Koma de sete manas entrando em campo por quatro.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "texto",
+   "cor": "M",
+   "kicker": "Por que subiu",
+   "titulo": "Nauctis vem cheia de monstros do mar",
+   "sub": "E a Kenessos só foi impressa uma vez, em 2022",
+   "narracao": "Nauctis traz monstros do mar, e ela só foi impressa uma vez, em 2022.",
+   "arte": "pauta/2026-12-27/tiktok/arte-3.jpg",
+   "credito": "Arte: Koma, Cosmos Serpent, Jesper Ejsing (Kaldheim)",
+   "segundos": 5.8
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "Compra agora ou espera cair?",
+   "titulo": "Pra jogar, a lista de Nauctis decide",
+   "sub": "Se ela vier num precon, o preço despenca",
+   "narracao": "Uma reimpressão em Nauctis derruba esse preço. Você compra agora ou espera?",
+   "segundos": 5
+  }
+ ]
+}

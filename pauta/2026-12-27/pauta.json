@@ -1,6 +1,6 @@
 {
   "data": "2026-12-27",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 24 dez (Banco Central, PTAX).",
   "avisos": [
     {
       "id": "stories-semente",
@@ -23,6 +23,82 @@
         "Story 2: fundo escuro e o sticker de Pergunta.",
         "Na segunda (28/12) de manhã, mande ao Claude o print das respostas da caixinha.",
         "Até terça (29/12), mande a decklist do deck da Grist para o capítulo 1."
+      ]
+    },
+    {
+      "id": "gravacao",
+      "dia": "2026-12-26",
+      "hora": "19:15",
+      "rede": "Gravação",
+      "titulo": "Gravar a narração do TikTok de amanhã",
+      "oQue": "Bolsa de Mana: Kenessos, Priest of Thassa foi de uns US$ 8 (R$ 45,42) a mais de US$ 36 (R$ 204,40) com Nauctis e já recua. Cinco falas curtas, uns 28 s no total.",
+      "arquivos": [
+        {
+          "nome": "Vídeo mudo (tiktok-mudo.mp4)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-27/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "roteiro": [
+        {
+          "cena": "Cena 1, uns 5 s",
+          "tela": "Kenessos, Priest of Thassa Mais de 4 vezes mais cara em dois meses De US$ 8 (R$ 45,42) para US$ 36 (R$ 204,40), e agora começou a cair",
+          "fala": "De 8 a 36 dólares em dois meses. E agora essa carta começou a cair."
+        },
+        {
+          "cena": "Cena 2, uns 6 s",
+          "tela": "O que ela faz Serpente ou kraken do topo entra de graça US$ 28,81 (R$ 163,58)",
+          "fala": "Por quatro manas, ela olha o topo. Serpente ou kraken entra direto na mesa."
+        },
+        {
+          "cena": "Cena 3, uns 4 s",
+          "tela": "Na mesa Koma, Cosmos Serpent Uma serpente de 7 manas entrando por 4",
+          "fala": "É uma Koma de sete manas entrando em campo por quatro."
+        },
+        {
+          "cena": "Cena 4, uns 5 s",
+          "tela": "Por que subiu Nauctis vem cheia de monstros do mar E a Kenessos só foi impressa uma vez, em 2022",
+          "fala": "Nauctis traz monstros do mar, e ela só foi impressa uma vez, em 2022."
+        },
+        {
+          "cena": "Cena 5, uns 6 s",
+          "tela": "Compra agora ou espera cair? Pra jogar, a lista de Nauctis decide Se ela vier num precon, o preço despenca",
+          "fala": "Uma reimpressão em Nauctis derruba esse preço. Você compra agora ou espera?"
+        }
+      ],
+      "passos": [
+        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
+        "Nomeie os áudios cena_1, cena_2, cena_3, cena_4 e cena_5.",
+        "Fale no ritmo da mesa, sem pressa: cada fala cabe em uns 5 s.",
+        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-27\"."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Kenessos mais de 4 vezes mais cara com Nauctis",
+      "oQue": "Bolsa de Mana: a carta de duas manas que foi de US$ 8 (R$ 45,42) a mais de US$ 36 (R$ 204,40) com Nauctis e hoje está em US$ 28,81 (R$ 163,58).",
+      "arquivos": [
+        {
+          "nome": "Vídeo (tiktok-mudo.mp4)",
+          "url": "https://fontedemana.com.br/pauta/2026-12-27/tiktok/tiktok-mudo.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Carta de Magic no Commander que mais que quadruplicou: Kenessos, Priest of Thassa. Você compra agora ou espera cair?\n\nNo fim de outubro ela custava uns US$ 8 (R$ 45,42). Com Nauctis, a coleção dos monstros do mar, passou de US$ 36 (R$ 204,40) e hoje está em US$ 28,81 (R$ 163,58) no Scryfall. Só tem uma impressão, de 2022, e é comandante de 6.249 decks no EDHREC.\n\nReais pela cotação de 24 dez (Banco Central, PTAX). Fontes: Scryfall, EDHREC, MTGGoldfish, MTG Rocks e Draftsim. Isso não é recomendação de investimento.\n\nMais em fontedemana.com.br\n\n#kenessos #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você compra a Kenessos agora, a US$ 28,81 (R$ 163,58), ou espera as listas oficiais de Nauctis? Toda semana tem uma carta nova na Bolsa de Mana."
+        }
+      ],
+      "passos": [
+        "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
+        "Voz própria não precisa de rótulo de IA.",
+        "Fixe o comentário logo depois de postar.",
+        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
       ]
     }
   ]
