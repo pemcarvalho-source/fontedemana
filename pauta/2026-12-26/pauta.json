@@ -1,6 +1,8 @@
 {
   "data": "2026-12-26",
-  "fx": "Valores em reais pela cotação de 23 dez (Banco Central, PTAX).",
+  "fx": "Valores em reais pela cotação de 24 dez, US$ 1 = R$ 5,6779 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "fra-booster-gravar",
@@ -43,83 +45,199 @@
       ]
     },
     {
-      "id": "gravacao",
-      "dia": "2026-12-25",
-      "hora": "19:15",
-      "rede": "Gravação",
-      "titulo": "Gravar a narração do vídeo de amanhã (Reels)",
-      "oQue": "Radar DC500: o Cloud, Midgar Mercenary, comandante de 2 manas que vence 58,6% no DC500. O vídeo é do Reels das 19:00 (o Radar DC500 não vai para o TikTok). Seis cenas, só a voz, uns 28 s no total.",
-      "arquivos": [
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Cloud, o comandante de 2 manas que vence 58,6% no DC500",
+      "oQue": "Post de debate do conteúdo original de hoje (Radar DC500) para puxar conversa.",
+      "textos": [
         {
-          "nome": "Vídeo mudo (Reels de amanhã)",
-          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-mudo.mp4"
-        }
-      ],
-      "roteiro": [
-        {
-          "cena": "Cena 1, uns 5 s",
-          "tela": "Duas manas e 58,6% de vitória",
-          "fala": "O comandante que mais vence no DC500 custa duas manas: 58,6% de vitória."
-        },
-        {
-          "cena": "Cena 2, uns 5 s",
-          "tela": "Cloud, Midgar Mercenary: Busca um equipamento e dobra os gatilhos dele",
-          "fala": "Ele busca um equipamento e, equipado, cada gatilho acontece duas vezes."
-        },
-        {
-          "cena": "Cena 3, uns 4 s",
-          "tela": "A peça que dobra: Cada golpe do Cloud põe 4 marcadores, não 2",
-          "fala": "Com a Jitte, cada golpe põe quatro marcadores, não dois."
-        },
-        {
-          "cena": "Cena 4, uns 5 s",
-          "tela": "O motor de cartas: Compra carta e, com 3 artefatos, equipar custa 0",
-          "fala": "O Paladin compra carta a cada equipamento e deixa equipar de graça."
-        },
-        {
-          "cena": "Cena 5, uns 4 s",
-          "tela": "80,5% contra o Zurgo",
-          "fala": "Vence 80,5% contra o Zurgo e 74,4% contra o Deadpool."
-        },
-        {
-          "cena": "Cena 6, uns 4 s",
-          "tela": "A sua loja joga DC500?",
-          "fala": "Na sua loja, o Cloud é o deck a bater?"
+          "rotulo": "Post",
+          "texto": "58,6% de vitória em 1.180 partidas. O Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500, e custa duas manas.\n\nTem quem diga que é só o deck mais bem construído do formato, com Jitte e Puresteel Paladin em 99% das listas. Tem quem ache que já passou da hora do ban, como aconteceu com o Spider-Man 2099.\n\nNa sua mesa de DC500, o Cloud é o desafio que deixa o formato bom ou o motivo para você nem sentar?"
         }
       ],
       "passos": [
-        "Grave um áudio por cena no Gravador do iPhone, num lugar silencioso, com o celular a um palmo da boca.",
-        "Fale como na mesa, sem pressa: meio segundo de silêncio antes e depois de cada fala.",
-        "Nomeie os áudios cena_1, cena_2, até cena_6.",
-        "Mande os áudios ao Claude no projeto MGT strategy (pode ser respondendo à mensagem desta tarefa) dizendo \"áudios do TikTok de 2026-12-26\"."
+        "Abra o Threads e cole o Post.",
+        "Dica: Se der, enquete: deck a bater ou hora do ban",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
       ]
     },
     {
-      "id": "tiktok",
-      "hora": "11:30",
-      "rede": "TikTok",
-      "titulo": "Vídeo do Radar DC500: o Cloud no DC500",
-      "oQue": "Vídeo original do dia (Radar DC500). A pauta da manhã tira este pilar do TikTok; o mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Radar DC500: Cloud, o comandante de 2 manas que vence 58,6% no DC500",
+      "origem": "original:2026-12-26",
+      "oQue": "Carrossel original de 7 imagens (Radar DC500): Cloud, o comandante de 2 manas que vence 58,6% no DC500. Feito para salvar e compartilhar.",
       "arquivos": [
         {
-          "nome": "Vídeo narrado",
-          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-narrado.mp4"
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-07.jpg"
         }
       ],
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Commander com teto de R$ 500: o Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500. Dá para bater nele?\n\nSão 590 listas registradas, 110 títulos e 58,6% de vitória em 1.180 partidas. Ele custa duas manas, busca um equipamento quando entra e, equipado, faz os gatilhos dele e do equipamento acontecerem duas vezes. Com a Umezawa's Jitte, cada golpe põe quatro marcadores em vez de dois.\n\nA sua loja joga DC500? O Cloud é o deck a bater ou motivo para pedir ban?\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Reais pela cotação de 23 dez (Banco Central, PTAX).\nfontedemana.com.br\n\n#cloud #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
-        },
-        {
-          "rotulo": "Comentário fixado",
-          "texto": "A sua loja joga DC500? Cloud é o deck a bater ou já passou da hora do ban? Todo sábado tem Radar DC500."
+          "texto": "Commander com teto de R$ 500: o Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500. Dá para bater nele?\n\nNo site oficial do formato, são 590 listas, 110 títulos e 58,6% de vitória em 1.180 partidas. Ele custa duas manas, busca um equipamento quando entra e, equipado, faz cada gatilho dele e do equipamento acontecer duas vezes. Com a Umezawa's Jitte, cada golpe põe quatro marcadores em vez de dois. O Puresteel Paladin compra carta e, com três artefatos, deixa equipar de graça.\n\nNo carrossel: o comandante, as três peças que aparecem em quase toda lista e como ele vai contra o Zurgo e o Deadpool.\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Valores em reais pela cotação de 23 dez (Banco Central, PTAX).\nMais em fontedemana.com.br\n\nA sua loja joga DC500? O Cloud é o deck a bater ou já passou da hora do ban?\n\n#cloud #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
         }
       ],
       "passos": [
-        "Poste com som em alta entre 15% e 20% pela biblioteca do TikTok.",
-        "Voz própria não precisa de rótulo de IA.",
-        "Fixe o comentário logo depois de postar."
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Competitivo: eletrônico ou rock instrumental com pegada de torneio.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Suba na hora de mostrar a ideia de lista.",
+        "busca": [
+          "competitive",
+          "electronic",
+          "driving"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: O Cloud no DC500 é... com O deck a bater e Hora do ban.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Chaos Warp no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed82/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "21:00",
+      "rede": "Reels",
+      "titulo": "Vídeo do jornal com música",
+      "oQue": "Vídeo de 48 s da edição 82 com música em alta e sem narração.",
+      "arquivos": [
+        {
+          "nome": "Vídeo da edição 82",
+          "url": "https://fontedemana.com.br/kit/ed82/video-vertical-ed82.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Commander no dia de trocar presente: sem fato novo confirmado hoje, o Topdeck traz Chaos Warp, a remoção vermelha que embaralha qualquer permanente no grimório do dono, por US$ 1,54 (R$ 8,74) no Scryfall.\n\nEstá em 1,49 milhão de decks no EDHREC.\n\nQual foi a pior troca que o Chaos Warp já te deu na mesa?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#chaoswarp #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo e adicione uma música em alta pela biblioteca do app, com volume baixo.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Competitivo: eletrônico ou rock instrumental com pegada de torneio.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Suba na hora de mostrar a ideia de lista.",
+        "busca": [
+          "competitive",
+          "electronic",
+          "driving"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]
