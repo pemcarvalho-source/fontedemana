@@ -196,24 +196,31 @@
       "id": "reels",
       "hora": "21:00",
       "rede": "Reels",
-      "titulo": "Vídeo do jornal com música",
-      "oQue": "Vídeo de 48 s da edição 82 com música em alta e sem narração.",
+      "titulo": "Vídeo original: Cloud, o comandante de 2 manas que vence 58,6% no…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
       "arquivos": [
         {
-          "nome": "Vídeo da edição 82",
-          "url": "https://fontedemana.com.br/kit/ed82/video-vertical-ed82.mp4"
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-narrado.mp4"
         }
       ],
       "textos": [
         {
           "rotulo": "Legenda",
-          "texto": "Commander no dia de trocar presente: sem fato novo confirmado hoje, o Topdeck traz Chaos Warp, a remoção vermelha que embaralha qualquer permanente no grimório do dono, por US$ 1,54 (R$ 8,74) no Scryfall.\n\nEstá em 1,49 milhão de decks no EDHREC.\n\nQual foi a pior troca que o Chaos Warp já te deu na mesa?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#chaoswarp #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+          "texto": "Commander com teto de R$ 500: o Cloud, Midgar Mercenary é o comandante que mais vence no Duel Commander 500. Dá para bater nele?\n\nSão 590 listas registradas, 110 títulos e 58,6% de vitória em 1.180 partidas. Ele custa duas manas, busca um equipamento quando entra e, equipado, faz os gatilhos dele e do equipamento acontecerem duas vezes. Com a Umezawa's Jitte, cada golpe põe quatro marcadores em vez de dois.\n\nA sua loja joga DC500? O Cloud é o deck a bater ou motivo para pedir ban?\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Reais pela cotação de 23 dez (Banco Central, PTAX).\nfontedemana.com.br\n\n#cloud #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "A sua loja joga DC500? Cloud é o deck a bater ou já passou da hora do ban? Todo sábado tem Radar DC500."
         }
       ],
       "passos": [
         "No Instagram, toque em + e escolha Reel.",
-        "Escolha o vídeo e adicione uma música em alta pela biblioteca do app, com volume baixo.",
-        "Cole a Legenda e publique."
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
       ],
       "audio": {
         "estilo": "Competitivo: eletrônico ou rock instrumental com pegada de torneio.",

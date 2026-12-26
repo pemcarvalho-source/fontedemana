@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-23-tiktok@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Deck em 40 s de Natal: Marwyn e os elfos
@@ -53,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-natal-stories@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: amigo secreto de Magic
@@ -73,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-threads-manha@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Deck em 40 segundos de Natal: Marwyn e os el
@@ -100,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-threads-conversa@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -127,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-feed@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos de Natal: Marwyn e os elf
@@ -180,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -204,7 +204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-stories-tarde@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -228,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-reels@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Deck em 40 segundos de Natal: Marwyn 
@@ -277,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-stories-parceria@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261223T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: mantém ou mulligan?
@@ -309,7 +309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-23-comentarios@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -331,7 +331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -349,7 +349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-tiktok@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: se Hogwarts fosse Strixhaven
@@ -390,7 +390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-threads-manha@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Se Hogwarts fosse Strixhaven: as 4 casas nas
@@ -418,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-threads-conversa@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -445,7 +445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-feed@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Se Hogwarts fosse Strixhave
@@ -498,7 +498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -522,7 +522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-stories-tarde@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -547,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-reels@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261224T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Se Hogwarts fosse Strixhaven: as 4 ca
@@ -594,7 +594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-comentarios@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -616,7 +616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -657,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -692,7 +692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -711,7 +711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-tiktok@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 cartas de Natal
@@ -751,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-threads-manha@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 de Natal no Commander: urso\, estrela\
@@ -777,7 +777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-threads-conversa@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -804,7 +804,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-feed@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 de Natal no Commander: urso\, estrela\,
@@ -851,7 +851,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -875,7 +875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-stories-tarde@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -899,7 +899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-reels@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261225T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 de Natal no Commander: urso\, e
@@ -944,7 +944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-comentarios@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -966,7 +966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -1003,7 +1003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-threads-manha@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Cloud\, o comandante de 2 manas que vence 58
@@ -1030,7 +1030,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-threads-conversa@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1057,7 +1057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-feed@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: Cloud\, o comandante de 2 manas 
@@ -1108,7 +1108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1131,7 +1131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-stories-tarde@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1155,42 +1155,53 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-reels@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261227T000000Z
 DURATION:PT15M
-SUMMARY:21:00 Reels: Vídeo do jornal com música
-DESCRIPTION:Vídeo de 48 s da edição 82 com música em alta e sem narraç
- ão.\n\nArquivos:\n- Vídeo da edição 82: https://fontedemana.com.br/kit
- /ed82/video-vertical-ed82.mp4\n\nLegenda:\nCommander no dia de trocar pres
- ente: sem fato novo confirmado hoje\, o Topdeck traz Chaos Warp\, a remoç
- ão vermelha que embaralha qualquer permanente no grimório do dono\, por 
- US$ 1\,54 (R$ 8\,74) no Scryfall.\n\nEstá em 1\,49 milhão de decks no ED
- HREC.\n\nQual foi a pior troca que o Chaos Warp já te deu na mesa?\n\nTud
- o em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banc
- o Central\, PTAX).\n\n#chaoswarp #commander #mtg\n\nFonte de Mana is unoff
- icial Fan Content permitted under the Fan Content Policy. Not approved/end
- orsed by Wizards. Portions of the materials used are property of Wizards o
- f the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo: Competitivo: 
- eletrônico ou rock instrumental com pegada de torneio.\nRitmo: Rápido\, 
- uns 115 a 130 BPM\nPonto: Suba na hora de mostrar a ideia de lista.\nVolum
- e: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba
-  Royalty free (Sound Collection). Música em alta impede impulsionar.\nBus
- que por: competitive\, electronic\, driving\n\nPasso a passo:\n1. No Insta
- gram\, toque em + e escolha Reel.\n2. Escolha o vídeo e adicione uma mús
- ica em alta pela biblioteca do app\, com volume baixo.\n3. Cole a Legenda 
- e publique.\n\nValores em reais pela cotação de 24 dez\, US$ 1 = R$ 5\,6
- 779 (Banco Central\, PTAX).\n\nPauta completa: https://fontedemana.com.br/
- pauta/2026-12-26/#reels
+SUMMARY:21:00 Reels: Vídeo original: Cloud\, o comandante de 2 manas que v
+ ence 58\,6% no…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 26/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander com teto de R$ 500: o 
+ Cloud\, Midgar Mercenary é o comandante que mais vence no Duel Commander 
+ 500. Dá para bater nele?\n\nSão 590 listas registradas\, 110 títulos e 
+ 58\,6% de vitória em 1.180 partidas. Ele custa duas manas\, busca um equi
+ pamento quando entra e\, equipado\, faz os gatilhos dele e do equipamento 
+ acontecerem duas vezes. Com a Umezawa's Jitte\, cada golpe põe quatro mar
+ cadores em vez de dois.\n\nA sua loja joga DC500? O Cloud é o deck a bate
+ r ou motivo para pedir ban?\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Rea
+ is pela cotação de 23 dez (Banco Central\, PTAX).\nfontedemana.com.br\n\
+ n#cloud #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitt
+ ed under the Fan Content Policy. Not approved/endorsed by Wizards. Portion
+ s of the materials used are property of Wizards of the Coast. ©Wizards of
+  the Coast LLC.\n\nComentário fixado:\nA sua loja joga DC500? Cloud é o 
+ deck a bater ou já passou da hora do ban? Todo sábado tem Radar DC500.\n
+ \nÁudio:\nEstilo: Competitivo: eletrônico ou rock instrumental com pegad
+ a de torneio.\nRitmo: Rápido\, uns 115 a 130 BPM\nPonto: Suba na hora de 
+ mostrar a ideia de lista.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobr
+ ir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música 
+ em alta impede impulsionar.\nBusque por: competitive\, electronic\, drivin
+ g\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Esco
+ lha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba 
+ vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound 
+ Collection) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a 
+ voz. Não use música em alta: Reel com música licenciada não pode ser i
+ mpulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a
+  Legenda e publique.\n6. Fixe o comentário e responda quem comentar na pr
+ imeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-2
+ 6/#reels
 URL:https://fontedemana.com.br/pauta/2026-12-26/#reels
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo do jornal com música
+DESCRIPTION:Reels: Vídeo original: Cloud\, o comandante de 2 manas que ven
+ ce 58\,6% no…
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-comentarios@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261227T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1212,7 +1223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -1238,7 +1249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1259,7 +1270,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1290,7 +1301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261226T102105Z
+DTSTAMP:20261226T211021Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
