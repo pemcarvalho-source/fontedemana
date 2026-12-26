@@ -2,18 +2,13 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-25T00:12:40-03:00",
-  "data": "2026-12-25",
+  "gerado": "2026-12-26T00:11:43-03:00",
+  "data": "2026-12-26",
   "postar": [
-    {
-      "hora": "10:00",
-      "rede": "Reels",
-      "peca": "Extra de Natal: abrindo o Collector Booster de Marvel Super Heroes"
-    },
     {
       "hora": "10:30",
       "rede": "Threads",
-      "peca": "Debate: Top 5 de Natal no Commander: urso, estrela, rena, elfo e a…"
+      "peca": "Debate: Cloud, o comandante de 2 manas que vence 58,6% no DC500"
     },
     {
       "hora": "10:45",
@@ -21,19 +16,9 @@
       "peca": "Responder posts de Magic e Commander de outras contas"
     },
     {
-      "hora": "11:30",
-      "rede": "TikTok",
-      "peca": "Top 5 cartas de Natal"
-    },
-    {
-      "hora": "12:00",
-      "rede": "TikTok",
-      "peca": "Extra de Natal: abrindo o Collector Booster no TikTok"
-    },
-    {
       "hora": "12:00",
       "rede": "Instagram feed",
-      "peca": "Top 5 de Natal no Commander: urso, estrela, rena, elfo e a meia-noite"
+      "peca": "Radar DC500: Cloud, o comandante de 2 manas que vence 58,6% no DC500"
     },
     {
       "hora": "12:00",
@@ -41,14 +26,9 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
-      "hora": "13:00",
-      "rede": "Instagram Stories",
-      "peca": "Stories de Natal: a carta que você ganhou"
-    },
-    {
-      "hora": "19:00",
+      "hora": "21:00",
       "rede": "Reels",
-      "peca": "Vídeo original: Top 5 de Natal no Commander: urso, estrela, rena…"
+      "peca": "Vídeo original: Cloud, o comandante de 2 manas que vence 58,6% no…"
     },
     {
       "hora": "21:30",
@@ -71,7 +51,7 @@
     },
     {
       "tarefa": "Noite (18h21)",
-      "resultado": "parcial"
+      "resultado": "ok"
     }
   ],
   "alertas": []
