@@ -102,8 +102,8 @@
       "oQue": "Vídeo original do dia (Radar DC500). A pauta da manhã tira este pilar do TikTok; o mesmo vídeo e a mesma legenda vão para o Reels das 19:00.",
       "arquivos": [
         {
-          "nome": "Vídeo mudo",
-          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-mudo.mp4"
+          "nome": "Vídeo narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-26/tiktok/tiktok-narrado.mp4"
         }
       ],
       "textos": [
@@ -119,8 +119,7 @@
       "passos": [
         "Poste com som em alta entre 15% e 20% pela biblioteca do TikTok.",
         "Voz própria não precisa de rótulo de IA.",
-        "Fixe o comentário logo depois de postar.",
-        "Se os áudios não chegarem, poste o vídeo mudo com música em alta."
+        "Fixe o comentário logo depois de postar."
       ]
     }
   ]
