@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-24-natal-stories@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: vai ter Magic na ceia?
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-tiktok@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: se Hogwarts fosse Strixhaven
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-threads-manha@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Se Hogwarts fosse Strixhaven: as 4 casas nas
@@ -96,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-threads-conversa@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -123,7 +123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-feed@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Lore em 1 minuto: Se Hogwarts fosse Strixhave
@@ -176,7 +176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -200,7 +200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-stories-tarde@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -225,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-reels@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261224T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Se Hogwarts fosse Strixhaven: as 4 ca
@@ -272,7 +272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-24-comentarios@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -294,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-reels@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T130000Z
 DURATION:PT15M
 SUMMARY:10:00 Reels: Extra de Natal: abrindo o Collector Booster de Marvel 
@@ -335,7 +335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 TikTok: Extra de Natal: abrindo o Collector Booster no TikTok
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-natal-stories@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T160000Z
 DURATION:PT15M
 SUMMARY:13:00 Instagram Stories: Stories de Natal: a carta que você ganhou
@@ -389,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-tiktok@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 cartas de Natal
@@ -429,7 +429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-threads-manha@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 de Natal no Commander: urso\, estrela\
@@ -455,7 +455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-threads-conversa@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -482,7 +482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-feed@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 de Natal no Commander: urso\, estrela\,
@@ -529,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -553,7 +553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-stories-tarde@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -577,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-reels@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261225T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 de Natal no Commander: urso\, e
@@ -622,7 +622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-25-comentarios@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -644,7 +644,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
@@ -681,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-threads-manha@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Cloud\, o comandante de 2 manas que vence 58
@@ -708,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-threads-conversa@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -735,7 +735,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-feed@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Radar DC500: Cloud\, o comandante de 2 manas 
@@ -786,7 +786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -809,7 +809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-stories-tarde@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261226T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -833,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-reels@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T000000Z
 DURATION:PT15M
 SUMMARY:21:00 Reels: Vídeo original: Cloud\, o comandante de 2 manas que v
@@ -879,7 +879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-26-comentarios@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -901,7 +901,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -932,7 +932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-tiktok@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Kenessos de R$ 20 a R$ 143 na LigaMagic
@@ -971,7 +971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Kenessos\, Priest of Thassa: de R$ 20 a R$ 1
@@ -999,7 +999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-threads-conversa@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1026,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-feed@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kenessos\, Priest of Thassa: d
@@ -1078,7 +1078,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1102,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1126,7 +1126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-reels@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261227T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Kenessos\, Priest of Thassa: de R$ 20
@@ -1174,7 +1174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-comentarios@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261228T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1196,7 +1196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1217,27 +1217,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
  ity Fracture
-DESCRIPTION:Peça extra\; o conteúdo normal do dia continua. O vídeo sai 
- da gravação de 29 ou 30/12\, com acabamento na Picsart\, e o link entra 
- aqui. A legenda é ajustada às cartas que saírem.\n\nLegenda:\nPrimeiro 
- booster de 2027: abri o Collector Booster de Reality Fracture que eu compr
- ei na LigaFest. É a coleção da Konstrari Charm que o Matheus Graef assi
- nou para mim. Qual dessas você tirava do pacote?\n\nAs cartas e o valor d
- e cada uma vão no vídeo\, com o preço conferido na semana. Valor de mer
- cado não é valor de venda.\n\nMais no fontedemana.com.br\n\n#realityfrac
- ture #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted 
- under the Fan Content Policy. Not approved/endorsed by Wizards. Portions o
- f the materials used are property of Wizards of the Coast. ©Wizards of th
- e Coast LLC.\n\nComentário fixado:\nQual carta desse booster você tirava
-  do pacote? Mais em fontedemana.com.br\n\nPasso a passo:\n1. Cole a legend
- a e fixe o comentário.\n2. Use o áudio da edição (sem música por cima
-  da sua fala).\n\nPauta completa: https://fontedemana.com.br/pauta/2027-01
- -01/#fra-booster-reels
+DESCRIPTION:Peça extra\; o conteúdo normal do dia continua. O vídeo já 
+ está pronto (editado na Picsart\, versão 2\, com a soma carta a carta e 
+ os R$ 170 que você pagou).\n\nArquivos:\n- Reels do Collector Booster de 
+ Reality Fracture (46 s): https://fontedemana.com.br/pauta/2027-01-01/boost
+ er/booster-reality-fracture.mp4\n- Capa: https://fontedemana.com.br/pauta/
+ 2027-01-01/booster/capa.jpg\n\nLegenda:\nPrimeiro booster de 2027: abri o 
+ Collector Booster de Reality Fracture que eu comprei na LigaFest e somei c
+ arta por carta. As 15 dão R$ 216\,80\, e eu paguei R$ 170: saiu R$ 46\,80
+  no lucro.\n\nAs três que pagaram o pacote sozinhas (R$ 175\,19):\nSamut\
+ , Tyrant of Naktamun: R$ 81\,76\nHall of Echoes: R$ 63\,95\nAvatar of Burg
+ eoning Echoes: R$ 29\,48\n\nCollector Booster vale a pena? Qual você comp
+ raria?\n\nCartas pelo preço médio da LigaMagic em 26/12/2026\, na versã
+ o que veio\; booster pelo valor que paguei. Valor de mercado não é valor
+  de venda.\n\nMais no fontedemana.com.br\n\n#realityfracture #commander #m
+ tg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Cont
+ ent Policy. Not approved/endorsed by Wizards. Portions of the materials us
+ ed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nCo
+ mentário fixado:\nCollector Booster vale a pena ou é melhor comprar a ca
+ rta avulsa? Mais em fontedemana.com.br\n\nPasso a passo:\n1. Só o começo
+  tem som (a sua fala). Ponha uma música da aba Royalty free em volume bai
+ xo.\n2. Cole a legenda e fixe o comentário.\n\nPauta completa: https://fo
+ ntedemana.com.br/pauta/2027-01-01/#fra-booster-reels
 URL:https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-reels
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1248,25 +1254,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261227T102103Z
+DTSTAMP:20261227T135053Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
  Tok
-DESCRIPTION:O mesmo vídeo do Reels das 11h\, com a mesma legenda.\n\nLegen
+DESCRIPTION:O mesmo vídeo do Reels das 11h\, com a mesma legenda.\n\nArqui
+ vos:\n- Reels do Collector Booster de Reality Fracture (46 s): https://fon
+ tedemana.com.br/pauta/2027-01-01/booster/booster-reality-fracture.mp4\n- C
+ apa: https://fontedemana.com.br/pauta/2027-01-01/booster/capa.jpg\n\nLegen
  da:\nPrimeiro booster de 2027: abri o Collector Booster de Reality Fractur
- e que eu comprei na LigaFest. É a coleção da Konstrari Charm que o Math
- eus Graef assinou para mim. Qual dessas você tirava do pacote?\n\nAs cart
- as e o valor de cada uma vão no vídeo\, com o preço conferido na semana
- . Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n
- \n#realityfracture #commander #mtg\n\nFonte de Mana is unofficial Fan Cont
- ent permitted under the Fan Content Policy. Not approved/endorsed by Wizar
- ds. Portions of the materials used are property of Wizards of the Coast. 
- ©Wizards of the Coast LLC.\n\nComentário fixado:\nQual carta desse boost
- er você tirava do pacote? Mais em fontedemana.com.br\n\nPasso a passo:\n1
- . Poste com o áudio original.\n2. Cole a legenda e fixe o comentário.\n\
- nPauta completa: https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-
- tiktok
+ e que eu comprei na LigaFest e somei carta por carta. As 15 dão R$ 216\,8
+ 0\, e eu paguei R$ 170: saiu R$ 46\,80 no lucro.\n\nAs três que pagaram o
+  pacote sozinhas (R$ 175\,19):\nSamut\, Tyrant of Naktamun: R$ 81\,76\nHal
+ l of Echoes: R$ 63\,95\nAvatar of Burgeoning Echoes: R$ 29\,48\n\nCollecto
+ r Booster vale a pena? Qual você compraria?\n\nCartas pelo preço médio 
+ da LigaMagic em 26/12/2026\, na versão que veio\; booster pelo valor que 
+ paguei. Valor de mercado não é valor de venda.\n\nMais no fontedemana.co
+ m.br\n\n#realityfracture #commander #mtg\n\nFonte de Mana is unofficial Fa
+ n Content permitted under the Fan Content Policy. Not approved/endorsed by
+  Wizards. Portions of the materials used are property of Wizards of the Co
+ ast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nCollector Booster
+  vale a pena ou é melhor comprar a carta avulsa? Mais em fontedemana.com.
+ br\n\nPasso a passo:\n1. Poste com o áudio original.\n2. Cole a legenda e
+  fixe o comentário.\n\nPauta completa: https://fontedemana.com.br/pauta/2
+ 027-01-01/#fra-booster-tiktok
 URL:https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
