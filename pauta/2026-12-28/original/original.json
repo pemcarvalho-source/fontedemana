@@ -1,0 +1,121 @@
+{
+ "data": "2026-12-28",
+ "pilar": "todamesa",
+ "item": "O que nunca ataca",
+ "tema": "Toda mesa tem um #8: o que nunca ataca",
+ "cartas": [
+  "Propaganda",
+  "Wall of Omens"
+ ],
+ "fx": "Valores em reais pela cotação de 24 dez (Banco Central, PTAX).",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "chip": "Toda mesa tem um #8",
+   "kicker": "Toda mesa de Commander tem um",
+   "titulo": "O que <b>nunca ataca</b>",
+   "sub": "Turno 12 e ele ainda não tirou um ponto de vida de ninguém. <b>Mas ninguém consegue bater nele também.</b>",
+   "arte": "pauta/2026-12-28/original/arte.jpg",
+   "credito": "Arte: Propaganda, Clint Cearley (Commander 2016)"
+  },
+  "cartoes": [
+   {
+    "cor": "U",
+    "titulo": "O que ele sempre diz",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "“Ainda não é a hora.”"
+     },
+     {
+      "cor": "U",
+      "html": "“Se eu atacar, fico aberto.”"
+     },
+     {
+      "cor": "U",
+      "html": "“Passo. Mas quem bater em mim paga dois.”"
+     }
+    ],
+    "nota": {
+     "rotulo": "Resultado",
+     "texto": "a partida chega no turno 15 com ele na vida inicial"
+    },
+    "fonte": "Fonte: as mesas de Commander da Fonte de Mana"
+   },
+   {
+    "cor": "U",
+    "titulo": "A carta que ele adora",
+    "carta": "pauta/2026-12-28/original/carta-1.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "<b>Propaganda</b>: para atacar ele, cada criatura custa 2 de mana a mais."
+     },
+     {
+      "cor": "U",
+      "html": "Quem bate em todo mundo pensa duas vezes. A partir de US$ 3,00 (R$ 17,03)."
+     }
+    ],
+    "fx": "Reais pela cotação de 24 dez (Banco Central, PTAX).",
+    "fonte": "Fonte: Scryfall, dez 2026"
+   },
+   {
+    "cor": "W",
+    "titulo": "E o muro de estimação",
+    "carta": "pauta/2026-12-28/original/carta-2.jpg",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "<b>Wall of Omens</b>: um 0/4 que não ataca e ainda compra uma carta."
+     },
+     {
+      "cor": "W",
+      "html": "A defesa perfeita por US$ 0,26 (R$ 1,48)."
+     }
+    ],
+    "fonte": "Fonte: Scryfall, dez 2026"
+   },
+   {
+    "cor": "U",
+    "titulo": "Dica de mesa",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "Defender não é crime, mas <b>alguém precisa fechar o jogo</b>."
+     },
+     {
+      "cor": "U",
+      "html": "Muralha boa protege o plano de vitória. Sem plano, é só partida longa."
+     },
+     {
+      "cor": "U",
+      "html": "Combine com a mesa o tamanho da partida antes de embaralhar."
+     }
+    ],
+    "nota": {
+     "rotulo": "No fim",
+     "texto": "quem nunca ataca também precisa ganhar um dia"
+    },
+    "fonte": "Fonte: Fonte de Mana, etiqueta de mesa"
+   }
+  ],
+  "cta": {
+   "pergunta": "Quem é <b>esse</b> na sua mesa?",
+   "quando": "O que nunca ataca ou o que paga o imposto da Propaganda",
+   "salvar": "Salve para lembrar da dica na próxima noite de Commander"
+  }
+ },
+ "legenda": "Commander tem sempre aquele jogador que nunca ataca. Quem é esse na sua mesa?\n\nToda mesa tem um #8: turno 12, ele ainda não tirou um ponto de vida de ninguém, mas também ninguém consegue bater nele. A carta preferida dele é Propaganda: para atacar ele, cada criatura custa 2 de mana a mais. E o muro de estimação é Wall of Omens, um 0/4 que ainda compra carta.\n\nDica de mesa: defender pode, mas alguém precisa fechar o jogo.\n\nPropaganda a partir de US$ 3,00 (R$ 17,03) e Wall of Omens a partir de US$ 0,26 (R$ 1,48). Valores em reais pela cotação de 24 dez (Banco Central, PTAX). Fonte: Scryfall. Mais em fontedemana.com.br\n\nVocê é o que nunca ataca ou o que paga o imposto pra bater nele?\n\n#propaganda #commander #mtg",
+ "threads": {
+  "texto": "Jogar sem atacar divide a mesa de Commander.\n\nTem quem ache estratégia: Propaganda na mesa, cada criatura custa 2 de mana a mais para bater nele, muralha na frente e espera o momento certo.\n\nE tem quem ache que trava a partida, porque o jogo chega no turno 15 e ninguém fecha.\n\nNa sua mesa, quem nunca ataca está jogando certo ou só atrasando todo mundo?",
+  "obs": "Enquete: Jogando certo / Só atrasando / Depende do plano dele"
+ },
+ "enquete": {
+  "pergunta": "O que nunca ataca: estratégia ou enrolação?",
+  "opcoes": [
+   "Estratégia",
+   "Enrolação",
+   "Depende do deck"
+  ]
+ }
+}

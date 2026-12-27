@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-28",
+ "fx": "Valores em reais pela cotação de 24 dez, US$ 1 = R$ 5,6779 (Banco Central, PTAX).",
+ "avisos": [
+  {
+   "id": "tiktok",
+   "hora": "11:30",
+   "rede": "TikTok",
+   "titulo": "A remoção instantânea mais jogada de cada cor",
+   "oQue": "Top 5 #13, já narrado com as suas gravações de 27/12 e com legenda na tela: Pongify, Deadly Rollick, Chaos Warp, Beast Within e Swords to Plowshares, a mais jogada de cada cor no EDHREC.",
+   "arquivos": [
+    {
+     "nome": "Vídeo do TikTok narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-28/tiktok/tiktok-narrado.mp4"
+    }
+   ],
+   "textos": [
+    {
+     "rotulo": "Legenda",
+     "texto": "Remoção instantânea no Commander: a carta mais jogada de cada cor, pelo EDHREC. Qual dessas entra nos seus decks?\n\nAzul: Pongify, em 440 mil decks. US$ 1,87 (R$ 10,62)\nPreto: Deadly Rollick, em 776 mil decks. US$ 29,19 (R$ 165,74)\nVermelho: Chaos Warp, em 1,49 milhão de decks. US$ 0,35 (R$ 1,99)\nVerde: Beast Within, em 1,65 milhão de decks. US$ 0,62 (R$ 3,52)\nBranco: Swords to Plowshares, em 2,96 milhões de decks. US$ 1,37 (R$ 7,78)\n\nFaltou alguma? Qual seria a sua número 1?\n\nMenor preço no Scryfall. Reais pela cotação de 24 dez (Banco Central, PTAX). Fontes: EDHREC e Scryfall. Mais em fontedemana.com.br\n\n#remocao #commander #mtg"
+    },
+    {
+     "rotulo": "Comentário fixado",
+     "texto": "Pongify, Deadly Rollick, Chaos Warp, Beast Within ou Swords to Plowshares: qual entra nos seus decks? E qual faltou? Top 5 é a série dos rankings de cartas."
+    }
+   ],
+   "passos": [
+    "Poste com um som em alta da biblioteca do TikTok, com volume entre 15% e 20%.",
+    "Voz própria não precisa de rótulo de IA.",
+    "Fixe o comentário logo depois de postar."
+   ]
+  }
+ ]
+}
