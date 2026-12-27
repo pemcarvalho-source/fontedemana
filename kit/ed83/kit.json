@@ -1,0 +1,146 @@
+{
+ "n": 83,
+ "data": "27 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Faxina de fim de ano no Commander",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck é <b>Toxic Deluge</b>, o board wipe preto pago com vida, por US$ 6,36 (R$ 36,11).",
+   "credito": "Arte: Serenity, Cliff Nielsen"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,90) em lacrado."
+     },
+     {
+      "cor": "W",
+      "html": "<b>9 e 10 jan</b>: Spotlight de Star Trek em Minneapolis e Lille, o primeiro com CommandFest."
+     },
+     {
+      "cor": "G",
+      "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."
+     },
+     {
+      "cor": "B",
+      "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."
+     }
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 24 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Toxic Deluge",
+   "habilidades": [
+    {
+     "rotulo": "Você escolhe o tamanho",
+     "texto": "Paga X de vida e todas as criaturas levam -X/-X até o fim do turno."
+    },
+    {
+     "rotulo": "Passa por indestrutível",
+     "texto": "A resistência cai a zero, então indestrutível e regenerar não salvam."
+    },
+    {
+     "rotulo": "Poupa o que você quer",
+     "texto": "Calibre o X para matar as grandes dos oponentes e deixar viva a sua pequena."
+    }
+   ],
+   "extra": "Rara do Commander 2013, com 19 impressões. Em <b>1,05 milhão de decks</b> no EDHREC. US$ 6,36 (R$ 36,11) no Scryfall. Reais: PTAX de 24 dez",
+   "credito": "Ilustração de Svetlin Velinov"
+  },
+  "ban": {
+   "numero": "71",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {
+    "cor": "W",
+    "data": "8 jan",
+    "texto": "Sol Ring foil nas lojas do Brasil"
+   },
+   {
+    "cor": "W",
+    "data": "9 e 10 jan",
+    "texto": "Spotlight de Star Trek com CommandFest"
+   },
+   {
+    "cor": "G",
+    "data": "5 fev",
+    "texto": "Nauctis chega às lojas"
+   },
+   {
+    "cor": "B",
+    "data": "8 mar",
+    "texto": "Próxima atualização do Commander"
+   }
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Faxina de fim de ano no Commander",
+   "pilulas": [
+    "Sem fato novo",
+    "Board wipe preto",
+    "Toxic Deluge"
+   ]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "9 e 10 jan: Spotlight de Star Trek, o primeiro com CommandFest.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Toxic Deluge</b> limpa a mesa por três manas e X de vida.",
+    "Indestrutível não salva, e você escolhe o que sobrevive.",
+    "Está em 1,05 milhão de decks e custa US$ 6,36."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para a faxina de fim de ano: no último domingo de 2026, o Topdeck é Toxic Deluge.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e a carta do dia. Toxic Deluge é um feitiço preto de três manas. Você paga X pontos de vida e todas as criaturas recebem -X/-X até o fim do turno. Indestrutível não salva, porque a criatura morre por resistência zero.\n\nO truque é calibrar o X: dá para matar as criaturas grandes dos oponentes e deixar viva a sua pequena. Com 40 de vida no Commander, pagar 5 ou 6 para zerar a mesa costuma valer muito. Não é Game Changer, então cabe em qualquer bracket.\n\nÉ rara do Commander 2013, com 19 impressões. Sai por US$ 6,36 (R$ 36,11) no Scryfall e está em 1,05 milhão de decks no EDHREC.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.\n\nQuanto de vida você já pagou num Toxic Deluge?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Serenity, Cliff Nielsen. Topdeck: Toxic Deluge, Svetlin Velinov.\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#toxicdeluge #commander #mtg",
+  "legendaVideo": "Commander na faxina de fim de ano: sem fato novo confirmado hoje, o Topdeck traz Toxic Deluge, o board wipe preto que você paga com vida, por US$ 6,36 (R$ 36,11) no Scryfall.\n\nEstá em 1,05 milhão de decks no EDHREC.\n\nQual foi o maior X que você já pagou num Toxic Deluge?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#toxicdeluge #commander #mtg",
+  "threadsPost": "Toxic Deluge está em 1,05 milhão de decks no EDHREC e custa US$ 6,36 (R$ 36,11) no Scryfall. Você paga X de vida e todas as criaturas levam -X/-X, e indestrutível não salva. No último domingo do ano e sem notícia nova de Commander, é o Topdeck da faxina. Quanto de vida você já pagou nele? fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Domingo de fim de ano sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 9 e 10 de janeiro tem Spotlight de Star Trek, o primeiro com CommandFest. Em 5 de fevereiro chega Nauctis.",
+   "No Topdeck, a faxina do preto: Toxic Deluge. Você paga X de vida e todas as criaturas levam -X/-X até o fim do turno. Indestrutível não salva, e dá para calibrar o X para poupar a sua criatura pequena.",
+   "Rara do Commander 2013, com 19 impressões. Sai por US$ 6,36 (R$ 36,11) no Scryfall e está em 1,05 milhão de decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Toxic Deluge está em 1,05 milhão de decks. Tem quem pague 10 de vida sem pensar e tem quem ache que vida no Commander é recurso caro demais. Qual foi o maior X que você já pagou nele?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Domingo de fim de ano sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Qual carta você usaria para limpar a mesa em 2026?",
+  "enquete": {
+   "pergunta": "Toxic Deluge: quanto de vida você paga?",
+   "opcoes": [
+    "Até 5",
+    "Mais de 5"
+   ]
+  }
+ }
+}
