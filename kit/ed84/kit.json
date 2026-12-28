@@ -1,0 +1,102 @@
+{
+ "n": 84,
+ "data": "28 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "O counter que dá carta para todo mundo",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck é <b>Arcane Denial</b>, o counter azul de duas manas, por US$ 2,39 (R$ 13,57).",
+   "credito": "Arte: Tranquility, Rob Alexander"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,90) em lacrado."},
+     {"cor": "W", "html": "<b>9 e 10 jan</b>: Spotlight de Star Trek em Minneapolis e Lille, o primeiro com CommandFest."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis: The Sunken Realm</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 24 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Arcane Denial",
+   "habilidades": [
+    {"rotulo": "Anula qualquer mágica", "texto": "Criatura, feitiço ou o comandante de alguém: na pilha, vai para o cemitério."},
+    {"rotulo": "O presente para o dono", "texto": "Quem perdeu a mágica pode comprar até dois cards no próximo turno."},
+    {"rotulo": "Você também compra", "texto": "No mesmo momento você compra um card, e o counter se paga."}
+   ],
+   "extra": "Comum de Alliances, de 1996, com 25 impressões. Em <b>1,15 milhão de decks</b> no EDHREC. US$ 2,39 (R$ 13,57) no Scryfall. Reais: PTAX de 24 dez",
+   "credito": "Ilustração de Xi Zhang"
+  },
+  "ban": {
+   "numero": "70",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "W", "data": "9 e 10 jan", "texto": "Spotlight de Star Trek com CommandFest"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "O counter que dá carta para todo mundo",
+   "pilulas": ["Sem fato novo", "Counter azul", "Arcane Denial"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "9 e 10 jan: Spotlight de Star Trek, o primeiro com CommandFest.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Arcane Denial</b> anula qualquer mágica por duas manas.",
+    "O dono compra até dois cards, e você compra um.",
+    "Está em 1,15 milhão de decks e custa US$ 2,39."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para começar a última semana do ano: o Topdeck é Arcane Denial, o counter que dá carta para todo mundo.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e a carta do dia. Arcane Denial é uma mágica instantânea azul de duas manas que anula qualquer mágica. Em troca, quem perdeu a mágica pode comprar até dois cards no começo do próximo turno, e você compra um.\n\nNa mesa de quatro, a conta muda: você e o oponente ficam com carta a mais, e os outros dois não ganham nada. E dá para anular a sua própria mágica para comprar até três. Não é Game Changer, então cabe em qualquer bracket.\n\nÉ comum desde Alliances, de 1996, com 25 impressões. Sai por US$ 2,39 (R$ 13,57) no Scryfall e está em 1,15 milhão de decks no EDHREC.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, em 5 de fevereiro chega Nauctis, e em 8 de março sai a próxima atualização do Commander.\n\nNo seu deck azul, entra Arcane Denial ou Counterspell?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Tranquility, Rob Alexander. Topdeck: Arcane Denial, Xi Zhang.\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#arcanedenial #commander #mtg",
+  "legendaVideo": "Commander sem fato novo confirmado hoje, então o Topdeck traz Arcane Denial, o counter azul de duas manas que dá carta para quem você anulou, por US$ 2,39 (R$ 13,57) no Scryfall.\n\nEstá em 1,15 milhão de decks no EDHREC.\n\nVocê joga Arcane Denial, Counterspell ou os dois?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).\n\n#arcanedenial #commander #mtg",
+  "threadsPost": "Arcane Denial está em 1,15 milhão de decks no EDHREC e custa US$ 2,39 (R$ 13,57) no Scryfall. Anula qualquer mágica por duas manas, mas o dono compra até dois cards no próximo turno e você compra um. Na mesa de quatro, os outros dois ficam para trás. Sem notícia nova de Commander hoje, é o Topdeck. Vale mais que Counterspell no seu deck? fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Segunda-feira de fim de ano sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. Em 9 e 10 de janeiro tem Spotlight de Star Trek, o primeiro com CommandFest. Em 5 de fevereiro chega Nauctis.",
+   "No Topdeck, o counter generoso: Arcane Denial. Anula qualquer mágica por duas manas. Quem perdeu a mágica compra até dois cards no próximo turno, e você compra um. Na mesa de quatro, os outros dois não ganham nada.",
+   "Comum desde Alliances, de 1996, com 25 impressões. Sai por US$ 2,39 (R$ 13,57) no Scryfall e está em 1,15 milhão de decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 24 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Arcane Denial está em 1,15 milhão de decks, mas dá dois cards para quem você anulou. Tem quem prefira pagar três manas no Counterspell para não dar nada. No seu deck azul, qual dos dois entra primeiro?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Segunda-feira de fim de ano sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Qual counter nunca sai do seu deck azul?",
+  "enquete": {
+   "pergunta": "Counter no deck azul: qual entra primeiro?",
+   "opcoes": ["Arcane Denial", "Counterspell"]
+  }
+ }
+}
