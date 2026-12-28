@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Arcane Denial",
   "Toxic Deluge",
   "Chaos Warp",
   "Burnished Hart",
@@ -82,6 +83,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 84,
+   "date": "2026-12-28",
+   "dateLabel": "Segunda-feira, 28 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "G"
+  },
   {
    "n": 83,
    "date": "2026-12-27",
@@ -291,13 +299,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Sábado, 28 de novembro de 2026",
    "head": "Dia calmo no Multiverso",
    "biome": "G"
-  },
-  {
-   "n": 53,
-   "date": "2026-11-27",
-   "dateLabel": "Sexta-feira, 27 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "W"
   }
  ]
 };
