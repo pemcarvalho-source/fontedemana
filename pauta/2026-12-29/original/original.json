@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-29",
+ "pilar": "dicionario",
+ "item": "Game Changer",
+ "tema": "Dicionário do Commander #15: o que é Game Changer e quantos cabem por bracket",
+ "cartas": ["Rhystic Study", "Cyclonic Rift", "Griselbrand", "Entomb", "Mana Drain", "Ancient Tomb", "Chrome Mox", "Mox Diamond", "Mana Vault", "Grim Monolith", "Sol Ring"],
+ "fx": null,
+ "carrossel": {
+  "capa": {"cor": "U", "chip": "Dicionário #15", "kicker": "Dicionário do Commander", "titulo": "Quantos <b>Game Changers</b> cabem no seu deck?", "sub": "O que é, quais cartas entram e o limite de cada bracket depois de <b>14 de dezembro</b>", "arte": "pauta/2026-12-29/tiktok/arte.jpg", "credito": "Arte: Mana Drain, Raymond Swanland (Commander Legends)"},
+  "cartoes": [
+   {"cor": "U", "titulo": "O que é Game Changer",
+    "itens": [
+     {"cor": "U", "html": "Carta da <b>lista oficial</b> de Commander que consegue mudar a partida sozinha."},
+     {"cor": "U", "html": "A Wizards cuida da lista e conta quantas dessas cartas o deck tem para dizer o <b>bracket</b>."},
+     {"cor": "B", "html": "Não é ban: Game Changer pode ser jogado, só muda a conversa de mesa."}
+    ],
+    "nota": {"rotulo": "Erro comum", "texto": "achar que toda carta forte é Game Changer. Só conta o que está na lista."},
+    "fonte": "Fonte: Wizards, atualização de 14/12/2026"},
+   {"cor": "U", "titulo": "Exemplos da lista", "carta": "pauta/2026-12-29/original/carta-1.jpg",
+    "itens": [
+     {"cor": "U", "html": "<b>Rhystic Study</b> e <b>Cyclonic Rift</b> são dois dos mais conhecidos."},
+     {"cor": "U", "html": "Cada mágica do oponente custa 1 a mais, ou você compra uma carta."}
+    ],
+    "fonte": "Fonte: Scryfall, dez 2026"},
+   {"cor": "B", "titulo": "Entraram em dezembro", "carta": "pauta/2026-12-29/original/carta-2.jpg",
+    "itens": [
+     {"cor": "B", "html": "<b>Griselbrand</b>, <b>Entomb</b>, <b>Mana Drain</b> e mais sete entraram na lista."},
+     {"cor": "W", "html": "Saíram Consecrated Sphinx, Biorhythm, Coalition Victory e Panoptic Mirror."}
+    ],
+    "fonte": "Fonte: Wizards e EDHREC, 14/12/2026"},
+   {"cor": "U", "titulo": "Quantos cabem em cada bracket",
+    "itens": [
+     {"cor": "W", "html": "<b>1 Exhibition</b> e <b>2 Battlecruiser</b>: nenhum."},
+     {"cor": "U", "html": "<b>3 Clash</b>: até três, sem a mana rápida da lista."},
+     {"cor": "B", "html": "<b>4 High-Power</b>: até seis, no máximo três de mana rápida."},
+     {"cor": "R", "html": "<b>5 Unlimited</b>: sem limite."}
+    ],
+    "fonte": "Fonte: Wizards e Card Kingdom, 14/12/2026"},
+   {"cor": "B", "titulo": "Mana rápida no bracket 3", "carta": "pauta/2026-12-29/original/carta-3.jpg",
+    "itens": [
+     {"cor": "B", "html": "Mana Vault, Ancient Tomb, Chrome Mox, Mox Diamond e Grim Monolith ficam fora do <b>3</b>."},
+     {"cor": "G", "html": "<b>Sol Ring</b> não é Game Changer: segue liberado no 3."}
+    ],
+    "fonte": "Fonte: Wizards e Scryfall, dez 2026"}
+  ],
+  "cta": {"pergunta": "Quantos Game Changers tem no seu deck: <b>nenhum, até três ou até seis</b>?", "quando": "Toda terça tem um termo novo do Dicionário", "salvar": "Salve para conferir o bracket antes da próxima partida"}
+ },
+ "legenda": "Game Changer no Commander: o que é, quais cartas de Magic estão na lista e quantas cabem no seu deck em cada bracket.\n\nGame Changer é carta da lista oficial que muda a partida sozinha, como Rhystic Study e Cyclonic Rift. Em 14 de dezembro entraram Griselbrand, Entomb, Mana Drain e mais sete, e saíram Consecrated Sphinx, Biorhythm, Coalition Victory e Panoptic Mirror.\n\nBracket 1 Exhibition e 2 Battlecruiser: nenhum. 3 Clash: até três, sem a mana rápida da lista de Game Changers. 4 High-Power: até seis, com no máximo três de mana rápida. 5 Unlimited: sem limite. Sol Ring não é Game Changer e segue liberado no 3.\n\nFontes: Wizards, EDHREC, Card Kingdom e Scryfall. Mais em fontedemana.com.br\n\nQuantos Game Changers tem no seu deck hoje?\n\n#gamechanger #commander #mtg",
+ "threads": {"texto": "Desde 14 de dezembro, o bracket 3 do Commander aceita até três Game Changers e nenhuma mana rápida da lista, como Mana Vault e Ancient Tomb. Sol Ring continua liberado.\n\nTem quem ache ótimo: a mesa casual fica mais justa e ninguém chega com turno 1 explosivo.\n\nTem quem ache que virou conta de calculadora antes de embaralhar.\n\nNa sua mesa, alguém já contou os Game Changers do deck antes de jogar, ou vocês decidem no papo?", "obs": "Enquete: conto os Game Changers ou decido no papo"},
+ "enquete": {"pergunta": "Você já contou os Game Changers do seu deck?", "opcoes": ["Já contei", "Nunca contei", "Nem sei quais são"]}
+}

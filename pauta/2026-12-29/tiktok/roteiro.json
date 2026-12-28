@@ -1,0 +1,119 @@
+{
+ "data": "2026-12-29",
+ "pilar": "dicionario",
+ "tema": "Dicionário do Commander #15: o que é Game Changer e quantos cabem por bracket",
+ "item": "Game Changer",
+ "arte": "pauta/2026-12-29/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-29/tiktok/carta.jpg",
+ "credito": "Arte: Mana Drain, Raymond Swanland (Commander Legends)",
+ "fx": null,
+ "legenda": "Game Changer no Commander: o que é e quantos cabem no seu deck em cada bracket? Você já contou os seus?\n\nGame Changer é carta da lista oficial de Commander que consegue mudar a partida sozinha, como Rhystic Study e Cyclonic Rift. Na atualização de 14 de dezembro entraram Griselbrand, Entomb, Mana Drain e mais sete.\n\nBracket 1 Exhibition e 2 Battlecruiser: nenhum. 3 Clash: até três, e sem a mana rápida da lista de Game Changers. 4 High-Power: até seis, com no máximo três de mana rápida. 5 Unlimited: sem limite.\n\nSol Ring não é Game Changer e segue liberado no bracket 3.\n\nFontes: Wizards (atualização dos brackets de 14/12), EDHREC, Card Kingdom e Scryfall. Mais em fontedemana.com.br\n\n#gamechanger #commander #mtg",
+ "comentario": "Quantos Game Changers tem no seu deck: nenhum, até três, até seis ou perdeu a conta? Toda terça tem um termo novo do Dicionário do Commander.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "U",
+   "chip": "Dicionário #15",
+   "kicker": "Dicionário do Commander",
+   "titulo": "Quantos Game Changers tem no seu deck?",
+   "sub": "Você sabe o que é um Game Changer?",
+   "narracao": "Quantos Game Changers tem no seu deck?",
+   "gravar": "Já gravado (IMG_5718, de 10,9 s até o fim): faz a pergunta olhando para a câmera",
+   "falaGravada": "Quantos game changers tem no seu deck?",
+   "segundos": 3.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "O que é Game Changer",
+   "titulo": "Carta da lista oficial que muda a partida sozinha",
+   "sub": "A Wizards mantém a lista para o Commander",
+   "narracao": "Game Changer é carta da lista oficial que muda a partida sozinha.",
+   "arte": "pauta/2026-12-29/tiktok/arte-2.jpg",
+   "credito": "Arte: Cyclonic Rift, Chris Rahn (Commander Masters)",
+   "falaGravada": "Um game changer é uma carta que está na lista oficial de Commander e que tem a capacidade de mudar a partida sozinha",
+   "segundos": 5
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "Exemplos da lista",
+   "titulo": "Rhystic Study e Cyclonic Rift",
+   "sub": "Entraram em dezembro: <b>Griselbrand, Entomb e Mana Drain</b>",
+   "narracao": "Exemplos: Rhystic Study e Cyclonic Rift. Em dezembro, Griselbrand, Entomb e Mana Drain.",
+   "arte": "pauta/2026-12-29/tiktok/arte-3.jpg",
+   "credito": "Arte: Griselbrand, Igor Kieryluk (Avacyn Restored)",
+   "falaGravada": "Rhystic Study e Cyclonic Rift são alguns exemplos. Em dezembro, também entraram Griselbrand, Entomb e Mana Drain",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "lista",
+   "cor": "U",
+   "chip": "Brackets",
+   "kicker": "Game Changers por bracket",
+   "linhas": [
+    {
+     "nome": "1 Exhibition",
+     "valor": "nenhum"
+    },
+    {
+     "nome": "2 Battlecruiser",
+     "valor": "nenhum"
+    }
+   ],
+   "fonte": "Wizards, atualização de 14/12/2026",
+   "narracao": "Game Changers definem o bracket: no um e no dois, nenhum.",
+   "falaGravada": "A quantidade de game changers diz em que bracket o seu deck está. No um e no dois, nenhum game changer.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "lista",
+   "cor": "U",
+   "chip": "Brackets",
+   "kicker": "Game Changers por bracket",
+   "linhas": [
+    {
+     "nome": "3 Clash",
+     "valor": "até 3"
+    },
+    {
+     "nome": "4 High-Power",
+     "valor": "até 6"
+    },
+    {
+     "nome": "5 Unlimited",
+     "valor": "sem limite"
+    }
+   ],
+   "fonte": "Wizards, atualização de 14/12/2026",
+   "narracao": "No três, até três. No quatro, até seis. No cinco, sem limite.",
+   "falaGravada": "No número três, até três. No número quatro, no máximo seis são permitidos. Já no bracket cinco, não tem limite de game changers",
+   "segundos": 5
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "Desde 14 de dezembro",
+   "titulo": "Mana rápida da lista fica fora do bracket 3",
+   "sub": "Ancient Tomb, Chrome Mox, Mox Diamond, Mana Vault e Grim Monolith",
+   "rodape": "Sol Ring fica: não é Game Changer",
+   "narracao": "Desde 14 de dezembro, mana rápida da lista fica fora do três.",
+   "arte": "pauta/2026-12-29/tiktok/arte-6.jpg",
+   "credito": "Arte: Mana Vault, Christine Choi (Ultimate Masters)",
+   "falaGravada": "Desde 14 de dezembro, manas com custo zero ou com bônus, as chamadas manas rápidas, não entram no bracket três",
+   "segundos": 5
+  },
+  {
+   "tipo": "rosto",
+   "cor": "U",
+   "kicker": "Antes da próxima partida",
+   "titulo": "Conte os Game Changers do seu deck",
+   "sub": "E diga o bracket certo quando a mesa perguntar",
+   "narracao": "Antes da partida, conte os Game Changers.",
+   "gravar": "Já gravado (IMG_5733): fecha olhando para a câmera, com o conselho para a mesa",
+   "falaGravada": "Pra não gerar atrito com o seu grupo, antes da próxima partida, verifica quantos game changers tem no seu deck pra tá no bracket correto quando eles perguntarem",
+   "segundos": 3.2
+  }
+ ],
+ "rostoGravado": true
+}
