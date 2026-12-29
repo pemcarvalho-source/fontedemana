@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-30",
+ "pilar": "deck",
+ "item": null,
+ "tema": "O deck da Grist, capítulo 1: por que a Grist e qual é o plano do deck",
+ "cartas": [
+  "Grist, the Hunger Tide",
+  "Buried Alive",
+  "Victimize",
+  "Way of the Necromancer"
+ ],
+ "fx": null,
+ "carrossel": {
+  "capa": {
+   "cor": "G",
+   "chip": "Deck da Grist #1",
+   "kicker": "Duel Commander 500",
+   "titulo": "A Grist virou deck de <b>reanimação</b>",
+   "sub": "A comandante dos mil seguidores, 99 cartas por <b>R$ 494,55</b> e o plano em três passos",
+   "arte": "pauta/2026-12-30/tiktok/arte.jpg",
+   "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O formato",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "<b>Duel Commander 500</b>: um contra um, 20 de vida, 100 cartas com a comandante."
+     },
+     {
+      "cor": "A",
+      "html": "As 99 somam até <b>R$ 500</b> na LigaMagic. A Grist fica fora da conta."
+     },
+     {
+      "cor": "G",
+      "html": "Esta lista fecha em <b>R$ 494,55</b>, com R$ 5,45 de folga."
+     }
+    ],
+    "nota": {
+     "rotulo": "Por que pode",
+     "texto": "fora do campo a Grist é uma criatura Inseto 1/1, então pode ser comandante."
+    },
+    "fonte": "Fonte: LigaMagic (28/12/2026) e Scryfall"
+   },
+   {
+    "cor": "G",
+    "titulo": "O motor: o +1 da Grist",
+    "carta": "pauta/2026-12-30/original/carta-1.jpg",
+    "itens": [
+     {
+      "cor": "G",
+      "html": "Cria um Inseto 1/1 e mói uma carta. Moeu Inseto? Repete."
+     },
+     {
+      "cor": "B",
+      "html": "Fica a pergunta: o que fazer com tanta criatura no cemitério?"
+     }
+    ],
+    "fonte": "Fonte: Scryfall, dez 2026"
+   },
+   {
+    "cor": "B",
+    "titulo": "Passo 1: encher o cemitério",
+    "carta": "pauta/2026-12-30/original/carta-2.jpg",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "<b>Buried Alive</b> busca até 3 criaturas e põe direto no seu cemitério."
+     },
+     {
+      "cor": "B",
+      "html": "Escolha as que fazem estrago ao entrar. Elas voltam no passo 2."
+     }
+    ],
+    "fonte": "Fonte: Scryfall, dez 2026"
+   },
+   {
+    "cor": "B",
+    "titulo": "Passo 2: trazer de volta",
+    "carta": "pauta/2026-12-30/original/carta-3.jpg",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "<b>Victimize</b>: sacrifique um Inseto e devolva duas criaturas do cemitério."
+     },
+     {
+      "cor": "G",
+      "html": "O Inseto sacrificado não se perde: ele morre e alimenta o passo 3."
+     }
+    ],
+    "fonte": "Fonte: Scryfall, dez 2026"
+   },
+   {
+    "cor": "M",
+    "titulo": "Passo 3: vencer no atrito",
+    "carta": "pauta/2026-12-30/original/carta-4.jpg",
+    "itens": [
+     {
+      "cor": "B",
+      "html": "<b>Way of the Necromancer</b>: cada criatura sua que morre põe 1 de lealdade em cada planeswalker."
+     },
+     {
+      "cor": "G",
+      "html": "O fecho é o −5 da Grist: o oponente perde 1 de vida por criatura no seu cemitério."
+     }
+    ],
+    "fonte": "Fonte: Scryfall, dez 2026"
+   }
+  ],
+  "cta": {
+   "pergunta": "Que carta você colocaria nesse deck da <b>Grist</b>?",
+   "quando": "Toda quarta, um capítulo novo do deck da Grist",
+   "salvar": "Salve para acompanhar a construção até o deck pronto"
+  }
+ },
+ "legenda": "Deck de Commander com a Grist, the Hunger Tide: um deck de reanimação de Duel Commander 500, com as 99 cartas de Magic por R$ 494,55 na LigaMagic.\n\nO deck da Grist, capítulo 1. A Grist venceu a votação dos mil seguidores. Fora do campo ela é uma criatura Inseto 1/1, por isso pode ser comandante.\n\nO plano em três passos:\n1. Encher o cemitério com Buried Alive e com o +1 da Grist, que cria um Inseto e mói uma carta.\n2. Trazer de volta com Victimize: sacrifica 1 criatura e devolve 2.\n3. Vencer no atrito: Way of the Necromancer transforma cada morte em lealdade, e o −5 da Grist cobra uma vida por criatura no cemitério.\n\nNo capítulo 2, as cartas que fazem isso funcionar.\n\nFontes: LigaMagic (28/12) e Scryfall. Mais em fontedemana.com.br\n\nQue carta você colocaria nesse deck?\n\n#grist #commander #mtg",
+ "threads": {
+  "texto": "R$ 494,55 por 99 cartas. É quanto custa o deck da Grist que eu montei para o Duel Commander 500, um contra um.\n\nO plano é reanimação: encher o próprio cemitério e trazer de volta criatura que faz estrago ao entrar.\n\nTem quem ache o arquétipo mais divertido de pilotar.\n\nTem quem ache o mais chato de enfrentar, porque a partida vira um turno só.\n\nNa sua mesa, reanimação é jogada bonita ou é o deck que ninguém quer encarar?",
+  "obs": null
+ },
+ "enquete": {
+  "pergunta": "Você já jogou com um deck de reanimação?",
+  "opcoes": [
+   "Já joguei",
+   "Só enfrentei",
+   "Nunca"
+  ]
+ }
+}

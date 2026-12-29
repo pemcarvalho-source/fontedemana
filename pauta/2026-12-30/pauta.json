@@ -1,6 +1,6 @@
 {
   "data": "2026-12-30",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 28 dez (Banco Central, PTAX).",
   "avisos": [
     {
       "id": "fra-booster-lembrete",
@@ -11,6 +11,35 @@
       "passos": [
         "Grave as 5 cenas do roteiro de 26/12 e a foto das cartas na mesa.",
         "Suba numa pasta na Picsart e me avise."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "O deck da Grist, capítulo 1: o plano do deck",
+      "oQue": "Capítulo 1 da série do deck da Grist, já narrado com as suas gravações de 27/12 e com legenda na tela: por que a Grist, o formato Duel Commander 500 e o plano de reanimação com Buried Alive, Victimize, o +1 da Grist e Way of the Necromancer.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck de Commander com a Grist, the Hunger Tide: que carta você colocaria num deck de reanimação de até R$ 500?\n\nO deck da Grist, capítulo 1. A Grist venceu a votação dos mil seguidores e agora vira deck de Duel Commander 500: um contra um, 20 de vida, e as 99 cartas somam no máximo R$ 500 na LigaMagic, com a Grist fora da conta.\n\nO plano em três passos:\n1. Encher o próprio cemitério: Buried Alive põe 3 criaturas lá, e o +1 da Grist cria um Inseto e mói uma carta.\n2. Trazer de volta: Victimize sacrifica 1 criatura e devolve 2 que fazem estrago ao entrar.\n3. Vencer no atrito: com Way of the Necromancer, cada criatura sua que morre dá lealdade aos planeswalkers, e o −5 da Grist cobra uma vida por criatura no cemitério.\n\nA lista fecha em R$ 494,55 na LigaMagic (28/12). No capítulo 2, as cartas que fazem isso funcionar.\n\nGrist a US$ 0,73 (R$ 4,14) e Way of the Necromancer a US$ 0,21 (R$ 1,19) no Scryfall. Valores em reais pela cotação de 28 dez (Banco Central, PTAX).\n\nFontes: Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Que carta você colocaria nesse deck da Grist: mais reanimação, mais planeswalker ou mais remoção? Toda quarta tem um capítulo novo do deck da Grist."
+        }
+      ],
+      "passos": [
+        "Poste o vídeo narrado no TikTok com um som em alta da biblioteca, com volume entre 15% e 20%, sem cobrir a sua voz.",
+        "A voz é sua: não precisa de rótulo de IA.",
+        "Cole a legenda e, depois de publicar, fixe o comentário.",
+        "O vídeo tem uns 53 s, acima dos 45 s do pilar: é a fala gravada, não corte."
       ]
     }
   ]

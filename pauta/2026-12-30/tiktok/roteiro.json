@@ -1,0 +1,101 @@
+{
+ "data": "2026-12-30",
+ "pilar": "deck",
+ "tema": "O deck da Grist, capítulo 1: por que a Grist e qual é o plano do deck",
+ "item": null,
+ "arte": "pauta/2026-12-30/tiktok/arte.jpg",
+ "carta": "pauta/2026-12-30/tiktok/carta.jpg",
+ "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
+ "fx": "Reais pela cotação de 28 dez (Banco Central, PTAX)",
+ "legenda": "Deck de Commander com a Grist, the Hunger Tide: que carta você colocaria num deck de reanimação de até R$ 500?\n\nO deck da Grist, capítulo 1. A Grist venceu a votação dos mil seguidores e agora vira deck de Duel Commander 500: um contra um, 20 de vida, e as 99 cartas somam no máximo R$ 500 na LigaMagic, com a Grist fora da conta.\n\nO plano em três passos:\n1. Encher o próprio cemitério: Buried Alive põe 3 criaturas lá, e o +1 da Grist cria um Inseto e mói uma carta.\n2. Trazer de volta: Victimize sacrifica 1 criatura e devolve 2 que fazem estrago ao entrar.\n3. Vencer no atrito: com Way of the Necromancer, cada criatura sua que morre dá lealdade aos planeswalkers, e o −5 da Grist cobra uma vida por criatura no cemitério.\n\nA lista fecha em R$ 494,55 na LigaMagic (28/12). No capítulo 2, as cartas que fazem isso funcionar.\n\nGrist a US$ 0,73 (R$ 4,14) e Way of the Necromancer a US$ 0,21 (R$ 1,19) no Scryfall. Valores em reais pela cotação de 28 dez (Banco Central, PTAX).\n\nFontes: Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#grist #commander #mtg",
+ "comentario": "Que carta você colocaria nesse deck da Grist: mais reanimação, mais planeswalker ou mais remoção? Toda quarta tem um capítulo novo do deck da Grist.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Deck da Grist #1",
+   "kicker": "O deck da Grist",
+   "titulo": "A comandante dos mil seguidores",
+   "sub": "Vocês escolheram inseto, e a Grist venceu",
+   "narracao": "A Grist foi a comandante escolhida nos mil seguidores.",
+   "gravar": "Já gravado (IMG_5740, de 0,85 a 5,4 s): mostra a Grist dele olhando para a câmera",
+   "falaGravada": "Que a Grist foi o comandante escolhido quando eu cheguei a mil seguidores, vocês já sabem.",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "Planeswalker comandante",
+   "titulo": "Fora da mesa, ela é um Inseto 1/1",
+   "sub": "Por isso a Grist pode ser comandante",
+   "narracao": "Fora da mesa ela é inseto, por isso é comandante. Mas que deck vai ser?",
+   "gravar": "Já gravado (IMG_5740, de 5,4 a 15,7 s): segura a Grist e pergunta que deck vai ser",
+   "falaGravada": "Que ela é um planeswalker, que pode ser um comandante, porque fora da mesa ela é um inseto, vocês também já sabem. Mas o que vocês não sabem é que tipo de deck vai ser esse.",
+   "segundos": 6.2
+  },
+  {
+   "tipo": "texto",
+   "cor": "W",
+   "kicker": "Duel Commander 500",
+   "titulo": "Um contra um, 20 de vida",
+   "sub": "As 99 cartas somam até <b>R$ 500</b> na LigaMagic, com a Grist fora da conta",
+   "rodape": "Esta lista fecha em R$ 494,55 (LigaMagic, 28/12)",
+   "narracao": "Esse vai ser um deck de Commander 500, um contra um, e as 99 cartas não podem custar mais do que R$ 500.",
+   "arte": "pauta/2026-12-30/tiktok/arte.jpg",
+   "credito": "Arte: Grist, the Hunger Tide, Yongjae Choi (Modern Horizons 2)",
+   "falaGravada": "Esse vai ser um deck de Commander 500, um contra um, e as 99 cartas não podem custar mais do que R$ 500.",
+   "segundos": 9.1
+  },
+  {
+   "tipo": "texto",
+   "cor": "B",
+   "kicker": "O plano: reanimação",
+   "titulo": "Encher o cemitério e trazer de volta",
+   "sub": "<b>Buried Alive</b> põe 3 criaturas no seu cemitério",
+   "rodape": "<b>Victimize</b> sacrifica 1 e devolve 2 para a mesa",
+   "narracao": "O plano é encher o próprio cemitério e trazer de volta criaturas que fazem estrago ao entrar.",
+   "arte": "pauta/2026-12-30/tiktok/arte-4.jpg",
+   "credito": "Arte: Victimize, Craig J Spearing (Commander Legends)",
+   "falaGravada": "O plano é encher o próprio cemitério e trazer de volta criaturas que fazem estrago ao entrar, como se fosse um reanimation deck",
+   "segundos": 6.9
+  },
+  {
+   "tipo": "carta",
+   "cor": "G",
+   "kicker": "O +1 da Grist, the Hunger Tide",
+   "carta": "pauta/2026-12-30/tiktok/carta-5.jpg",
+   "sub": "Cria Inseto 1/1 e mói 1. Saiu Inseto? Repete.",
+   "narracao": "A própria Grist ajuda: o mais um cria um inseto e mói uma carta. Se sair inseto, repete.",
+   "falaGravada": "A própria Grist te ajuda nisso. O mais um dela cria um inseto e mói uma carta. Se der sorte de sair um inseto, repete a mecânica novamente",
+   "valor": "US$ 0,73",
+   "real": "(R$ 4,14)",
+   "fonte": "Scryfall, dez 2026",
+   "segundos": 7.3
+  },
+  {
+   "tipo": "carta",
+   "cor": "B",
+   "kicker": "Morte vira lealdade",
+   "carta": "pauta/2026-12-30/tiktok/carta-6.jpg",
+   "sub": "Criatura sua morreu: +1 de lealdade em cada planeswalker",
+   "narracao": "Cada criatura minha que morre vai dar lealdade aos planeswalkers com a ajuda de Way of the Necromancer",
+   "falaGravada": "Cada criatura minha que morre vai dar lealdade aos planeswalkers com a ajuda de Way of the Necromancer",
+   "valor": "US$ 0,21",
+   "real": "(R$ 1,19)",
+   "fonte": "Scryfall, dez 2026",
+   "segundos": 7.3
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "Capítulo 2",
+   "titulo": "As cartas que fazem o plano funcionar",
+   "sub": "Toda quarta, um capítulo novo do deck da Grist",
+   "narracao": "No capítulo dois, as cartas que vão fazer essa mecânica funcionar.",
+   "gravar": "Já gravado (IMG_5747): fecha com as cartas do deck na mão",
+   "falaGravada": "No capítulo dois, eu vou mostrar pra vocês as cartas que vão fazer essa mecânica funcionar",
+   "segundos": 4.7
+  }
+ ],
+ "rostoGravado": true
+}
