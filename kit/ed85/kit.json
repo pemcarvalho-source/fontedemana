@@ -1,0 +1,102 @@
+{
+ "n": 85,
+ "data": "29 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Ano novo, turno novo: Time Warp",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck é <b>Time Warp</b>, o turno extra clássico, por US$ 15,58 (R$ 88,32).",
+   "credito": "Arte: Lull, Marta Nael"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,46) em lacrado."},
+     {"cor": "G", "html": "<b>29 jan a 4 fev</b>: pré-lançamento de <i>Nauctis: The Sunken Realm</i> nas lojas."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 28 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Time Warp",
+   "habilidades": [
+    {"rotulo": "Um turno inteiro a mais", "texto": "Quando este turno acaba, você joga outro: desvira, compra e ataca de novo."},
+    {"rotulo": "Qualquer jogador é alvo", "texto": "Dá para dar o turno extra a um aliado de mesa, ou a si mesmo, que é o normal."},
+    {"rotulo": "Vira combo", "texto": "Com Archaeomancer e um jeito de piscar, volta para a mão a cada turno."}
+   ],
+   "extra": "Rara de Tempest, de 1997. Em <b>87,4 mil decks</b> no EDHREC e em mais de 50 combos. US$ 15,58 (R$ 88,32) no Scryfall. Reais: PTAX de 28 dez",
+   "credito": "Ilustração de Pete Venters"
+  },
+  "ban": {
+   "numero": "69",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "29 jan", "texto": "Começa o pré de Nauctis"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": "Lista de desejos, sem pista: qual Universes Beyond ainda falta anunciar em 2027? Zelda, mais Warhammer? Nada confirmado."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Ano novo, turno novo: Time Warp",
+   "pilulas": ["Sem fato novo", "Turno extra", "Time Warp"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "29 jan a 4 fev: pré-lançamento de Nauctis nas lojas.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Time Warp</b> dá um turno inteiro a mais por cinco manas.",
+    "Com Archaeomancer, vira combo de turnos infinitos.",
+    "Está em 87,4 mil decks e custa US$ 15,58."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": "Desejo, sem pista: qual Universes Beyond falta anunciar em 2027?"
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para a semana do Réveillon: ano novo, turno novo. O Topdeck é Time Warp.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e a carta do dia. Time Warp é um feitiço azul de cinco manas: quando o turno acaba, o jogador alvo joga outro inteiro. Desvira, compra, ataca de novo.\n\nNo combo, ele volta do cemitério para a mão a cada turno com Archaeomancer ou Eternal Witness, e cada turno novo desvira as terras para pagar o próximo. O Commander Spellbook lista mais de 50 combos com ele. Não é Game Changer, mas turno extra em série é conversa de rule zero antes da partida.\n\nRara desde Tempest, de 1997. Sai por US$ 15,58 (R$ 88,32) no Scryfall e está em 87,4 mil decks no EDHREC.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, de 29 de janeiro a 4 de fevereiro tem o pré de Nauctis, e em 5 de fevereiro a coleção chega às lojas.\n\nNa sua mesa, turno extra em sequência é liberado ou é motivo para pedir para trocar de deck?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Lull, Marta Nael. Topdeck: Time Warp, Pete Venters.\n\nValores em reais pela cotação de 28 dez (Banco Central, PTAX).\n\n#timewarp #commander #mtg",
+  "legendaVideo": "Commander sem fato novo confirmado hoje, então o Topdeck da semana do Réveillon traz Time Warp, o turno extra clássico de cinco manas, por US$ 15,58 (R$ 88,32) no Scryfall.\n\nEstá em 87,4 mil decks no EDHREC e em mais de 50 combos no Commander Spellbook.\n\nNo seu grupo, turno extra é jogada normal ou deixa a mesa de cara feia?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 28 dez (Banco Central, PTAX).\n\n#timewarp #commander #mtg",
+  "threadsPost": "Time Warp está em 87,4 mil decks no EDHREC e custa US$ 15,58 (R$ 88,32) no Scryfall. Cinco manas por um turno inteiro a mais. Com Archaeomancer ou Eternal Witness, volta para a mão e vira turnos infinitos: são mais de 50 combos no Commander Spellbook. Sem notícia nova de Commander hoje, é o Topdeck do Réveillon. Na sua mesa, turno extra em série passa? fontedemana.com.br\n\nValores em reais pela cotação de 28 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Terça-feira de fim de ano sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. De 29 de janeiro a 4 de fevereiro tem o pré de Nauctis, e em 5 de fevereiro a coleção chega às lojas com quatro precons de Commander.",
+   "No Topdeck do Réveillon, ano novo, turno novo: Time Warp. Cinco manas por um turno inteiro a mais. Com Archaeomancer ou Eternal Witness, volta para a mão a cada turno e vira combo de turnos infinitos.",
+   "Rara desde Tempest, de 1997. Sai por US$ 15,58 (R$ 88,32) no Scryfall e está em 87,4 mil decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 28 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Time Warp está em 87,4 mil decks e tem mais de 50 combos de turnos infinitos. Tem mesa que libera e tem mesa que torce o nariz. No seu grupo, qual foi a vez em que um turno extra mais irritou a mesa?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Terça-feira de fim de ano sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Turno extra na sua mesa: liberado ou proibido?",
+  "enquete": {
+   "pergunta": "Turno extra em sequência no Commander:",
+   "opcoes": ["Liberado", "Só combinando antes", "Proibido"]
+  }
+ }
+}
