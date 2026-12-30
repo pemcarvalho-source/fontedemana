@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-tiktok@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Kenessos de R$ 20 a R$ 143 na LigaMagic
@@ -79,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Kenessos\, Priest of Thassa: de R$ 20 a R$ 1
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-threads-conversa@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -134,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-feed@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kenessos\, Priest of Thassa: d
@@ -186,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -210,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -234,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-reels@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261227T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Kenessos\, Priest of Thassa: de R$ 20
@@ -282,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-comentarios@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-tiktok@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: A remoção instantânea mais jogada de cada cor
@@ -342,7 +342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #8: o que nunca ataca
@@ -366,7 +366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-threads-conversa@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -393,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-feed@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #8: o que nunca ataca
@@ -439,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -463,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -487,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-reels@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261228T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #13: a remoção instantânea m
@@ -533,7 +533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-comentarios@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -555,7 +555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-tiktok@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Game Changer: quantos cabem no seu deck
@@ -598,7 +598,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-trial-reel@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
@@ -628,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #15: o que é Game 
@@ -655,7 +655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-conversa@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -682,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-feed@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #15: o que é Game C
@@ -732,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -756,7 +756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -780,7 +780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-reels@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261229T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #15: o que 
@@ -828,7 +828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-comentarios@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -850,7 +850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -871,7 +871,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-tiktok@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: O deck da Grist\, capítulo 1: o plano do deck
@@ -923,7 +923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: O deck da Grist\, capítulo 1: por que a Gri
@@ -949,7 +949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -976,7 +976,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-feed@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: O deck da Grist\, capít
@@ -1027,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1051,7 +1051,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1075,7 +1075,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-reels@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: O deck da Grist\, capítulo 1: por qu
@@ -1129,7 +1129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-parceria@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261230T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: desafio do dia
@@ -1160,7 +1160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-comentarios@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20261231T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1181,8 +1181,54 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-31-tiktok@fontedemana.com.br
+DTSTAMP:20261230T213130Z
+DTSTART:20261231T143000Z
+DURATION:PT15M
+SUMMARY:11:30 TikTok: Top 5 #13 de Réveillon: as mágicas de turno extra
+DESCRIPTION:Top 5 de Réveillon já narrado com as suas gravações de 27/1
+ 2 e com legenda na tela: Temporal Mastery\, Expropriate\, Nexus of Fate\, 
+ Time Warp e Final Fortune\, da menos para a mais jogada no EDHREC\, e no f
+ im a virada com Trouble in Pairs.\n\nArquivos:\n- Vídeo do TikTok narrado
+ : https://fontedemana.com.br/pauta/2026-12-31/tiktok/tiktok-narrado.mp4\n\
+ nLegenda:\nCartas de Magic de turno extra no Commander: qual delas entra n
+ o seu deck em 2027?\n\nTop 5 de Réveillon: ano novo\, turno novo. As cinc
+ o mágicas que dão turno extra a você mais jogadas no EDHREC\, da quinta
+  para a primeira:\n5. Temporal Mastery\, 62 mil decks: sete manas\, ou doi
+ s no milagre.\n4. Expropriate\, 69 mil decks: cada voto em tempo vira um t
+ urno seu.\n3. Nexus of Fate\, 75 mil decks: volta para o grimório em vez 
+ do cemitério.\n2. Time Warp\, 88 mil decks: pode dar o turno até para ou
+ tro jogador.\n1. Final Fortune\, 116 mil decks: o turno extra mais barato\
+ , e no fim dele você perde.\n\nA virada: a carta mais jogada com "extra t
+ urn" no texto é Trouble in Pairs\, em 242 mil decks\, e ela faz o oponent
+ e pular o turno extra.\n\nAté o bracket 3\, nada de encadear turno extra.
+  No bracket 4\, o High-Power\, está liberado (Wizards\, 14/12/2026).\n\nP
+ reços no Scryfall: de US$ 4\,82 (R$ 27\,38) a US$ 37\,41 (R$ 212\,48). Re
+ ais pela cotação de 29 dez (Banco Central\, PTAX).\n\nFontes: EDHREC e S
+ cryfall\, dez 2026. Mais em fontedemana.com.br\n\n#turnoextra #commander #
+ mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Con
+ tent Policy. Not approved/endorsed by Wizards. Portions of the materials u
+ sed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nC
+ omentário fixado:\nQual entra no seu deck em 2027: Temporal Mastery\, Exp
+ ropriate\, Nexus of Fate\, Time Warp ou Final Fortune? E quem leva Trouble
+  in Pairs para segurar? Toda quinta tem Top 5 novo.\n\nPasso a passo:\n1. 
+ Poste o vídeo narrado no TikTok com um som em alta da biblioteca\, com vo
+ lume entre 15% e 20%\, sem cobrir a sua voz.\n2. A voz é sua: não precis
+ a de rótulo de IA.\n3. Cole a legenda e\, depois de publicar\, fixe o com
+ entário.\n4. O vídeo tem uns 58 s\, acima dos 30 s do Top 5: é a fala g
+ ravada\, não corte.\n\nValores em reais pela cotação de 29 dez (Banco C
+ entral\, PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-1
+ 2-31/#tiktok
+URL:https://fontedemana.com.br/pauta/2026-12-31/#tiktok
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok: Top 5 #13 de Réveillon: as mágicas de turno extra
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1219,7 +1265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261230T102110Z
+DTSTAMP:20261230T213130Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik

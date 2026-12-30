@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-31",
+ "fx": "Valores em reais pela cotação de 29 dez (Banco Central, PTAX).",
+ "avisos": [
+  {
+   "id": "tiktok",
+   "hora": "11:30",
+   "rede": "TikTok",
+   "titulo": "Top 5 #13 de Réveillon: as mágicas de turno extra",
+   "oQue": "Top 5 de Réveillon já narrado com as suas gravações de 27/12 e com legenda na tela: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp e Final Fortune, da menos para a mais jogada no EDHREC, e no fim a virada com Trouble in Pairs.",
+   "arquivos": [
+    {
+     "nome": "Vídeo do TikTok narrado",
+     "url": "https://fontedemana.com.br/pauta/2026-12-31/tiktok/tiktok-narrado.mp4"
+    }
+   ],
+   "textos": [
+    {
+     "rotulo": "Legenda",
+     "texto": "Cartas de Magic de turno extra no Commander: qual delas entra no seu deck em 2027?\n\nTop 5 de Réveillon: ano novo, turno novo. As cinco mágicas que dão turno extra a você mais jogadas no EDHREC, da quinta para a primeira:\n5. Temporal Mastery, 62 mil decks: sete manas, ou dois no milagre.\n4. Expropriate, 69 mil decks: cada voto em tempo vira um turno seu.\n3. Nexus of Fate, 75 mil decks: volta para o grimório em vez do cemitério.\n2. Time Warp, 88 mil decks: pode dar o turno até para outro jogador.\n1. Final Fortune, 116 mil decks: o turno extra mais barato, e no fim dele você perde.\n\nA virada: a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela faz o oponente pular o turno extra.\n\nAté o bracket 3, nada de encadear turno extra. No bracket 4, o High-Power, está liberado (Wizards, 14/12/2026).\n\nPreços no Scryfall: de US$ 4,82 (R$ 27,38) a US$ 37,41 (R$ 212,48). Reais pela cotação de 29 dez (Banco Central, PTAX).\n\nFontes: EDHREC e Scryfall, dez 2026. Mais em fontedemana.com.br\n\n#turnoextra #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+    },
+    {
+     "rotulo": "Comentário fixado",
+     "texto": "Qual entra no seu deck em 2027: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp ou Final Fortune? E quem leva Trouble in Pairs para segurar? Toda quinta tem Top 5 novo."
+    }
+   ],
+   "passos": [
+    "Poste o vídeo narrado no TikTok com um som em alta da biblioteca, com volume entre 15% e 20%, sem cobrir a sua voz.",
+    "A voz é sua: não precisa de rótulo de IA.",
+    "Cole a legenda e, depois de publicar, fixe o comentário.",
+    "O vídeo tem uns 58 s, acima dos 30 s do Top 5: é a fala gravada, não corte."
+   ]
+  }
+ ]
+}

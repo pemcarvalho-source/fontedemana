@@ -1,0 +1,130 @@
+{
+ "data": "2026-12-31",
+ "pilar": "top5",
+ "item": null,
+ "tema": "Top 5 #13 de Réveillon: as mágicas de turno extra mais jogadas no Commander",
+ "cartas": [
+  "Temporal Mastery",
+  "Expropriate",
+  "Nexus of Fate",
+  "Time Warp",
+  "Final Fortune",
+  "Trouble in Pairs"
+ ],
+ "fx": "Valores em reais pela cotação de 29 dez (Banco Central, PTAX).",
+ "carrossel": {
+  "capa": {
+   "cor": "U",
+   "chip": "Top 5 #13",
+   "kicker": "Ano novo, turno novo",
+   "titulo": "As <b>5 mágicas de turno extra</b> mais jogadas",
+   "sub": "Da quinta para a primeira, com os decks no EDHREC. E no fim, a carta que <b>cancela todas</b>.",
+   "arte": "pauta/2026-12-31/tiktok/arte.jpg",
+   "credito": "Arte: Time Warp, Jon Foster (Magic 2010)"
+  },
+  "cartoes": [
+   {
+    "cor": "U",
+    "cheia": true,
+    "titulo": "5. Temporal Mastery",
+    "carta": "pauta/2026-12-31/original/carta-1.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "<b>62 mil decks</b>, US$ 4,82 (R$ 27,38)"
+     },
+     {
+      "cor": "U",
+      "html": "Sete manas, ou só dois se for a primeira carta que você compra no turno"
+     }
+    ],
+    "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+   },
+   {
+    "cor": "U",
+    "cheia": true,
+    "titulo": "4. Expropriate",
+    "carta": "pauta/2026-12-31/original/carta-2.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "<b>69 mil decks</b>, US$ 11,33 (R$ 64,35)"
+     },
+     {
+      "cor": "U",
+      "html": "A mesa vota tempo ou dinheiro: cada voto em tempo é um turno seu"
+     }
+    ],
+    "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+   },
+   {
+    "cor": "U",
+    "cheia": true,
+    "titulo": "3. Nexus of Fate",
+    "carta": "pauta/2026-12-31/original/carta-3.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "<b>75 mil decks</b>, US$ 5,03 (R$ 28,57)"
+     },
+     {
+      "cor": "U",
+      "html": "Turno extra e, em vez do cemitério, volta embaralhada no grimório"
+     }
+    ],
+    "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+   },
+   {
+    "cor": "U",
+    "cheia": true,
+    "titulo": "2. Time Warp",
+    "carta": "pauta/2026-12-31/original/carta-4.jpg",
+    "itens": [
+     {
+      "cor": "U",
+      "html": "<b>88 mil decks</b>, US$ 10,85 (R$ 61,62)"
+     },
+     {
+      "cor": "U",
+      "html": "Cinco manas e um turno a mais, para você ou para outro jogador"
+     }
+    ],
+    "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+   },
+   {
+    "cor": "R",
+    "cheia": true,
+    "titulo": "1. Final Fortune",
+    "carta": "pauta/2026-12-31/original/carta-5.jpg",
+    "itens": [
+     {
+      "cor": "R",
+      "html": "<b>116 mil decks</b>, US$ 5,24 (R$ 29,76)"
+     },
+     {
+      "cor": "R",
+      "html": "Dois manas, um turno a mais, e no fim dele você perde: ganhe antes"
+     }
+    ],
+    "fonte": "Fonte: EDHREC e Scryfall, dez 2026"
+   }
+  ],
+  "cta": {
+   "pergunta": "E <b>Trouble in Pairs</b> cancela todas. Qual entra no seu deck?",
+   "quando": "Até o bracket 3, nada de encadear turno extra",
+   "salvar": "Salva para montar a lista de 2027 ou para saber o que vem contra você"
+  }
+ },
+ "legenda": "Cartas de Magic de turno extra no Commander: qual delas entra no seu deck em 2027?\n\nTop 5 #13, edição de Réveillon. As cinco mágicas que dão turno extra a você mais jogadas no EDHREC:\n5. Temporal Mastery, 62 mil decks\n4. Expropriate, 69 mil decks\n3. Nexus of Fate, 75 mil decks\n2. Time Warp, 88 mil decks\n1. Final Fortune, 116 mil decks\n\nE a virada: a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela faz o oponente pular o turno extra.\n\nAté o bracket 3, nada de encadear turno extra. No bracket 4, o High-Power, está liberado (Wizards, 14/12/2026).\n\nPreços no Scryfall. Valores em reais pela cotação de 29 dez (Banco Central, PTAX).\n\nFontes: EDHREC e Scryfall, dez 2026. Mais em fontedemana.com.br\n\nFaltou alguma? Qual seria a sua número 1?\n\n#turnoextra #commander #mtg",
+ "threads": {
+  "texto": "Final Fortune está em 116 mil decks no EDHREC: um turno a mais por dois manas, e no fim dele você perde o jogo.\n\nÉ a mágica de turno extra mais jogada do Commander. Mas a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela cancela turno extra.\n\nUns acham turno extra a jogada mais divertida. Outros, meia hora de alguém jogando sozinho.\n\nNa sua mesa, turno extra é festa ou motivo para levar Trouble in Pairs?",
+  "obs": "Enquete: Festa, Leva Trouble in Pairs"
+ },
+ "enquete": {
+  "pergunta": "Turno extra na sua mesa é...",
+  "opcoes": [
+   "Festa",
+   "Trouble in Pairs nele"
+  ]
+ }
+}
