@@ -1,6 +1,8 @@
 {
   "data": "2026-12-30",
-  "fx": "Valores em reais pela cotação de 28 dez (Banco Central, PTAX).",
+  "fx": "Valores em reais pela cotação de 29 dez, US$ 1 = R$ 5,6797 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "fra-booster-lembrete",
@@ -40,6 +42,254 @@
         "A voz é sua: não precisa de rótulo de IA.",
         "Cole a legenda e, depois de publicar, fixe o comentário.",
         "O vídeo tem uns 53 s, acima dos 45 s do pilar: é a fala gravada, não corte."
+      ],
+      "audio": {
+        "estilo": "Energético de estratégia: eletrônico ou rock instrumental, com sensação de plano em andamento.",
+        "ritmo": "Rápido, uns 110 a 125 BPM",
+        "ponto": "Entre mais forte quando o deck mostra como vence.",
+        "busca": [
+          "energetic",
+          "instrumental rock",
+          "motivational"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: O deck da Grist, capítulo 1: por que a Grist e qual é o…",
+      "oQue": "Post de debate do conteúdo original de hoje (Deck em 40 segundos) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "R$ 494,55 por 99 cartas. É quanto custa o deck da Grist que eu montei para o Duel Commander 500, um contra um.\n\nO plano é reanimação: encher o próprio cemitério e trazer de volta criatura que faz estrago ao entrar.\n\nTem quem ache o arquétipo mais divertido de pilotar.\n\nTem quem ache o mais chato de enfrentar, porque a partida vira um turno só.\n\nNa sua mesa, reanimação é jogada bonita ou é o deck que ninguém quer encarar?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Deck em 40 segundos: O deck da Grist, capítulo 1: por que a Grist e…",
+      "origem": "original:2026-12-30",
+      "oQue": "Carrossel original de 7 imagens (Deck em 40 segundos): O deck da Grist, capítulo 1: por que a Grist e qual é o plano do deck. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-07.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck de Commander com a Grist, the Hunger Tide: um deck de reanimação de Duel Commander 500, com as 99 cartas de Magic por R$ 494,55 na LigaMagic.\n\nO deck da Grist, capítulo 1. A Grist venceu a votação dos mil seguidores. Fora do campo ela é uma criatura Inseto 1/1, por isso pode ser comandante.\n\nO plano em três passos:\n1. Encher o cemitério com Buried Alive e com o +1 da Grist, que cria um Inseto e mói uma carta.\n2. Trazer de volta com Victimize: sacrifica 1 criatura e devolve 2.\n3. Vencer no atrito: Way of the Necromancer transforma cada morte em lealdade, e o −5 da Grist cobra uma vida por criatura no cemitério.\n\nNo capítulo 2, as cartas que fazem isso funcionar.\n\nFontes: LigaMagic (28/12) e Scryfall. Mais em fontedemana.com.br\n\nQue carta você colocaria nesse deck?\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Energético de estratégia: eletrônico ou rock instrumental, com sensação de plano em andamento.",
+        "ritmo": "Rápido, uns 110 a 125 BPM",
+        "ponto": "Entre mais forte quando o deck mostra como vence.",
+        "busca": [
+          "energetic",
+          "instrumental rock",
+          "motivational"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Você já jogou com um deck de reanimação? com Já joguei, Só enfrentei e Nunca.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Expropriate no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed86/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: O deck da Grist, capítulo 1: por que a Grist e qual…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-30/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck de Commander com a Grist, the Hunger Tide: que carta você colocaria num deck de reanimação de até R$ 500?\n\nO deck da Grist, capítulo 1. A Grist venceu a votação dos mil seguidores e agora vira deck de Duel Commander 500: um contra um, 20 de vida, e as 99 cartas somam no máximo R$ 500 na LigaMagic, com a Grist fora da conta.\n\nO plano em três passos:\n1. Encher o próprio cemitério: Buried Alive põe 3 criaturas lá, e o +1 da Grist cria um Inseto e mói uma carta.\n2. Trazer de volta: Victimize sacrifica 1 criatura e devolve 2 que fazem estrago ao entrar.\n3. Vencer no atrito: com Way of the Necromancer, cada criatura sua que morre dá lealdade aos planeswalkers, e o −5 da Grist cobra uma vida por criatura no cemitério.\n\nA lista fecha em R$ 494,55 na LigaMagic (28/12). No capítulo 2, as cartas que fazem isso funcionar.\n\nGrist a US$ 0,73 (R$ 4,14) e Way of the Necromancer a US$ 0,21 (R$ 1,19) no Scryfall. Valores em reais pela cotação de 28 dez (Banco Central, PTAX).\n\nFontes: Scryfall e LigaMagic. Mais em fontedemana.com.br\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Que carta você colocaria nesse deck da Grist: mais reanimação, mais planeswalker ou mais remoção? Toda quarta tem um capítulo novo do deck da Grist."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Energético de estratégia: eletrônico ou rock instrumental, com sensação de plano em andamento.",
+        "ritmo": "Rápido, uns 110 a 125 BPM",
+        "ponto": "Entre mais forte quando o deck mostra como vence.",
+        "busca": [
+          "energetic",
+          "instrumental rock",
+          "motivational"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "stories-parceria",
+      "hora": "18:00",
+      "rede": "Instagram Stories",
+      "titulo": "Publi MagicFinder: desafio do dia",
+      "oQue": "Mostrar o desafio do dia contra o robô e o resultado, que é grátis. É publicidade (link de indicação com comissão): Publi visível no primeiro story. Um por semana, para não cansar quem segue.",
+      "arquivos": [],
+      "textos": [
+        {
+          "rotulo": "Link de indicação",
+          "texto": "https://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCHVX88T"
+        }
+      ],
+      "passos": [
+        "Jogue o desafio do dia e tire print do resultado e da posição no ranking.",
+        "Story 1: o print, com Publi e se você ganhou ou perdeu.",
+        "Escreva Publi no alto do primeiro story, visível sem tocar em nada, e ative o rótulo de parceria paga se o Instagram oferecer.",
+        "No último story, sticker de Link com o link de indicação (copie abaixo) e o texto Testar o MagicFinder.",
+        "Se aparecer recurso de IA, escreva na tela que gasta crédito; scanner, coleção e decks podem ser chamados de grátis.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]

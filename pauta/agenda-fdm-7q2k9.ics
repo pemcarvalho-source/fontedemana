@@ -8,265 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-26-fra-booster-gravar@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261226T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Gravação: Gravar a abertura do Collector Booster de Reality
-  Fracture
-DESCRIPTION:O Reels extra de Ano Novo (1/1\, às 11h) é a abertura do Coll
- ector Booster de Reality Fracture que você comprou na LigaFest. Grave em 
- qualquer dia entre hoje (26/12) e 30/12\; no dia 1/1 não há gravação\,
-  o vídeo já sai pronto. Mesmo formato do Marvel de 25/12. Edição na Pi
- csart\, com o preço de cada carta conferido no dia da edição.\n\nRoteir
- o de gravação:\nCena 1\, rosto\, uns 3 s\nNa tela: Você com o booster f
- echado na mão\nFala: Primeiro booster de 2027: o Collector de Reality Fra
- cture da LigaFest.\n\nCena 2\, só imagem\nNa tela: Close nas mãos abrind
- o o pacote\, na mesa\nFala: Sem fala: só a imagem\; a narração entra na
-  edição\, se precisar.\n\nCena 3\, só imagem\nNa tela: Carta por carta\
- , de frente para a câmera\, uns 2 s cada\; grave todas\, o corte escolhe\
- nFala: Sem fala: só a imagem\; a narração entra na edição\, se precis
- ar.\n\nCena 4\, só imagem\nNa tela: A melhor carta perto da câmera\, par
- ada uns 3 s\; se for foil\, incline para pegar o brilho\nFala: Sem fala: s
- ó a imagem\; a narração entra na edição\, se precisar.\n\nCena 5\, ro
- sto\, uns 3 s\nNa tela: Você com a melhor carta\nFala: Qual dessas você 
- tirava do pacote?\n\n\nPasso a passo:\n1. Celular na vertical e Vídeo HDR
-  desligado. Luz de frente e mesa limpa.\n2. Grave a abertura num vídeo s
- ó\, sem cortar\; as cenas 1 e 5 podem ser vídeos separados.\n3. Depois\,
-  uma foto de todas as 15 cartas espalhadas na mesa.\n4. Mande tudo na conv
- ersa com o Claude até a noite de 22/12.\n\nPauta completa: https://fonted
- emana.com.br/pauta/2026-12-26/#fra-booster-gravar
-URL:https://fontedemana.com.br/pauta/2026-12-26/#fra-booster-gravar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gravação: Gravar a abertura do Collector Booster de Reality F
- racture
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-threads-manha@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261226T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Cloud\, o comandante de 2 manas que vence 58
- \,6% no DC500
-DESCRIPTION:Post de debate do conteúdo original de hoje (Radar DC500) para
-  puxar conversa.\n\nPost:\n58\,6% de vitória em 1.180 partidas. O Cloud\,
-  Midgar Mercenary é o comandante que mais vence no Duel Commander 500\, e
-  custa duas manas.\n\nTem quem diga que é só o deck mais bem construído
-  do formato\, com Jitte e Puresteel Paladin em 99% das listas. Tem quem ac
- he que já passou da hora do ban\, como aconteceu com o Spider-Man 2099.\n
- \nNa sua mesa de DC500\, o Cloud é o desafio que deixa o formato bom ou o
-  motivo para você nem sentar?\n\nPasso a passo:\n1. Abra o Threads e cole
-  o Post.\n2. Dica: Se der\, enquete: deck a bater ou hora do ban\n3. Toque
-  em Adicionar tópico e escolha MTG.\n4. Publique e responda quem comentar
-  na primeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/202
- 6-12-26/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-26/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Cloud\, o comandante de 2 manas que vence 58\,
- 6% no DC500
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-threads-conversa@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261226T134500Z
-DURATION:PT15M
-SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-26/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-26/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-feed@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261226T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Radar DC500: Cloud\, o comandante de 2 manas 
- que vence 58\,6% no DC500
-DESCRIPTION:Carrossel original de 7 imagens (Radar DC500): Cloud\, o comand
- ante de 2 manas que vence 58\,6% no DC500. Feito para salvar e compartilha
- r.\n\nArquivos:\n- Imagem 1 de 7: https://fontedemana.com.br/pauta/2026-12
- -26/original/carrossel-01.jpg\n- Imagem 2 de 7: https://fontedemana.com.br
- /pauta/2026-12-26/original/carrossel-02.jpg\n- Imagem 3 de 7: https://font
- edemana.com.br/pauta/2026-12-26/original/carrossel-03.jpg\n- Imagem 4 de 7
- : https://fontedemana.com.br/pauta/2026-12-26/original/carrossel-04.jpg\n-
-  Imagem 5 de 7: https://fontedemana.com.br/pauta/2026-12-26/original/carro
- ssel-05.jpg\n- Imagem 6 de 7: https://fontedemana.com.br/pauta/2026-12-26/
- original/carrossel-06.jpg\n- Imagem 7 de 7: https://fontedemana.com.br/pau
- ta/2026-12-26/original/carrossel-07.jpg\n\nLegenda:\nCommander com teto de
-  R$ 500: o Cloud\, Midgar Mercenary é o comandante que mais vence no Duel
-  Commander 500. Dá para bater nele?\n\nNo site oficial do formato\, são 
- 590 listas\, 110 títulos e 58\,6% de vitória em 1.180 partidas. Ele cust
- a duas manas\, busca um equipamento quando entra e\, equipado\, faz cada g
- atilho dele e do equipamento acontecer duas vezes. Com a Umezawa's Jitte\,
-  cada golpe põe quatro marcadores em vez de dois. O Puresteel Paladin com
- pra carta e\, com três artefatos\, deixa equipar de graça.\n\nNo carross
- el: o comandante\, as três peças que aparecem em quase toda lista e como
-  ele vai contra o Zurgo e o Deadpool.\n\nFontes: MTGDC500 (dez 2026) e Scr
- yfall. Valores em reais pela cotação de 23 dez (Banco Central\, PTAX).\n
- Mais em fontedemana.com.br\n\nA sua loja joga DC500? O Cloud é o deck a b
- ater ou já passou da hora do ban?\n\n#cloud #commander #mtg\n\nFonte de M
- ana is unofficial Fan Content permitted under the Fan Content Policy. Not 
- approved/endorsed by Wizards. Portions of the materials used are property 
- of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEstilo: C
- ompetitivo: eletrônico ou rock instrumental com pegada de torneio.\nRitmo
- : Rápido\, uns 115 a 130 BPM\nPonto: Suba na hora de mostrar a ideia de l
- ista.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em 
- Adicionar música\, só aparece o que a conta profissional pode usar. Se a
-  faixa não aparecer\, use a aba Royalty free.\nBusque por: competitive\, 
- electronic\, driving\n\nPasso a passo:\n1. No Instagram\, toque em + e esc
- olha Post.\n2. Selecione as 7 imagens na ordem\, da 1 à 7.\n3. Toque em A
- dicionar música e escolha uma em alta que combine com o tema.\n4. Cole a 
- Legenda e publique.\n\nPauta completa: https://fontedemana.com.br/pauta/20
- 26-12-26/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-26/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Radar DC500: Cloud\, o comandante de 2 manas qu
- e vence 58\,6% no DC500
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261226T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: O Clou
- d no DC500 é... com O deck a bater e Hora do ban.\n3. Publique.\n\nPauta 
- completa: https://fontedemana.com.br/pauta/2026-12-26/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-26/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-stories-tarde@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261226T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Chaos Warp no Topdeck do Dia e o sticker 
- de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https://
- fontedemana.com.br/kit/ed82/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambiente 
- suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPonto
- : Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobri
- r a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode u
- sar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lofi 
- calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e poste n
- o Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o text
- o Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPauta 
- completa: https://fontedemana.com.br/pauta/2026-12-26/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-12-26/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-reels@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261227T000000Z
-DURATION:PT15M
-SUMMARY:21:00 Reels: Vídeo original: Cloud\, o comandante de 2 manas que v
- ence 58\,6% no…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 26/tiktok/tiktok-narrado.mp4\n\nLegenda:\nCommander com teto de R$ 500: o 
- Cloud\, Midgar Mercenary é o comandante que mais vence no Duel Commander 
- 500. Dá para bater nele?\n\nSão 590 listas registradas\, 110 títulos e 
- 58\,6% de vitória em 1.180 partidas. Ele custa duas manas\, busca um equi
- pamento quando entra e\, equipado\, faz os gatilhos dele e do equipamento 
- acontecerem duas vezes. Com a Umezawa's Jitte\, cada golpe põe quatro mar
- cadores em vez de dois.\n\nA sua loja joga DC500? O Cloud é o deck a bate
- r ou motivo para pedir ban?\n\nFontes: MTGDC500 (dez 2026) e Scryfall. Rea
- is pela cotação de 23 dez (Banco Central\, PTAX).\nfontedemana.com.br\n\
- n#cloud #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitt
- ed under the Fan Content Policy. Not approved/endorsed by Wizards. Portion
- s of the materials used are property of Wizards of the Coast. ©Wizards of
-  the Coast LLC.\n\nComentário fixado:\nA sua loja joga DC500? Cloud é o 
- deck a bater ou já passou da hora do ban? Todo sábado tem Radar DC500.\n
- \nÁudio:\nEstilo: Competitivo: eletrônico ou rock instrumental com pegad
- a de torneio.\nRitmo: Rápido\, uns 115 a 130 BPM\nPonto: Suba na hora de 
- mostrar a ideia de lista.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobr
- ir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música 
- em alta impede impulsionar.\nBusque por: competitive\, electronic\, drivin
- g\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Esco
- lha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba 
- vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound 
- Collection) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a 
- voz. Não use música em alta: Reel com música licenciada não pode ser i
- mpulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a
-  Legenda e publique.\n6. Fixe o comentário e responda quem comentar na pr
- imeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-2
- 6/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-26/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Cloud\, o comandante de 2 manas que ven
- ce 58\,6% no…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-26-comentarios@fontedemana.com.br
-DTSTAMP:20261229T213306Z
-DTSTART:20261227T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-26/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-26/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-semente@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Stories: a pergunta da semana e o aviso da
@@ -297,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-tiktok@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Kenessos de R$ 20 a R$ 143 na LigaMagic
@@ -336,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-threads-manha@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Kenessos\, Priest of Thassa: de R$ 20 a R$ 1
@@ -364,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-threads-conversa@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -391,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-feed@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Bolsa de Mana: Kenessos\, Priest of Thassa: d
@@ -443,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -467,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-stories-tarde@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -491,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-reels@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261227T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Kenessos\, Priest of Thassa: de R$ 20
@@ -539,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-27-comentarios@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -561,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-tiktok@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: A remoção instantânea mais jogada de cada cor
@@ -599,7 +342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Toda mesa tem um #8: o que nunca ataca
@@ -623,7 +366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-threads-conversa@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -650,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-feed@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Toda mesa tem um #8: o que nunca ataca
@@ -696,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -720,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -744,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-reels@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261228T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #13: a remoção instantânea m
@@ -790,7 +533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-28-comentarios@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -812,7 +555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-tiktok@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Game Changer: quantos cabem no seu deck
@@ -855,7 +598,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-trial-reel@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
@@ -885,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #15: o que é Game 
@@ -912,7 +655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-conversa@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -939,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-feed@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #15: o que é Game C
@@ -989,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1013,7 +756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1037,7 +780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-reels@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261229T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #15: o que 
@@ -1085,7 +828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-comentarios@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261230T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1107,7 +850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -1128,7 +871,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-tiktok@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20261230T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: O deck da Grist\, capítulo 1: o plano do deck
@@ -1157,14 +900,20 @@ DESCRIPTION:Capítulo 1 da série do deck da Grist\, já narrado com as sua
  the materials used are property of Wizards of the Coast. ©Wizards of the 
  Coast LLC.\n\nComentário fixado:\nQue carta você colocaria nesse deck da
   Grist: mais reanimação\, mais planeswalker ou mais remoção? Toda quar
- ta tem um capítulo novo do deck da Grist.\n\nPasso a passo:\n1. Poste o v
- ídeo narrado no TikTok com um som em alta da biblioteca\, com volume entr
- e 15% e 20%\, sem cobrir a sua voz.\n2. A voz é sua: não precisa de rót
- ulo de IA.\n3. Cole a legenda e\, depois de publicar\, fixe o comentário.
- \n4. O vídeo tem uns 53 s\, acima dos 45 s do pilar: é a fala gravada\, 
- não corte.\n\nValores em reais pela cotação de 28 dez (Banco Central\, 
- PTAX).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-30/#tik
- tok
+ ta tem um capítulo novo do deck da Grist.\n\nÁudio:\nEstilo: Energético
+  de estratégia: eletrônico ou rock instrumental\, com sensação de plan
+ o em andamento.\nRitmo: Rápido\, uns 110 a 125 BPM\nPonto: Entre mais for
+ te quando o deck mostra como vence.\nVolume: Volume baixo\, uns 10% a 20%\
+ , sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode usar m
+ úsica em alta. Para impulsionar\, use a biblioteca de música comercial.\
+ nBusque por: energetic\, instrumental rock\, motivational\n\nPasso a passo
+ :\n1. Poste o vídeo narrado no TikTok com um som em alta da biblioteca\, 
+ com volume entre 15% e 20%\, sem cobrir a sua voz.\n2. A voz é sua: não 
+ precisa de rótulo de IA.\n3. Cole a legenda e\, depois de publicar\, fixe
+  o comentário.\n4. O vídeo tem uns 53 s\, acima dos 45 s do pilar: é a 
+ fala gravada\, não corte.\n\nValores em reais pela cotação de 29 dez\, 
+ US$ 1 = R$ 5\,6797 (Banco Central\, PTAX).\n\nPauta completa: https://font
+ edemana.com.br/pauta/2026-12-30/#tiktok
 URL:https://fontedemana.com.br/pauta/2026-12-30/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1173,8 +922,267 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fdm-2026-12-30-threads-manha@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: O deck da Grist\, capítulo 1: por que a Gri
+ st e qual é o…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Deck em 40 segund
+ os) para puxar conversa.\n\nPost:\nR$ 494\,55 por 99 cartas. É quanto cus
+ ta o deck da Grist que eu montei para o Duel Commander 500\, um contra um.
+ \n\nO plano é reanimação: encher o próprio cemitério e trazer de volt
+ a criatura que faz estrago ao entrar.\n\nTem quem ache o arquétipo mais d
+ ivertido de pilotar.\n\nTem quem ache o mais chato de enfrentar\, porque a
+  partida vira um turno só.\n\nNa sua mesa\, reanimação é jogada bonita
+  ou é o deck que ninguém quer encarar?\n\nPasso a passo:\n1. Abra o Thre
+ ads e cole o Post.\n2. Toque em Adicionar tópico e escolha MTG.\n3. Publi
+ que e responda quem comentar na primeira hora.\n\nPauta completa: https://
+ fontedemana.com.br/pauta/2026-12-30/#threads-manha
+URL:https://fontedemana.com.br/pauta/2026-12-30/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: O deck da Grist\, capítulo 1: por que a Grist
+  e qual é o…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-threads-conversa@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2026-12-30/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2026-12-30/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-feed@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Deck em 40 segundos: O deck da Grist\, capít
+ ulo 1: por que a Grist e…
+DESCRIPTION:Carrossel original de 7 imagens (Deck em 40 segundos): O deck d
+ a Grist\, capítulo 1: por que a Grist e qual é o plano do deck. Feito pa
+ ra salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https://fontedema
+ na.com.br/pauta/2026-12-30/original/carrossel-01.jpg\n- Imagem 2 de 7: htt
+ ps://fontedemana.com.br/pauta/2026-12-30/original/carrossel-02.jpg\n- Imag
+ em 3 de 7: https://fontedemana.com.br/pauta/2026-12-30/original/carrossel-
+ 03.jpg\n- Imagem 4 de 7: https://fontedemana.com.br/pauta/2026-12-30/origi
+ nal/carrossel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com.br/pauta/20
+ 26-12-30/original/carrossel-05.jpg\n- Imagem 6 de 7: https://fontedemana.c
+ om.br/pauta/2026-12-30/original/carrossel-06.jpg\n- Imagem 7 de 7: https:/
+ /fontedemana.com.br/pauta/2026-12-30/original/carrossel-07.jpg\n\nLegenda:
+ \nDeck de Commander com a Grist\, the Hunger Tide: um deck de reanimação
+  de Duel Commander 500\, com as 99 cartas de Magic por R$ 494\,55 na LigaM
+ agic.\n\nO deck da Grist\, capítulo 1. A Grist venceu a votação dos mil
+  seguidores. Fora do campo ela é uma criatura Inseto 1/1\, por isso pode 
+ ser comandante.\n\nO plano em três passos:\n1. Encher o cemitério com Bu
+ ried Alive e com o +1 da Grist\, que cria um Inseto e mói uma carta.\n2. 
+ Trazer de volta com Victimize: sacrifica 1 criatura e devolve 2.\n3. Vence
+ r no atrito: Way of the Necromancer transforma cada morte em lealdade\, e 
+ o −5 da Grist cobra uma vida por criatura no cemitério.\n\nNo capítulo
+  2\, as cartas que fazem isso funcionar.\n\nFontes: LigaMagic (28/12) e Sc
+ ryfall. Mais em fontedemana.com.br\n\nQue carta você colocaria nesse deck
+ ?\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial Fan Content per
+ mitted under the Fan Content Policy. Not approved/endorsed by Wizards. Por
+ tions of the materials used are property of Wizards of the Coast. ©Wizard
+ s of the Coast LLC.\n\nÁudio:\nEstilo: Energético de estratégia: eletr
+ ônico ou rock instrumental\, com sensação de plano em andamento.\nRitmo
+ : Rápido\, uns 110 a 125 BPM\nPonto: Entre mais forte quando o deck mostr
+ a como vence.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nO
+ nde: Em Adicionar música\, só aparece o que a conta profissional pode us
+ ar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: energe
+ tic\, instrumental rock\, motivational\n\nPasso a passo:\n1. No Instagram\
+ , toque em + e escolha Post.\n2. Selecione as 7 imagens na ordem\, da 1 à
+  7.\n3. Toque em Adicionar música e escolha uma em alta que combine com o
+  tema.\n4. Cole a Legenda e publique.\n\nPauta completa: https://fontedema
+ na.com.br/pauta/2026-12-30/#feed
+URL:https://fontedemana.com.br/pauta/2026-12-30/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Deck em 40 segundos: O deck da Grist\, capítul
+ o 1: por que a Grist e…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Você 
+ já jogou com um deck de reanimação? com Já joguei\, Só enfrentei e Nu
+ nca.\n3. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/202
+ 6-12-30/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2026-12-30/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-stories-tarde@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Expropriate no Topdeck do Dia e o sticker
+  de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https:/
+ /fontedemana.com.br/kit/ed86/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambiente
+  suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPont
+ o: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobr
+ ir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode 
+ usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lofi
+  calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e poste 
+ no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o tex
+ to Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPauta
+  completa: https://fontedemana.com.br/pauta/2026-12-30/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2026-12-30/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-reels@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: O deck da Grist\, capítulo 1: por qu
+ e a Grist e qual…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
+ 30/tiktok/tiktok-narrado.mp4\n\nLegenda:\nDeck de Commander com a Grist\, 
+ the Hunger Tide: que carta você colocaria num deck de reanimação de at
+ é R$ 500?\n\nO deck da Grist\, capítulo 1. A Grist venceu a votação do
+ s mil seguidores e agora vira deck de Duel Commander 500: um contra um\, 2
+ 0 de vida\, e as 99 cartas somam no máximo R$ 500 na LigaMagic\, com a Gr
+ ist fora da conta.\n\nO plano em três passos:\n1. Encher o próprio cemit
+ ério: Buried Alive põe 3 criaturas lá\, e o +1 da Grist cria um Inseto 
+ e mói uma carta.\n2. Trazer de volta: Victimize sacrifica 1 criatura e de
+ volve 2 que fazem estrago ao entrar.\n3. Vencer no atrito: com Way of the 
+ Necromancer\, cada criatura sua que morre dá lealdade aos planeswalkers\,
+  e o −5 da Grist cobra uma vida por criatura no cemitério.\n\nA lista f
+ echa em R$ 494\,55 na LigaMagic (28/12). No capítulo 2\, as cartas que fa
+ zem isso funcionar.\n\nGrist a US$ 0\,73 (R$ 4\,14) e Way of the Necromanc
+ er a US$ 0\,21 (R$ 1\,19) no Scryfall. Valores em reais pela cotação de 
+ 28 dez (Banco Central\, PTAX).\n\nFontes: Scryfall e LigaMagic. Mais em fo
+ ntedemana.com.br\n\n#grist #commander #mtg\n\nFonte de Mana is unofficial 
+ Fan Content permitted under the Fan Content Policy. Not approved/endorsed 
+ by Wizards. Portions of the materials used are property of Wizards of the 
+ Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQue carta você
+  colocaria nesse deck da Grist: mais reanimação\, mais planeswalker ou m
+ ais remoção? Toda quarta tem um capítulo novo do deck da Grist.\n\nÁud
+ io:\nEstilo: Energético de estratégia: eletrônico ou rock instrumental\
+ , com sensação de plano em andamento.\nRitmo: Rápido\, uns 110 a 125 BP
+ M\nPonto: Entre mais forte quando o deck mostra como vence.\nVolume: Volum
+ e baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty
+  free (Sound Collection). Música em alta impede impulsionar.\nBusque por:
+  energetic\, instrumental rock\, motivational\n\nPasso a passo:\n1. No Ins
+ tagram\, toque em + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, n
+ unca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).\n3.
+  Em Áudio\, abra a aba Royalty free (Sound Collection) e ponha uma músic
+ a com volume baixo (uns 10%)\, sem cobrir a voz. Não use música em alta:
+  Reel com música licenciada não pode ser impulsionado.\n4. Na capa\, use
+  o primeiro quadro\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe 
+ o comentário e responda quem comentar na primeira hora.\n\nValores em rea
+ is pela cotação de 29 dez\, US$ 1 = R$ 5\,6797 (Banco Central\, PTAX).\n
+ \nPauta completa: https://fontedemana.com.br/pauta/2026-12-30/#reels
+URL:https://fontedemana.com.br/pauta/2026-12-30/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: O deck da Grist\, capítulo 1: por que 
+ a Grist e qual…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-stories-parceria@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261230T210000Z
+DURATION:PT15M
+SUMMARY:18:00 Instagram Stories: Publi MagicFinder: desafio do dia
+DESCRIPTION:Mostrar o desafio do dia contra o robô e o resultado\, que é 
+ grátis. É publicidade (link de indicação com comissão): Publi visíve
+ l no primeiro story. Um por semana\, para não cansar quem segue.\n\nLink 
+ de indicação:\nhttps://www.magicfinder.app/planos?cupom=CCHVX88T&ref=CCH
+ VX88T\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRi
+ tmo: Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volum
+ e baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, s
+ ó o que a conta profissional pode usar. Se a faixa não aparecer\, use a 
+ aba Royalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a
+  passo:\n1. Jogue o desafio do dia e tire print do resultado e da posiçã
+ o no ranking.\n2. Story 1: o print\, com Publi e se você ganhou ou perdeu
+ .\n3. Escreva Publi no alto do primeiro story\, visível sem tocar em nada
+ \, e ative o rótulo de parceria paga se o Instagram oferecer.\n4. No últ
+ imo story\, sticker de Link com o link de indicação (copie abaixo) e o t
+ exto Testar o MagicFinder.\n5. Se aparecer recurso de IA\, escreva na tela
+  que gasta crédito\; scanner\, coleção e decks podem ser chamados de gr
+ átis.\n6. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2
+ 026-12-30/#stories-parceria
+URL:https://fontedemana.com.br/pauta/2026-12-30/#stories-parceria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Publi MagicFinder: desafio do dia
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2026-12-30-comentarios@fontedemana.com.br
+DTSTAMP:20261230T102110Z
+DTSTART:20261231T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2026-12-30/#comentarios
+URL:https://fontedemana.com.br/pauta/2026-12-30/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1211,7 +1219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261229T213306Z
+DTSTAMP:20261230T102110Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
