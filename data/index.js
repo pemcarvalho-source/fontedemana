@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Expropriate",
   "Time Warp",
   "Arcane Denial",
   "Toxic Deluge",
@@ -84,6 +85,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 86,
+   "date": "2026-12-30",
+   "dateLabel": "Quarta-feira, 30 de dezembro de 2026",
+   "head": "Dia calmo no Multiverso",
+   "biome": "G"
+  },
   {
    "n": 85,
    "date": "2026-12-29",
@@ -293,13 +301,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Segunda-feira, 30 de novembro de 2026",
    "head": "Secret Lair de Duna abre venda hoje, às 14h de Brasília",
    "biome": "A"
-  },
-  {
-   "n": 55,
-   "date": "2026-11-29",
-   "dateLabel": "Domingo, 29 de novembro de 2026",
-   "head": "Dia calmo no Multiverso",
-   "biome": "W"
   }
  ]
 };
