@@ -1,0 +1,102 @@
+{
+ "n": 86,
+ "data": "30 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Tempo ou dinheiro? O Expropriate pergunta",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck é <b>Expropriate</b>, a votação mais traiçoeira da mesa, por US$ 13,21 (R$ 75,03).",
+   "credito": "Arte: Calming Verse, Rebecca Guay"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,99) em lacrado."},
+     {"cor": "G", "html": "<b>29 jan a 4 fev</b>: pré-lançamento de <i>Nauctis: The Sunken Realm</i> nas lojas."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis</i> chega às lojas, com quatro precons de Commander."},
+     {"cor": "B", "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 29 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Expropriate",
+   "habilidades": [
+    {"rotulo": "Cada voto paga você", "texto": "Tempo vira turno extra seu. Dinheiro vira uma permanente do votante para você."},
+    {"rotulo": "Não tem voto bom", "texto": "Votar em dinheiro custa a melhor peça. Votar em tempo te dá mais um turno."},
+    {"rotulo": "Bala única", "texto": "Depois de resolver vai para o exílio. Os combos copiam a mágica na pilha."}
+   ],
+   "extra": "Mítica de Conspiracy: Take the Crown, de 2016. Em <b>69,3 mil decks</b> no EDHREC. US$ 13,21 (R$ 75,03) no Scryfall. Reais: PTAX de 29 dez",
+   "credito": "Ilustração de Zack Stella"
+  },
+  "ban": {
+   "numero": "68",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "29 jan", "texto": "Começa o pré de Nauctis"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Tempo ou dinheiro? O Expropriate pergunta",
+   "pilulas": ["Sem fato novo", "Votação", "Expropriate"]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "29 jan a 4 fev: pré-lançamento de Nauctis nas lojas.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Expropriate</b> faz a mesa votar: tempo ou dinheiro.",
+    "Cada voto vira turno extra ou permanente roubada para você.",
+    "Está em 69,3 mil decks e custa US$ 13,21."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para a véspera do Réveillon: tempo ou dinheiro? O Topdeck é Expropriate.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e a carta do dia. Expropriate é um feitiço azul de nove manas que faz cada jogador votar, você primeiro, em tempo ou dinheiro. Cada voto em tempo vira um turno extra seu. Cada voto em dinheiro deixa você pegar uma permanente de quem votou.\n\nNuma mesa de quatro, rende no mínimo quatro coisas. E não existe voto bom para os oponentes: ou te dão turno, ou te dão a melhor peça deles. Depois de resolver, ele vai para o exílio, então os combos de turnos infinitos copiam a mágica na pilha, com God-Eternal Kefnet ou Narset's Reversal.\n\nMítica desde Conspiracy: Take the Crown, de 2016. Sai por US$ 13,21 (R$ 75,03) no Scryfall e está em 69,3 mil decks no EDHREC.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, de 29 de janeiro a 4 de fevereiro tem o pré de Nauctis, e em 5 de fevereiro a coleção chega às lojas.\n\nSe alguém conjurasse Expropriate na sua mesa, você votaria em tempo ou em dinheiro?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Calming Verse, Rebecca Guay. Topdeck: Expropriate, Zack Stella.\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX).\n\n#expropriate #commander #mtg",
+  "legendaVideo": "Commander sem fato novo confirmado hoje, então o Topdeck da véspera do Réveillon traz Expropriate, a votação de tempo ou dinheiro, por US$ 13,21 (R$ 75,03) no Scryfall.\n\nEstá em 69,3 mil decks no EDHREC. Cada voto vira turno extra ou permanente roubada para quem conjurou.\n\nNa sua mesa, você entregaria o turno ou a melhor peça?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX).\n\n#expropriate #commander #mtg",
+  "threadsPost": "Expropriate está em 69,3 mil decks no EDHREC e custa US$ 13,21 (R$ 75,03) no Scryfall. Nove manas, e cada jogador vota: tempo vira turno extra para quem conjurou, dinheiro vira uma permanente roubada de quem votou. Não tem voto bom para os oponentes. Sem notícia nova de Commander hoje, é o Topdeck da véspera do Réveillon. Você votaria em tempo ou em dinheiro? fontedemana.com.br\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Quarta-feira de fim de ano sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Na agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil. De 29 de janeiro a 4 de fevereiro tem o pré de Nauctis, e em 5 de fevereiro a coleção chega às lojas com quatro precons de Commander.",
+   "No Topdeck, tempo ou dinheiro: Expropriate. Cada jogador vota. Voto em tempo vira turno extra para quem conjurou, voto em dinheiro vira uma permanente de quem votou. Como vai para o exílio, os combos copiam a mágica na pilha.",
+   "Mítica de Conspiracy: Take the Crown, de 2016. Sai por US$ 13,21 (R$ 75,03) no Scryfall e está em 69,3 mil decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Expropriate faz a mesa votar: tempo dá turno extra para quem conjurou, dinheiro entrega a sua melhor permanente. Os dois votos doem. Na última vez que alguém conjurou uma carta de votação na sua mesa, o que a galera escolheu?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Quarta-feira de fim de ano sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "No Expropriate, você vota em tempo ou em dinheiro?",
+  "enquete": {
+   "pergunta": "Alguém conjurou Expropriate. Seu voto:",
+   "opcoes": ["Tempo", "Dinheiro"]
+  }
+ }
+}
