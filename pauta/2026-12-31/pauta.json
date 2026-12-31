@@ -1,35 +1,252 @@
 {
- "data": "2026-12-31",
- "fx": "Valores em reais pela cotação de 29 dez (Banco Central, PTAX).",
- "avisos": [
-  {
-   "id": "tiktok",
-   "hora": "11:30",
-   "rede": "TikTok",
-   "titulo": "Top 5 #13 de Réveillon: as mágicas de turno extra",
-   "oQue": "Top 5 de Réveillon já narrado com as suas gravações de 27/12 e com legenda na tela: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp e Final Fortune, da menos para a mais jogada no EDHREC, e no fim a virada com Trouble in Pairs.",
-   "arquivos": [
+  "data": "2026-12-31",
+  "fx": "Valores em reais pela cotação de 29 dez, US$ 1 = R$ 5,6797 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
+  "avisos": [
     {
-     "nome": "Vídeo do TikTok narrado",
-     "url": "https://fontedemana.com.br/pauta/2026-12-31/tiktok/tiktok-narrado.mp4"
-    }
-   ],
-   "textos": [
-    {
-     "rotulo": "Legenda",
-     "texto": "Cartas de Magic de turno extra no Commander: qual delas entra no seu deck em 2027?\n\nTop 5 de Réveillon: ano novo, turno novo. As cinco mágicas que dão turno extra a você mais jogadas no EDHREC, da quinta para a primeira:\n5. Temporal Mastery, 62 mil decks: sete manas, ou dois no milagre.\n4. Expropriate, 69 mil decks: cada voto em tempo vira um turno seu.\n3. Nexus of Fate, 75 mil decks: volta para o grimório em vez do cemitério.\n2. Time Warp, 88 mil decks: pode dar o turno até para outro jogador.\n1. Final Fortune, 116 mil decks: o turno extra mais barato, e no fim dele você perde.\n\nA virada: a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela faz o oponente pular o turno extra.\n\nAté o bracket 3, nada de encadear turno extra. No bracket 4, o High-Power, está liberado (Wizards, 14/12/2026).\n\nPreços no Scryfall: de US$ 4,82 (R$ 27,38) a US$ 37,41 (R$ 212,48). Reais pela cotação de 29 dez (Banco Central, PTAX).\n\nFontes: EDHREC e Scryfall, dez 2026. Mais em fontedemana.com.br\n\n#turnoextra #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "Top 5 #13 de Réveillon: as mágicas de turno extra",
+      "oQue": "Top 5 de Réveillon já narrado com as suas gravações de 27/12 e com legenda na tela: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp e Final Fortune, da menos para a mais jogada no EDHREC, e no fim a virada com Trouble in Pairs.",
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Cartas de Magic de turno extra no Commander: qual delas entra no seu deck em 2027?\n\nTop 5 de Réveillon: ano novo, turno novo. As cinco mágicas que dão turno extra a você mais jogadas no EDHREC, da quinta para a primeira:\n5. Temporal Mastery, 62 mil decks: sete manas, ou dois no milagre.\n4. Expropriate, 69 mil decks: cada voto em tempo vira um turno seu.\n3. Nexus of Fate, 75 mil decks: volta para o grimório em vez do cemitério.\n2. Time Warp, 88 mil decks: pode dar o turno até para outro jogador.\n1. Final Fortune, 116 mil decks: o turno extra mais barato, e no fim dele você perde.\n\nA virada: a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela faz o oponente pular o turno extra.\n\nAté o bracket 3, nada de encadear turno extra. No bracket 4, o High-Power, está liberado (Wizards, 14/12/2026).\n\nPreços no Scryfall: de US$ 4,82 (R$ 27,38) a US$ 37,41 (R$ 212,48). Reais pela cotação de 29 dez (Banco Central, PTAX).\n\nFontes: EDHREC e Scryfall, dez 2026. Mais em fontedemana.com.br\n\n#turnoextra #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Qual entra no seu deck em 2027: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp ou Final Fortune? E quem leva Trouble in Pairs para segurar? Toda quinta tem Top 5 novo."
+        }
+      ],
+      "passos": [
+        "Poste o vídeo narrado no TikTok com um som em alta da biblioteca, com volume entre 15% e 20%, sem cobrir a sua voz.",
+        "A voz é sua: não precisa de rótulo de IA.",
+        "Cole a legenda e, depois de publicar, fixe o comentário.",
+        "O vídeo tem uns 58 s, acima dos 30 s do Top 5: é a fala gravada, não corte."
+      ],
+      "audio": {
+        "estilo": "Animado de ranking: eletrônico ou funk instrumental com batida marcada.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Um acento na entrada de cada posição.",
+        "busca": [
+          "upbeat",
+          "countdown",
+          "energetic beat"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
     },
     {
-     "rotulo": "Comentário fixado",
-     "texto": "Qual entra no seu deck em 2027: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp ou Final Fortune? E quem leva Trouble in Pairs para segurar? Toda quinta tem Top 5 novo."
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Top 5 #13 de Réveillon: as mágicas de turno extra mais…",
+      "oQue": "Post de debate do conteúdo original de hoje (Top 5) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Final Fortune está em 116 mil decks no EDHREC: um turno a mais por dois manas, e no fim dele você perde o jogo.\n\nÉ a mágica de turno extra mais jogada do Commander. Mas a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela cancela turno extra.\n\nUns acham turno extra a jogada mais divertida. Outros, meia hora de alguém jogando sozinho.\n\nNa sua mesa, turno extra é festa ou motivo para levar Trouble in Pairs?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Enquete: Festa, Leva Trouble in Pairs",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Top 5 #13 de Réveillon: as mágicas de turno extra mais jogadas no…",
+      "origem": "original:2026-12-31",
+      "oQue": "Carrossel original de 7 imagens (Top 5): Top 5 #13 de Réveillon: as mágicas de turno extra mais jogadas no Commander. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-06.jpg"
+        },
+        {
+          "nome": "Imagem 7 de 7",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/original/carrossel-07.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Cartas de Magic de turno extra no Commander: qual delas entra no seu deck em 2027?\n\nTop 5 #13, edição de Réveillon. As cinco mágicas que dão turno extra a você mais jogadas no EDHREC:\n5. Temporal Mastery, 62 mil decks\n4. Expropriate, 69 mil decks\n3. Nexus of Fate, 75 mil decks\n2. Time Warp, 88 mil decks\n1. Final Fortune, 116 mil decks\n\nE a virada: a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela faz o oponente pular o turno extra.\n\nAté o bracket 3, nada de encadear turno extra. No bracket 4, o High-Power, está liberado (Wizards, 14/12/2026).\n\nPreços no Scryfall. Valores em reais pela cotação de 29 dez (Banco Central, PTAX).\n\nFontes: EDHREC e Scryfall, dez 2026. Mais em fontedemana.com.br\n\nFaltou alguma? Qual seria a sua número 1?\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 7 imagens na ordem, da 1 à 7.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Animado de ranking: eletrônico ou funk instrumental com batida marcada.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Um acento na entrada de cada posição.",
+        "busca": [
+          "upbeat",
+          "countdown",
+          "energetic beat"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Turno extra na sua mesa é... com Festa e Trouble in Pairs nele.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Final Fortune no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed87/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "19:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Top 5 #13 de Réveillon: ano novo, turno novo, as…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2026-12-31/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Cartas de Magic de turno extra no Commander: qual delas entra no seu deck em 2027?\n\nTop 5 de Réveillon: ano novo, turno novo. As cinco mágicas que dão turno extra a você mais jogadas no EDHREC, da quinta para a primeira:\n5. Temporal Mastery, 62 mil decks: sete manas, ou dois no milagre.\n4. Expropriate, 69 mil decks: cada voto em tempo vira um turno seu.\n3. Nexus of Fate, 75 mil decks: volta para o grimório em vez do cemitério.\n2. Time Warp, 88 mil decks: pode dar o turno até para outro jogador.\n1. Final Fortune, 116 mil decks: o turno extra mais barato, e no fim dele você perde.\n\nA virada: a carta mais jogada com \"extra turn\" no texto é Trouble in Pairs, em 242 mil decks, e ela faz o oponente pular o turno extra.\n\nAté o bracket 3, nada de encadear turno extra. No bracket 4, o High-Power, está liberado (Wizards, 14/12/2026).\n\nPreços no Scryfall: de US$ 4,82 (R$ 27,38) a US$ 37,41 (R$ 212,48). Reais pela cotação de 29 dez (Banco Central, PTAX).\n\nFontes: EDHREC e Scryfall, dez 2026. Mais em fontedemana.com.br\n\n#turnoextra #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Qual entra no seu deck em 2027: Temporal Mastery, Expropriate, Nexus of Fate, Time Warp ou Final Fortune? E quem leva Trouble in Pairs para segurar? Toda quinta tem Top 5 novo."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Animado de ranking: eletrônico ou funk instrumental com batida marcada.",
+        "ritmo": "Rápido, uns 115 a 130 BPM",
+        "ponto": "Um acento na entrada de cada posição.",
+        "busca": [
+          "upbeat",
+          "countdown",
+          "energetic beat"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
+      ]
     }
-   ],
-   "passos": [
-    "Poste o vídeo narrado no TikTok com um som em alta da biblioteca, com volume entre 15% e 20%, sem cobrir a sua voz.",
-    "A voz é sua: não precisa de rótulo de IA.",
-    "Cole a legenda e, depois de publicar, fixe o comentário.",
-    "O vídeo tem uns 58 s, acima dos 30 s do Top 5: é a fala gravada, não corte."
-   ]
-  }
- ]
+  ]
 }
