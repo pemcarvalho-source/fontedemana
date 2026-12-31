@@ -1,0 +1,146 @@
+{
+ "n": 87,
+ "data": "31 dez",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Um turno a mais para fechar o ano",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck do Réveillon é <b>Final Fortune</b>: turno extra por duas manas, e a derrota no fim. US$ 18,47 (R$ 104,90).",
+   "credito": "Arte: Stone Calendar, Amy Weber"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {
+      "cor": "W",
+      "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,99) em lacrado."
+     },
+     {
+      "cor": "G",
+      "html": "<b>29 jan a 4 fev</b>: pré-lançamento de <i>Nauctis: The Sunken Realm</i> nas lojas."
+     },
+     {
+      "cor": "G",
+      "html": "<b>5 fev</b>: <i>Nauctis</i> chega às lojas, com quatro precons de Commander."
+     },
+     {
+      "cor": "B",
+      "html": "<b>8 mar</b>: próxima atualização do Commander, logo depois da MagicCon: Detroit."
+     }
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 29 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Final Fortune",
+   "habilidades": [
+    {
+     "rotulo": "Turno extra por 2 manas",
+     "texto": "Duas manas vermelhas e você joga um turno inteiro logo depois deste."
+    },
+    {
+     "rotulo": "Na hora que quiser",
+     "texto": "É instantânea: dá para conjurar no fim do turno de um oponente."
+    },
+    {
+     "rotulo": "A conta chega no fim",
+     "texto": "Na etapa final do turno extra você perde. Vença antes ou escape do gatilho."
+    }
+   ],
+   "extra": "Rara de Mirage, de 1996. Em <b>116,1 mil decks</b> no EDHREC. US$ 18,47 (R$ 104,90) no Scryfall. Reais: PTAX de 29 dez",
+   "credito": "Ilustração de D. Alexander Gregory"
+  },
+  "ban": {
+   "numero": "67",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {
+    "cor": "W",
+    "data": "8 jan",
+    "texto": "Sol Ring foil nas lojas do Brasil"
+   },
+   {
+    "cor": "G",
+    "data": "29 jan",
+    "texto": "Começa o pré de Nauctis"
+   },
+   {
+    "cor": "G",
+    "data": "5 fev",
+    "texto": "Nauctis chega às lojas"
+   },
+   {
+    "cor": "B",
+    "data": "8 mar",
+    "texto": "Próxima atualização do Commander"
+   }
+  ],
+  "sussurro": "RUMOR, não confirmado: Mark Rosewater diz que um mundo de espionagem está na lista curta, e a galera já sonha com James Bond."
+ },
+ "video": {
+  "cena1": {
+   "titulo": "Um turno a mais para fechar o ano",
+   "pilulas": [
+    "Sem fato novo",
+    "Réveillon",
+    "Final Fortune"
+   ]
+  },
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "29 jan a 4 fev: pré-lançamento de Nauctis nas lojas.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Final Fortune</b> dá um turno extra por duas manas.",
+    "No fim desse turno, quem conjurou perde o jogo.",
+    "Está em 116,1 mil decks e custa US$ 18,47."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": "RUMOR: um mundo de espiões na lista curta, segundo Rosewater."
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para o Réveillon: um turno a mais para fechar o ano. O Topdeck é Final Fortune.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda, um rumor e a carta do dia. Final Fortune é uma mágica instantânea vermelha de duas manas: você joga um turno extra logo depois deste. O preço vem no fim: na etapa final desse turno extra, você perde o jogo.\n\nNo cEDH ela fecha a partida quando só falta uma volta. Fora disso, brilha com quem segura a derrota, como Angel's Grace e Platinum Angel, ou com quem encerra o turno antes do gatilho, como Sundial of the Infinite e Obeka. Com Isochron Scepter ou Elite Arcanist, vira turnos infinitos no Commander Spellbook.\n\nRara desde Mirage, de 1996. Sai por US$ 18,47 (R$ 104,90) no Scryfall e está em 116,1 mil decks no EDHREC.\n\nNos Sussurros, um rumor sem confirmação: Mark Rosewater disse que um mundo de espionagem está na lista curta de cenários.\n\nNa agenda: em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, de 29 de janeiro a 4 de fevereiro tem o pré de Nauctis, e em 5 de fevereiro a coleção chega às lojas.\n\nVocê arriscaria um turno extra que te faz perder se não ganhar?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Stone Calendar, Amy Weber. Topdeck: Final Fortune, D. Alexander Gregory.\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX).\n\n#finalfortune #commander #mtg",
+  "legendaVideo": "Commander sem fato novo confirmado hoje, então o Topdeck do Réveillon traz Final Fortune: turno extra por duas manas e a derrota no fim dele, por US$ 18,47 (R$ 104,90) no Scryfall.\n\nEstá em 116,1 mil decks no EDHREC.\n\nNa sua mesa, alguém já perdeu o jogo no próprio turno extra?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX).\n\n#finalfortune #commander #mtg",
+  "threadsPost": "Final Fortune está em 116,1 mil decks no EDHREC e custa US$ 18,47 (R$ 104,90) no Scryfall. Duas manas vermelhas e você joga um turno extra. No fim dele, perde o jogo. Ou vence antes, ou escapa com Angel's Grace, Platinum Angel ou Sundial of the Infinite. Sem notícia nova de Commander hoje, é o Topdeck do Réveillon. Você arriscaria? fontedemana.com.br\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Último dia do ano sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Nos Sussurros, um rumor sem confirmação: no Blogatog, Mark Rosewater disse que um mundo de espionagem está na lista curta de cenários. Lista curta não quer dizer coleção em produção, e um James Bond no Magic segue só no desejo.",
+   "No Topdeck, um turno a mais: Final Fortune. Duas manas vermelhas, um turno extra, e a derrota na etapa final dele. Sundial of the Infinite e Obeka encerram o turno antes do gatilho resolver, e Angel's Grace segura a derrota.",
+   "Rara de Mirage, de 1996. Sai por US$ 18,47 (R$ 104,90) no Scryfall e está em 116,1 mil decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 29 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Turno extra que te faz perder no fim divide a mesa: aposta de gênio ou suicídio com estilo. Final Fortune custa duas manas e está em 116,1 mil decks. Qual foi a jogada mais arriscada que você já viu dar certo na sua mesa?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Último dia do ano sem fato novo confirmado de Commander. A edição sai com agenda, um rumor e o Topdeck.",
+  "storyPergunta": "Você jogaria um turno extra que te faz perder no fim?",
+  "enquete": {
+   "pergunta": "Final Fortune na mão e a vitória incerta:",
+   "opcoes": [
+    "Arrisco o turno",
+    "Guardo para depois"
+   ]
+  }
+ }
+}
