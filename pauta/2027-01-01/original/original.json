@@ -1,0 +1,39 @@
+{
+  "data": "2027-01-01",
+  "pilar": "regra",
+  "item": null,
+  "tema": "Chama o Juiz #12: dois turnos extras no mesmo turno, qual vem primeiro?",
+  "cartas": ["Nexus of Fate", "Final Fortune", "Time Walk"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "U", "chip": "Chama o Juiz #12", "kicker": "Regra de Commander", "titulo": "Dois turnos extras no mesmo turno. <b>Qual vem primeiro?</b>",
+             "sub": "Nexus of Fate e, em resposta, <b>Final Fortune</b>. Pensa na sua resposta e arrasta.",
+             "arte": "pauta/2027-01-01/tiktok/arte.jpg", "credito": "Arte: Nexus of Fate, Mike Bierek (Core Set 2019)"},
+    "cartoes": [
+      {"cor": "U", "titulo": "Qual turno vem primeiro?",
+       "itens": [{"cor": "U", "html": "<b>A)</b> O do Final Fortune, porque resolveu primeiro"},
+                 {"cor": "U", "html": "<b>B)</b> O do Nexus of Fate, criado por último"},
+                 {"cor": "U", "html": "<b>C)</b> Quem conjurou escolhe a ordem"}],
+       "nota": {"rotulo": "Antes de arrastar", "texto": "pensa na sua. A pilha resolve de cima para baixo."},
+       "fonte": "Fonte: Regras Abrangentes, 500.7"},
+      {"cor": "U", "titulo": "Resposta: letra B",
+       "itens": [{"cor": "U", "html": "<b>Regra 500.7:</b> cada turno extra entra logo depois do turno atual, na frente dos que já estavam na fila."},
+                 {"cor": "U", "html": "Por isso o <b>último turno criado</b> é o primeiro a acontecer."},
+                 {"cor": "U", "html": "Final Fortune resolve primeiro e cria o turno dele. Depois o Nexus resolve e passa na frente."}],
+       "nota": {"rotulo": "Resumo", "texto": "turno do Nexus, depois o do Final Fortune."},
+       "fonte": "Fonte: Regras Abrangentes, 500.7, e rulings no Scryfall"},
+      {"cor": "R", "titulo": "O erro comum", "carta": "pauta/2027-01-01/original/carta-2.jpg",
+       "itens": [{"cor": "R", "html": "A mesa acha que o turno do Final Fortune vem antes, porque <b>resolveu primeiro</b>."},
+                 {"cor": "R", "html": "Ele fica por último, e no fim dele <b>você perde o jogo</b>."}],
+       "fonte": "Fonte: Scryfall, rulings do Final Fortune"},
+      {"cor": "U", "titulo": "E o Nexus of Fate?", "carta": "pauta/2027-01-01/original/carta-1.jpg",
+       "itens": [{"cor": "U", "html": "Instantânea de 7 manas: um turno extra, e em vez de ir para o cemitério <b>volta para o grimório</b>."},
+                 {"cor": "U", "html": "No exemplo, é o turno que você joga primeiro."}],
+       "fonte": "Fonte: Scryfall"}
+    ],
+    "cta": {"pergunta": "Você teria acertado <b>de primeira</b>?", "quando": "Chama o Juiz, toda sexta", "salvar": "Salve para a próxima mesa com dois turnos extras"}
+  },
+  "legenda": "Regra de Commander e Magic: dois turnos extras no mesmo turno, qual vem primeiro?\n\nNexus of Fate e, em resposta, Final Fortune. A pilha resolve de cima para baixo, mas a regra 500.7 manda jogar primeiro o turno extra criado por último. Arraste para ver a resposta e o erro que quase toda mesa comete.\n\nPrimeira sexta de 2027, primeiro Chama o Juiz do ano.\n\nFontes: Regras Abrangentes (500.7) e rulings do Time Walk e do Final Fortune no Scryfall.\n\nMais em fontedemana.com.br\n\nVocê teria acertado de primeira?\n\n#nexusoffate #commander #mtg",
+  "threads": {"texto": "Regra 500.7: o turno extra criado por último é o primeiro que você joga.\n\nNexus of Fate e, em resposta, Final Fortune. O Final Fortune resolve primeiro, mas o turno dele fica para o fim, e é nele que você perde.\n\nTem quem ache justo (a pilha é a pilha) e tem quem ache que turno extra só trava a mesa de Commander.\n\nNa sua mesa, alguém já emendou dois turnos extras? Foi divertido ou todo mundo foi pegar água?", "obs": "Se der enquete: turno extra no Commander faz parte do jogo ou trava a mesa?"},
+  "enquete": {"pergunta": "Turno extra no Commander:", "opcoes": ["Faz parte do jogo", "Trava a mesa"]}
+}

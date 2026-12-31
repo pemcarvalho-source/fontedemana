@@ -1,0 +1,85 @@
+{
+ "data": "2027-01-01",
+ "pilar": "regra",
+ "tema": "Chama o Juiz #12: dois turnos extras no mesmo turno, qual vem primeiro?",
+ "item": null,
+ "arte": "pauta/2027-01-01/tiktok/arte.jpg",
+ "carta": "pauta/2027-01-01/tiktok/carta.jpg",
+ "credito": "Arte: Nexus of Fate, Mike Bierek (Core Set 2019)",
+ "fx": null,
+ "legenda": "Regra de Commander e Magic: dois turnos extras no mesmo turno, qual vem primeiro?\n\nVocê conjura Nexus of Fate e, em resposta, Final Fortune. A pilha resolve de cima para baixo, então o Final Fortune cria o turno dele primeiro. Só que a regra 500.7 manda jogar primeiro o turno extra criado por último: vem o turno do Nexus e só depois o do Final Fortune, aquele em que você perde no fim.\n\nPrimeira sexta de 2027, primeiro Chama o Juiz do ano.\n\nFontes: Regras Abrangentes (500.7) e rulings do Time Walk e do Final Fortune no Scryfall.\n\nVocê teria jogado nessa ordem antes de saber disso?\n\nMais em fontedemana.com.br\n\n#nexusoffate #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.",
+ "comentario": "Você teria jogado nessa ordem antes de saber disso? Toda sexta tem Chama o Juiz, com uma regra nova. Mais em fontedemana.com.br",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "U",
+   "chip": "Chama o Juiz #12",
+   "kicker": "Turno extra",
+   "titulo": "Dois turnos extras. Qual vem primeiro?",
+   "sub": "Duas mágicas no mesmo turno, cada uma com um turno extra.",
+   "narracao": "Dois turnos extras no mesmo turno. Qual vem primeiro?",
+   "gravar": "Olhando para a câmera, faz a pergunta do gancho (já gravado em 27/12).",
+   "segundos": 3.9
+  },
+  {
+   "tipo": "texto",
+   "cor": "U",
+   "kicker": "A jogada",
+   "titulo": "Nexus of Fate e, em resposta, Final Fortune",
+   "sub": "As duas são instantâneas e dão um turno extra depois deste.",
+   "rodape": "Uma fica na pilha por cima da outra.",
+   "narracao": "Nexus of Fate e, em resposta, Final Fortune: dois turnos extras.",
+   "arte": "pauta/2027-01-01/tiktok/arte-2.jpg",
+   "credito": "Arte: Nexus of Fate, Mike Bierek (Core Set 2019)",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "carta",
+   "cor": "R",
+   "kicker": "A pilha resolve de cima para baixo",
+   "carta": "pauta/2027-01-01/tiktok/carta-3.jpg",
+   "titulo": "Final Fortune resolve primeiro",
+   "sub": "Cria o turno dele. Depois o Nexus cria o seu.",
+   "narracao": "A pilha resolve de cima para baixo: Final Fortune, depois Nexus.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "resposta",
+   "cor": "U",
+   "chip": "Resposta",
+   "kicker": "Regra 500.7",
+   "titulo": "O turno criado por último vem primeiro",
+   "opcoes": [
+    "Turno do Final Fortune",
+    "Turno do Nexus of Fate"
+   ],
+   "certa": "B",
+   "sub": "Cada turno extra entra logo depois do atual, na frente dos que já estavam na fila.",
+   "fonte": "Regras Abrangentes, 500.7",
+   "narracao": "Regra 500.7: o turno extra criado por último acontece primeiro.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "texto",
+   "cor": "R",
+   "kicker": "A ordem na mesa",
+   "titulo": "Turno do Nexus, depois o do Final Fortune",
+   "sub": "No fim do turno do Final Fortune, você perde o jogo.",
+   "rodape": "Ou seja: o turno que cobra a conta fica para o fim.",
+   "narracao": "Vem o turno do Nexus, depois o do Final Fortune, e você perde.",
+   "arte": "pauta/2027-01-01/tiktok/arte-5.jpg",
+   "credito": "Arte: Final Fortune, D. Alexander Gregory (Mirage)",
+   "segundos": 5.4
+  },
+  {
+   "tipo": "cta",
+   "cor": "U",
+   "kicker": "Chama o Juiz, toda sexta",
+   "titulo": "Você teria jogado nessa ordem?",
+   "destaque": "@fontedemana",
+   "narracao": "Você teria jogado nessa ordem antes de saber disso?",
+   "segundos": 3.9
+  }
+ ],
+ "rostoGravado": true
+}

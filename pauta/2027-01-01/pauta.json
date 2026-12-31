@@ -63,6 +63,34 @@
           "url": "https://fontedemana.com.br/pauta/2027-01-01/booster/capa.jpg"
         }
       ]
+    },
+    {
+      "id": "tiktok",
+      "hora": "11:30",
+      "rede": "TikTok",
+      "titulo": "TikTok: Chama o Juiz #12, dois turnos extras no mesmo turno",
+      "oQue": "Vídeo narrado pronto, com a sua voz e o seu rosto na cena 1, gravados em 27/12, e o acabamento da Picsart (transições, selos e legenda na tela). O mesmo vídeo e a mesma legenda vão também para o Reels das 19:00.",
+      "arquivos": [
+        {
+          "nome": "TikTok narrado (34 s)",
+          "url": "https://fontedemana.com.br/pauta/2027-01-01/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Regra de Commander e Magic: dois turnos extras no mesmo turno, qual vem primeiro?\n\nVocê conjura Nexus of Fate e, em resposta, Final Fortune. A pilha resolve de cima para baixo, então o Final Fortune cria o turno dele primeiro. Só que a regra 500.7 manda jogar primeiro o turno extra criado por último: vem o turno do Nexus e só depois o do Final Fortune, aquele em que você perde no fim.\n\nPrimeira sexta de 2027, primeiro Chama o Juiz do ano.\n\nFontes: Regras Abrangentes (500.7) e rulings do Time Walk e do Final Fortune no Scryfall.\n\nVocê teria jogado nessa ordem antes de saber disso?\n\nMais em fontedemana.com.br\n\n#nexusoffate #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Você teria jogado nessa ordem antes de saber disso? Toda sexta tem Chama o Juiz, com uma regra nova. Mais em fontedemana.com.br"
+        }
+      ],
+      "passos": [
+        "Poste com um som em alta da biblioteca do TikTok, com o volume entre 15% e 20%, para a sua voz ficar na frente.",
+        "A voz é sua: não precisa de rótulo de IA.",
+        "Cole a legenda e fixe o comentário."
+      ]
     }
   ]
 }
