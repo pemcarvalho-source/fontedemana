@@ -2,13 +2,13 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2026-12-31T00:11:39-03:00",
-  "data": "2026-12-31",
+  "gerado": "2027-01-01T00:12:52-03:00",
+  "data": "2027-01-01",
   "postar": [
     {
       "hora": "10:30",
       "rede": "Threads",
-      "peca": "Debate: Top 5 #13 de Réveillon: as mágicas de turno extra mais…"
+      "peca": "Debate: Chama o Juiz #12: dois turnos extras no mesmo turno, qual…"
     },
     {
       "hora": "10:45",
@@ -16,14 +16,19 @@
       "peca": "Responder posts de Magic e Commander de outras contas"
     },
     {
+      "hora": "11:00",
+      "rede": "Reels",
+      "peca": "Extra de Ano Novo: abrindo o Collector Booster de Reality Fracture"
+    },
+    {
       "hora": "11:30",
       "rede": "TikTok",
-      "peca": "Top 5 #13 de Réveillon: as mágicas de turno extra"
+      "peca": "Chama o Juiz #12, dois turnos extras no mesmo turno"
     },
     {
       "hora": "12:00",
       "rede": "Instagram feed",
-      "peca": "Top 5 #13 de Réveillon: as mágicas de turno extra mais jogadas no…"
+      "peca": "Chama o Juiz #12: dois turnos extras no mesmo turno, qual vem…"
     },
     {
       "hora": "12:00",
@@ -31,9 +36,14 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
+      "hora": "13:00",
+      "rede": "TikTok",
+      "peca": "Extra de Ano Novo: abrindo o Collector Booster no TikTok"
+    },
+    {
       "hora": "19:00",
       "rede": "Reels",
-      "peca": "Vídeo original: Top 5 #13 de Réveillon: ano novo, turno novo, as…"
+      "peca": "Vídeo original: Chama o Juiz #12: dois turnos extras no mesmo turno…"
     },
     {
       "hora": "21:30",
