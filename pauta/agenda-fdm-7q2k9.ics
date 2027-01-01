@@ -8,259 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-28-tiktok@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: A remoção instantânea mais jogada de cada cor
-DESCRIPTION:Top 5 #13\, já narrado com as suas gravações de 27/12 e com 
- legenda na tela: Pongify\, Deadly Rollick\, Chaos Warp\, Beast Within e Sw
- ords to Plowshares\, a mais jogada de cada cor no EDHREC.\n\nArquivos:\n- 
- Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-12-28/tikt
- ok/tiktok-narrado.mp4\n\nLegenda:\nRemoção instantânea no Commander: a 
- carta mais jogada de cada cor\, pelo EDHREC. Qual dessas entra nos seus de
- cks?\n\nAzul: Pongify\, em 440 mil decks. R$ 12\,01\nPreto: Deadly Rollick
- \, em 776 mil decks. R$ 159\,66\nVermelho: Chaos Warp\, em 1\,49 milhão d
- e decks. R$ 5\,15\nVerde: Beast Within\, em 1\,65 milhão de decks. R$ 6\,
- 43\nBranco: Swords to Plowshares\, em 2\,96 milhões de decks. R$ 13\,39\n
- \nFaltou alguma? Qual seria a sua número 1?\n\nMenor preço da LigaMagic 
- em 27/12. Valor de mercado não é valor de venda. Fontes: EDHREC e LigaMa
- gic. Mais em fontedemana.com.br\n\n#remocao #commander #mtg\n\nComentário
-  fixado:\nPongify\, Deadly Rollick\, Chaos Warp\, Beast Within ou Swords t
- o Plowshares: qual entra nos seus decks? E qual faltou? Top 5 é a série 
- dos rankings de cartas.\n\nÁudio:\nEstilo: Animado de ranking: eletrônic
- o ou funk instrumental com batida marcada.\nRitmo: Rápido\, uns 115 a 130
-  BPM\nPonto: Um acento na entrada de cada posição.\nVolume: Volume baixo
- \, uns 10% a 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pe
- ssoal pode usar música em alta. Para impulsionar\, use a biblioteca de m
- úsica comercial.\nBusque por: upbeat\, countdown\, energetic beat\n\nPass
- o a passo:\n1. Poste com um som em alta da biblioteca do TikTok\, com volu
- me entre 15% e 20%.\n2. Voz própria não precisa de rótulo de IA.\n3. Fi
- xe o comentário logo depois de postar.\n\nPauta completa: https://fontede
- mana.com.br/pauta/2026-12-28/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-28/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: A remoção instantânea mais jogada de cada cor
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-threads-manha@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Toda mesa tem um #8: o que nunca ataca
-DESCRIPTION:Post de debate do conteúdo original de hoje (Toda mesa tem um)
-  para puxar conversa.\n\nPost:\nJogar sem atacar divide a mesa de Commande
- r.\n\nTem quem ache estratégia: Propaganda na mesa\, cada criatura custa 
- 2 de mana a mais para bater nele\, muralha na frente e espera o momento ce
- rto.\n\nE tem quem ache que trava a partida\, porque o jogo chega no turno
-  15 e ninguém fecha.\n\nNa sua mesa\, quem nunca ataca está jogando cert
- o ou só atrasando todo mundo?\n\nPasso a passo:\n1. Abra o Threads e cole
-  o Post.\n2. Dica: Enquete: Jogando certo / Só atrasando / Depende do pla
- no dele\n3. Toque em Adicionar tópico e escolha MTG.\n4. Publique e respo
- nda quem comentar na primeira hora.\n\nPauta completa: https://fontedemana
- .com.br/pauta/2026-12-28/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-28/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Toda mesa tem um #8: o que nunca ataca
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-threads-conversa@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T134500Z
-DURATION:PT15M
-SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-28/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-28/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-feed@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Toda mesa tem um #8: o que nunca ataca
-DESCRIPTION:Carrossel original de 6 imagens (Toda mesa tem um): Toda mesa t
- em um #8: o que nunca ataca. Feito para salvar e compartilhar.\n\nArquivos
- :\n- Imagem 1 de 6: https://fontedemana.com.br/pauta/2026-12-28/original/c
- arrossel-01.jpg\n- Imagem 2 de 6: https://fontedemana.com.br/pauta/2026-12
- -28/original/carrossel-02.jpg\n- Imagem 3 de 6: https://fontedemana.com.br
- /pauta/2026-12-28/original/carrossel-03.jpg\n- Imagem 4 de 6: https://font
- edemana.com.br/pauta/2026-12-28/original/carrossel-04.jpg\n- Imagem 5 de 6
- : https://fontedemana.com.br/pauta/2026-12-28/original/carrossel-05.jpg\n-
-  Imagem 6 de 6: https://fontedemana.com.br/pauta/2026-12-28/original/carro
- ssel-06.jpg\n\nLegenda:\nCommander tem sempre aquele jogador que nunca ata
- ca. Quem é esse na sua mesa?\n\nToda mesa tem um #8: turno 12\, ele ainda
-  não tirou um ponto de vida de ninguém\, mas também ninguém consegue b
- ater nele. A carta preferida dele é Propaganda: para atacar ele\, cada cr
- iatura custa 2 de mana a mais. E o muro de estimação é Wall of Omens\, 
- um 0/4 que ainda compra carta.\n\nDica de mesa: defender pode\, mas algué
- m precisa fechar o jogo.\n\nPropaganda a partir de US$ 3\,00 (R$ 17\,03) e
-  Wall of Omens a partir de US$ 0\,26 (R$ 1\,48). Valores em reais pela cot
- ação de 24 dez (Banco Central\, PTAX). Fonte: Scryfall. Mais em fontedem
- ana.com.br\n\nVocê é o que nunca ataca ou o que paga o imposto pra bater
-  nele?\n\n#commander #mtg\n\nFonte de Mana is unofficial Fan Content permi
- tted under the Fan Content Policy. Not approved/endorsed by Wizards. Porti
- ons of the materials used are property of Wizards of the Coast. ©Wizards 
- of the Coast LLC.\n\nÁudio:\nEstilo: Animado de ranking: eletrônico ou f
- unk instrumental com batida marcada.\nRitmo: Rápido\, uns 115 a 130 BPM\n
- Ponto: Um acento na entrada de cada posição.\nVolume: Volume baixo\, uns
-  10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música\, só aparece o
-  que a conta profissional pode usar. Se a faixa não aparecer\, use a aba 
- Royalty free.\nBusque por: upbeat\, countdown\, energetic beat\n\nPasso a 
- passo:\n1. No Instagram\, toque em + e escolha Post.\n2. Selecione as 6 im
- agens na ordem\, da 1 à 6.\n3. Toque em Adicionar música e escolha uma e
- m alta que combine com o tema.\n4. Cole a Legenda e publique.\n\nValores e
- m reais pela cotação de 24 dez\, US$ 1 = R$ 5\,6779 (Banco Central\, PTA
- X).\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-28/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-28/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Toda mesa tem um #8: o que nunca ataca
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: O que 
- nunca ataca: estratégia ou enrolação? com Estratégia\, Enrolação e D
- epende do deck.\n3. Publique.\n\nPauta completa: https://fontedemana.com.b
- r/pauta/2026-12-28/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-28/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-stories-tarde@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Arcane Denial no Topdeck do Dia e o stick
- er de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https
- ://fontedemana.com.br/kit/ed84/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambien
- te suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPo
- nto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem co
- brir a voz.\nOnde: Sticker de Música\, só o que a conta profissional pod
- e usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lo
- fi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e post
- e no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o t
- exto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPau
- ta completa: https://fontedemana.com.br/pauta/2026-12-28/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-12-28/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-reels@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261228T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Top 5 #13: a remoção instantânea m
- ais jogada de cada…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 28/tiktok/tiktok-narrado.mp4\n\nLegenda:\nRemoção instantânea no Comman
- der: a carta mais jogada de cada cor\, pelo EDHREC. Qual dessas entra nos 
- seus decks?\n\nAzul: Pongify\, em 440 mil decks. R$ 12\,01\nPreto: Deadly 
- Rollick\, em 776 mil decks. R$ 159\,66\nVermelho: Chaos Warp\, em 1\,49 mi
- lhão de decks. R$ 5\,15\nVerde: Beast Within\, em 1\,65 milhão de decks.
-  R$ 6\,43\nBranco: Swords to Plowshares\, em 2\,96 milhões de decks. R$ 1
- 3\,39\n\nFaltou alguma? Qual seria a sua número 1?\n\nMenor preço da Lig
- aMagic em 27/12. Valor de mercado não é valor de venda. Fontes: EDHREC e
-  LigaMagic. Mais em fontedemana.com.br\n\n#remocao #commander #mtg\n\nFont
- e de Mana is unofficial Fan Content permitted under the Fan Content Policy
- . Not approved/endorsed by Wizards. Portions of the materials used are pro
- perty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário 
- fixado:\nPongify\, Deadly Rollick\, Chaos Warp\, Beast Within ou Swords to
-  Plowshares: qual entra nos seus decks? E qual faltou? Top 5 é a série d
- os rankings de cartas.\n\nÁudio:\nEstilo: Animado de ranking: eletrônico
-  ou funk instrumental com batida marcada.\nRitmo: Rápido\, uns 115 a 130 
- BPM\nPonto: Um acento na entrada de cada posição.\nVolume: Volume baixo\
- , uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Áudio\, aba Royalty free (S
- ound Collection). Música em alta impede impulsionar.\nBusque por: upbeat\
- , countdown\, energetic beat\n\nPasso a passo:\n1. No Instagram\, toque em
-  + e escolha Reel.\n2. Escolha o vídeo baixado daqui\, nunca o salvo do T
- ikTok (o Instagram derruba vídeo com marca d'água).\n3. Em Áudio\, abra
-  a aba Royalty free (Sound Collection) e ponha uma música com volume baix
- o (uns 10%)\, sem cobrir a voz. Não use música em alta: Reel com música
-  licenciada não pode ser impulsionado.\n4. Na capa\, use o primeiro quadr
- o\, o do gancho.\n5. Cole a Legenda e publique.\n6. Fixe o comentário e r
- esponda quem comentar na primeira hora.\n\nPauta completa: https://fontede
- mana.com.br/pauta/2026-12-28/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-28/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Top 5 #13: a remoção instantânea mai
- s jogada de cada…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-28-comentarios@fontedemana.com.br
-DTSTAMP:20261231T213113Z
-DTSTART:20261229T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-28/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-28/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-29-tiktok@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Game Changer: quantos cabem no seu deck
@@ -303,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-trial-reel@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
@@ -333,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-manha@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #15: o que é Game 
@@ -360,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-conversa@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -387,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-feed@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #15: o que é Game C
@@ -437,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -461,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -485,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-reels@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261229T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #15: o que 
@@ -533,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-comentarios@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -555,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -576,7 +325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-tiktok@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: O deck da Grist\, capítulo 1: o plano do deck
@@ -628,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-manha@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: O deck da Grist\, capítulo 1: por que a Gri
@@ -654,7 +403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -681,7 +430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-feed@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: O deck da Grist\, capít
@@ -732,7 +481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -756,7 +505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -780,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-reels@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: O deck da Grist\, capítulo 1: por qu
@@ -834,7 +583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-parceria@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261230T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: desafio do dia
@@ -865,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-comentarios@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -887,7 +636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-tiktok@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #13 de Réveillon: as mágicas de turno extra
@@ -939,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-manha@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #13 de Réveillon: as mágicas de turn
@@ -966,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-conversa@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -993,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-feed@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #13 de Réveillon: as mágicas de turno
@@ -1043,7 +792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1067,7 +816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-tarde@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1091,7 +840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-reels@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20261231T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #13 de Réveillon: ano novo\, t
@@ -1145,7 +894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-comentarios@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20270101T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1167,7 +916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -1192,8 +941,9 @@ DESCRIPTION:Peça extra\; o conteúdo normal do dia continua. O vídeo já
  mentário fixado:\nCollector Booster vale a pena ou é melhor comprar a ca
  rta avulsa? Mais em fontedemana.com.br\n\nPasso a passo:\n1. Só o começo
   tem som (a sua fala). Ponha uma música da aba Royalty free em volume bai
- xo.\n2. Cole a legenda e fixe o comentário.\n\nPauta completa: https://fo
- ntedemana.com.br/pauta/2027-01-01/#fra-booster-reels
+ xo.\n2. Cole a legenda e fixe o comentário.\n\nValores em reais pela cota
+ ção de 31 dez\, US$ 1 = R$ 5\,6768 (Banco Central\, PTAX).\n\nPauta comp
+ leta: https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-reels
 URL:https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-reels
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1204,7 +954,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
@@ -1227,8 +977,9 @@ DESCRIPTION:O mesmo vídeo do Reels das 11h\, com a mesma legenda.\n\nArqui
  ast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nCollector Booster
   vale a pena ou é melhor comprar a carta avulsa? Mais em fontedemana.com.
  br\n\nPasso a passo:\n1. Poste com o áudio original.\n2. Cole a legenda e
-  fixe o comentário.\n\nPauta completa: https://fontedemana.com.br/pauta/2
- 027-01-01/#fra-booster-tiktok
+  fixe o comentário.\n\nValores em reais pela cotação de 31 dez\, US$ 1 
+ = R$ 5\,6768 (Banco Central\, PTAX).\n\nPauta completa: https://fontedeman
+ a.com.br/pauta/2027-01-01/#fra-booster-tiktok
 URL:https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1239,39 +990,258 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-tiktok@fontedemana.com.br
-DTSTAMP:20261231T213113Z
+DTSTAMP:20270101T102058Z
 DTSTART:20270101T143000Z
 DURATION:PT15M
-SUMMARY:11:30 TikTok: TikTok: Chama o Juiz #12\, dois turnos extras no mesm
- o turno
+SUMMARY:11:30 TikTok: Chama o Juiz #12\, dois turnos extras no mesmo turno
 DESCRIPTION:Vídeo narrado pronto\, com a sua voz e o seu rosto na cena 1\,
   gravados em 27/12\, e o acabamento da Picsart (transições\, selos e leg
  enda na tela). O mesmo vídeo e a mesma legenda vão também para o Reels 
- das 19:00.\n\nArquivos:\n- TikTok narrado (34 s): https://fontedemana.com.
- br/pauta/2027-01-01/tiktok/tiktok-narrado.mp4\n\nLegenda:\nRegra de Comman
- der e Magic: dois turnos extras no mesmo turno\, qual vem primeiro?\n\nVoc
- ê conjura Nexus of Fate e\, em resposta\, Final Fortune. A pilha resolve 
- de cima para baixo\, então o Final Fortune cria o turno dele primeiro. S
- ó que a regra 500.7 manda jogar primeiro o turno extra criado por último
- : vem o turno do Nexus e só depois o do Final Fortune\, aquele em que voc
- ê perde no fim.\n\nPrimeira sexta de 2027\, primeiro Chama o Juiz do ano.
- \n\nFontes: Regras Abrangentes (500.7) e rulings do Time Walk e do Final F
- ortune no Scryfall.\n\nVocê teria jogado nessa ordem antes de saber disso
- ?\n\nMais em fontedemana.com.br\n\n#nexusoffate #commander #mtg\n\nFonte d
- e Mana is unofficial Fan Content permitted under the Fan Content Policy. N
- ot approved/endorsed by Wizards. Portions of the materials used are proper
- ty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fix
- ado:\nVocê teria jogado nessa ordem antes de saber disso? Toda sexta tem 
- Chama o Juiz\, com uma regra nova. Mais em fontedemana.com.br\n\nPasso a p
- asso:\n1. Poste com um som em alta da biblioteca do TikTok\, com o volume 
- entre 15% e 20%\, para a sua voz ficar na frente.\n2. A voz é sua: não p
- recisa de rótulo de IA.\n3. Cole a legenda e fixe o comentário.\n\nPauta
-  completa: https://fontedemana.com.br/pauta/2027-01-01/#tiktok
+ das 19:00.\n\nArquivos:\n- Vídeo do TikTok narrado: https://fontedemana.c
+ om.br/pauta/2027-01-01/tiktok/tiktok-narrado.mp4\n\nLegenda:\nRegra de Com
+ mander e Magic: dois turnos extras no mesmo turno\, qual vem primeiro?\n\n
+ Você conjura Nexus of Fate e\, em resposta\, Final Fortune. A pilha resol
+ ve de cima para baixo\, então o Final Fortune cria o turno dele primeiro.
+  Só que a regra 500.7 manda jogar primeiro o turno extra criado por últi
+ mo: vem o turno do Nexus e só depois o do Final Fortune\, aquele em que v
+ ocê perde no fim.\n\nPrimeira sexta de 2027\, primeiro Chama o Juiz do an
+ o.\n\nFontes: Regras Abrangentes (500.7) e rulings do Time Walk e do Final
+  Fortune no Scryfall.\n\nVocê teria jogado nessa ordem antes de saber dis
+ so?\n\nMais em fontedemana.com.br\n\n#nexusoffate #commander #mtg\n\nFonte
+  de Mana is unofficial Fan Content permitted under the Fan Content Policy.
+  Not approved/endorsed by Wizards. Portions of the materials used are prop
+ erty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentário f
+ ixado:\nVocê teria jogado nessa ordem antes de saber disso? Toda sexta te
+ m Chama o Juiz\, com uma regra nova. Mais em fontedemana.com.br\n\nÁudio:
+ \nEstilo: Suspense de quiz: tique-taque\, tensão leve e alívio na revela
+ ção.\nRitmo: Moderado\, uns 90 a 110 BPM\nPonto: Tensão na contagem de 
+ 5 a 1 e acento forte na resposta certa.\nVolume: Volume baixo\, uns 10% a 
+ 20%\, sem cobrir a voz.\nOnde: Biblioteca do TikTok: conta pessoal pode us
+ ar música em alta. Para impulsionar\, use a biblioteca de música comerci
+ al.\nBusque por: suspense\, ticking clock\, quiz\n\nPasso a passo:\n1. Pos
+ te com um som em alta da biblioteca do TikTok\, com o volume entre 15% e 2
+ 0%\, para a sua voz ficar na frente.\n2. A voz é sua: não precisa de ró
+ tulo de IA.\n3. Cole a legenda e fixe o comentário.\n\nPauta completa: ht
+ tps://fontedemana.com.br/pauta/2027-01-01/#tiktok
 URL:https://fontedemana.com.br/pauta/2027-01-01/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TikTok: TikTok: Chama o Juiz #12\, dois turnos extras no mesmo 
- turno
+DESCRIPTION:TikTok: Chama o Juiz #12\, dois turnos extras no mesmo turno
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-threads-manha@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270101T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Chama o Juiz #12: dois turnos extras no mesm
+ o turno\, qual…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Chama o Juiz) par
+ a puxar conversa.\n\nPost:\nRegra 500.7: o turno extra criado por último 
+ é o primeiro que você joga.\n\nNexus of Fate e\, em resposta\, Final For
+ tune. O Final Fortune resolve primeiro\, mas o turno dele fica para o fim\
+ , e é nele que você perde.\n\nTem quem ache justo (a pilha é a pilha) e
+  tem quem ache que turno extra só trava a mesa de Commander.\n\nNa sua me
+ sa\, alguém já emendou dois turnos extras? Foi divertido ou todo mundo f
+ oi pegar água?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2. Di
+ ca: Se der enquete: turno extra no Commander faz parte do jogo ou trava a 
+ mesa?\n3. Toque em Adicionar tópico e escolha MTG.\n4. Publique e respond
+ a quem comentar na primeira hora.\n\nPauta completa: https://fontedemana.c
+ om.br/pauta/2027-01-01/#threads-manha
+URL:https://fontedemana.com.br/pauta/2027-01-01/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Chama o Juiz #12: dois turnos extras no mesmo 
+ turno\, qual…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-threads-conversa@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270101T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2027-01-01/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2027-01-01/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-feed@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270101T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Chama o Juiz #12: dois turnos extras no mesmo
+  turno\, qual vem…
+DESCRIPTION:Carrossel original de 6 imagens (Chama o Juiz): Chama o Juiz #1
+ 2: dois turnos extras no mesmo turno\, qual vem primeiro?. Feito para salv
+ ar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://fontedemana.com.
+ br/pauta/2027-01-01/original/carrossel-01.jpg\n- Imagem 2 de 6: https://fo
+ ntedemana.com.br/pauta/2027-01-01/original/carrossel-02.jpg\n- Imagem 3 de
+  6: https://fontedemana.com.br/pauta/2027-01-01/original/carrossel-03.jpg\
+ n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2027-01-01/original/car
+ rossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br/pauta/2027-01-0
+ 1/original/carrossel-05.jpg\n- Imagem 6 de 6: https://fontedemana.com.br/p
+ auta/2027-01-01/original/carrossel-06.jpg\n\nLegenda:\nRegra de Commander 
+ e Magic: dois turnos extras no mesmo turno\, qual vem primeiro?\n\nNexus o
+ f Fate e\, em resposta\, Final Fortune. A pilha resolve de cima para baixo
+ \, mas a regra 500.7 manda jogar primeiro o turno extra criado por último
+ . Arraste para ver a resposta e o erro que quase toda mesa comete.\n\nPrim
+ eira sexta de 2027\, primeiro Chama o Juiz do ano.\n\nFontes: Regras Abran
+ gentes (500.7) e rulings do Time Walk e do Final Fortune no Scryfall.\n\nM
+ ais em fontedemana.com.br\n\nVocê teria acertado de primeira?\n\n#nexusof
+ fate #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted 
+ under the Fan Content Policy. Not approved/endorsed by Wizards. Portions o
+ f the materials used are property of Wizards of the Coast. ©Wizards of th
+ e Coast LLC.\n\nÁudio:\nEstilo: Suspense de quiz: tique-taque\, tensão l
+ eve e alívio na revelação.\nRitmo: Moderado\, uns 90 a 110 BPM\nPonto: 
+ Tensão na contagem de 5 a 1 e acento forte na resposta certa.\nVolume: Vo
+ lume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Em Adicionar música
+ \, só aparece o que a conta profissional pode usar. Se a faixa não apare
+ cer\, use a aba Royalty free.\nBusque por: suspense\, ticking clock\, quiz
+ \n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Post.\n2. Selec
+ ione as 6 imagens na ordem\, da 1 à 6.\n3. Toque em Adicionar música e e
+ scolha uma em alta que combine com o tema.\n4. Cole a Legenda e publique.\
+ n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-01/#feed
+URL:https://fontedemana.com.br/pauta/2027-01-01/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Chama o Juiz #12: dois turnos extras no mesmo t
+ urno\, qual vem…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270101T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Turno 
+ extra no Commander: com Faz parte do jogo e Trava a mesa.\n3. Publique.\n\
+ nPauta completa: https://fontedemana.com.br/pauta/2027-01-01/#stories-meio
+ -dia
+URL:https://fontedemana.com.br/pauta/2027-01-01/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-stories-tarde@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270101T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Temporal Mastery no Topdeck do Dia e o st
+ icker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: ht
+ tps://fontedemana.com.br/kit/ed88/carrossel-03.jpg\n\nÁudio:\nEstilo: Amb
+ iente suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\
+ nPonto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem
+  cobrir a voz.\nOnde: Sticker de Música\, só o que a conta profissional 
+ pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por:
+  lofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e p
+ oste no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com 
+ o texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\n
+ Pauta completa: https://fontedemana.com.br/pauta/2027-01-01/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2027-01-01/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-reels@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270101T220000Z
+DURATION:PT15M
+SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #12: dois turnos extras 
+ no mesmo turno…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2027-01-
+ 01/tiktok/tiktok-narrado.mp4\n\nLegenda:\nRegra de Commander e Magic: dois
+  turnos extras no mesmo turno\, qual vem primeiro?\n\nVocê conjura Nexus 
+ of Fate e\, em resposta\, Final Fortune. A pilha resolve de cima para baix
+ o\, então o Final Fortune cria o turno dele primeiro. Só que a regra 500
+ .7 manda jogar primeiro o turno extra criado por último: vem o turno do N
+ exus e só depois o do Final Fortune\, aquele em que você perde no fim.\n
+ \nPrimeira sexta de 2027\, primeiro Chama o Juiz do ano.\n\nFontes: Regras
+  Abrangentes (500.7) e rulings do Time Walk e do Final Fortune no Scryfall
+ .\n\nVocê teria jogado nessa ordem antes de saber disso?\n\nMais em fonte
+ demana.com.br\n\n#nexusoffate #commander #mtg\n\nFonte de Mana is unoffici
+ al Fan Content permitted under the Fan Content Policy. Not approved/endors
+ ed by Wizards. Portions of the materials used are property of Wizards of t
+ he Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nVocê teria 
+ jogado nessa ordem antes de saber disso? Toda sexta tem Chama o Juiz\, com
+  uma regra nova. Mais em fontedemana.com.br\n\nÁudio:\nEstilo: Suspense d
+ e quiz: tique-taque\, tensão leve e alívio na revelação.\nRitmo: Moder
+ ado\, uns 90 a 110 BPM\nPonto: Tensão na contagem de 5 a 1 e acento forte
+  na resposta certa.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a v
+ oz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música em alt
+ a impede impulsionar.\nBusque por: suspense\, ticking clock\, quiz\n\nPass
+ o a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Escolha o ví
+ deo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba vídeo co
+ m marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound Collectio
+ n) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a voz. Não
+  use música em alta: Reel com música licenciada não pode ser impulsiona
+ do.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a Legenda 
+ e publique.\n6. Fixe o comentário e responda quem comentar na primeira ho
+ ra.\n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-01/#reels
+URL:https://fontedemana.com.br/pauta/2027-01-01/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Chama o Juiz #12: dois turnos extras no
+  mesmo turno…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-01-comentarios@fontedemana.com.br
+DTSTAMP:20270101T102058Z
+DTSTART:20270102T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2027-01-01/#comentarios
+URL:https://fontedemana.com.br/pauta/2027-01-01/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
