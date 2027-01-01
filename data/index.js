@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Temporal Mastery",
   "Final Fortune",
   "Expropriate",
   "Time Warp",
@@ -86,6 +87,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 88,
+   "date": "2027-01-01",
+   "dateLabel": "Sexta-feira, 1º de janeiro de 2027",
+   "head": "Dia calmo no Multiverso",
+   "biome": "W"
+  },
   {
    "n": 87,
    "date": "2026-12-31",
@@ -295,13 +303,6 @@ window.MANA_POOL_INDEX = {
    "dateLabel": "Quarta-feira, 2 de dezembro de 2026",
    "head": "Secret Lair do Doctor Doom chega em 16 de dezembro",
    "biome": "A"
-  },
-  {
-   "n": 57,
-   "date": "2026-12-01",
-   "dateLabel": "Terça-feira, 1 de dezembro de 2026",
-   "head": "Commander fica fora do ban e ganha anúncio próprio em 14 de dezembro",
-   "biome": "U"
   }
  ]
 };
