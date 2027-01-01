@@ -1,0 +1,100 @@
+{
+ "n": 88,
+ "data": "1 jan",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Ano novo, turno novo",
+   "sub": "Nada novo confirmado no Commander na virada. O primeiro Topdeck do ano é <b>Temporal Mastery</b>: turno extra por duas manas no milagre. US$ 4,82 (R$ 27,36).",
+   "credito": "Arte: Dawn of Hope, Sung Choi"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "G", "html": "<b>4 jan</b>: começa a história oficial de <i>Nauctis: The Sunken Realm</i>."},
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,84) em lacrado."},
+     {"cor": "G", "html": "<b>29 jan a 4 fev</b>: pré-lançamento de <i>Nauctis</i> nas lojas."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis</i> chega às lojas, com quatro precons de Commander."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 31 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Temporal Mastery",
+   "habilidades": [
+    {"rotulo": "Turno extra", "texto": "Você joga um turno inteiro logo depois deste. Depois ela vai para o exílio."},
+    {"rotulo": "Milagre por 2 manas", "texto": "Custa sete, mas sai por duas se for a primeira carta que você compra no turno."},
+    {"rotulo": "Vale no turno dos outros", "texto": "Comprou no turno do oponente com Rhystic Study? Dá para conjurar ali mesmo."}
+   ],
+   "extra": "Mítica de Avacyn Restored, de 2012. Em <b>65,7 mil decks</b> no EDHREC. US$ 4,82 (R$ 27,36) no Scryfall. Reais: PTAX de 31 dez",
+   "credito": "Ilustração de Franz Vohwinkel"
+  },
+  "ban": {
+   "numero": "66",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "G", "data": "4 jan", "texto": "Começa a história de Nauctis"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "29 jan", "texto": "Começa o pré de Nauctis"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {"titulo": "Ano novo, turno novo", "pilulas": ["Sem fato novo", "1º de janeiro", "Temporal Mastery"]},
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "4 jan: começa a história oficial de Nauctis.",
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Temporal Mastery</b> dá um turno extra.",
+    "Comprada como primeira carta do turno, sai por duas manas.",
+    "Está em 65,7 mil decks e custa US$ 4,82."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para começar 2027: ano novo, turno novo. O primeiro Topdeck do ano é Temporal Mastery.\n\nNada novo confirmado no Commander na virada, então a edição traz a agenda e a carta do dia. Temporal Mastery é um feitiço azul que dá um turno extra. Pelo custo normal são sete manas, mas ela tem milagre: se for a primeira carta que você compra no turno, você revela e conjura por duas.\n\nO truque é arrumar o topo do grimório. Sensei's Divining Top, Scroll Rack e Brainstorm colocam a carta lá em cima, e Yuriko, Aminatou e Narset são os comandantes que mais a jogam no EDHREC. O milagre vale até no turno do oponente, comprando com Rhystic Study ou Mystic Remora. Com God-Eternal Kefnet e Scroll Rack, vira turnos infinitos no Commander Spellbook.\n\nMítica desde Avacyn Restored, de 2012. Sai por US$ 4,82 (R$ 27,36) no Scryfall e está em 65,7 mil decks no EDHREC.\n\nNa agenda: em 4 de janeiro começa a história de Nauctis, em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, de 29 de janeiro a 4 de fevereiro tem o pré, e em 5 de fevereiro a coleção chega às lojas.\n\nQual é a primeira mudança que você quer fazer no seu deck em 2027?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Dawn of Hope, Sung Choi. Topdeck: Temporal Mastery, Franz Vohwinkel.\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX).\n\n#temporalmastery #commander #mtg",
+  "legendaVideo": "Commander sem fato novo confirmado na virada, então o primeiro Topdeck do ano traz Temporal Mastery: turno extra por duas manas quando vem no topdeck, por US$ 4,82 (R$ 27,36) no Scryfall.\n\nEstá em 65,7 mil decks no EDHREC.\n\nNa sua mesa, qual foi o topdeck mais milagroso que você já viu?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX).\n\n#temporalmastery #commander #mtg",
+  "threadsPost": "Temporal Mastery está em 65,7 mil decks no EDHREC e custa US$ 4,82 (R$ 27,36) no Scryfall. Pelo custo normal são sete manas para um turno extra. Mas se ela for a primeira carta que você compra no turno, sai por duas, até no turno do oponente. Sem notícia nova de Commander na virada, é o primeiro Topdeck de 2027. Qual foi seu topdeck mais milagroso? fontedemana.com.br\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Primeiro dia de 2027 sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Na agenda entrou uma data: na segunda, 4 de janeiro, começa a história oficial de Nauctis: The Sunken Realm. O pré vai de 29 de janeiro a 4 de fevereiro, e a coleção chega às lojas em 5 de fevereiro.",
+   "No Topdeck, ano novo, turno novo: Temporal Mastery. Turno extra por sete manas, ou por duas no milagre, quando ela é a primeira carta comprada no turno. Comprou outra antes, perdeu a chance.",
+   "Mítica de Avacyn Restored, de 2012. Sai por US$ 4,82 (R$ 27,36) no Scryfall e está em 65,7 mil decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Turno extra no Commander divide a mesa: tem quem ame e quem tire do deck. Temporal Mastery está em 65,7 mil decks e sai por duas manas no milagre. Qual é a primeira mudança que você vai fazer no seu deck em 2027?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Primeiro dia do ano sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Qual é a primeira mudança no seu deck em 2027?",
+  "enquete": {
+   "pergunta": "Turno extra no seu deck de Commander:",
+   "opcoes": ["Jogo sempre", "Tiro do deck"]
+  }
+ }
+}
