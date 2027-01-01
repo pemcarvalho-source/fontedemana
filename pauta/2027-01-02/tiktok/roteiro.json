@@ -1,0 +1,55 @@
+{
+ "data": "2027-01-02",
+ "pilar": "vitrine",
+ "tema": "Vitrine: a Deckbox Viper Showcase 100+ Turquesa e Rosa, por fora e por dentro",
+ "item": null,
+ "arte": "pauta/2027-01-02/tiktok/arte.jpg",
+ "carta": "pauta/2027-01-02/tiktok/carta.jpg",
+ "credito": "Arte: Rootha, Mercurial Artist, Chris Rahn",
+ "fx": null,
+ "legenda": "Deck box de Commander com vitrine para o comandante: você escolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e Rosa, da @viperacessorios. Comprei na @jogujogo. Tem uma vitrine na frente para deixar o comandante à mostra e vem com um top loader para proteger a carta. Coloquei o meu deck do Prismari, com double sleeve, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedemana.com.br\n\nE você, olha primeiro a cor ou o que a caixa faz?\n\n#deckbox #commander #mtg",
+ "comentario": "Cor ou função: o que pesa mais quando você escolhe um deck box? Vitrine de acessórios é a série das coisas que eu uso de verdade na mesa.",
+ "cenas": [
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "chip": "Vitrine",
+   "kicker": "Deck box da Viper",
+   "titulo": "Com vitrine para o comandante",
+   "sub": "Deckbox Viper Showcase 100+ Turquesa e Rosa",
+   "narracao": "Esse deck box da Viper tem vitrine para o comandante.",
+   "gravar": "Com a caixa da Viper na mão, olhando para a câmera, mostra a embalagem e a vitrine da frente.",
+   "segundos": 4.3
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "Turquesa e rosa",
+   "titulo": "Vem até um top loader",
+   "sub": "Para proteger o comandante que vai na vitrine",
+   "narracao": "Turquesa e rosa, e vem até um top loader para o comandante.",
+   "gravar": "Mostra a caixa nas duas cores e depois o top loader que vem junto, levantando para a câmera.",
+   "segundos": 5
+  },
+  {
+   "tipo": "rosto",
+   "cor": "G",
+   "kicker": "Teste com o Prismari",
+   "titulo": "Cabe com folga, até com double sleeve",
+   "sub": "E a Rootha foi para a vitrine",
+   "narracao": "O deck do Prismari entra com folga, até com double sleeve.",
+   "gravar": "Põe o deck com double sleeve dentro da caixa, mostra a folga e encaixa a Rootha na vitrine.",
+   "segundos": 4.7
+  },
+  {
+   "tipo": "cta",
+   "cor": "M",
+   "kicker": "E você?",
+   "titulo": "Cor ou função?",
+   "destaque": "@fontedemana",
+   "narracao": "Você escolhe deckbox pela cor ou pela função?",
+   "segundos": 3.6
+  }
+ ],
+ "rostoGravado": true
+}

@@ -1,0 +1,30 @@
+{
+  "data": "2027-01-02",
+  "pilar": "vitrine",
+  "item": null,
+  "tema": "Vitrine: a Deckbox Viper Showcase 100+ Turquesa e Rosa, por fora e por dentro",
+  "cartas": ["Rootha, Mercurial Artist"],
+  "fx": null,
+  "carrossel": {
+    "capa": {"cor": "G", "chip": "Vitrine", "kicker": "Deck box de Commander", "titulo": "O comandante fica <b>à mostra</b>", "sub": "A Deckbox Viper Showcase 100+ Turquesa e Rosa por fora e por dentro, com o meu deck do Prismari.",
+             "arte": "pauta/2027-01-02/original/carta-1.jpg", "credito": "Foto: Fonte de Mana"},
+    "cartoes": [
+      {"cor": "G", "titulo": "A vitrine", "carta": "pauta/2027-01-02/original/carta-1.jpg", "cheia": true,
+       "itens": [{"cor": "G", "html": "Na frente, uma janela para o <b>comandante</b>."}, {"cor": "G", "html": "Aqui foi a <b>Rootha</b>, do meu deck do Prismari."}],
+       "fonte": "Foto: Fonte de Mana"},
+      {"cor": "M", "titulo": "Turquesa e rosa", "carta": "pauta/2027-01-02/original/carta-2.jpg", "cheia": true,
+       "itens": [{"cor": "M", "html": "As cores estão no nome: <b>turquesa e rosa</b>."}, {"cor": "M", "html": "É a Showcase <b>100+</b>, da Viper."}],
+       "fonte": "Foto: Fonte de Mana"},
+      {"cor": "U", "titulo": "Top loader junto", "carta": "pauta/2027-01-02/original/carta-3.jpg", "cheia": true,
+       "itens": [{"cor": "U", "html": "Vem um <b>top loader</b> na caixa."}, {"cor": "U", "html": "O comandante vai protegido para a vitrine."}],
+       "fonte": "Foto: Fonte de Mana"},
+      {"cor": "A", "titulo": "Double sleeve cabe", "carta": "pauta/2027-01-02/original/carta-4.jpg", "cheia": true,
+       "itens": [{"cor": "A", "html": "O deck com <b>double sleeve</b> entrou com folga."}, {"cor": "A", "html": "Ainda sobrou espaço dentro da caixa."}],
+       "fonte": "Foto: Fonte de Mana"}
+    ],
+    "cta": {"pergunta": "Você escolhe deck box pela <b>cor</b> ou pela <b>função</b>?", "quando": "Na hora de comprar a próxima", "salvar": "Salve para lembrar o que olhar na próxima deck box"}
+  },
+  "legenda": "Deck box de Commander com vitrine para o comandante: você escolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e Rosa, da @viperacessorios. Comprei na @jogujogo, não é publi.\n\nO que ela tem:\nUma vitrine na frente para deixar o comandante à mostra. No meu caso, a Rootha.\nUm top loader junto, para a carta ir protegida para a vitrine.\nEspaço: o meu deck do Prismari, com double sleeve, entrou com folga.\n\nVitrine de acessórios é a série das coisas que eu uso de verdade na mesa. Mais na fontedemana.com.br\n\nE na sua mesa, o que pesa mais: a cor da caixa ou o que ela faz?\n\n#deckbox #commander #mtg",
+  "threads": {"texto": "Deck box bonita ou deck box prática?\n\nComprei uma com vitrine na frente para o comandante, a Viper Showcase 100+ turquesa e rosa. O meu deck do Prismari, com double sleeve, coube com folga, e a Rootha ficou à mostra.\n\nTem gente que escolhe pela cor e pelo visual na mesa. Tem gente que só quer que o deck caiba sem aperto.\n\nNa sua mesa, o que pesa mais na hora de escolher a deck box: a cor ou a função?", "obs": "Se quiser enquete: Cor e visual, Função."},
+  "enquete": {"pergunta": "Deck box: você escolhe pela cor ou pela função?", "opcoes": ["Cor e visual", "Função"]}
+}

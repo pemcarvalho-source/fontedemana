@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-29-tiktok@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Game Changer: quantos cabem no seu deck
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-trial-reel@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
@@ -82,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #15: o que é Game 
@@ -109,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -136,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-feed@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #15: o que é Game C
@@ -186,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -210,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -234,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-reels@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261229T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #15: o que 
@@ -282,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-comentarios@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -325,7 +325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-tiktok@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: O deck da Grist\, capítulo 1: o plano do deck
@@ -377,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: O deck da Grist\, capítulo 1: por que a Gri
@@ -403,7 +403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -430,7 +430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-feed@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: O deck da Grist\, capít
@@ -481,7 +481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -505,7 +505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -529,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-reels@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: O deck da Grist\, capítulo 1: por qu
@@ -583,7 +583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-parceria@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261230T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: desafio do dia
@@ -614,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-comentarios@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -636,7 +636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-tiktok@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #13 de Réveillon: as mágicas de turno extra
@@ -688,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #13 de Réveillon: as mágicas de turn
@@ -715,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -742,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-feed@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #13 de Réveillon: as mágicas de turno
@@ -792,7 +792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -816,7 +816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -840,7 +840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-reels@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20261231T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #13 de Réveillon: ano novo\, t
@@ -894,7 +894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-comentarios@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -916,7 +916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -961,7 +961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
@@ -1004,7 +1004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-tiktok@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Chama o Juiz #12\, dois turnos extras no mesmo turno
@@ -1046,7 +1046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #12: dois turnos extras no mesm
@@ -1073,7 +1073,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1100,7 +1100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-feed@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #12: dois turnos extras no mesmo
@@ -1145,7 +1145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1169,7 +1169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1193,7 +1193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-reels@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270101T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #12: dois turnos extras 
@@ -1239,7 +1239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-comentarios@fontedemana.com.br
-DTSTAMP:20270101T135832Z
+DTSTAMP:20270101T213228Z
 DTSTART:20270102T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1256,6 +1256,70 @@ URL:https://fontedemana.com.br/pauta/2027-01-01/#comentarios
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-tiktok@fontedemana.com.br
+DTSTAMP:20270101T213228Z
+DTSTART:20270102T143000Z
+DURATION:PT15M
+SUMMARY:11:30 TikTok: Postar o TikTok: a deck box da Viper com vitrine
+DESCRIPTION:Vitrine de acessórios com você na tela: a Deckbox Viper Showc
+ ase 100+ Turquesa e Rosa\, a vitrine com a Rootha\, o top loader e o deck 
+ do Prismari com double sleeve. Vídeo já narrado com a sua gravação de 
+ 27/12\, com legendas e transições.\n\nArquivos:\n- TikTok narrado (36 s)
+ : https://fontedemana.com.br/pauta/2027-01-02/tiktok/tiktok-narrado.mp4\n\
+ nLegenda:\nDeck box de Commander com vitrine para o comandante: você esco
+ lhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 1
+ 00+ Turquesa e Rosa\, da @viperacessorios. Comprei na @jogujogo. Tem uma v
+ itrine na frente para deixar o comandante à mostra e vem com um top loade
+ r para proteger a carta. Coloquei o meu deck do Prismari\, com double slee
+ ve\, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedemana
+ .com.br\n\nE você\, olha primeiro a cor ou o que a caixa faz?\n\n#deckbox
+  #commander #mtg\n\nComentário fixado:\nCor ou função: o que pesa mais 
+ quando você escolhe um deck box? Vitrine de acessórios é a série das c
+ oisas que eu uso de verdade na mesa.\n\nPasso a passo:\n1. Baixe o vídeo 
+ narrado pelo botão desta página.\n2. No TikTok\, ponha um som em alta da
+  biblioteca com volume entre 15% e 20%\, para a sua voz ficar na frente.\n
+ 3. Cole a legenda. A voz é sua\, não precisa de rótulo de IA.\n4. Depoi
+ s de postar\, fixe o comentário.\n\nPauta completa: https://fontedemana.c
+ om.br/pauta/2027-01-02/#tiktok
+URL:https://fontedemana.com.br/pauta/2027-01-02/#tiktok
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok: Postar o TikTok: a deck box da Viper com vitrine
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-trial-reel@fontedemana.com.br
+DTSTAMP:20270101T213228Z
+DTSTART:20270102T233000Z
+DURATION:PT15M
+SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
+DESCRIPTION:Improviso com a Surge to Victory\, a carta que quase ninguém j
+ oga e que já te ajudou a ganhar mesas. Você gravou em 27/12\; o vídeo j
+ á está juntado\, com as pausas longas tiradas (66 s).\n\nArquivos:\n- Tr
+ ial Reel Surge to Victory (66 s): https://fontedemana.com.br/pauta/2027-01
+ -02/trial/trial-02jan.mp4\n\nLegenda:\nSurge to Victory: a carta de Comman
+ der que quase ninguém joga e que já me ganhou mesas.\n\nEla exila uma m
+ ágica instantânea ou feitiço do seu cemitério\, dá +X/+0 para as suas
+  criaturas (X é o valor de mana da carta exilada) e\, a cada criatura sua
+  que causa dano de combate a um jogador\, você conjura uma cópia de gra
+ ça. Com a Magma Opus exilada\, foi +8/+0 em todo mundo e uma Magma Opus p
+ or criatura que acertou.\n\nVocê já jogou com a Surge to Victory ou nunc
+ a tinha ouvido falar nela?\n\n#surgetovictory #commander #mtg\n\nPasso a p
+ asso:\n1. Baixe o vídeo pelo botão desta página.\n2. No Instagram\, cri
+ e o Reel e ligue a opção Trial\, para só quem não te segue ver.\n3. M
+ úsica só da aba Royalty free\, baixinha por baixo da sua voz.\n4. Cole a
+  legenda curta e poste às 20:30.\n5. Não compartilhe no perfil antes de 
+ 72 horas.\n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-02/#
+ trial-reel
+URL:https://fontedemana.com.br/pauta/2027-01-02/#trial-reel
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Trial Reel: postar hoje (já gravado)
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
