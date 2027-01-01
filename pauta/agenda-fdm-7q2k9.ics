@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fdm-2026-12-29-tiktok@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Game Changer: quantos cabem no seu deck
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-trial-reel@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
@@ -82,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Dicionário do Commander #15: o que é Game 
@@ -109,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -136,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-feed@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Dicionário do Commander #15: o que é Game C
@@ -186,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -210,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -234,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-reels@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261229T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #15: o que 
@@ -282,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-29-comentarios@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -325,7 +325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-tiktok@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: O deck da Grist\, capítulo 1: o plano do deck
@@ -377,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: O deck da Grist\, capítulo 1: por que a Gri
@@ -403,7 +403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -430,7 +430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-feed@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: O deck da Grist\, capít
@@ -481,7 +481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -505,7 +505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -529,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-reels@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: O deck da Grist\, capítulo 1: por qu
@@ -583,7 +583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-parceria@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261230T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: desafio do dia
@@ -614,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-comentarios@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -636,7 +636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-tiktok@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #13 de Réveillon: as mágicas de turno extra
@@ -688,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #13 de Réveillon: as mágicas de turn
@@ -715,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -742,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-feed@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #13 de Réveillon: as mágicas de turno
@@ -792,7 +792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -816,7 +816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -840,7 +840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-reels@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20261231T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #13 de Réveillon: ano novo\, t
@@ -894,7 +894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-comentarios@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -916,7 +916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -927,23 +927,30 @@ DESCRIPTION:Peça extra\; o conteúdo normal do dia continua. O vídeo já
  Reality Fracture (46 s): https://fontedemana.com.br/pauta/2027-01-01/boost
  er/booster-reality-fracture.mp4\n- Capa: https://fontedemana.com.br/pauta/
  2027-01-01/booster/capa.jpg\n\nLegenda:\nPrimeiro booster de 2027: abri o 
- Collector Booster de Reality Fracture que eu comprei na LigaFest e somei c
- arta por carta. As 15 dão R$ 216\,80\, e eu paguei R$ 170: saiu R$ 46\,80
-  no lucro.\n\nAs três que pagaram o pacote sozinhas (R$ 175\,19):\nSamut\
- , Tyrant of Naktamun: R$ 81\,76\nHall of Echoes: R$ 63\,95\nAvatar of Burg
- eoning Echoes: R$ 29\,48\n\nCollector Booster vale a pena? Qual você comp
- raria?\n\nCartas pelo preço médio da LigaMagic em 26/12/2026\, na versã
- o que veio\; booster pelo valor que paguei. Valor de mercado não é valor
-  de venda.\n\nMais no fontedemana.com.br\n\n#realityfracture #commander #m
- tg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Cont
- ent Policy. Not approved/endorsed by Wizards. Portions of the materials us
- ed are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nCo
- mentário fixado:\nCollector Booster vale a pena ou é melhor comprar a ca
- rta avulsa? Mais em fontedemana.com.br\n\nPasso a passo:\n1. Só o começo
-  tem som (a sua fala). Ponha uma música da aba Royalty free em volume bai
- xo.\n2. Cole a legenda e fixe o comentário.\n\nValores em reais pela cota
- ção de 31 dez\, US$ 1 = R$ 5\,6768 (Banco Central\, PTAX).\n\nPauta comp
- leta: https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-reels
+ Collector Booster de Reality Fracture\, a coleção que fecha o arco do Ja
+ ce\, que eu comprei na LigaFest. Vieram três cartas que eu quero ver na m
+ esa de Commander.\n\nSamut\, Tyrant of Naktamun: por 2 manas\, suas mágic
+ as instantâneas e feitiços ganham split second. Enquanto estão na pilha
+ \, ninguém responde: nada de contramágica\, nada de habilidade em respos
+ ta.\n\nHall of Echoes: um terreno que\, por 5 manas\, vira cópia de uma c
+ riatura sua até o fim do turno\, e nesse turno a regra de lendas não val
+ e pra você. Dá pra ter dois comandantes iguais em campo.\n\nAvatar of Bu
+ rgeoning Echoes: a mítica verde e azul. Cada terreno que entra do seu lad
+ o põe lealdade numa ficha de Jace (e cria a ficha se você não tiver)\, 
+ e seus planeswalkers ganham um −10 que enche uma criatura de marcadores 
+ +1/+1\, um por terreno seu.\n\nE o pacote se pagou: as 15 somaram R$ 216\,
+ 80\, e eu paguei R$ 170.\n\nQual dessas três você colocaria no seu deck?
+ \n\nCartas pelo preço médio da LigaMagic em 26/12/2026\, na versão que 
+ veio\; booster pelo valor que paguei. Valor de mercado não é valor de ve
+ nda.\n\nMais no fontedemana.com.br\n\n#realityfracture #commander #mtg\n\n
+ Fonte de Mana is unofficial Fan Content permitted under the Fan Content Po
+ licy. Not approved/endorsed by Wizards. Portions of the materials used are
+  property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nComentá
+ rio fixado:\nCollector Booster vale a pena ou é melhor comprar a carta av
+ ulsa? Mais em fontedemana.com.br\n\nPasso a passo:\n1. Só o começo tem s
+ om (a sua fala). Ponha uma música da aba Royalty free em volume baixo.\n2
+ . Cole a legenda e fixe o comentário.\n\nPauta completa: https://fontedem
+ ana.com.br/pauta/2027-01-01/#fra-booster-reels
 URL:https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-reels
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -954,7 +961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
@@ -964,22 +971,29 @@ DESCRIPTION:O mesmo vídeo do Reels das 11h\, com a mesma legenda.\n\nArqui
  tedemana.com.br/pauta/2027-01-01/booster/booster-reality-fracture.mp4\n- C
  apa: https://fontedemana.com.br/pauta/2027-01-01/booster/capa.jpg\n\nLegen
  da:\nPrimeiro booster de 2027: abri o Collector Booster de Reality Fractur
- e que eu comprei na LigaFest e somei carta por carta. As 15 dão R$ 216\,8
- 0\, e eu paguei R$ 170: saiu R$ 46\,80 no lucro.\n\nAs três que pagaram o
-  pacote sozinhas (R$ 175\,19):\nSamut\, Tyrant of Naktamun: R$ 81\,76\nHal
- l of Echoes: R$ 63\,95\nAvatar of Burgeoning Echoes: R$ 29\,48\n\nCollecto
- r Booster vale a pena? Qual você compraria?\n\nCartas pelo preço médio 
- da LigaMagic em 26/12/2026\, na versão que veio\; booster pelo valor que 
- paguei. Valor de mercado não é valor de venda.\n\nMais no fontedemana.co
- m.br\n\n#realityfracture #commander #mtg\n\nFonte de Mana is unofficial Fa
- n Content permitted under the Fan Content Policy. Not approved/endorsed by
-  Wizards. Portions of the materials used are property of Wizards of the Co
- ast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nCollector Booster
-  vale a pena ou é melhor comprar a carta avulsa? Mais em fontedemana.com.
- br\n\nPasso a passo:\n1. Poste com o áudio original.\n2. Cole a legenda e
-  fixe o comentário.\n\nValores em reais pela cotação de 31 dez\, US$ 1 
- = R$ 5\,6768 (Banco Central\, PTAX).\n\nPauta completa: https://fontedeman
- a.com.br/pauta/2027-01-01/#fra-booster-tiktok
+ e\, a coleção que fecha o arco do Jace\, que eu comprei na LigaFest. Vie
+ ram três cartas que eu quero ver na mesa de Commander.\n\nSamut\, Tyrant 
+ of Naktamun: por 2 manas\, suas mágicas instantâneas e feitiços ganham 
+ split second. Enquanto estão na pilha\, ninguém responde: nada de contra
+ mágica\, nada de habilidade em resposta.\n\nHall of Echoes: um terreno qu
+ e\, por 5 manas\, vira cópia de uma criatura sua até o fim do turno\, e 
+ nesse turno a regra de lendas não vale pra você. Dá pra ter dois comand
+ antes iguais em campo.\n\nAvatar of Burgeoning Echoes: a mítica verde e a
+ zul. Cada terreno que entra do seu lado põe lealdade numa ficha de Jace (
+ e cria a ficha se você não tiver)\, e seus planeswalkers ganham um −10
+  que enche uma criatura de marcadores +1/+1\, um por terreno seu.\n\nE o p
+ acote se pagou: as 15 somaram R$ 216\,80\, e eu paguei R$ 170.\n\nQual des
+ sas três você colocaria no seu deck?\n\nCartas pelo preço médio da Lig
+ aMagic em 26/12/2026\, na versão que veio\; booster pelo valor que paguei
+ . Valor de mercado não é valor de venda.\n\nMais no fontedemana.com.br\n
+ \n#realityfracture #commander #mtg\n\nFonte de Mana is unofficial Fan Cont
+ ent permitted under the Fan Content Policy. Not approved/endorsed by Wizar
+ ds. Portions of the materials used are property of Wizards of the Coast. 
+ ©Wizards of the Coast LLC.\n\nComentário fixado:\nCollector Booster vale
+  a pena ou é melhor comprar a carta avulsa? Mais em fontedemana.com.br\n\
+ nPasso a passo:\n1. Poste com o áudio original.\n2. Cole a legenda e fixe
+  o comentário.\n\nPauta completa: https://fontedemana.com.br/pauta/2027-0
+ 1-01/#fra-booster-tiktok
 URL:https://fontedemana.com.br/pauta/2027-01-01/#fra-booster-tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -990,7 +1004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-tiktok@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Chama o Juiz #12\, dois turnos extras no mesmo turno
@@ -1032,7 +1046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #12: dois turnos extras no mesm
@@ -1059,7 +1073,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1086,7 +1100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-feed@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #12: dois turnos extras no mesmo
@@ -1131,7 +1145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1155,7 +1169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1179,7 +1193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-reels@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270101T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #12: dois turnos extras 
@@ -1225,7 +1239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-comentarios@fontedemana.com.br
-DTSTAMP:20270101T102058Z
+DTSTAMP:20270101T135832Z
 DTSTART:20270102T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
