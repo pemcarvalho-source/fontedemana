@@ -1,0 +1,100 @@
+{
+ "n": 89,
+ "data": "2 jan",
+ "carrossel": {
+  "capa": {
+   "cor": "M",
+   "titulo": "Sábado calmo, olho no topo",
+   "sub": "Nada novo confirmado no Commander hoje. O Topdeck é <b>Sylvan Library</b>: três cartas por turno para escolher, por duas manas. US$ 29,31 (R$ 166,39).",
+   "credito": "Arte: Peace and Quiet, Don Hazeltine"
+  },
+  "cartoes": [
+   {
+    "cor": "W",
+    "titulo": "O que vem nas próximas semanas",
+    "itens": [
+     {"cor": "G", "html": "<b>4 jan</b>: começa a história oficial de <i>Nauctis: The Sunken Realm</i>."},
+     {"cor": "W", "html": "<b>8 jan</b>: Sol Ring foil de brinde no Brasil, para quem gastar US$ 50,00 (R$ 283,84) em lacrado."},
+     {"cor": "G", "html": "<b>29 jan a 4 fev</b>: pré-lançamento de <i>Nauctis</i> nas lojas."},
+     {"cor": "G", "html": "<b>5 fev</b>: <i>Nauctis</i> chega às lojas, com quatro precons de Commander."}
+    ],
+    "fonte": "Fontes: Wizards e WPN. Reais: PTAX de 31 dez"
+   }
+  ],
+  "topdeck": {
+   "titulo": "Sylvan Library",
+   "habilidades": [
+    {"rotulo": "Três para escolher", "texto": "Na compra, você pega mais duas cartas e decide o que fazer com duas delas."},
+    {"rotulo": "Devolve de graça", "texto": "Devolve duas ao topo na ordem que quiser e já sabe as próximas compras."},
+    {"rotulo": "Vida vira carta", "texto": "Com 40 de vida, pagar 4 por carta mantém as três na mão no começo do jogo."}
+   ],
+   "extra": "Estreou em Legends, de 1994, e não está na Reserved List. Em <b>449 mil decks</b> no EDHREC. US$ 29,31 (R$ 166,39) no Scryfall. Reais: PTAX de 31 dez",
+   "credito": "Ilustração de Yeong-Hao Han"
+  },
+  "ban": {
+   "numero": "65",
+   "unidade": "DIAS",
+   "texto": "A próxima atualização do Commander é em 8 de março de 2027, logo depois da MagicCon: Detroit."
+  },
+  "turnos": [
+   {"cor": "G", "data": "4 jan", "texto": "Começa a história de Nauctis"},
+   {"cor": "W", "data": "8 jan", "texto": "Sol Ring foil nas lojas do Brasil"},
+   {"cor": "G", "data": "29 jan", "texto": "Começa o pré de Nauctis"},
+   {"cor": "G", "data": "5 fev", "texto": "Nauctis chega às lojas"},
+   {"cor": "B", "data": "8 mar", "texto": "Próxima atualização do Commander"}
+  ],
+  "sussurro": null
+ },
+ "video": {
+  "cena1": {"titulo": "Sábado calmo, olho no topo", "pilulas": ["Sem fato novo", "2 de janeiro", "Sylvan Library"]},
+  "cena2": {
+   "rotulo": "Agenda",
+   "cor": "W",
+   "titulo": "O que vem nas próximas semanas",
+   "itens": [
+    "4 jan: começa a história oficial de Nauctis.",
+    "8 jan: Sol Ring foil de brinde nas lojas do Brasil.",
+    "5 fev: Nauctis chega às lojas com quatro precons de Commander."
+   ],
+   "fonte": "Fontes: Wizards e WPN"
+  },
+  "cena3": {
+   "linhas": [
+    "<b>Sylvan Library</b> mostra três cartas por turno.",
+    "Devolve duas ao topo de graça ou paga 4 de vida por carta.",
+    "Está em 449 mil decks e custa US$ 29,31."
+   ]
+  },
+  "cena4": {
+   "texto": "Próxima atualização do Commander: 8 de março de 2027, logo depois da MagicCon: Detroit.",
+   "sussurro": null
+  }
+ },
+ "textos": {
+  "legendaCarrossel": "Commander e carta de Magic para o primeiro sábado de 2027: o Topdeck é Sylvan Library, o encantamento verde que deixa você escolher a compra.\n\nNada novo confirmado no Commander hoje, então a edição traz a agenda e a carta do dia. Sylvan Library custa duas manas. Na sua compra, você pode pegar mais duas cartas. Aí escolhe duas das compradas no turno: para cada uma, paga 4 de vida ou devolve ao topo do grimório.\n\nDevolvendo as duas, você não ganha carta, mas sabe as próximas compras e fica com a melhor para hoje. Com 40 de vida no Commander, pagar para manter as três no começo do jogo costuma valer. Embaralhar com Evolving Wilds ou Fabled Passage some com o que você não quis.\n\nEstreou em Legends, de 1994, e não está na Reserved List. Sai por US$ 29,31 (R$ 166,39) no Scryfall na versão de Eternal Masters e está em 449 mil decks no EDHREC. Já aparece em 8,6% dos decks de Goramou the Coral-Taken, comandante revelado de Nauctis.\n\nNa agenda: em 4 de janeiro começa a história de Nauctis, em 8 de janeiro o Sol Ring foil de brinde chega às lojas do Brasil, de 29 de janeiro a 4 de fevereiro tem o pré, e em 5 de fevereiro a coleção chega às lojas.\n\nNo seu deck verde, você paga a vida ou devolve as cartas ao topo?\n\nEdição completa em fontedemana.com.br\n\nArte da capa: Peace and Quiet, Don Hazeltine. Topdeck: Sylvan Library, Yeong-Hao Han.\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX).\n\n#sylvanlibrary #commander #mtg",
+  "legendaVideo": "Commander sem fato novo confirmado hoje, então o Topdeck traz Sylvan Library: três cartas por turno para escolher, por duas manas, a US$ 29,31 (R$ 166,39) no Scryfall.\n\nEstá em 449 mil decks no EDHREC.\n\nAté quantos pontos de vida você paga para manter as cartas da Sylvan Library?\n\nTudo em fontedemana.com.br\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX).\n\n#sylvanlibrary #commander #mtg",
+  "threadsPost": "Sylvan Library está em 449 mil decks no EDHREC e custa US$ 29,31 (R$ 166,39) no Scryfall. Por duas manas, você compra mais duas cartas por turno e, para duas delas, paga 4 de vida ou devolve ao topo. Com 40 de vida no Commander, dá para manter muita carta. Sem notícia nova de Commander hoje, é o Topdeck do sábado. Até quanto de vida você paga? fontedemana.com.br\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX).",
+  "threadsFio": [
+   "Primeiro sábado de 2027 sem fato novo confirmado de Commander. Os precons de Nauctis, o Sol Ring do Love Your Local Game Store, a série Planeswalker e as datas do Commander em 2027 seguem como estavam.",
+   "Na segunda, 4 de janeiro, começa a história oficial de Nauctis: The Sunken Realm. O pré vai de 29 de janeiro a 4 de fevereiro, e a coleção chega às lojas em 5 de fevereiro.",
+   "No Topdeck, Sylvan Library. Na compra, você pega mais duas cartas e escolhe duas das compradas no turno: paga 4 de vida por cada uma ou devolve ao topo. A compra normal também pode voltar.",
+   "Estreou em Legends, de 1994, e não está na Reserved List. Sai por US$ 29,31 (R$ 166,39) no Scryfall e está em 449 mil decks no EDHREC. Edição completa em fontedemana.com.br\n\nValores em reais pela cotação de 31 dez (Banco Central, PTAX)."
+  ],
+  "threadsAvulsos": [
+   {
+    "titulo": "Pergunta do dia",
+    "texto": "Pagar 4 de vida por carta divide a mesa de Commander. Sylvan Library está em 449 mil decks no EDHREC. Na sua última partida com ela, quanto de vida você pagou?",
+    "obs": "Pergunta aberta, sem enquete"
+   }
+  ]
+ },
+ "pauta": {
+  "forca": "calmo",
+  "porque": "Sábado sem fato novo confirmado de Commander. A edição sai com agenda e o Topdeck.",
+  "storyPergunta": "Sylvan Library: você paga a vida ou devolve?",
+  "enquete": {
+   "pergunta": "Com Sylvan Library na mesa, você:",
+   "opcoes": ["Pago a vida", "Devolvo ao topo"]
+  }
+ }
+}
