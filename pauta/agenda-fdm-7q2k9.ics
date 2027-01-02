@@ -8,303 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fdm-2026-12-29-tiktok@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T143000Z
-DURATION:PT15M
-SUMMARY:11:30 TikTok: Game Changer: quantos cabem no seu deck
-DESCRIPTION:Dicionário do Commander #15\, já narrado com as suas gravaç
- ões de 27/12 e com legenda na tela: o que é Game Changer\, exemplos da l
- ista\, o limite de cada bracket e a mana rápida fora do 3.\n\nArquivos:\n
- - Vídeo do TikTok narrado: https://fontedemana.com.br/pauta/2026-12-29/ti
- ktok/tiktok-narrado.mp4\n\nLegenda:\nGame Changer no Commander: o que é e
-  quantos cabem no seu deck em cada bracket? Você já contou os seus?\n\nG
- ame Changer é carta da lista oficial de Commander que consegue mudar a pa
- rtida sozinha\, como Rhystic Study e Cyclonic Rift. Na atualização de 14
-  de dezembro entraram Griselbrand\, Entomb\, Mana Drain e mais sete.\n\nBr
- acket 1 Exhibition e 2 Battlecruiser: nenhum. 3 Clash: até três\, e sem 
- a mana rápida da lista de Game Changers. 4 High-Power: até seis\, com no
-  máximo três de mana rápida. 5 Unlimited: sem limite.\n\nSol Ring não 
- é Game Changer e segue liberado no bracket 3.\n\nFontes: Wizards (atualiz
- ação dos brackets de 14/12)\, EDHREC\, Card Kingdom e Scryfall. Mais em 
- fontedemana.com.br\n\n#gamechanger #commander #mtg\n\nFonte de Mana is uno
- fficial Fan Content permitted under the Fan Content Policy. Not approved/e
- ndorsed by Wizards. Portions of the materials used are property of Wizards
-  of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQuantos
-  Game Changers tem no seu deck: nenhum\, até três\, até seis ou perdeu 
- a conta? Toda terça tem um termo novo do Dicionário do Commander.\n\nÁu
- dio:\nEstilo: Leve e didático: pop eletrônico suave ou lo-fi\, sem letra
- .\nRitmo: Moderado\, uns 90 a 105 BPM\nPonto: Constante\, sem picos: a exp
- licação é o foco.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a 
- voz.\nOnde: Biblioteca do TikTok: conta pessoal pode usar música em alta.
-  Para impulsionar\, use a biblioteca de música comercial.\nBusque por: up
- beat lofi\, light pop\, explainer\n\nPasso a passo:\n1. Poste com um som e
- m alta da biblioteca do TikTok\, com volume entre 15% e 20%.\n2. Voz próp
- ria não precisa de rótulo de IA.\n3. Fixe o comentário logo depois de p
- ostar.\n4. O vídeo tem uns 51 s: é a fala que você gravou\, sem corte.\
- n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-29/#tiktok
-URL:https://fontedemana.com.br/pauta/2026-12-29/#tiktok
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TikTok: Game Changer: quantos cabem no seu deck
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-trial-reel@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T233000Z
-DURATION:PT15M
-SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
-DESCRIPTION:Star Wars no Magic: vai trazer mais jogadores ou afastar quem j
- á joga? O vídeo que você gravou em 27/12 (IMG_5739\, 46 s\, pasta 29Dez
-  - Trial da Picsart)\, com os dois lados e a pergunta no fim.\n\nArquivos:
- \n- Trial Reel de Star Wars: https://fontedemana.com.br/pauta/2026-12-29/t
- rial/trial-reel.mp4\n\nLegenda:\nStar Wars no Magic: traz gente nova para 
- o Commander ou afasta quem já joga?\n\nA coleção chega em 2027\, numa p
- arceria de vários anos. A Hasbro diz que Universes Beyond é a porta de e
- ntrada que mais funcionou\, e o próprio Mark Rosewater lista as reclamaç
- ões de quem prefere o mundo de fantasia do Magic.\n\n#starwars #commander
-  #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan C
- ontent Policy. Not approved/endorsed by Wizards. Portions of the materials
-  used are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\
- nPasso a passo:\n1. Poste como Trial Reel: na tela final\, ligue a opção
-  Trial (só quem não segue vê).\n2. Música da aba Royalty free\, baixin
- ha\, sem cobrir a voz.\n3. Não compartilhe no perfil antes de 72 h.\n4. F
- ica com 46 s\, sem corte: a duração entra na avaliação de 27/1.\n\nPau
- ta completa: https://fontedemana.com.br/pauta/2026-12-29/#trial-reel
-URL:https://fontedemana.com.br/pauta/2026-12-29/#trial-reel
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Trial Reel: postar hoje (já gravado)
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T133000Z
-DURATION:PT15M
-SUMMARY:10:30 Threads: Debate: Dicionário do Commander #15: o que é Game 
- Changer e quantos…
-DESCRIPTION:Post de debate do conteúdo original de hoje (Dicionário do Co
- mmander) para puxar conversa.\n\nPost:\nDesde 14 de dezembro\, o bracket 3
-  do Commander aceita até três Game Changers e nenhuma mana rápida da li
- sta\, como Mana Vault e Ancient Tomb. Sol Ring continua liberado.\n\nTem q
- uem ache ótimo: a mesa casual fica mais justa e ninguém chega com turno 
- 1 explosivo.\n\nTem quem ache que virou conta de calculadora antes de emba
- ralhar.\n\nNa sua mesa\, alguém já contou os Game Changers do deck antes
-  de jogar\, ou vocês decidem no papo?\n\nPasso a passo:\n1. Abra o Thread
- s e cole o Post.\n2. Dica: Enquete: conto os Game Changers ou decido no pa
- po\n3. Toque em Adicionar tópico e escolha MTG.\n4. Publique e responda q
- uem comentar na primeira hora.\n\nPauta completa: https://fontedemana.com.
- br/pauta/2026-12-29/#threads-manha
-URL:https://fontedemana.com.br/pauta/2026-12-29/#threads-manha
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Debate: Dicionário do Commander #15: o que é Game Ch
- anger e quantos…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T134500Z
-DURATION:PT15M
-SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
- s
-DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
- frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
- do o público do Threads vem da recomendação\, e responder em posts alhe
- ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
- \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
- dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
- tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
-  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
- periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
-  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
- omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
- na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
- a/2026-12-29/#threads-conversa
-URL:https://fontedemana.com.br/pauta/2026-12-29/#threads-conversa
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-feed@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram feed: Dicionário do Commander #15: o que é Game C
- hanger e quantos cabem…
-DESCRIPTION:Carrossel original de 7 imagens (Dicionário do Commander): Dic
- ionário do Commander #15: o que é Game Changer e quantos cabem por brack
- et. Feito para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 7: https
- ://fontedemana.com.br/pauta/2026-12-29/original/carrossel-01.jpg\n- Imagem
-  2 de 7: https://fontedemana.com.br/pauta/2026-12-29/original/carrossel-02
- .jpg\n- Imagem 3 de 7: https://fontedemana.com.br/pauta/2026-12-29/origina
- l/carrossel-03.jpg\n- Imagem 4 de 7: https://fontedemana.com.br/pauta/2026
- -12-29/original/carrossel-04.jpg\n- Imagem 5 de 7: https://fontedemana.com
- .br/pauta/2026-12-29/original/carrossel-05.jpg\n- Imagem 6 de 7: https://f
- ontedemana.com.br/pauta/2026-12-29/original/carrossel-06.jpg\n- Imagem 7 d
- e 7: https://fontedemana.com.br/pauta/2026-12-29/original/carrossel-07.jpg
- \n\nLegenda:\nGame Changer no Commander: o que é\, quais cartas de Magic 
- estão na lista e quantas cabem no seu deck em cada bracket.\n\nGame Chang
- er é carta da lista oficial que muda a partida sozinha\, como Rhystic Stu
- dy e Cyclonic Rift. Em 14 de dezembro entraram Griselbrand\, Entomb\, Mana
-  Drain e mais sete\, e saíram Consecrated Sphinx\, Biorhythm\, Coalition 
- Victory e Panoptic Mirror.\n\nBracket 1 Exhibition e 2 Battlecruiser: nenh
- um. 3 Clash: até três\, sem a mana rápida da lista de Game Changers. 4 
- High-Power: até seis\, com no máximo três de mana rápida. 5 Unlimited:
-  sem limite. Sol Ring não é Game Changer e segue liberado no 3.\n\nFonte
- s: Wizards\, EDHREC\, Card Kingdom e Scryfall. Mais em fontedemana.com.br\
- n\nQuantos Game Changers tem no seu deck hoje?\n\n#gamechanger #commander 
- #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Co
- ntent Policy. Not approved/endorsed by Wizards. Portions of the materials 
- used are property of Wizards of the Coast. ©Wizards of the Coast LLC.\n\n
- Áudio:\nEstilo: Leve e didático: pop eletrônico suave ou lo-fi\, sem le
- tra.\nRitmo: Moderado\, uns 90 a 105 BPM\nPonto: Constante\, sem picos: a 
- explicação é o foco.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir
-  a voz.\nOnde: Em Adicionar música\, só aparece o que a conta profission
- al pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque p
- or: upbeat lofi\, light pop\, explainer\n\nPasso a passo:\n1. No Instagram
- \, toque em + e escolha Post.\n2. Selecione as 7 imagens na ordem\, da 1 
- à 7.\n3. Toque em Adicionar música e escolha uma em alta que combine com
-  o tema.\n4. Cole a Legenda e publique.\n\nPauta completa: https://fontede
- mana.com.br/pauta/2026-12-29/#feed
-URL:https://fontedemana.com.br/pauta/2026-12-29/#feed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram feed: Dicionário do Commander #15: o que é Game Cha
- nger e quantos cabem…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T150000Z
-DURATION:PT15M
-SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
-DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
- .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
-  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
- ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
- que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
- oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
- o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
- st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Você 
- já contou os Game Changers do seu deck? com Já contei\, Nunca contei e N
- em sei quais são.\n3. Publique.\n\nPauta completa: https://fontedemana.co
- m.br/pauta/2026-12-29/#stories-meio-dia
-URL:https://fontedemana.com.br/pauta/2026-12-29/#stories-meio-dia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T180000Z
-DURATION:PT15M
-SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
-DESCRIPTION:Story com a imagem de Time Warp no Topdeck do Dia e o sticker d
- e link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: https://f
- ontedemana.com.br/kit/ed85/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambiente s
- uave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nPonto:
-  Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir
-  a voz.\nOnde: Sticker de Música\, só o que a conta profissional pode us
- ar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: lofi c
- alm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e poste no
-  Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o texto
-  Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPauta c
- ompleta: https://fontedemana.com.br/pauta/2026-12-29/#stories-tarde
-URL:https://fontedemana.com.br/pauta/2026-12-29/#stories-tarde
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Instagram Stories: Topdeck do Dia com link
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-reels@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261229T220000Z
-DURATION:PT15M
-SUMMARY:19:00 Reels: Vídeo original: Dicionário do Commander #15: o que 
- é Game Changer e…
-DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
- Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
- vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2026-12-
- 29/tiktok/tiktok-narrado.mp4\n\nLegenda:\nGame Changer no Commander: o que
-  é e quantos cabem no seu deck em cada bracket? Você já contou os seus?
- \n\nGame Changer é carta da lista oficial de Commander que consegue mudar
-  a partida sozinha\, como Rhystic Study e Cyclonic Rift. Na atualização 
- de 14 de dezembro entraram Griselbrand\, Entomb\, Mana Drain e mais sete.\
- n\nBracket 1 Exhibition e 2 Battlecruiser: nenhum. 3 Clash: até três\, e
-  sem a mana rápida da lista de Game Changers. 4 High-Power: até seis\, c
- om no máximo três de mana rápida. 5 Unlimited: sem limite.\n\nSol Ring 
- não é Game Changer e segue liberado no bracket 3.\n\nFontes: Wizards (at
- ualização dos brackets de 14/12)\, EDHREC\, Card Kingdom e Scryfall. Mai
- s em fontedemana.com.br\n\n#gamechanger #commander #mtg\n\nFonte de Mana i
- s unofficial Fan Content permitted under the Fan Content Policy. Not appro
- ved/endorsed by Wizards. Portions of the materials used are property of Wi
- zards of the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nQu
- antos Game Changers tem no seu deck: nenhum\, até três\, até seis ou pe
- rdeu a conta? Toda terça tem um termo novo do Dicionário do Commander.\n
- \nÁudio:\nEstilo: Leve e didático: pop eletrônico suave ou lo-fi\, sem 
- letra.\nRitmo: Moderado\, uns 90 a 105 BPM\nPonto: Constante\, sem picos: 
- a explicação é o foco.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobr
- ir a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música 
- em alta impede impulsionar.\nBusque por: upbeat lofi\, light pop\, explain
- er\n\nPasso a passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Esc
- olha o vídeo baixado daqui\, nunca o salvo do TikTok (o Instagram derruba
-  vídeo com marca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound
-  Collection) e ponha uma música com volume baixo (uns 10%)\, sem cobrir a
-  voz. Não use música em alta: Reel com música licenciada não pode ser 
- impulsionado.\n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole 
- a Legenda e publique.\n6. Fixe o comentário e responda quem comentar na p
- rimeira hora.\n\nPauta completa: https://fontedemana.com.br/pauta/2026-12-
- 29/#reels
-URL:https://fontedemana.com.br/pauta/2026-12-29/#reels
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reels: Vídeo original: Dicionário do Commander #15: o que é 
- Game Changer e…
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdm-2026-12-29-comentarios@fontedemana.com.br
-DTSTAMP:20270101T213228Z
-DTSTART:20261230T003000Z
-DURATION:PT15M
-SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
-DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
- ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
- e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
- omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
- ficações\, curta os comentários e responda com uma frase quem perguntou
-  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
- is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
- ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
- uta completa: https://fontedemana.com.br/pauta/2026-12-29/#comentarios
-URL:https://fontedemana.com.br/pauta/2026-12-29/#comentarios
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdm-2026-12-30-fra-booster-lembrete@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T221500Z
 DURATION:PT15M
 SUMMARY:19:15 Gravação: Último dia para gravar o Collector Booster de Re
@@ -325,7 +30,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-tiktok@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: O deck da Grist\, capítulo 1: o plano do deck
@@ -377,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: O deck da Grist\, capítulo 1: por que a Gri
@@ -403,7 +108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -430,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-feed@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Deck em 40 segundos: O deck da Grist\, capít
@@ -481,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -505,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -529,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-reels@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: O deck da Grist\, capítulo 1: por qu
@@ -583,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-stories-parceria@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261230T210000Z
 DURATION:PT15M
 SUMMARY:18:00 Instagram Stories: Publi MagicFinder: desafio do dia
@@ -614,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-30-comentarios@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -636,7 +341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-tiktok@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Top 5 #13 de Réveillon: as mágicas de turno extra
@@ -688,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Top 5 #13 de Réveillon: as mágicas de turn
@@ -715,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -742,7 +447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-feed@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Top 5 #13 de Réveillon: as mágicas de turno
@@ -792,7 +497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -816,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -840,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-reels@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20261231T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Top 5 #13 de Réveillon: ano novo\, t
@@ -894,7 +599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2026-12-31-comentarios@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -916,7 +621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-reels@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T140000Z
 DURATION:PT15M
 SUMMARY:11:00 Reels: Extra de Ano Novo: abrindo o Collector Booster de Real
@@ -961,7 +666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-fra-booster-tiktok@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T160000Z
 DURATION:PT15M
 SUMMARY:13:00 TikTok: Extra de Ano Novo: abrindo o Collector Booster no Tik
@@ -1004,7 +709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-tiktok@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Chama o Juiz #12\, dois turnos extras no mesmo turno
@@ -1046,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-threads-manha@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T133000Z
 DURATION:PT15M
 SUMMARY:10:30 Threads: Debate: Chama o Juiz #12: dois turnos extras no mesm
@@ -1073,7 +778,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-threads-conversa@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T134500Z
 DURATION:PT15M
 SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
@@ -1100,7 +805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-feed@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram feed: Chama o Juiz #12: dois turnos extras no mesmo
@@ -1145,7 +850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-stories-meio-dia@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T150000Z
 DURATION:PT15M
 SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
@@ -1169,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-stories-tarde@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T180000Z
 DURATION:PT15M
 SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
@@ -1193,7 +898,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-reels@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270101T220000Z
 DURATION:PT15M
 SUMMARY:19:00 Reels: Vídeo original: Chama o Juiz #12: dois turnos extras 
@@ -1239,7 +944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-01-comentarios@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270102T003000Z
 DURATION:PT15M
 SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
@@ -1261,30 +966,35 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-02-tiktok@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270102T143000Z
 DURATION:PT15M
 SUMMARY:11:30 TikTok: Postar o TikTok: a deck box da Viper com vitrine
 DESCRIPTION:Vitrine de acessórios com você na tela: a Deckbox Viper Showc
  ase 100+ Turquesa e Rosa\, a vitrine com a Rootha\, o top loader e o deck 
  do Prismari com double sleeve. Vídeo já narrado com a sua gravação de 
- 27/12\, com legendas e transições.\n\nArquivos:\n- TikTok narrado (36 s)
- : https://fontedemana.com.br/pauta/2027-01-02/tiktok/tiktok-narrado.mp4\n\
- nLegenda:\nDeck box de Commander com vitrine para o comandante: você esco
- lhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 1
- 00+ Turquesa e Rosa\, da @viperacessorios. Comprei na @jogujogo. Tem uma v
- itrine na frente para deixar o comandante à mostra e vem com um top loade
- r para proteger a carta. Coloquei o meu deck do Prismari\, com double slee
- ve\, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedemana
- .com.br\n\nE você\, olha primeiro a cor ou o que a caixa faz?\n\n#deckbox
-  #commander #mtg\n\nComentário fixado:\nCor ou função: o que pesa mais 
- quando você escolhe um deck box? Vitrine de acessórios é a série das c
- oisas que eu uso de verdade na mesa.\n\nPasso a passo:\n1. Baixe o vídeo 
- narrado pelo botão desta página.\n2. No TikTok\, ponha um som em alta da
-  biblioteca com volume entre 15% e 20%\, para a sua voz ficar na frente.\n
- 3. Cole a legenda. A voz é sua\, não precisa de rótulo de IA.\n4. Depoi
- s de postar\, fixe o comentário.\n\nPauta completa: https://fontedemana.c
- om.br/pauta/2027-01-02/#tiktok
+ 27/12\, com legendas e transições.\n\nArquivos:\n- Vídeo do TikTok narr
+ ado: https://fontedemana.com.br/pauta/2027-01-02/tiktok/tiktok-narrado.mp4
+ \n\nLegenda:\nDeck box de Commander com vitrine para o comandante: você e
+ scolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcas
+ e 100+ Turquesa e Rosa\, da @viperacessorios. Comprei na @jogujogo. Tem um
+ a vitrine na frente para deixar o comandante à mostra e vem com um top lo
+ ader para proteger a carta. Coloquei o meu deck do Prismari\, com double s
+ leeve\, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedem
+ ana.com.br\n\nE você\, olha primeiro a cor ou o que a caixa faz?\n\n#deck
+ box #commander #mtg\n\nComentário fixado:\nCor ou função: o que pesa ma
+ is quando você escolhe um deck box? Vitrine de acessórios é a série da
+ s coisas que eu uso de verdade na mesa.\n\nÁudio:\nEstilo: Elegante e lev
+ e: groove suave\, clima de loja ou unboxing.\nRitmo: Moderado\, uns 90 a 1
+ 05 BPM\nPonto: Constante\, com um leve acento na revelação do acessório
+ .\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Bibliot
+ eca do TikTok: conta pessoal pode usar música em alta. Para impulsionar\,
+  use a biblioteca de música comercial.\nBusque por: groove\, chill\, unbo
+ xing\n\nPasso a passo:\n1. Baixe o vídeo narrado pelo botão desta págin
+ a.\n2. No TikTok\, ponha um som em alta da biblioteca com volume entre 15%
+  e 20%\, para a sua voz ficar na frente.\n3. Cole a legenda. A voz é sua\
+ , não precisa de rótulo de IA.\n4. Depois de postar\, fixe o comentário
+ .\n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-02/#tiktok
 URL:https://fontedemana.com.br/pauta/2027-01-02/#tiktok
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1294,7 +1004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdm-2027-01-02-trial-reel@fontedemana.com.br
-DTSTAMP:20270101T213228Z
+DTSTAMP:20270102T102114Z
 DTSTART:20270102T233000Z
 DURATION:PT15M
 SUMMARY:20:30 Reels: Trial Reel: postar hoje (já gravado)
@@ -1320,6 +1030,221 @@ URL:https://fontedemana.com.br/pauta/2027-01-02/#trial-reel
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reels: Trial Reel: postar hoje (já gravado)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-threads-manha@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270102T133000Z
+DURATION:PT15M
+SUMMARY:10:30 Threads: Debate: Vitrine: a Deckbox Viper Showcase 100+ Turqu
+ esa e Rosa\, por…
+DESCRIPTION:Post de debate do conteúdo original de hoje (Vitrine de acess
+ órios) para puxar conversa.\n\nPost:\nDeck box bonita ou deck box prátic
+ a?\n\nComprei uma com vitrine na frente para o comandante\, a Viper Showca
+ se 100+ turquesa e rosa. O meu deck do Prismari\, com double sleeve\, coub
+ e com folga\, e a Rootha ficou à mostra.\n\nTem gente que escolhe pela co
+ r e pelo visual na mesa. Tem gente que só quer que o deck caiba sem apert
+ o.\n\nNa sua mesa\, o que pesa mais na hora de escolher a deck box: a cor 
+ ou a função?\n\nPasso a passo:\n1. Abra o Threads e cole o Post.\n2. Dic
+ a: Se quiser enquete: Cor e visual\, Função.\n3. Toque em Adicionar tóp
+ ico e escolha MTG.\n4. Publique e responda quem comentar na primeira hora.
+ \n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-02/#threads-m
+ anha
+URL:https://fontedemana.com.br/pauta/2027-01-02/#threads-manha
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Debate: Vitrine: a Deckbox Viper Showcase 100+ Turques
+ a e Rosa\, por…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-threads-conversa@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270102T134500Z
+DURATION:PT15M
+SUMMARY:10:45 Threads: Responder posts de Magic e Commander de outras conta
+ s
+DESCRIPTION:Uns 10 minutos logo depois do post do dia: responder\, com uma 
+ frase de conteúdo\, posts de Magic e Commander de outras contas. Quase to
+ do o público do Threads vem da recomendação\, e responder em posts alhe
+ ios põe a conta na frente de quem já gosta do assunto.\n\nPasso a passo:
+ \n1. No Threads\, abra a busca e procure Magic\, Commander e o tópico do 
+ dia\, na aba de posts recentes.\n2. Escolha de 3 a 5 posts recentes de con
+ tas de Magic\, Commander ou jogos de mesa\, de preferência com conversa e
+  poucas respostas.\n3. Responda cada um com uma frase de conteúdo: sua ex
+ periência\, um número\, uma carta como exemplo. Sem link\, sem pedir que
+  sigam a conta e sem copiar o post de hoje.\n4. Termine respondendo quem c
+ omentou no post de hoje. Pergunta que se repete vira tema de pilar: mande 
+ na conversa do projeto.\n\nPauta completa: https://fontedemana.com.br/paut
+ a/2027-01-02/#threads-conversa
+URL:https://fontedemana.com.br/pauta/2027-01-02/#threads-conversa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Threads: Responder posts de Magic e Commander de outras contas
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-feed@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270102T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram feed: Vitrine de acessórios: Vitrine: a Deckbox Vi
+ per Showcase 100+…
+DESCRIPTION:Carrossel original de 6 imagens (Vitrine de acessórios): Vitri
+ ne: a Deckbox Viper Showcase 100+ Turquesa e Rosa\, por fora e por dentro.
+  Feito para salvar e compartilhar.\n\nArquivos:\n- Imagem 1 de 6: https://
+ fontedemana.com.br/pauta/2027-01-02/original/carrossel-01.jpg\n- Imagem 2 
+ de 6: https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-02.jp
+ g\n- Imagem 3 de 6: https://fontedemana.com.br/pauta/2027-01-02/original/c
+ arrossel-03.jpg\n- Imagem 4 de 6: https://fontedemana.com.br/pauta/2027-01
+ -02/original/carrossel-04.jpg\n- Imagem 5 de 6: https://fontedemana.com.br
+ /pauta/2027-01-02/original/carrossel-05.jpg\n- Imagem 6 de 6: https://font
+ edemana.com.br/pauta/2027-01-02/original/carrossel-06.jpg\n\nLegenda:\nDec
+ k box de Commander com vitrine para o comandante: você escolhe a sua pela
+  cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e
+  Rosa\, da @viperacessorios. Comprei na @jogujogo\, não é publi.\n\nO qu
+ e ela tem:\nUma vitrine na frente para deixar o comandante à mostra. No m
+ eu caso\, a Rootha.\nUm top loader junto\, para a carta ir protegida para 
+ a vitrine.\nEspaço: o meu deck do Prismari\, com double sleeve\, entrou c
+ om folga.\n\nVitrine de acessórios é a série das coisas que eu uso de v
+ erdade na mesa. Mais na fontedemana.com.br\n\nE na sua mesa\, o que pesa m
+ ais: a cor da caixa ou o que ela faz?\n\n#deckbox #commander #mtg\n\nFonte
+  de Mana is unofficial Fan Content permitted under the Fan Content Policy.
+  Not approved/endorsed by Wizards. Portions of the materials used are prop
+ erty of Wizards of the Coast. ©Wizards of the Coast LLC.\n\nÁudio:\nEsti
+ lo: Elegante e leve: groove suave\, clima de loja ou unboxing.\nRitmo: Mod
+ erado\, uns 90 a 105 BPM\nPonto: Constante\, com um leve acento na revela
+ ção do acessório.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir a 
+ voz.\nOnde: Em Adicionar música\, só aparece o que a conta profissional 
+ pode usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por:
+  groove\, chill\, unboxing\n\nPasso a passo:\n1. No Instagram\, toque em +
+  e escolha Post.\n2. Selecione as 6 imagens na ordem\, da 1 à 6.\n3. Toqu
+ e em Adicionar música e escolha uma em alta que combine com o tema.\n4. C
+ ole a Legenda e publique.\n\nPauta completa: https://fontedemana.com.br/pa
+ uta/2027-01-02/#feed
+URL:https://fontedemana.com.br/pauta/2027-01-02/#feed
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram feed: Vitrine de acessórios: Vitrine: a Deckbox Vipe
+ r Showcase 100+…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-stories-meio-dia@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270102T150000Z
+DURATION:PT15M
+SUMMARY:12:00 Instagram Stories: Repost do carrossel com enquete
+DESCRIPTION:Compartilhe o carrossel recém postado no Story com uma enquete
+ .\n\nÁudio:\nEstilo: Ambiente suave e curto\, sem batida marcada.\nRitmo:
+  Lento\, uns 70 a 90 BPM\nPonto: Constante\, sem picos.\nVolume: Volume ba
+ ixo\, uns 10% a 20%\, sem cobrir a voz.\nOnde: Sticker de Música\, só o 
+ que a conta profissional pode usar. Se a faixa não aparecer\, use a aba R
+ oyalty free.\nBusque por: lofi calm\, soft ambient\, chill\n\nPasso a pass
+ o:\n1. No carrossel publicado\, toque no avião de papel e em Adicionar po
+ st ao seu story.\n2. Adicione o sticker de Enquete embaixo do post: Deck b
+ ox: você escolhe pela cor ou pela função? com Cor e visual e Função.\
+ n3. Publique.\n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-
+ 02/#stories-meio-dia
+URL:https://fontedemana.com.br/pauta/2027-01-02/#stories-meio-dia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Repost do carrossel com enquete
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-stories-tarde@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270102T180000Z
+DURATION:PT15M
+SUMMARY:15:00 Instagram Stories: Topdeck do Dia com link
+DESCRIPTION:Story com a imagem de Sylvan Library no Topdeck do Dia e o stic
+ ker de link para a edição completa.\n\nArquivos:\n- Topdeck do Dia: http
+ s://fontedemana.com.br/kit/ed89/carrossel-03.jpg\n\nÁudio:\nEstilo: Ambie
+ nte suave e curto\, sem batida marcada.\nRitmo: Lento\, uns 70 a 90 BPM\nP
+ onto: Constante\, sem picos.\nVolume: Volume baixo\, uns 10% a 20%\, sem c
+ obrir a voz.\nOnde: Sticker de Música\, só o que a conta profissional po
+ de usar. Se a faixa não aparecer\, use a aba Royalty free.\nBusque por: l
+ ofi calm\, soft ambient\, chill\n\nPasso a passo:\n1. Baixe a imagem e pos
+ te no Story.\n2. Adicione o sticker de Link para fontedemana.com.br com o 
+ texto Edição completa\, embaixo do texto do Topdeck.\n3. Publique.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2027-01-02/#stories-tarde
+URL:https://fontedemana.com.br/pauta/2027-01-02/#stories-tarde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Instagram Stories: Topdeck do Dia com link
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-reels@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270103T000000Z
+DURATION:PT15M
+SUMMARY:21:00 Reels: Vídeo original: Vitrine: a Deckbox Viper Showcase 100
+ + Turquesa e…
+DESCRIPTION:O vídeo original de hoje no Instagram\, o mesmo arquivo do Tik
+ Tok\, já narrado. É o formato que mais chega a quem não segue.\n\nArqui
+ vos:\n- Vídeo original narrado: https://fontedemana.com.br/pauta/2027-01-
+ 02/tiktok/tiktok-narrado.mp4\n\nLegenda:\nDeck box de Commander com vitrin
+ e para o comandante: você escolhe a sua pela cor ou pela função?\n\nEss
+ a é a Deckbox Viper Showcase 100+ Turquesa e Rosa\, da @viperacessorios. 
+ Comprei na @jogujogo. Tem uma vitrine na frente para deixar o comandante 
+ à mostra e vem com um top loader para proteger a carta. Coloquei o meu de
+ ck do Prismari\, com double sleeve\, e entrou com folga. Na vitrine ficou 
+ a Rootha.\n\nMais na fontedemana.com.br\n\nE você\, olha primeiro a cor o
+ u o que a caixa faz?\n\n#deckbox #commander #mtg\n\nFonte de Mana is unoff
+ icial Fan Content permitted under the Fan Content Policy. Not approved/end
+ orsed by Wizards. Portions of the materials used are property of Wizards o
+ f the Coast. ©Wizards of the Coast LLC.\n\nComentário fixado:\nCor ou fu
+ nção: o que pesa mais quando você escolhe um deck box? Vitrine de acess
+ órios é a série das coisas que eu uso de verdade na mesa.\n\nÁudio:\nE
+ stilo: Elegante e leve: groove suave\, clima de loja ou unboxing.\nRitmo: 
+ Moderado\, uns 90 a 105 BPM\nPonto: Constante\, com um leve acento na reve
+ lação do acessório.\nVolume: Volume baixo\, uns 10% a 20%\, sem cobrir 
+ a voz.\nOnde: Em Áudio\, aba Royalty free (Sound Collection). Música em 
+ alta impede impulsionar.\nBusque por: groove\, chill\, unboxing\n\nPasso a
+  passo:\n1. No Instagram\, toque em + e escolha Reel.\n2. Escolha o vídeo
+  baixado daqui\, nunca o salvo do TikTok (o Instagram derruba vídeo com m
+ arca d'água).\n3. Em Áudio\, abra a aba Royalty free (Sound Collection) 
+ e ponha uma música com volume baixo (uns 10%)\, sem cobrir a voz. Não us
+ e música em alta: Reel com música licenciada não pode ser impulsionado.
+ \n4. Na capa\, use o primeiro quadro\, o do gancho.\n5. Cole a Legenda e p
+ ublique.\n6. Fixe o comentário e responda quem comentar na primeira hora.
+ \n\nPauta completa: https://fontedemana.com.br/pauta/2027-01-02/#reels
+URL:https://fontedemana.com.br/pauta/2027-01-02/#reels
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reels: Vídeo original: Vitrine: a Deckbox Viper Showcase 100+ 
+ Turquesa e…
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdm-2027-01-02-comentarios@fontedemana.com.br
+DTSTAMP:20270102T102114Z
+DTSTART:20270103T003000Z
+DURATION:PT15M
+SUMMARY:21:30 Comentários: Responder os comentários de hoje e de ontem
+DESCRIPTION:Uns 10 minutos nas três redes: curtir e responder os comentár
+ ios das últimas 48 horas\, começando pelo vídeo e pelo carrossel de hoj
+ e. Conversa nos comentários leva a peça a mais gente\, e o Instagram rec
+ omenda responder em até 2 dias.\n\nPasso a passo:\n1. Instagram: nas noti
+ ficações\, curta os comentários e responda com uma frase quem perguntou
+  ou discordou.\n2. TikTok e Threads: o mesmo\, começando pelo post com ma
+ is comentários.\n3. Pergunta boa ou dúvida que se repete\, nos comentár
+ ios ou nas DMs? Mande na conversa do projeto: vira tema de um pilar.\n\nPa
+ uta completa: https://fontedemana.com.br/pauta/2027-01-02/#comentarios
+URL:https://fontedemana.com.br/pauta/2027-01-02/#comentarios
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comentários: Responder os comentários de hoje e de ontem
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

@@ -1,6 +1,8 @@
 {
   "data": "2027-01-02",
-  "fx": null,
+  "fx": "Valores em reais pela cotação de 31 dez, US$ 1 = R$ 5,6768 (Banco Central, PTAX).",
+  "forca": "calmo",
+  "feed": "original",
   "avisos": [
     {
       "id": "tiktok",
@@ -8,17 +10,40 @@
       "rede": "TikTok",
       "titulo": "Postar o TikTok: a deck box da Viper com vitrine",
       "oQue": "Vitrine de acessórios com você na tela: a Deckbox Viper Showcase 100+ Turquesa e Rosa, a vitrine com a Rootha, o top loader e o deck do Prismari com double sleeve. Vídeo já narrado com a sua gravação de 27/12, com legendas e transições.",
-      "arquivos": [{"nome": "TikTok narrado (36 s)", "url": "https://fontedemana.com.br/pauta/2027-01-02/tiktok/tiktok-narrado.mp4"}],
+      "arquivos": [
+        {
+          "nome": "Vídeo do TikTok narrado",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/tiktok/tiktok-narrado.mp4"
+        }
+      ],
       "textos": [
-        {"rotulo": "Legenda", "texto": "Deck box de Commander com vitrine para o comandante: você escolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e Rosa, da @viperacessorios. Comprei na @jogujogo. Tem uma vitrine na frente para deixar o comandante à mostra e vem com um top loader para proteger a carta. Coloquei o meu deck do Prismari, com double sleeve, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedemana.com.br\n\nE você, olha primeiro a cor ou o que a caixa faz?\n\n#deckbox #commander #mtg"},
-        {"rotulo": "Comentário fixado", "texto": "Cor ou função: o que pesa mais quando você escolhe um deck box? Vitrine de acessórios é a série das coisas que eu uso de verdade na mesa."}
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck box de Commander com vitrine para o comandante: você escolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e Rosa, da @viperacessorios. Comprei na @jogujogo. Tem uma vitrine na frente para deixar o comandante à mostra e vem com um top loader para proteger a carta. Coloquei o meu deck do Prismari, com double sleeve, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedemana.com.br\n\nE você, olha primeiro a cor ou o que a caixa faz?\n\n#deckbox #commander #mtg"
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Cor ou função: o que pesa mais quando você escolhe um deck box? Vitrine de acessórios é a série das coisas que eu uso de verdade na mesa."
+        }
       ],
       "passos": [
         "Baixe o vídeo narrado pelo botão desta página.",
         "No TikTok, ponha um som em alta da biblioteca com volume entre 15% e 20%, para a sua voz ficar na frente.",
         "Cole a legenda. A voz é sua, não precisa de rótulo de IA.",
         "Depois de postar, fixe o comentário."
-      ]
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Biblioteca do TikTok: conta pessoal pode usar música em alta. Para impulsionar, use a biblioteca de música comercial."
+      }
     },
     {
       "id": "trial-reel",
@@ -26,9 +51,17 @@
       "rede": "Reels",
       "titulo": "Trial Reel: postar hoje (já gravado)",
       "oQue": "Improviso com a Surge to Victory, a carta que quase ninguém joga e que já te ajudou a ganhar mesas. Você gravou em 27/12; o vídeo já está juntado, com as pausas longas tiradas (66 s).",
-      "arquivos": [{"nome": "Trial Reel Surge to Victory (66 s)", "url": "https://fontedemana.com.br/pauta/2027-01-02/trial/trial-02jan.mp4"}],
+      "arquivos": [
+        {
+          "nome": "Trial Reel Surge to Victory (66 s)",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/trial/trial-02jan.mp4"
+        }
+      ],
       "textos": [
-        {"rotulo": "Legenda", "texto": "Surge to Victory: a carta de Commander que quase ninguém joga e que já me ganhou mesas.\n\nEla exila uma mágica instantânea ou feitiço do seu cemitério, dá +X/+0 para as suas criaturas (X é o valor de mana da carta exilada) e, a cada criatura sua que causa dano de combate a um jogador, você conjura uma cópia de graça. Com a Magma Opus exilada, foi +8/+0 em todo mundo e uma Magma Opus por criatura que acertou.\n\nVocê já jogou com a Surge to Victory ou nunca tinha ouvido falar nela?\n\n#surgetovictory #commander #mtg"}
+        {
+          "rotulo": "Legenda",
+          "texto": "Surge to Victory: a carta de Commander que quase ninguém joga e que já me ganhou mesas.\n\nEla exila uma mágica instantânea ou feitiço do seu cemitério, dá +X/+0 para as suas criaturas (X é o valor de mana da carta exilada) e, a cada criatura sua que causa dano de combate a um jogador, você conjura uma cópia de graça. Com a Magma Opus exilada, foi +8/+0 em todo mundo e uma Magma Opus por criatura que acertou.\n\nVocê já jogou com a Surge to Victory ou nunca tinha ouvido falar nela?\n\n#surgetovictory #commander #mtg"
+        }
       ],
       "passos": [
         "Baixe o vídeo pelo botão desta página.",
@@ -36,6 +69,205 @@
         "Música só da aba Royalty free, baixinha por baixo da sua voz.",
         "Cole a legenda curta e poste às 20:30.",
         "Não compartilhe no perfil antes de 72 horas."
+      ]
+    },
+    {
+      "id": "threads-manha",
+      "hora": "10:30",
+      "rede": "Threads",
+      "titulo": "Debate: Vitrine: a Deckbox Viper Showcase 100+ Turquesa e Rosa, por…",
+      "oQue": "Post de debate do conteúdo original de hoje (Vitrine de acessórios) para puxar conversa.",
+      "textos": [
+        {
+          "rotulo": "Post",
+          "texto": "Deck box bonita ou deck box prática?\n\nComprei uma com vitrine na frente para o comandante, a Viper Showcase 100+ turquesa e rosa. O meu deck do Prismari, com double sleeve, coube com folga, e a Rootha ficou à mostra.\n\nTem gente que escolhe pela cor e pelo visual na mesa. Tem gente que só quer que o deck caiba sem aperto.\n\nNa sua mesa, o que pesa mais na hora de escolher a deck box: a cor ou a função?"
+        }
+      ],
+      "passos": [
+        "Abra o Threads e cole o Post.",
+        "Dica: Se quiser enquete: Cor e visual, Função.",
+        "Toque em Adicionar tópico e escolha MTG.",
+        "Publique e responda quem comentar na primeira hora."
+      ]
+    },
+    {
+      "id": "threads-conversa",
+      "hora": "10:45",
+      "rede": "Threads",
+      "titulo": "Responder posts de Magic e Commander de outras contas",
+      "oQue": "Uns 10 minutos logo depois do post do dia: responder, com uma frase de conteúdo, posts de Magic e Commander de outras contas. Quase todo o público do Threads vem da recomendação, e responder em posts alheios põe a conta na frente de quem já gosta do assunto.",
+      "passos": [
+        "No Threads, abra a busca e procure Magic, Commander e o tópico do dia, na aba de posts recentes.",
+        "Escolha de 3 a 5 posts recentes de contas de Magic, Commander ou jogos de mesa, de preferência com conversa e poucas respostas.",
+        "Responda cada um com uma frase de conteúdo: sua experiência, um número, uma carta como exemplo. Sem link, sem pedir que sigam a conta e sem copiar o post de hoje.",
+        "Termine respondendo quem comentou no post de hoje. Pergunta que se repete vira tema de pilar: mande na conversa do projeto."
+      ]
+    },
+    {
+      "id": "feed",
+      "hora": "12:00",
+      "rede": "Instagram feed",
+      "titulo": "Vitrine de acessórios: Vitrine: a Deckbox Viper Showcase 100+…",
+      "origem": "original:2027-01-02",
+      "oQue": "Carrossel original de 6 imagens (Vitrine de acessórios): Vitrine: a Deckbox Viper Showcase 100+ Turquesa e Rosa, por fora e por dentro. Feito para salvar e compartilhar.",
+      "arquivos": [
+        {
+          "nome": "Imagem 1 de 6",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-01.jpg"
+        },
+        {
+          "nome": "Imagem 2 de 6",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-02.jpg"
+        },
+        {
+          "nome": "Imagem 3 de 6",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-03.jpg"
+        },
+        {
+          "nome": "Imagem 4 de 6",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-04.jpg"
+        },
+        {
+          "nome": "Imagem 5 de 6",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-05.jpg"
+        },
+        {
+          "nome": "Imagem 6 de 6",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/original/carrossel-06.jpg"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck box de Commander com vitrine para o comandante: você escolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e Rosa, da @viperacessorios. Comprei na @jogujogo, não é publi.\n\nO que ela tem:\nUma vitrine na frente para deixar o comandante à mostra. No meu caso, a Rootha.\nUm top loader junto, para a carta ir protegida para a vitrine.\nEspaço: o meu deck do Prismari, com double sleeve, entrou com folga.\n\nVitrine de acessórios é a série das coisas que eu uso de verdade na mesa. Mais na fontedemana.com.br\n\nE na sua mesa, o que pesa mais: a cor da caixa ou o que ela faz?\n\n#deckbox #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Post.",
+        "Selecione as 6 imagens na ordem, da 1 à 6.",
+        "Toque em Adicionar música e escolha uma em alta que combine com o tema.",
+        "Cole a Legenda e publique."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Adicionar música, só aparece o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-meio-dia",
+      "hora": "12:00",
+      "rede": "Instagram Stories",
+      "titulo": "Repost do carrossel com enquete",
+      "oQue": "Compartilhe o carrossel recém postado no Story com uma enquete.",
+      "passos": [
+        "No carrossel publicado, toque no avião de papel e em Adicionar post ao seu story.",
+        "Adicione o sticker de Enquete embaixo do post: Deck box: você escolhe pela cor ou pela função? com Cor e visual e Função.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "stories-tarde",
+      "hora": "15:00",
+      "rede": "Instagram Stories",
+      "titulo": "Topdeck do Dia com link",
+      "oQue": "Story com a imagem de Sylvan Library no Topdeck do Dia e o sticker de link para a edição completa.",
+      "arquivos": [
+        {
+          "nome": "Topdeck do Dia",
+          "url": "https://fontedemana.com.br/kit/ed89/carrossel-03.jpg"
+        }
+      ],
+      "passos": [
+        "Baixe a imagem e poste no Story.",
+        "Adicione o sticker de Link para fontedemana.com.br com o texto Edição completa, embaixo do texto do Topdeck.",
+        "Publique."
+      ],
+      "audio": {
+        "estilo": "Ambiente suave e curto, sem batida marcada.",
+        "ritmo": "Lento, uns 70 a 90 BPM",
+        "ponto": "Constante, sem picos.",
+        "busca": [
+          "lofi calm",
+          "soft ambient",
+          "chill"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Sticker de Música, só o que a conta profissional pode usar. Se a faixa não aparecer, use a aba Royalty free."
+      }
+    },
+    {
+      "id": "reels",
+      "hora": "21:00",
+      "rede": "Reels",
+      "titulo": "Vídeo original: Vitrine: a Deckbox Viper Showcase 100+ Turquesa e…",
+      "oQue": "O vídeo original de hoje no Instagram, o mesmo arquivo do TikTok, já narrado. É o formato que mais chega a quem não segue.",
+      "arquivos": [
+        {
+          "nome": "Vídeo original narrado",
+          "url": "https://fontedemana.com.br/pauta/2027-01-02/tiktok/tiktok-narrado.mp4"
+        }
+      ],
+      "textos": [
+        {
+          "rotulo": "Legenda",
+          "texto": "Deck box de Commander com vitrine para o comandante: você escolhe a sua pela cor ou pela função?\n\nEssa é a Deckbox Viper Showcase 100+ Turquesa e Rosa, da @viperacessorios. Comprei na @jogujogo. Tem uma vitrine na frente para deixar o comandante à mostra e vem com um top loader para proteger a carta. Coloquei o meu deck do Prismari, com double sleeve, e entrou com folga. Na vitrine ficou a Rootha.\n\nMais na fontedemana.com.br\n\nE você, olha primeiro a cor ou o que a caixa faz?\n\n#deckbox #commander #mtg\n\nFonte de Mana is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC."
+        },
+        {
+          "rotulo": "Comentário fixado",
+          "texto": "Cor ou função: o que pesa mais quando você escolhe um deck box? Vitrine de acessórios é a série das coisas que eu uso de verdade na mesa."
+        }
+      ],
+      "passos": [
+        "No Instagram, toque em + e escolha Reel.",
+        "Escolha o vídeo baixado daqui, nunca o salvo do TikTok (o Instagram derruba vídeo com marca d'água).",
+        "Em Áudio, abra a aba Royalty free (Sound Collection) e ponha uma música com volume baixo (uns 10%), sem cobrir a voz. Não use música em alta: Reel com música licenciada não pode ser impulsionado.",
+        "Na capa, use o primeiro quadro, o do gancho.",
+        "Cole a Legenda e publique.",
+        "Fixe o comentário e responda quem comentar na primeira hora."
+      ],
+      "audio": {
+        "estilo": "Elegante e leve: groove suave, clima de loja ou unboxing.",
+        "ritmo": "Moderado, uns 90 a 105 BPM",
+        "ponto": "Constante, com um leve acento na revelação do acessório.",
+        "busca": [
+          "groove",
+          "chill",
+          "unboxing"
+        ],
+        "volume": "Volume baixo, uns 10% a 20%, sem cobrir a voz.",
+        "onde": "Em Áudio, aba Royalty free (Sound Collection). Música em alta impede impulsionar."
+      }
+    },
+    {
+      "id": "comentarios",
+      "hora": "21:30",
+      "rede": "Comentários",
+      "titulo": "Responder os comentários de hoje e de ontem",
+      "oQue": "Uns 10 minutos nas três redes: curtir e responder os comentários das últimas 48 horas, começando pelo vídeo e pelo carrossel de hoje. Conversa nos comentários leva a peça a mais gente, e o Instagram recomenda responder em até 2 dias.",
+      "passos": [
+        "Instagram: nas notificações, curta os comentários e responda com uma frase quem perguntou ou discordou.",
+        "TikTok e Threads: o mesmo, começando pelo post com mais comentários.",
+        "Pergunta boa ou dúvida que se repete, nos comentários ou nas DMs? Mande na conversa do projeto: vira tema de um pilar."
       ]
     }
   ]
