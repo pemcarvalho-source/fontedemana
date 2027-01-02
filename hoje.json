@@ -2,13 +2,13 @@
   "contrato": "painel-publico",
   "versao": 1,
   "agente": "fdm-supervisionar",
-  "gerado": "2027-01-01T00:12:52-03:00",
-  "data": "2027-01-01",
+  "gerado": "2027-01-02T00:11:54-03:00",
+  "data": "2027-01-02",
   "postar": [
     {
       "hora": "10:30",
       "rede": "Threads",
-      "peca": "Debate: Chama o Juiz #12: dois turnos extras no mesmo turno, qual…"
+      "peca": "Debate: Vitrine: a Deckbox Viper Showcase 100+ Turquesa e Rosa, por…"
     },
     {
       "hora": "10:45",
@@ -16,19 +16,14 @@
       "peca": "Responder posts de Magic e Commander de outras contas"
     },
     {
-      "hora": "11:00",
-      "rede": "Reels",
-      "peca": "Extra de Ano Novo: abrindo o Collector Booster de Reality Fracture"
-    },
-    {
       "hora": "11:30",
       "rede": "TikTok",
-      "peca": "Chama o Juiz #12, dois turnos extras no mesmo turno"
+      "peca": "Postar o TikTok: a deck box da Viper com vitrine"
     },
     {
       "hora": "12:00",
       "rede": "Instagram feed",
-      "peca": "Chama o Juiz #12: dois turnos extras no mesmo turno, qual vem…"
+      "peca": "Vitrine de acessórios: Vitrine: a Deckbox Viper Showcase 100+…"
     },
     {
       "hora": "12:00",
@@ -36,14 +31,14 @@
       "peca": "Repost do carrossel com enquete"
     },
     {
-      "hora": "13:00",
-      "rede": "TikTok",
-      "peca": "Extra de Ano Novo: abrindo o Collector Booster no TikTok"
+      "hora": "20:30",
+      "rede": "Reels",
+      "peca": "Trial Reel: postar hoje (já gravado)"
     },
     {
-      "hora": "19:00",
+      "hora": "21:00",
       "rede": "Reels",
-      "peca": "Vídeo original: Chama o Juiz #12: dois turnos extras no mesmo turno…"
+      "peca": "Vídeo original: Vitrine: a Deckbox Viper Showcase 100+ Turquesa e…"
     },
     {
       "hora": "21:30",
