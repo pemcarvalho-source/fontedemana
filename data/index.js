@@ -1,6 +1,7 @@
 /* Fonte de Mana, índice das edições (mais recente primeiro) e cartas já usadas no Topdeck do Dia. Formato: window.MANA_POOL_INDEX = {...}; com JSON válido. */
 window.MANA_POOL_INDEX = {
  "featuredCards": [
+  "Sylvan Library",
   "Temporal Mastery",
   "Final Fortune",
   "Expropriate",
@@ -87,6 +88,13 @@ window.MANA_POOL_INDEX = {
   "Aminatou, the Fateshifter"
  ],
  "editions": [
+  {
+   "n": 89,
+   "date": "2027-01-02",
+   "dateLabel": "Sábado, 2 de janeiro de 2027",
+   "head": "Dia calmo no Multiverso",
+   "biome": "W"
+  },
   {
    "n": 88,
    "date": "2027-01-01",
@@ -295,13 +303,6 @@ window.MANA_POOL_INDEX = {
    "date": "2026-12-03",
    "dateLabel": "Quinta-feira, 3 de dezembro de 2026",
    "head": "Magic Online abre a loja para quase todos os precons de Commander, e Warhammer e Fallout saem em 23 de dezembro",
-   "biome": "A"
-  },
-  {
-   "n": 58,
-   "date": "2026-12-02",
-   "dateLabel": "Quarta-feira, 2 de dezembro de 2026",
-   "head": "Secret Lair do Doctor Doom chega em 16 de dezembro",
    "biome": "A"
   }
  ]
