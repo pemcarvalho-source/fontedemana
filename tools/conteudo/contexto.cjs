@@ -197,7 +197,10 @@ if (!SO_PUB) {
     if (vale(plano.legenda)) out.push('Legendas: ' + plano.legenda.regras.join(' '));
     if (vale(plano.threadsRegras)) out.push(`Threads (post das 10:30, regras desde ${plano.threadsRegras.desde}; valem para o campo threads do original.json): ${plano.threadsRegras.regras.join(' ')}`);
     const cx = plano.carrosselExtra;
-    if (cx && cx.desde && DATA >= cx.desde && cx.dia === p.dia && cx.pilar !== p.id && (plano.pilares || {})[cx.pilar] && !p.visita) {
+    const cxProprio = p.ajuste && p.ajuste.carrossel === 'proprio';   // troca que pede o carrossel do próprio tema (ex.: 2027 no Magic, 4/1/2027)
+    if (cx && cx.desde && DATA >= cx.desde && cx.dia === p.dia && cx.pilar !== p.id && (plano.pilares || {})[cx.pilar] && !p.visita && cxProprio)
+      out.push(`CARROSSEL DO DIA: hoje NÃO tem o carrossel extra do ${(plano.pilares[cx.pilar] || {}).nome || cx.pilar}. A TROCA DO DIA pede o carrossel do próprio tema (original.json com "pilar": "${p.id}", as telas descritas no material da troca), e o vídeo e o Threads seguem o mesmo tema.${p.ajuste.carrosselMotivo ? ' ' + p.ajuste.carrosselMotivo : ''}`);
+    else if (cx && cx.desde && DATA >= cx.desde && cx.dia === p.dia && cx.pilar !== p.id && (plano.pilares || {})[cx.pilar] && !p.visita) {
       const def = plano.pilares[cx.pilar], usadosCx = usadosDaFila(), filaCx = (plano.filas || {})[def.fila || cx.pilar] || [];
       const livresCx = filaCx.filter(x => ![...usadosCx].some(u => u.includes(x.toLowerCase())));
       out.push(`CARROSSEL DO DIA: o carrossel original de hoje (original.json) é um caso do ${def.nome} (pilar "${cx.pilar}"), não o tema do vídeo. ${cx.motivo} ${cx.nota || ''} O vídeo (roteiro.json, TikTok e Reels) segue o pilar do dia acima; o Threads segue o carrossel, a não ser que a TROCA DO DIA diga outra coisa. No original.json, "pilar": "${cx.pilar}". O que é: ${def.oQue} Fontes: ${def.fontes}${def.formato ? ' Formato: ' + def.formato : ''} Próximos itens livres da fila: ${livresCx.slice(0, 3).join(' | ') || 'fila vazia, escolha um caso novo'}. Não repita um caso já usado nem o tema do vídeo da véspera.`);
